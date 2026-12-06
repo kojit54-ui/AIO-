@@ -1,6 +1,6 @@
 # AIO：このサービスが目指すこと
 
-最終更新：2026-11-15（次の見直し：毎週月曜の定期更新。下の「更新の決まり」）
+最終更新：2026-11-29（次の見直し：毎週月曜の定期更新。下の「更新の決まり」）
 
 AIO（AI検索に紹介されるための工夫）は、このサービスを作るときの土台の考え方です。画面、質問、AIへの指示、点検は、すべてここに合わせます。AI検索の仕組みは日々変わるため、このファイルは常に最新に保ちます（田村さん、2026-10-23）。
 
@@ -67,7 +67,7 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - AIは答えの中で、会社や記事を紹介する。紹介された会社に問い合わせが来る
 - だから、AIに「この地域でこのことなら、この会社」と紹介される記事を、顧客が自分で書き続けられるようにする
 
-## いま分かっている公式の考え方（2026-11-15 時点）
+## いま分かっている公式の考え方（2026-11-29 時点）
 
 公式のページは、この作業環境からは直接開けなかった。下は検索結果と報道からの要約で、正確な文言は未確認。
 
@@ -81,6 +81,13 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - 2026年10月25日〜11月1日：AIによる概要・AIモードの表示や引用の決まりについて、新しい公式の発表は見つからなかった。報道では、AIモードの広告を10か国に広げる話と、買い物の結果で「広告」と「すべての商品」を分けて見せる試験が出ている（広告と買い物の話で、記事が紹介される条件は変わらない。公式ページは未読）
 - 2026年11月2日〜8日：AIによる概要・AIモードの表示や引用の決まりについて、新しい公式の発表は見つからなかった（Search Central ブログの11月の新しい記事も検索では見つからず、公式ページは未読）。報道では、検索窓から「AIモード」のボタンを消す試験（ごく一部の人だけ、2026年10月30日に見つかった。Google のコメントなし）と、会社名・ブランド名の検索でAIによる概要が画面の右側に出るようになったという話が出ている。どちらも試験や観察の段階で、未確認。AIモードはほかの入口から使える（報道）
 - 2026年11月9日〜15日：2026年11月10日に「2026年11月のコアアップデート」が始まった（Google 検索ステータス ダッシュボードの公式の記録。全世界・全言語、最長2週間。報道で確認、ダッシュボードは未読）。狙いの説明は無く、Search Central ブログの記事も出ていない（報道）。いつもの順位の見直しで、AIによる概要・AIモードの引用の決まりが変わったという公式の発表は見つからなかった。順位が動くあいだは、Search Console の数字を比べるのは終わってからにする（報道が伝える Google の案内）。AIモードの標準のAIを新しいもの（Gemini 4 の一種）に替えたという報道もあるが、報道どうしで食い違い、公式の確認は未確認
+- 2026年11月16日〜22日：2026年11月12日に、Google が検索のAIを「Gemini 4 Hydrogen」に替えたと公式ブログで発表した（「Gemini 4 Hydrogen」の Search の発表。全世界・すべての利用者。前の週に「未確認」としていた件が公式で確かめられた）。AIモードの標準のAIになり、AIによる概要でも難しい質問の一部に使われる。いくつもの条件がまじった質問や打ち間違いのある質問を読み取る力が上がり、より幅広いサイトを出すことを目指す、としている（公式ブログは一部しか読めず、報道で確認。どれだけ幅が広がるかの数字は無い）。AIによる概要・AIモードの引用の決まりや、サイト側にしてほしいことの変更は書かれていない。2026年11月のコアアップデートは、2026年11月22日の時点で終わったという公式の記録を見つけられなかった（未確認。最長2週間なので11月24日ごろまでかかりうる、報道）。そのほか、AIモードの広告が1つの質問で最大4つになった話、地域のお店の答えに特典の表示が出る話、Connected Apps をAIによる概要にも広げ始めたというヘルプの文言の変更が報じられているが、どれも報道や観察だけで未確認
+- 2026年11月23日〜29日：
+  - 2026年11月24日に、Search Central に公式の説明ページが2つ足された（Search Central の更新記録に「生成AIの設定と出典の表示についての説明を追加」と載ったと報道）。1つは「Attribution and factuality in Search generative AI features」（AIによる概要・AIモードが、どう出典を選び、確かめ、見せるか）。AIによる概要・AIモードは、Google の検索の順位付け・品質の仕組みとつながった専用の Gemini で動き、関連する検索を広げて（クエリ・ファンアウト）調べ、答えを裏付けるページにリンクする。出す前に、安全・決まり・ほかの情報との食い違い（裏付け）を自動で確かめる。リンク先になれるのは、Google に登録（インデックス）され、スニペットを出せるページで、Search Console の生成AIの設定で「含める」になっているサイトだけ。重みや基準の数値は公開されていない。出典の誤りは答えの下のフィードバックから知らせる（報道で確認、公式ページは未読）
+  - もう1つは「Control how your content is used for generative AI at Google」（https://developers.google.com/search/docs/fundamentals/gen-ai-controls）。Search Console の生成AIの設定は、サイト単位で AIによる概要・AIモード・Discover のAIの機能に出すかを選ぶもので、通常の検索の順位とAIの学習には影響しない。robots.txt の Google-Extended は、検索以外の Google のAI製品での学習と裏付けを止めるもので、止めても AIによる概要・AIモードからは消えない。nosnippet・max-snippet でAIの答えの材料に使われる範囲を絞れる。noindex は検索からもAIの機能からも消える（報道で確認。英国の競争当局が2027年3月までにページ単位の設定を求めているという報道もあるが未確認）
+  - 2026年11月23日の Google の発表：AIによる概要とAIモードが、その人の最近の検索に合わせて答えを変える（設定で変更・停止できる）。AIモードの「パーソナル インテリジェンス」に Google ウォレットをつなげるようになり、Google ドライブと Gemini アプリも近くつなげる。答えの下に、何に合わせたかを示す表示が出る（公式ブログは未読。TechCrunch・Search Engine Journal などの報道で確認。どの国・言語で始まったか、日本で使えるかは未確認）。同じ質問でも人によって答えや紹介先が変わりうるので、1回の検索結果で「出た・出ない」を判断しにくくなる
+  - 2026年11月24日に、11月のコアアップデートが終わった（Google 検索ステータス ダッシュボードの公式の記録。開始から約14日。前の週に「未確認」としていた件。報道で確認、ダッシュボードは未読）。Search Console の数字を比べるのは、終わってから少なくとも1週間分のデータがたまってからにする（報道が伝える Google の案内）。同じ日に12月のコアアップデートの予告が出て、長い質問への関連の高い結果と、パーソナライズが有効なときの結果の改善が狙いと報道されている（Search Engine Journal、2026-11-28。予告の文言は未確認）
+  - AIによる概要の中のリンクが下に動いたという報道もあるが、内容は確かめられず未確認
 
 **OpenAI（ChatGPT の検索）**
 - ChatGPT の検索に出るには、サイトが OAI-SearchBot（検索用のクローラー）を拒否していないこと。学習用の GPTBot とは別に設定できる。出る位置は保証されない。順位の付け方は公開されていない
@@ -89,16 +96,20 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - 2026年11月2日に、OpenAI の担当者（消費者向け製品の責任者）が「ChatGPT で検索が使われる回数は、Google の検索の約2割（20%）」と話したと報道された（2026年11月4日ごろ各社が報道）。数えたのはウェブ検索が動いた質問だけで、Google 側の数え方は明かされていない。Google からの乗り換えの割合や市場の占有率ではない。調査会社 Ahrefs の2026年2月の推計は約12%（報道。OpenAI の公式ページは未読）。引用の仕方を変えたという公式の発表は、今週も見つからなかった
 - 2026年11月10日の公式の発表（OpenAI「Introducing Businesses in ChatGPT」、試験提供＝ベータ）：会社が ChatGPT の中の自社の情報を「Business Hub」で登録（申請）し、直し、ChatGPT でどれだけ話題に出てサイトに来てもらえたかを見られるようになった。登録は無料と報道されている。確認は会社の代表電話・メール・サイトのドメインなどで行う（報道で方法に食い違いあり）。OpenAI は「登録してもしなくても、ChatGPT はこれまでどおり自分で紹介先を選ぶ」としている。会社の代わりに答える「Business Agent」は米国の通販・オンラインサービスだけ。日本の会社が登録できるかは未確認（公式ページはこの作業環境から開けず、報道で確認）
 - 調査会社 Goodie の集計では、2026年10月31日ごろから ChatGPT の答えのうち引用先が1つも無いものが約1.5%から12.2%に増え、1つの答えの引用数も平均5.44から4.53に減ったとされる。ウェブ検索が動く回数が減ったためと見ているが、原因は分かっていない（調査会社の数字、公式の確認は無い）
+- 2026年11月16日〜22日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。2026年11月16日の公式の発表は、医療者向けの ChatGPT で医学の根拠を探して引用する仕組みの改善で、一般の検索や会社の紹介の話ではない（報道で確認）。調査会社 Searchable は、2026年10月中ごろから11月初めに ChatGPT のリンクに占める小さなサイトの割合が43.9%から48.4%に増えたとしている（調査会社の数字、公式の確認は無い。Search Engine Land の報道）
+- 2026年11月23日〜29日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。報道では、答えの上にウェブのリンクを5つ並べる画面の試験と、ChatGPT での引用を測る分析の道具を OpenAI が作っているという話が出ている（どちらも公式の確認なし、未確認）
 
 **Perplexity・Claude**
-- 2026年10月〜11月15日に、引用の条件が変わったという公式の発表は見つからなかった（未確認）
+- 2026年10月〜11月29日に、引用の条件が変わったという公式の発表は見つからなかった（未確認）。Perplexity が報道機関に収入を分ける仕組みの参加社が100社を超えたという紹介記事（2026年11月19日）があるが、報道機関向けの話で、会社の記事が紹介される条件は変わらない（公式ページは未読）
 
 **このサービスへの意味**
 - 小手先の技（専用ファイル、専用の目印、細切れの記事）より、その会社にしかない体験・数字・答えを、読む人に役立つ形で書くことが一番の近道。下の「材料」はこの考え方に沿っている
 - ChatGPT で検索が使われる回数も増えている（OpenAI の担当者の話では、検索の回数が Google の約2割。人数や占有率ではない。報道）。Google だけでなく ChatGPT にも紹介されるよう、OAI-SearchBot を拒否しないことと、お客様がAIに聞く言葉そのままの質問に答える記事が、これまで以上に大事になる。9つの材料は変えない
 - ChatGPT も、Google のビジネスプロフィールのように「会社の情報を会社自身が登録して直す」場所を作り始めた（2026年11月、試験提供）。登録しても紹介が約束されるわけではなく、紹介先はこれまでどおり ChatGPT が選ぶ。会社名・地域・お仕事の中身を、サイトでも記事でも同じ言葉ではっきり書いておく大切さは変わらない。日本で使えると確かめられたら、顧客に案内するかを考える（未確認）
 - Google も ChatGPT も、引用先をはっきり見せる方向に動いている（Google は2026年10月にリンクを上に出すと発表）。「この会社にしかない体験」と「問い合わせできる次の一歩」が、紹介されたあとにクリックと売上につながる
-- 顧客のサイトの設定（robots.txt で Googlebot や OAI-SearchBot を拒否していないか、ページがクロールできるか）は、コタムが最初に確かめる項目にする（チェック項目の画面は未作成）
+- 顧客のサイトの設定（robots.txt で Googlebot や OAI-SearchBot を拒否していないか、ページがクロールできるか）は、コタムが最初に確かめる項目にする（チェック項目の画面は未作成）。Google が2026年11月24日に公式に書いたとおり、AIによる概要・AIモードのリンク先になるには、Google に登録され、スニペットを出せ、Search Console の生成AIの設定で「含める」になっている必要がある。nosnippet・noindex が付いていないか、生成AIの設定を外していないかも確かめる項目に足す。Google-Extended を止めても AIによる概要からは消えないので、慌てて外させなくてよい
+- Google は答えを出す前に、ほかの情報と食い違わないか（裏付け）を確かめ、答えを裏付けるページにリンクすると公式に説明した（2026年11月）。素材にある根拠と数字で正確に書くこと、自画自賛や根拠のない言い切りをしないこと（材料の「信頼」）が、そのまま紹介されやすさにつながる。9つの材料は変えない
+- Google のAIの答えは、その人の最近の検索に合わせて変わるようになった（2026年11月、日本で使えるかは未確認）。「AIに聞いたら出た・出ない」は人によって違いうるので、効果は1回の検索結果ではなく、Search Console の「生成AIの掲載結果」の表示回数の推移で見る
 
 ## AIに紹介される記事の材料
 
@@ -154,12 +165,22 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 | 2026-11-01 | 週次の確認。Google・ChatGPT・Perplexity・Claude とも、記事が紹介される条件についての公式の変化なし。報道（AIモードの広告と買い物の表示の試験、ChatGPT の引用先の調査）を「公式の確認なし」として追記。8つの材料と知識表の項目は変えない（日付だけそろえる）。公式ページはこの作業環境から開けず、検索結果と報道で確認 | 報道：Search Engine Land、Muck Rack、TechCrunch（下の参考） |
 | 2026-11-08 | 週次の確認。Google・ChatGPT・Perplexity・Claude とも、記事が紹介される条件についての公式の変化なし。報道（OpenAI の担当者の「ChatGPT の検索は Google の約2割」、Google のAIモードのボタンを消す試験、ブランド名の検索でAIによる概要が右側に出る話）を「公式の確認なし」として追記。知識表に ChatGPT の検索の件を1件（報道、AIへの指示なし）足した。9つの材料と質問は変えない。Google の公式ページと Search Engine Roundtable はこの作業環境から開けず、検索結果と報道で確認 | 報道：Search Engine Roundtable、Gizmodo、PCQuest、Siècle Digital（下の参考） |
 | 2026-11-15 | 週次の確認。OpenAI が会社の情報を登録・管理できる「Businesses in ChatGPT／Business Hub」を試験提供で始めた（2026-11-10、公式。日本で使えるかは未確認）ことを追記し、知識表に1件（公式だが試験提供なので、AIへの指示なし）足した。Google の2026年11月のコアアップデート開始（2026-11-10）と、ChatGPT の引用が減ったという調査会社の集計を追記。AIによる概要・AIモード・Perplexity・Claude の引用の決まりは公式の変化なし。9つの材料と質問は変えない。OpenAI・Search Engine Journal・Search Engine Roundtable の公式ページや記事はこの作業環境から開けず、検索結果と報道で確認 | 公式：OpenAI「Introducing Businesses in ChatGPT」、Google 検索ステータス ダッシュボード。報道：Technology.org、Hashout、PPC Land、Search Engine Journal、Goodie（下の参考） |
+| 2026-11-22 | 週次の確認。Google が検索のAIを Gemini 4 Hydrogen に替えた（2026-11-12、公式。AIモードの標準になり、より幅広いサイトを出すことを目指す）ことを、前の週の「未確認」から公式に直して追記し、知識表に1件（公式だが、引用の決まりやサイト側にしてほしいことの変更は無く、公式ページも一部しか読めていないので、AIへの指示なし）足した。2026年11月のコアアップデートは終わりの公式の記録を確かめられず未確認。ChatGPT・Perplexity・Claude は引用の条件の公式の変化なし（調査会社の集計と報道を未確認として追記）。9つの材料と質問は変えない。blog.google と Search Engine Journal はこの作業環境から開けず、検索結果と報道で確認 | 公式：Google 公式ブログ（Gemini 4 Hydrogen の Search の発表）。報道：PPC Land、Android Authority、Search Engine Land、Keywords Everywhere、CO/AI（下の参考） |
+| 2026-11-29 | 週次の確認。Google が2026年11月24日に、AIによる概要・AIモードの出典の選び方と確かめ方、生成AIの設定（Search Console の設定・Google-Extended・nosnippet など）の公式の説明ページを足したことを追記し、知識表に1件（公式。ページは未読で報道で確認したため、AIへの指示はなし）足した。2026年11月23日のAIの答えのパーソナライズ（国・言語は未確認）、11月のコアアップデートの完了（11-24、前の週の未確認を解消）と12月のコアアップデートの予告（報道）、ChatGPT のリンクの試験（未確認）を追記。Perplexity・Claude は公式の変化なし。9つの材料と質問は変えない。Google の公式ページ・ダッシュボード・TechCrunch・PPC Land はこの作業環境から開けず、検索結果と報道で確認 | 公式：Google Search Central（Attribution and factuality in Search generative AI features、Control how your content is used for generative AI at Google、更新記録）、Google 検索ステータス ダッシュボード。報道：TechCrunch、Search Engine Journal、Search Engine Land、Datafloq（下の参考） |
 
 ## 参考
 
+- Google の生成AIの設定と出典の説明（公式、2026-11-24）：https://developers.google.com/search/docs/fundamentals/gen-ai-controls 、更新記録 https://developers.google.com/search/updates 、Search Console ヘルプ https://support.google.com/webmasters/answer/16908024 。報道：https://datafloq.com/google-finally-explains-how-ai-overviews-pick-their-links-but-not-where-it-puts-them/
+- AIによる概要・AIモードのパーソナライズ（Google の発表、2026-11-23。報道）：https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/ 、https://www.searchenginejournal.com/googles-expansion-of-personal-intelligence-will-change-seo/598724/
+- 11月のコアアップデートの完了（2026-11-24）と12月の予告（報道）：https://searchengineland.com/google-november-2026-core-update-rollout-is-now-complete-502268 、https://www.searchenginejournal.com/google-november-2026-core-update-complete/598751/ 、https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/
+- ChatGPT のリンクの試験・引用を測る道具の報道（2026-11、未確認）：https://www.vested.marketing/blog/ai-search-updates-november-2026
+
 - Businesses in ChatGPT・Business Hub（公式、2026-11-10）：https://openai.com/index/introducing-businesses-chatgpt/ 。報道：https://www.technology.org/2026/11/11/openai-businesses-in-chatgpt-business-hub-agents-beta/ 、https://hashout.jp/?p=14172 、https://www.digitaltoday.co.kr/jp/view/123966/openai-launches-business-hub-beta-for-managing-company-information-in-chatgpt
 - 2026年11月のコアアップデート（公式の記録：Google 検索ステータス ダッシュボード https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history 。報道、2026-11-10〜11）：https://www.searchenginejournal.com/google-november-2026-core-update/596614 、https://ppc.land/googles-core-update-shifts-rankings-for-up-to-2-weeks-before-black-friday/ 、https://www.seroundtable.com/google-november-2026-core-update-42504.html
-- AIモードの標準のAIの切り替えの報道（2026-11-12、ほかの報道と食い違い、未確認）：https://www.searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096/
+- 検索のAIを Gemini 4 Hydrogen に替えた発表（公式、2026-11-12）：https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/ 。報道：https://ppc.land/google-search-gains-gemini-4-hydrogen-for-all-users-not-just-subscribers/ 、https://www.androidauthority.com/gemini-4-hydrogen-on-google-search-3734653/ 、https://www.searchenginejournal.com/google-gemini-4-hydrogen-default-ai-mode/597096/
+- ChatGPT の引用が減った・小さなサイトのリンクが増えたという調査の報道（2026-11）：https://searchengineland.com/chatgpt-citation-drops-unannounced-google-core-updates-501912
+- 2026年11月のコアアップデートの進み具合（報道のまとめ、2026-11-11時点で終わりの記録なし）：https://keywordseverywhere.com/news/google-algorithm-updates/november-2026-core-update/ 。AIモード・AIによる概要の細かな変更の報道のまとめ：https://keywordseverywhere.com/news/google-ai-mode/
+- Perplexity の報道機関向けの仕組みが100社超という紹介（2026-11-19）：https://getcoai.com/news/perplexity-expands-publisher-program-to-100-media-partners-with-revenue-sharing
 - ChatGPT の引用が減ったという調査（Goodie、2026-11）：https://higoodie.com/blog/chatgpt-zero-citations-study/
 - ChatGPT の検索は Google の約2割、という OpenAI の担当者の話（報道、2026-11-04ごろ）：https://gizmodo.com/chatgpt-claims-to-have-achieved-20-of-googles-search-volume-2000834464 、https://www.seroundtable.com/chatgpt-20-percent-google-42451.html 、https://siecledigital.fr/2026/11/04/chatgpt-represente-desormais-20-du-volume-de-recherches-de-google-selon-openai/
 - 検索窓からAIモードのボタンを消す試験（報道、2026-11初め）：https://www.seroundtable.com/google-removing-ai-mode-42436.html 、https://www.pcquest.com/news/google-tests-removing-ai-mode-button-search-bar-12782808

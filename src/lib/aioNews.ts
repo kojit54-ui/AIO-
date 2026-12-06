@@ -29,10 +29,34 @@ export interface AioNewsItem {
 }
 
 /** 知識表を最後に見直した日。docs/AIO.md の「最終更新」と同じ日にする（テストで確かめる） */
-export const AIO_NEWS_UPDATED = "2026-11-15";
+export const AIO_NEWS_UPDATED = "2026-11-29";
 
 /** 新しい順に並べる */
 export const AIO_NEWS: AioNewsItem[] = [
+  {
+    id: "2026-11-24-google-attribution-docs",
+    date: "2026-11-24",
+    source: "official",
+    sourceName: "Google 公式の説明ページ（Search Central）",
+    url: "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+    title: "GoogleのAIが、紹介するページをどう選ぶかを説明しました",
+    forClient:
+      "Google が、AIによる概要とAIモードで紹介するページの選び方を、公式に説明しました。AIは答えを出す前に、ほかの情報と食い違わないかを確かめ、答えを裏付けるページにリンクします。大げさな言葉より、確かめられる数字や事実を正直に書くことが、紹介への近道です。あわせて、サイトがGoogleに登録されていて、AIに使わせない設定にしていないことも大切です。",
+    point: "trust",
+    soWeAsk: "確かめられる数字や事実（大げさに言わないこと）",
+  },
+  {
+    id: "2026-11-12-google-gemini-4-hydrogen",
+    date: "2026-11-12",
+    source: "official",
+    sourceName: "Google 公式ブログ",
+    url: "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+    title: "GoogleのAIモードが、新しいAIに切り替わりました",
+    forClient:
+      "Google が、検索のAI（AIモードと、AIによる概要の一部）を新しいものに切り替えたと発表しました。いくつもの条件がまじった質問や、打ち間違いのある質問も読み取りやすくなり、より幅広いサイトを紹介することを目指すそうです。「〇〇県で、小ロットの金属加工を急ぎで頼める会社は？」のような、お客様の具体的な聞き方に、そのまま答えている記事が、これまで以上に大切になります。",
+    point: "qa",
+    soWeAsk: "お客様が実際にどんな言葉で相談してくるか",
+  },
   {
     id: "2026-11-10-chatgpt-business-hub",
     date: "2026-11-10",
