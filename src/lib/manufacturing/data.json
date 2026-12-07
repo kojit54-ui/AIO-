@@ -278799,5 +278799,4585 @@
    "publisher": "Milenio",
    "date": "2025"
   }
+ },
+ {
+  "id": "question-2171",
+  "kind": "question",
+  "title": "精密板金はどの業界で使う？",
+  "summary": "金融機器、医療・理化学、通信、半導体、工作機械、航空宇宙など。答えには業界ごとに求められる精度や強度の違いと、自社の得意分野を添えると選ばれやすい。",
+  "industries": [
+   "板金",
+   "装置"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "精密板金が使われる業界と求められる精度",
+  "source": {
+   "title": "精密板金加工が求められる業界とは？",
+   "url": "https://www.large-scale-plating.com/knowledge/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%8C%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E6%A5%AD%E7%95%8C%E3%81%A8%E3%81%AF%EF%BC%9F/",
+   "publisher": "大型筐体板金の技術サイト（板金工場運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3183",
+  "kind": "success",
+  "title": "業界別・製品別に実績を並べる",
+  "summary": "大型筐体の板金工場のサイトは、事例を業界別と製品別の両方で探せるようにし、写真と概要を付ける。守秘義務で出せない実績が多いことも正直に書き、件数の少なさを補っている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工が求められる業界とは？",
+   "url": "https://www.large-scale-plating.com/knowledge/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%8C%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E6%A5%AD%E7%95%8C%E3%81%A8%E3%81%AF%EF%BC%9F/",
+   "publisher": "大型筐体板金の技術サイト（板金工場運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3184",
+  "kind": "success",
+  "title": "技術ハンドブックを無料配布",
+  "summary": "大型板金の工場のサイトが、図面の描き方などをまとめた技術資料を無料で配り、問い合わせ前の設計者との接点にしている。見積もり用の図面の注意点ページへも誘導する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "見積もりが早くなる図面の描き方",
+  "source": {
+   "title": "精密板金加工が求められる業界とは？",
+   "url": "https://www.large-scale-plating.com/knowledge/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%8C%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E6%A5%AD%E7%95%8C%E3%81%A8%E3%81%AF%EF%BC%9F/",
+   "publisher": "大型筐体板金の技術サイト（板金工場運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1614",
+  "kind": "buyer",
+  "title": "大型カバーは継ぎ目と歪みを気にする",
+  "summary": "大型の製缶カバーでは、継ぎ目の段差や溶接の歪みが仕上がりを左右する。溶接中に寸法を都度測る、防水検査を足すなど、品質の確かめ方を書いた事例が発注者に安心感を与える。",
+  "industries": [
+   "板金",
+   "製缶",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "大型カバーの歪みをどう防ぐか",
+  "source": {
+   "title": "精密板金加工が求められる業界とは？",
+   "url": "https://www.large-scale-plating.com/knowledge/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%8C%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E6%A5%AD%E7%95%8C%E3%81%A8%E3%81%AF%EF%BC%9F/",
+   "publisher": "大型筐体板金の技術サイト（板金工場運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3185",
+  "kind": "success",
+  "title": "設計の工夫で後加工をなくした事例",
+  "summary": "曲げ後の機械加工を板金設計の工夫で省き、リードタイム短縮とコスト低減につなげた事例を載せている。設備の自慢より『何が減ったか』で書くと発注者に響く。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金設計の見直しで工程を減らした話",
+  "source": {
+   "title": "精密板金加工が求められる業界とは？",
+   "url": "https://www.large-scale-plating.com/knowledge/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%8C%E6%B1%82%E3%82%81%E3%82%89%E3%82%8C%E3%82%8B%E6%A5%AD%E7%95%8C%E3%81%A8%E3%81%AF%EF%BC%9F/",
+   "publisher": "大型筐体板金の技術サイト（板金工場運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2172",
+  "kind": "question",
+  "title": "板金屋に塗装や組立まで任せられる？",
+  "summary": "塗装・めっきは協力会社に出して一括で受け、印刷・彫刻や組立も自社で受ける工場がある。答えには、どこまで自社でどこから協力先か、窓口が一つで済む利点を書く。",
+  "industries": [
+   "板金",
+   "表面処理",
+   "組立"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金から塗装・組立まで一括で頼む利点",
+  "source": {
+   "title": "事業内容",
+   "url": "https://www.fsk-fukumoto.co.jp/pages/58/",
+   "publisher": "精密板金工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1615",
+  "kind": "buyer",
+  "title": "電気部品を組み込む前の状態で受け取る",
+  "summary": "精密板金の筐体は、電気部品や基板を組み込む直前の状態で納めることが多い。発注者は、組込みまで頼むか、どの状態で受け取るかを最初にすり合わせたい。",
+  "industries": [
+   "板金",
+   "組立",
+   "電子部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "事業内容",
+   "url": "https://www.fsk-fukumoto.co.jp/pages/58/",
+   "publisher": "精密板金工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2173",
+  "kind": "question",
+  "title": "精密板金の費用は材料でどう変わる？",
+  "summary": "材料で費用が大きく変わり、硬い材料ほど高くなる。専用金型を使わず汎用機で作るので初期費用は安い。答えに材料ごとの違いと、代わりの材料案を添えるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "材料選びで板金の費用はどう変わるか",
+  "source": {
+   "title": "事業内容",
+   "url": "https://www.fsk-fukumoto.co.jp/pages/58/",
+   "publisher": "精密板金工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3186",
+  "kind": "success",
+  "title": "事業ごとに工程の写真を並べる",
+  "summary": "精密板金工場のサイトは、事業ごとに工程の写真と説明を置き、加工の流れが見えるようにしている。会社案内の下に設備・実績・技術資料をまとめ、判断材料を一か所に集める。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "事業内容",
+   "url": "https://www.fsk-fukumoto.co.jp/pages/58/",
+   "publisher": "精密板金工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1558",
+  "kind": "pain",
+  "title": "対応できる量がサイトに書かれていない",
+  "summary": "工場のサイトに生産能力や対応ロットの数字がなく、問い合わせフォームも見当たらないことがある。発注者は頼めるかどうかを判断できず、電話のハードルで離れてしまう。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "事業内容",
+   "url": "https://www.fsk-fukumoto.co.jp/pages/58/",
+   "publisher": "精密板金工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3187",
+  "kind": "success",
+  "title": "創業からの年数と協力会社の数で安心感",
+  "summary": "板金加工会社のサイトが、創業年と、約30社の協力会社との体制を示し、板金まわりの頼みごとを一手に受けられると伝えている。3D CAD/CAMやマシニング設備もあわせて紹介。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工・レーザー加工・曲げ加工",
+   "url": "http://www.ichimura-bankinkakou.com/skill/processing.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3188",
+  "kind": "success",
+  "title": "お客様の声で仕上がりの良さを伝える",
+  "summary": "板金加工会社のサイトが『塗装すると加工跡が分からないほど自然』という評判を紹介し、曲げや溶接の腕を言葉で伝えている。数字で表しにくい品質は利用者の声が効く。",
+  "industries": [
+   "板金",
+   "塗装"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工・レーザー加工・曲げ加工",
+   "url": "http://www.ichimura-bankinkakou.com/skill/processing.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3189",
+  "kind": "success",
+  "title": "工作機械メーカー向けの専用ページ",
+  "summary": "工作機械や産業機械のカバーを長く作ってきた板金会社が、主な客層向けに専用ページを設け、『選ばれる理由』『納品までの流れ』『板金Q&A』を並べている。",
+  "industries": [
+   "板金",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "工作機械カバーの板金で気をつけること",
+  "source": {
+   "title": "精密板金加工・レーザー加工・曲げ加工",
+   "url": "http://www.ichimura-bankinkakou.com/skill/processing.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2174",
+  "kind": "question",
+  "title": "曲げ精度を見直すと安くなる？",
+  "summary": "曲げ加工の精度は品質に直結するが、必要な寸法精度を見極めると費用を下げられる。答えには、どの寸法が本当に厳しく必要かを図面で分けて伝えることを書く。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "必要以上の公差が板金の費用を上げる理由",
+  "source": {
+   "title": "精密板金加工・レーザー加工・曲げ加工",
+   "url": "http://www.ichimura-bankinkakou.com/skill/processing.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1679",
+  "kind": "term",
+  "title": "曲げ加工（ベンダー加工）",
+  "summary": "上下の金型で板を押して折り曲げる加工。プレスブレーキという機械を使う。V曲げのほかR曲げ、U曲げもでき、板の外側は引っ張られ内側は縮むため経験が要る。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工・レーザー加工・曲げ加工",
+   "url": "http://www.ichimura-bankinkakou.com/skill/processing.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2175",
+  "kind": "question",
+  "title": "大型の板金でも精度は出る？",
+  "summary": "大型品は公差が緩めでも、全長にわたる寸法を合わせるのが難しい。曲げ角度と溶接の歪みの調整が要で、測っては曲げ直すことを繰り返す。答えに測り方を書くと信頼される。",
+  "industries": [
+   "板金",
+   "製缶",
+   "産業機械"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "大型板金の寸法をどう合わせるか",
+  "source": {
+   "title": "大型製品の精密板金加工！基礎知識",
+   "url": "https://www.hase-metal.com/knowledge/%E5%A4%A7%E5%9E%8B%E8%A3%BD%E5%93%81%E3%81%AE%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%EF%BC%81%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98/",
+   "publisher": "産業機械の一貫加工の技術サイト（金属加工会社運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1680",
+  "kind": "term",
+  "title": "精密板金と製缶板金",
+  "summary": "精密板金は主に1〜3mmほどの薄板で、±0.1mm以下の公差を求められることも多い（目安）。製缶板金は厚板を溶接して大きな構造物を作るもの。",
+  "industries": [
+   "板金",
+   "製缶"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "大型製品の精密板金加工！基礎知識",
+   "url": "https://www.hase-metal.com/knowledge/%E5%A4%A7%E5%9E%8B%E8%A3%BD%E5%93%81%E3%81%AE%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%EF%BC%81%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98/",
+   "publisher": "産業機械の一貫加工の技術サイト（金属加工会社運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3190",
+  "kind": "success",
+  "title": "最大サイズと対応ロットを数字で示す",
+  "summary": "産業機械の一貫加工を打ち出す会社のサイトは、作れる最大寸法と『単品から中ロット』の対応範囲を書き、塗装ブースや塗装ロボットまで設備を並べて一貫生産を見せている。",
+  "industries": [
+   "板金",
+   "塗装",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "大型製品の精密板金加工！基礎知識",
+   "url": "https://www.hase-metal.com/knowledge/%E5%A4%A7%E5%9E%8B%E8%A3%BD%E5%93%81%E3%81%AE%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%EF%BC%81%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98/",
+   "publisher": "産業機械の一貫加工の技術サイト（金属加工会社運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3191",
+  "kind": "success",
+  "title": "問い合わせから見積りまでの流れを図に",
+  "summary": "大型板金の会社のサイトが、問い合わせボタンの近くに『問合せ・お見積りまでの流れ』のページを置き、初めての発注者が次に何をすればよいか分かるようにしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "大型製品の精密板金加工！基礎知識",
+   "url": "https://www.hase-metal.com/knowledge/%E5%A4%A7%E5%9E%8B%E8%A3%BD%E5%93%81%E3%81%AE%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%EF%BC%81%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98/",
+   "publisher": "産業機械の一貫加工の技術サイト（金属加工会社運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3192",
+  "kind": "success",
+  "title": "大型カバーの事例に作り方まで書く",
+  "summary": "大型工作機械のカバーの事例ごとに、どう作ったかの手順を載せている。幅の広い板を数人で支えるなど、現場の様子が分かる書き方で大物を扱える力を伝える。",
+  "industries": [
+   "板金",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "大型工作機械カバーができるまで",
+  "source": {
+   "title": "大型製品の精密板金加工！基礎知識",
+   "url": "https://www.hase-metal.com/knowledge/%E5%A4%A7%E5%9E%8B%E8%A3%BD%E5%93%81%E3%81%AE%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%EF%BC%81%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98/",
+   "publisher": "産業機械の一貫加工の技術サイト（金属加工会社運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2176",
+  "kind": "question",
+  "title": "月産いくつまでなら板金で作る？",
+  "summary": "試作や設計変更がありそうなもの、月に数個〜数百個なら精密板金、月に数万個を何年も作る固定形状ならプレスが向くという目安がある。答えに数量と変更の多さで分けて示す。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "数量で決める板金とプレスの分かれ目",
+  "source": {
+   "title": "精密板金加工とは？加工の特徴とプレス加工との違い",
+   "url": "https://maruyama-sk.co.jp/3330/",
+   "publisher": "ステンレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2177",
+  "kind": "question",
+  "title": "板金の設計変更に費用はかかる？",
+  "summary": "精密板金はCAD/CAMのデータ修正で形を変えられ、プレスは金型の改修が要る。設計が固まっていない段階では板金のほうが変更に強いと答えるとよい。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "設計変更に強い板金の使いどころ",
+  "source": {
+   "title": "精密板金加工とは？加工の特徴とプレス加工との違い",
+   "url": "https://maruyama-sk.co.jp/3330/",
+   "publisher": "ステンレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1616",
+  "kind": "buyer",
+  "title": "曲げRをそろえ溶接を減らすと安い",
+  "summary": "板金の費用を下げるには、製品の中の曲げRを統一する、溶接箇所を減らす、用途で切断方法を選ぶ、といった設計段階の工夫が効く。図面の段階から相談してほしいという声が多い。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "図面段階で板金の費用を下げる3つの工夫",
+  "source": {
+   "title": "精密板金加工とは？加工の特徴とプレス加工との違い",
+   "url": "https://maruyama-sk.co.jp/3330/",
+   "publisher": "ステンレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1559",
+  "kind": "pain",
+  "title": "ステンレスは溶接の歪みと焼けが難しい",
+  "summary": "ステンレスの板金は、溶接の熱で歪んだり焼け色が出たりしやすく、抑えるのに技術がいる。外観が大事な食品機械や設備では、ここが工場選びの分かれ目になる。",
+  "industries": [
+   "板金",
+   "溶接",
+   "食品機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "ステンレス溶接の焼けと歪みの抑え方",
+  "source": {
+   "title": "精密板金加工とは？加工の特徴とプレス加工との違い",
+   "url": "https://maruyama-sk.co.jp/3330/",
+   "publisher": "ステンレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3193",
+  "kind": "success",
+  "title": "溶接資格者の人数を示す",
+  "summary": "ステンレス加工会社のサイトが、全従業員のうち何人がJIS溶接資格を持つかを数字で示し、腕の確かさを伝えている。自社製品を作っていることも提案力の裏付けにしている。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは？加工の特徴とプレス加工との違い",
+   "url": "https://maruyama-sk.co.jp/3330/",
+   "publisher": "ステンレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2178",
+  "kind": "question",
+  "title": "板金の図面はどの形式で渡せばいい？",
+  "summary": "2DならDXF・DWG、3DならSTEP・Parasolid・IGESなどを受ける工場がある。答えには受けられる形式と、紙の図面や手描きでもよいかを書くと、試作したい開発者が迷わない。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金を頼むときの図面データの渡し方",
+  "source": {
+   "title": "精密試作板金加工について",
+   "url": "https://k-yb.co.jp/technical/2699/",
+   "publisher": "試作板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2179",
+  "kind": "question",
+  "title": "板金の材質と板厚はどう決める？",
+  "summary": "強度、精度、使う環境、作る数、費用で決める。答えには材質ごとの向き不向きと、得意な板厚の範囲を書き、迷ったら相談できると添える。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の材質と板厚の選び方",
+  "source": {
+   "title": "精密試作板金加工について",
+   "url": "https://k-yb.co.jp/technical/2699/",
+   "publisher": "試作板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1617",
+  "kind": "buyer",
+  "title": "表面処理の有無は最初に伝えたい",
+  "summary": "焼付塗装・めっき・アルマイトは協力工場に回すことが多い。発注者は表面処理が要るかを最初に伝えると、納期と費用の見通しが立ちやすい。",
+  "industries": [
+   "板金",
+   "表面処理",
+   "塗装"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "精密試作板金加工について",
+   "url": "https://k-yb.co.jp/technical/2699/",
+   "publisher": "試作板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3194",
+  "kind": "success",
+  "title": "事例を業種・材質・板厚のカードで整理",
+  "summary": "試作板金会社のサイトが、事例を業種・材質・板厚・加工方法のカードで並べ、自分の部品に近い例を探しやすくしている。2拠点体制と受付時間も明記。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密試作板金加工について",
+   "url": "https://k-yb.co.jp/technical/2699/",
+   "publisher": "試作板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2180",
+  "kind": "question",
+  "title": "精密板金と一般板金の精度差は？",
+  "summary": "精密板金は誤差を0.2mm未満、場合により±0.1mmに抑え、普通の板金は0.2〜1mm程度という説明がある（目安）。答えには精度の差と、それを支える設備の違いを書く。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金と一般板金の精度の違い",
+  "source": {
+   "title": "精密板金加工と通常の板金加工の違い",
+   "url": "https://jp.yxtechco.com/precision-sheet-metal-fabrication-and-ordinary-sheet-metal-processing.html",
+   "publisher": "中国の板金加工会社の日本語サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2181",
+  "kind": "question",
+  "title": "精密板金は何個まで向いている？",
+  "summary": "汎用金型を使うので金型費がかからず初期費用は安いが、1個ずつ手間がかかり、大量になるほど割高になる。多くても1000個程度までが目安という説明がある。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金が得意な数量はどのくらい？",
+  "source": {
+   "title": "精密板金加工とは？ほかの板金加工との違いや基礎知識をわかりやすく解説します",
+   "url": "https://www.sanyu-ss.co.jp/about_us/precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": "2023-10"
+  }
+ },
+ {
+  "id": "term-1681",
+  "kind": "term",
+  "title": "自動車板金とのちがい",
+  "summary": "精密板金は機器の部品や筐体を作る技術。車のへこみ修理は自動車板金で別の分野。検索で混ざりやすいので、工場のサイトでは最初に区別して書くとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは？ほかの板金加工との違いや基礎知識をわかりやすく解説します",
+   "url": "https://www.sanyu-ss.co.jp/about_us/precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": "2023-10"
+  }
+ },
+ {
+  "id": "question-2182",
+  "kind": "question",
+  "title": "アルミや銅の板金は難しい？",
+  "summary": "アルミや銅は柔らかく変形しやすく、熱が逃げやすいのでレーザー切断や溶接が難しい。答えには、材料ごとの難しさと、その工場がどう対応しているかを書く。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "アルミ・銅の板金で気をつけること",
+  "source": {
+   "title": "精密板金加工とは？ほかの板金加工との違いや基礎知識をわかりやすく解説します",
+   "url": "https://www.sanyu-ss.co.jp/about_us/precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": "2023-10"
+  }
+ },
+ {
+  "id": "buyer-1618",
+  "kind": "buyer",
+  "title": "必要な寸法公差をはっきり伝える",
+  "summary": "精密板金の公差は0.1〜0.2mm以下、製品によって0.05mm以下と幅がある（目安）。発注者は、どの寸法にどの精度が要るかを図面で示すと、見積もりのぶれが減る。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "精密板金加工とは？ほかの板金加工との違いや基礎知識をわかりやすく解説します",
+   "url": "https://www.sanyu-ss.co.jp/about_us/precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": "2023-10"
+  }
+ },
+ {
+  "id": "buyer-1619",
+  "kind": "buyer",
+  "title": "見積りの内訳と相見積もりを確かめる",
+  "summary": "板金業者を選ぶときは、見積もりの内訳が分かるかを確かめ、複数社で比べるのがよいとされる。標準納期と急ぎへの対応力、生産の余力も確認したい点。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "板金の見積もり内訳の読み方",
+  "source": {
+   "title": "板金加工とは？基礎知識や種類、特徴などを解説",
+   "url": "https://www.protech-japan.jp/topics/Precision_Sheet_Metal/sheet-metal-processing",
+   "publisher": "試作・金型会社の技術情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1620",
+  "kind": "buyer",
+  "title": "品質は認証と検査とたどれる記録で見る",
+  "summary": "板金業者の品質は、ISO9001などの認証、検査の体制、トレーサビリティで確かめるとよい。工場のサイトに検査の様子や記録の残し方を書くと選ばれやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "うちの板金の検査体制を見せる",
+  "source": {
+   "title": "板金加工とは？基礎知識や種類、特徴などを解説",
+   "url": "https://www.protech-japan.jp/topics/Precision_Sheet_Metal/sheet-metal-processing",
+   "publisher": "試作・金型会社の技術情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1682",
+  "kind": "term",
+  "title": "スプリングバック",
+  "summary": "曲げた板が力を抜くと少し戻り、角度がずれる現象。高い精度が要るときは、追加の加工や別の工法を考える。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工とは？基礎知識や種類、特徴などを解説",
+   "url": "https://www.protech-japan.jp/topics/Precision_Sheet_Metal/sheet-metal-processing",
+   "publisher": "試作・金型会社の技術情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1683",
+  "kind": "term",
+  "title": "ネスティングと材料費",
+  "summary": "1枚の板から部品をむだなく取れるよう並べること。材料費を抑える工夫で、板金の見積もりにも影響する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工とは？基礎知識や種類、特徴などを解説",
+   "url": "https://www.protech-japan.jp/topics/Precision_Sheet_Metal/sheet-metal-processing",
+   "publisher": "試作・金型会社の技術情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2183",
+  "kind": "question",
+  "title": "板金で金型を作るべきなのはいつ？",
+  "summary": "金型代は初期費用として大きいので、作る数と比べて決める。小ロットは金型なしの加工、大量なら金型を検討する。答えに損益の分かれ目の考え方を書く。",
+  "industries": [
+   "板金",
+   "金型",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金で金型を作るか迷ったら",
+  "source": {
+   "title": "板金加工とは？基礎知識や種類、特徴などを解説",
+   "url": "https://www.protech-japan.jp/topics/Precision_Sheet_Metal/sheet-metal-processing",
+   "publisher": "試作・金型会社の技術情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2184",
+  "kind": "question",
+  "title": "精密板金の「精密」は小ささのこと？",
+  "summary": "部品が小さいという意味ではなく、求められる精度が高い板金のこと。答えには医療機器や半導体装置など使われる製品の例と、自社で出せる公差の目安を添えると伝わる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "「精密」の意味を製品例で説明",
+  "source": {
+   "title": "精密板金とは？板金加工との違いや加工方法の解説",
+   "url": "https://www.seimitsubankin-costdown.com/about-seimitsubankin/",
+   "publisher": "精密板金会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2185",
+  "kind": "question",
+  "title": "ステンレスを鉄に替えて安くできる？",
+  "summary": "錆対策が要らない部品なら鉄へ、SUS304でなくても足りるならSUS430へ替えると安くなる場合がある。答えには使う場所・錆の条件を聞く質問と、替えたときの注意を入れる。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "材料の見直しで安くする考え方",
+  "source": {
+   "title": "精密板金とは？板金加工との違いや加工方法の解説",
+   "url": "https://www.seimitsubankin-costdown.com/about-seimitsubankin/",
+   "publisher": "精密板金会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1621",
+  "kind": "buyer",
+  "title": "溶接は板厚・ビード数まで指示する",
+  "summary": "溶接の指示は、板厚やビードの数・間隔まで具体的に書くよう求めている。溶接箇所が多い設計は加工時間も費用も増えるため、本当に必要な箇所か設計段階で見直すよう勧めている。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "溶接指示の書き方で費用が変わる話",
+  "source": {
+   "title": "精密板金とは？板金加工との違いや加工方法の解説",
+   "url": "https://www.seimitsubankin-costdown.com/about-seimitsubankin/",
+   "publisher": "精密板金会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3195",
+  "kind": "success",
+  "title": "製品の種類別に設計のコツを載せる",
+  "summary": "筐体・ホッパー・カバー・タンク・フレームなど製品の種類ごとに設計の注意点をまとめたページを用意し、業界別の事例と並べている。設計者が自分の製品名で探して読みに来る入口になる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "筐体を板金で頼むときの設計のコツ",
+  "source": {
+   "title": "精密板金とは？板金加工との違いや加工方法の解説",
+   "url": "https://www.seimitsubankin-costdown.com/about-seimitsubankin/",
+   "publisher": "精密板金会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1560",
+  "kind": "pain",
+  "title": "組立で工具が入らず手直しが出る",
+  "summary": "部品どうしが干渉したり、組立時に工具が入らなかったりする形状は、追加作業の原因になる。曲げ型が当たって曲げられない形もあり、設計段階で加工と組立の両方を考える必要がある。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "組立まで考えた板金設計の注意",
+  "source": {
+   "title": "精密板金とは？板金加工との違いや加工方法の解説",
+   "url": "https://www.seimitsubankin-costdown.com/about-seimitsubankin/",
+   "publisher": "精密板金会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1684",
+  "kind": "term",
+  "title": "メーター板",
+  "summary": "ステンレス板の定尺の一つで、幅1mの板を指す呼び方。定尺の寸法に合わせて部品の大きさや並べ方を考えると、材料の余りが減り費用を抑えやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とは？板金加工との違いや加工方法の解説",
+   "url": "https://www.seimitsubankin-costdown.com/about-seimitsubankin/",
+   "publisher": "精密板金会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2186",
+  "kind": "question",
+  "title": "精密と一般の板金、公差の差は？",
+  "summary": "一例として、一般的な板金は±0.5〜1.0mm程度、精密板金は±0.1〜0.3mm程度を目安とする解説がある。答えには自社の曲げ・抜きでの目安値と、形や板厚で変わることを書くとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "一般板金と精密板金の精度の目安",
+  "source": {
+   "title": "精密板金加工とは？他の板金加工の違い",
+   "url": "https://www.shimadaind.com/knowledge/4776/",
+   "publisher": "精密板金・配線組立会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1561",
+  "kind": "pain",
+  "title": "材料ロットで曲げ寸法がぶれる",
+  "summary": "同じ材質でも、材料のロットによって硬さや曲げた後の戻りが変わり、寸法がずれることがある。薄板は溶接の熱でも歪みやすく、材料の性質をつかんだ調整と歪み取りが品質を左右する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "同じ図面でも寸法がぶれる理由",
+  "source": {
+   "title": "精密板金加工とは？他の板金加工の違い",
+   "url": "https://www.shimadaind.com/knowledge/4776/",
+   "publisher": "精密板金・配線組立会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3196",
+  "kind": "success",
+  "title": "屋外・塩害・医療など用途別の質問を並べる",
+  "summary": "塩害地域向けの筐体、屋外仕様、医療用途の素材、気密を高める方法、溶接方法の選び方など、使い道ごとのよくある質問を並べている。発注者が自分の用途の言葉で探して見つけやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "屋外で使う板金筐体の材料と仕上げ",
+  "source": {
+   "title": "精密板金加工とは？他の板金加工の違い",
+   "url": "https://www.shimadaind.com/knowledge/4776/",
+   "publisher": "精密板金・配線組立会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3197",
+  "kind": "success",
+  "title": "漏れ検査や試運転まで見せる",
+  "summary": "板金・組立のあとに行う漏れの検査、電気検査、長時間の試運転といった検査工程を紹介している。加工だけでなく品質の確かめ方まで見せると、装置メーカーの購買担当が安心しやすい。",
+  "industries": [
+   "板金",
+   "組立",
+   "装置"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "出荷前にどんな検査をしているか",
+  "source": {
+   "title": "精密板金加工とは？他の板金加工の違い",
+   "url": "https://www.shimadaind.com/knowledge/4776/",
+   "publisher": "精密板金・配線組立会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3198",
+  "kind": "success",
+  "title": "夜も動くロボット曲げ機を打ち出す",
+  "summary": "24時間動かせるロボット付きの曲げ機や、ファイバーレーザーなどの設備を前に出し、多品種を中くらいの量で安定して作れることを訴えている。設備と対応できる量を結びつけて書く例。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "articleIdea": "設備で何個まで対応できるかを書く",
+  "source": {
+   "title": "精密板金加工とは？他の板金加工の違い",
+   "url": "https://www.shimadaind.com/knowledge/4776/",
+   "publisher": "精密板金・配線組立会社の技術解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1685",
+  "kind": "term",
+  "title": "板厚の記号「t」",
+  "summary": "図面の「t」は板の厚さを表し、t0.5なら厚さ0.5mmという意味。精密板金ではおおむね0.5〜3.0mmほどの薄板を扱うという目安が紹介されている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは（工程の解説）",
+   "url": "http://www.sakitama.or.jp/psm/01.html",
+   "publisher": "地域の製造業紹介サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2187",
+  "kind": "question",
+  "title": "どの金属でも板金にできる？",
+  "summary": "一般的なのは鉄、アルミ、ステンレス、銅、黄銅、りん青銅。チタンなど扱いの難しい材料は事前の打合せが要るとされる。答えには自社で扱える材料の一覧と、相談が要る材料を分けて書く。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金で使える金属と相談が要る金属",
+  "source": {
+   "title": "精密板金加工とは（工程の解説）",
+   "url": "http://www.sakitama.or.jp/psm/01.html",
+   "publisher": "地域の製造業紹介サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2188",
+  "kind": "question",
+  "title": "精密板金は身近な何に使われている？",
+  "summary": "ATMや自動改札機、自動販売機の外装・内部の部品などが例に挙がる。答えに身近な製品の例を入れると、専門外の開発者や学生にも何を作る仕事か伝わりやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "身近な機械の中の板金部品",
+  "source": {
+   "title": "精密板金加工とは（工程の解説）",
+   "url": "http://www.sakitama.or.jp/psm/01.html",
+   "publisher": "地域の製造業紹介サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2189",
+  "kind": "question",
+  "title": "板金部品は何の順で作られる？",
+  "summary": "プログラム作成、レーザーなどでの抜き、タップやファスナー圧入、曲げ、溶接、仕上げ、検査、表面処理、再検査、出荷という流れが一例。答えに各工程で何を確かめるかを添えると信頼につながる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金部品ができるまでの流れ",
+  "source": {
+   "title": "精密板金加工とは（工程の解説）",
+   "url": "http://www.sakitama.or.jp/psm/01.html",
+   "publisher": "地域の製造業紹介サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3199",
+  "kind": "success",
+  "title": "溶接強度の試験を自前で見せる",
+  "summary": "スポット溶接の強さを確かめるため、作業の始めと終わりに試験片で引張試験をしているという工場の紹介がある。検査のやり方を具体的に書くと品質の言葉だけより信じてもらいやすい。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "スポット溶接の強さの確かめ方",
+  "source": {
+   "title": "精密板金加工とは（工程の解説）",
+   "url": "http://www.sakitama.or.jp/psm/01.html",
+   "publisher": "地域の製造業紹介サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1686",
+  "kind": "term",
+  "title": "公差の読み方（±）",
+  "summary": "「100±0.05」は、99.95〜100.05mmの範囲に入ればよいという意味で、「プラマイ100分の5」と読む。決められた寸法からずれてもよい範囲を表す。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは（工程の解説）",
+   "url": "http://www.sakitama.or.jp/psm/01.html",
+   "publisher": "地域の製造業紹介サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2190",
+  "kind": "question",
+  "title": "板金で公差を書かないとどのくらい？",
+  "summary": "公差の指示がない場合も、多くはJISのB級程度に収まるとする説明がある。答えには寸法の大きさごとの目安表と、精度が必要な箇所だけ厳しく指定すると費用を抑えられることを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "公差の書き方で板金の値段が変わる",
+  "source": {
+   "title": "精密板金・板金加工（京都）",
+   "url": "https://maruka-s.co.jp/sheet-metal/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2191",
+  "kind": "question",
+  "title": "曲げる前に溶接してもいい？",
+  "summary": "曲げの前に溶接すると、熱で硬くなった部分が曲げで思い通りにならず、精度が出にくいとされる。答えには工程の順番の考え方と、どうしても先に溶接したいときの相談の仕方を入れる。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "溶接と曲げの順番で精度が変わる",
+  "source": {
+   "title": "精密板金・板金加工（京都）",
+   "url": "https://maruka-s.co.jp/sheet-metal/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2192",
+  "kind": "question",
+  "title": "R曲げを頼むと別の図面も要る？",
+  "summary": "丸く曲げるR曲げは専用の治具を作るため、治具用の図面を別に求められる場合がある。答えには、半径や長さなど最初に伝えるとよい情報と、治具代がかかる場合があることを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "R曲げを頼むときに用意するもの",
+  "source": {
+   "title": "精密板金・板金加工（京都）",
+   "url": "https://maruka-s.co.jp/sheet-metal/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3200",
+  "kind": "success",
+  "title": "図面の直し方まで返すと書く",
+  "summary": "寸法の抜けや食い違いがあると問い合わせの往復が増えるため、希望があれば図面の改善点も伝えると書いている。設計に慣れない発注者には、図面を一緒に良くしてくれる相手に見える。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "図面の抜けを見つけて伝える工夫",
+  "source": {
+   "title": "精密板金・板金加工（京都）",
+   "url": "https://maruka-s.co.jp/sheet-metal/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1562",
+  "kind": "pain",
+  "title": "季節の気温で加工条件が変わる",
+  "summary": "材料の種類だけでなく、季節による気温の差でも曲げなどの加工条件が変わるとされる。同じ図面でも時期で調整が要ることは、外からは見えにくい手間になっている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "夏と冬で曲げの調整が変わる話",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://k-bic.co.jp/service/bankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3201",
+  "kind": "success",
+  "title": "外に出す工程も正直に書く",
+  "summary": "塗装は協力会社に頼むと明記し、自社でできる工程と外に出す工程を分けて示している。発注者は一貫で頼めるか、どこまで責任を持つかを判断しやすくなる。",
+  "industries": [
+   "板金",
+   "塗装"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "自社でできることと外注することを書く",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://k-bic.co.jp/service/bankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3202",
+  "kind": "success",
+  "title": "対応する地域を府県名で並べる",
+  "summary": "関西の府県を中心に、東海や東京など対応する地域を名前で並べている。地域名と加工名で探す購買担当に見つかりやすく、届けられる範囲もはっきりする。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "どこまで納品・対応できるかを書く",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://k-bic.co.jp/service/bankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3203",
+  "kind": "success",
+  "title": "持っている金型と板材を一覧で出す",
+  "summary": "工程ごとの設備一覧に加え、保有している金型や扱える板材の一覧を公開している。設計者が自分の形や材料に対応できるかを、問い合わせ前に確かめられる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "articleIdea": "保有金型の一覧で分かること",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://k-bic.co.jp/service/bankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2193",
+  "kind": "question",
+  "title": "精密板金と一般板金は何で分かれる？",
+  "summary": "材料、形の複雑さ、費用、寸法精度の4つで違いを説明する例がある。精度が高いぶん設備や測定が要り、費用と時間がかかる。答えには自社がどちら寄りの仕事かを添えると選びやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金と一般板金の違いを4点で",
+  "source": {
+   "title": "精密板金と板金加工の違い",
+   "url": "https://www.yoshikawa-elex.co.jp/metal_difference.html",
+   "publisher": "電機部品・精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1622",
+  "kind": "buyer",
+  "title": "頼む前に要件と検品体制を確かめる",
+  "summary": "寸法・精度・強度などの要件をはっきりさせ、それに合う材料と加工方法を選ぶこと、相手の品質管理と検品の体制を確かめることを、発注の注意として挙げている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "板金を頼む前に決めておくこと",
+  "source": {
+   "title": "精密板金と板金加工の違い",
+   "url": "https://www.yoshikawa-elex.co.jp/metal_difference.html",
+   "publisher": "電機部品・精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3204",
+  "kind": "success",
+  "title": "フォームに返信までの日数を書く",
+  "summary": "問い合わせフォームの近くに、返信までの目安日数と電話の受付時間を書いている。いつ返事が来るか分かると、急ぎの発注者も問い合わせをためらいにくい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金と板金加工の違い",
+   "url": "https://www.yoshikawa-elex.co.jp/metal_difference.html",
+   "publisher": "電機部品・精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3205",
+  "kind": "success",
+  "title": "記事の最後に得意分野の相談口",
+  "summary": "板金の解説記事でも、末尾に自社の得意分野の悩み相談への案内と、技術診断の依頼ボタンを置いている。読み終えた人を次の行動へ運ぶ導線の例。",
+  "industries": [
+   "板金",
+   "ねじ・締結部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは？プレス板金加工との違い",
+   "url": "https://www.ikekin.co.jp/blog/7405/",
+   "publisher": "金属加工会社のブログ",
+   "date": "2023-10"
+  }
+ },
+ {
+  "id": "question-2194",
+  "kind": "question",
+  "title": "精密板金で使う板の厚さは？",
+  "summary": "一例として0.1〜3mm程度の薄板を使うと説明されている。答えには自社で扱える板厚の範囲と、厚くなるときは一般板金や製缶の領域になることを書くと伝わる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金で扱える板厚の目安",
+  "source": {
+   "title": "精密板金加工とは？プレス板金加工との違い",
+   "url": "https://www.ikekin.co.jp/blog/7405/",
+   "publisher": "金属加工会社のブログ",
+   "date": "2023-10"
+  }
+ },
+ {
+  "id": "question-2195",
+  "kind": "question",
+  "title": "塗装やメッキは板金代に入っている？",
+  "summary": "塗装・メッキ・研磨などの仕上げは、基本の加工とは別に費用がかかるのが一般的と説明されている。答えには見積の内訳の見方と、仕上げを最初に伝えると見積が早いことを入れる。",
+  "industries": [
+   "板金",
+   "表面処理",
+   "塗装"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の見積に仕上げ代が入るか",
+  "source": {
+   "title": "精密板金加工とは？一般板金との違い",
+   "url": "https://www.arcadia-ueda.co.jp/column/precision_sheet_metal/",
+   "publisher": "板金・装置組立会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2196",
+  "kind": "question",
+  "title": "精密板金は何個くらいまでが向く？",
+  "summary": "一例として、精密板金は1〜1000個ほどの小〜中ロット、専用金型を使うプレスは数千〜数万個向けとする説明がある。答えには自社の得意な個数帯と、切り替えの相談ができることを入れる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "個数で選ぶ板金とプレス",
+  "source": {
+   "title": "精密板金加工とは？一般板金との違い",
+   "url": "https://www.arcadia-ueda.co.jp/column/precision_sheet_metal/",
+   "publisher": "板金・装置組立会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1623",
+  "kind": "buyer",
+  "title": "板金だけ・配線だけの分け頼みもできる",
+  "summary": "設計から板金、溶接、組立、配線、制御まで社内でできるとしつつ、板金のみ・配線のみといった工程ごとの依頼も受けると書いている。発注者は必要な部分だけ頼める。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "必要な工程だけ頼めるかを書く",
+  "source": {
+   "title": "精密板金加工とは？一般板金との違い",
+   "url": "https://www.arcadia-ueda.co.jp/column/precision_sheet_metal/",
+   "publisher": "板金・装置組立会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1624",
+  "kind": "buyer",
+  "title": "いつまでに要るかを最初に伝える",
+  "summary": "納期は具体的な日数ではなく、いつまでに製品が必要かを伝えればそれに合わせるという書き方。材質・板厚・公差とあわせて期限を最初に伝えると、見積と段取りが早くなる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "見積依頼で最初に伝える4つのこと",
+  "source": {
+   "title": "精密板金加工とは？一般板金との違い",
+   "url": "https://www.arcadia-ueda.co.jp/column/precision_sheet_metal/",
+   "publisher": "板金・装置組立会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2197",
+  "kind": "question",
+  "title": "CADがなくても板金を頼める？",
+  "summary": "図面や手書きのスケッチから、加工用のデータを作って対応するという説明がある。答えには、寸法・材質・数量など最低限そろえるとよい情報を書くと、初めての人も相談しやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "CADデータなしで板金を頼む方法",
+  "source": {
+   "title": "精密板金加工とは？一般板金との違い",
+   "url": "https://www.arcadia-ueda.co.jp/column/precision_sheet_metal/",
+   "publisher": "板金・装置組立会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2198",
+  "kind": "question",
+  "title": "100分の1mmなら板金より切削？",
+  "summary": "100分の1mmのような非常に高い精度が必要なら切削加工が向くが、費用と納期がかかる。精密板金は切削より安く早いとされる。答えには精度と費用の釣り合いの考え方を入れる。",
+  "industries": [
+   "板金",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精度が厳しい部品は板金か切削か",
+  "source": {
+   "title": "精密板金とは？流れやコストダウン",
+   "url": "https://www.fullheart.co.jp/precision-sheet-metal-prototype-production/",
+   "publisher": "板金加工会社のコラム",
+   "date": "2024-01"
+  }
+ },
+ {
+  "id": "success-3206",
+  "kind": "success",
+  "title": "近くの表面処理業者の多さを強みに",
+  "summary": "溶接や小物の塗装は社内で行い、表面処理は近くに集まる協力会社と組むことで納期を短くできると説明している。立地と仲間の工場を強みとして語る例。",
+  "industries": [
+   "板金",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "地域の協力工場と組んで短納期に",
+  "source": {
+   "title": "精密板金とは？流れやコストダウン",
+   "url": "https://www.fullheart.co.jp/precision-sheet-metal-prototype-production/",
+   "publisher": "板金加工会社のコラム",
+   "date": "2024-01"
+  }
+ },
+ {
+  "id": "success-3207",
+  "kind": "success",
+  "title": "手仕上げのヘアラインを売りにする",
+  "summary": "職人の手作業によるヘアライン仕上げがお客から評価されていると打ち出している。機械の話だけでなく、人の技で差がつく工程を具体的に見せる例。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "articleIdea": "手仕上げで差がつく工程を書く",
+  "source": {
+   "title": "精密板金とは？流れやコストダウン",
+   "url": "https://www.fullheart.co.jp/precision-sheet-metal-prototype-production/",
+   "publisher": "板金加工会社のコラム",
+   "date": "2024-01"
+  }
+ },
+ {
+  "id": "buyer-1625",
+  "kind": "buyer",
+  "title": "展開図の出来が材料のむだを左右する",
+  "summary": "立体を平面に開く展開図の正確さが、後の工程の効率と材料のむだに影響すると説明している。1枚の板から多くの部品を取る並べ方で費用を下げる考え方も紹介している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "展開と板取りで板金を安くする",
+  "source": {
+   "title": "精密板金とは？流れやコストダウン",
+   "url": "https://www.fullheart.co.jp/precision-sheet-metal-prototype-production/",
+   "publisher": "板金加工会社のコラム",
+   "date": "2024-01"
+  }
+ },
+ {
+  "id": "success-3208",
+  "kind": "success",
+  "title": "断られた悩みから入る板金ページ",
+  "summary": "創業50年ほどの精密板金工場のサイトは「他社で断られた」「費用を抑えたい」など発注者の困りごとを先に並べ、共感してから加工内容と相談窓口へ案内している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "他で断られた形状の相談例",
+  "source": {
+   "title": "精密板金加工",
+   "url": "https://hayama-kogyo.co.jp/sheetmetal/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3209",
+  "kind": "success",
+  "title": "事例に材質・寸法・精度・時期を添える",
+  "summary": "ある精密板金工場は、試作品の事例ごとに材質、大きさ、加工精度、作った年月を書き添え、発注者が自分の部品と比べやすいようにしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "事例の書き方：4つの項目",
+  "source": {
+   "title": "精密板金加工",
+   "url": "https://hayama-kogyo.co.jp/sheetmetal/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3210",
+  "kind": "success",
+  "title": "即日返信を社長の顔で約束する",
+  "summary": "ある精密板金工場は代表者の写真とひと言を載せ、見積りは基本的に即日返信と約束。電話番号・受付時間・見積りボタンをページ内で何度も見せている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工",
+   "url": "https://hayama-kogyo.co.jp/sheetmetal/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1626",
+  "kind": "buyer",
+  "title": "少量は簡易金型で安くできるか",
+  "summary": "少量の板金品では、既存の金型を使ったり本型より安い簡易金型を作ったりして費用を抑えられるかを知りたい。工場側はこれを強みとして打ち出している。",
+  "industries": [
+   "板金",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "少量品は簡易金型で安くなる？",
+  "source": {
+   "title": "精密板金加工",
+   "url": "https://hayama-kogyo.co.jp/sheetmetal/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2199",
+  "kind": "question",
+  "title": "精密板金の試作1個は誰でも頼める？",
+  "summary": "会社によって違う。試作1個や小ロットに応じる工場もあるが、材質や形状で可否が変わる。答えには「材質・形状を添えて事前に聞く」ことと自社の最小数量を入れるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "1個から頼める板金の条件",
+  "source": {
+   "title": "精密板金とは？板金加工との違いと主な加工工程",
+   "url": "https://suenami.co.jp/blog/post-6032/",
+   "publisher": "ステンレス板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2200",
+  "kind": "question",
+  "title": "精密板金と普通の板金で機械は違う？",
+  "summary": "レーザー加工機やプレスブレーキなど機械は多くが共通。違いは求める精度の高さと、寸法やひずみをどこまで細かく管理するかにある、と答えるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金の違いは機械より管理",
+  "source": {
+   "title": "精密板金とは？板金加工との違いと主な加工工程",
+   "url": "https://suenami.co.jp/blog/post-6032/",
+   "publisher": "ステンレス板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2201",
+  "kind": "question",
+  "title": "板金の見積り依頼で伝えることは？",
+  "summary": "材質、板厚、形状、数量、必要な精度、表面の仕上げを伝える。洗浄しやすさや衛生面など使う場所の条件も先に伝えると、加工方法を決めやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の見積り依頼チェック表",
+  "source": {
+   "title": "精密板金とは？板金加工との違いと主な加工工程",
+   "url": "https://suenami.co.jp/blog/post-6032/",
+   "publisher": "ステンレス板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1563",
+  "kind": "pain",
+  "title": "薄板や複雑な形は反りで寸法がずれる",
+  "summary": "薄い板や複雑な形の板金品は、加工中の反りやひずみで寸法がずれやすい。図面や3Dデータの段階で作りにくい形を見つけておくと手戻りが減る。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "薄板のひずみを防ぐ図面の工夫",
+  "source": {
+   "title": "精密板金とは？板金加工との違いと主な加工工程",
+   "url": "https://suenami.co.jp/blog/post-6032/",
+   "publisher": "ステンレス板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3211",
+  "kind": "success",
+  "title": "用語記事を内部リンクでつなぐ",
+  "summary": "あるステンレス板金会社は、精密板金の解説記事から板厚・タレパン・溶接焼け・研磨の記事へリンクし、各所に問い合わせボタンと電話番号を置いて回遊させている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "用語記事どうしのリンク設計",
+  "source": {
+   "title": "精密板金とは？板金加工との違いと主な加工工程",
+   "url": "https://suenami.co.jp/blog/post-6032/",
+   "publisher": "ステンレス板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1627",
+  "kind": "buyer",
+  "title": "溶接を減らす形でコストを下げたい",
+  "summary": "発注者は、曲げ方を工夫して溶接箇所を減らすなど、作りやすい形への見直し提案で費用を下げられるかを知りたい。設計段階の相談が効く。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "溶接を減らす曲げ形状の提案",
+  "source": {
+   "title": "精密板金とは？板金加工との違いと主な加工工程",
+   "url": "https://suenami.co.jp/blog/post-6032/",
+   "publisher": "ステンレス板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1628",
+  "kind": "buyer",
+  "title": "図面なしで相談、証明書も出せるか",
+  "summary": "発注者は図面がない段階でも相談できるか、材料証明書や検査証明書を出してもらえるかを確かめたい。創業80年の板金会社はこの2点を明記している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "材料・検査証明書は出せる？",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.i-psm.co.jp/what/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2202",
+  "kind": "question",
+  "title": "精密板金に高い金型代はかかる？",
+  "summary": "プレスのような専用の高い金型を使わないので初期費用が抑えられ、設計変更にも対応しやすい。答えには、数量が増えたときの考え方も添えるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金は金型代がいらない理由",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.i-psm.co.jp/what/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3212",
+  "kind": "success",
+  "title": "長い社歴と設備を並べて信頼を示す",
+  "summary": "社歴の長い精密板金会社は、実績年数とレーザー・パンチ複合機などの設備をページ冒頭近くで見せ、設備紹介・加工例・対応範囲のページへ案内している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.i-psm.co.jp/what/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3213",
+  "kind": "success",
+  "title": "事例を「課題別」に並べる",
+  "summary": "ある板金・組立会社は事例を、厳しい公差、溶接ひずみの抑制、試作から量産前、他社で難しいと言われた案件など課題ごとに分け、写真付きで載せている。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "課題別の事例ページの作り方",
+  "source": {
+   "title": "精密板金加工・組立",
+   "url": "https://nobidome.co.jp/metal-fabrication/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1629",
+  "kind": "buyer",
+  "title": "図面が成り立つか先に見てほしい",
+  "summary": "発注者は、作る前に図面が加工できる内容か確認し、注意点を教えてほしい。使う環境や後工程、組立条件まで伝えると、ひずみや組付けの無理を先に見てもらえる。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "図面相談で伝える3つのこと",
+  "source": {
+   "title": "精密板金加工・組立",
+   "url": "https://nobidome.co.jp/metal-fabrication/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3214",
+  "kind": "success",
+  "title": "板金から組立まで一貫を打ち出す",
+  "summary": "ある板金会社は「組立を前提にした設計」「組立精度を崩さない溶接」と書き、切断・曲げ・溶接・仕上げから組立までを社内でつなぐことを強みにしている。",
+  "industries": [
+   "板金",
+   "組立",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工・組立",
+   "url": "https://nobidome.co.jp/metal-fabrication/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2203",
+  "kind": "question",
+  "title": "0.05mmのような極薄板も作れる？",
+  "summary": "一例として、板厚0.05〜3.0mmの薄板を曲げ・絞り・溶接で成形できるとする工場がある。答えには対応できる板厚と材料を数字で書くとよい。",
+  "industries": [
+   "板金",
+   "精密機器"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "極薄板の板金でできること",
+  "source": {
+   "title": "精密板金加工（開発・試作向け）",
+   "url": "https://kodama-factory.com/technology/precision-sheet-metal/",
+   "publisher": "薄板加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2204",
+  "kind": "question",
+  "title": "スケッチだけで試作を頼める？",
+  "summary": "簡単なスケッチやイラストから相談に応じる工場もある。ただし機能の設計はしないと明記する工場もあるので、設計の責任分担を先に確かめるよう答えるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "スケッチ発注と設計の分担",
+  "source": {
+   "title": "精密板金加工（開発・試作向け）",
+   "url": "https://kodama-factory.com/technology/precision-sheet-metal/",
+   "publisher": "薄板加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3215",
+  "kind": "success",
+  "title": "「板金でできる？」の問いで始める",
+  "summary": "試作向けの薄板加工会社は「この形は板金でできるのか？」という問いかけからページを始め、相談のハードルを下げて問い合わせへ誘っている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工（開発・試作向け）",
+   "url": "https://kodama-factory.com/technology/precision-sheet-metal/",
+   "publisher": "薄板加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1630",
+  "kind": "buyer",
+  "title": "特殊合金の薄板も頼めるか",
+  "summary": "開発・試作の担当者は、ステンレスや銅だけでなく、インコネル・ハステロイ・パーマロイ・チタンなどの薄板を1個から数百個で頼めるかを知りたい。",
+  "industries": [
+   "板金",
+   "航空宇宙",
+   "半導体"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "特殊合金の薄板試作",
+  "source": {
+   "title": "精密板金加工（開発・試作向け）",
+   "url": "https://kodama-factory.com/technology/precision-sheet-metal/",
+   "publisher": "薄板加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1564",
+  "kind": "pain",
+  "title": "後工程を見ないと設計変更が出る",
+  "summary": "溶接・めっき・組立などの後工程を考えずに形を決めると、曲げR・バリ・溶接変形などで設計変更や精度不良が起きやすい。早めの相談が勧められている。",
+  "industries": [
+   "板金",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "後工程から逆算する板金設計",
+  "source": {
+   "title": "精密板金加工（開発・試作向け）",
+   "url": "https://kodama-factory.com/technology/precision-sheet-metal/",
+   "publisher": "薄板加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2205",
+  "kind": "question",
+  "title": "精密板金は数量が多いほど安い？",
+  "summary": "小〜中ロットが得意。汎用の金型を組み合わせて作るため、数量が増えると手作業が増えて人件費がかさむ。答えには、量が増えたらプレスも比べる視点を入れる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金が割安な数量の考え方",
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1565",
+  "kind": "pain",
+  "title": "途中の材質変更で寸法が変わる",
+  "summary": "作る途中で素材を変えると、曲がり方が変わり寸法がずれることがある（一例として0.01mm単位の変化）。材質の変更は早めに伝える必要がある。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2206",
+  "kind": "question",
+  "title": "ステンレスはなぜ曲げにくい？",
+  "summary": "熱が伝わりにくく、曲げる途中で硬くなる（加工硬化）ため、図面どおりに仕上げにくいことがある。答えには経験のある工場を選ぶ理由を添えるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "ステンレス板金が難しい理由",
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2207",
+  "kind": "question",
+  "title": "銅や真鍮の板金は難しい？",
+  "summary": "銅や真鍮は曲がりやすく熱も伝わりやすいので、レーザー加工や溶接が難しい場合がある。答えには、対応実績を確認することを入れるとよい。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "銅・真鍮の板金で気をつけること",
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2208",
+  "kind": "question",
+  "title": "普通の板金と精密板金の公差の差は？",
+  "summary": "目安として、他の板金は寸法公差±0.5mm以上、精密板金の曲げは0.2mm以内が多いと説明するページがある。数字は会社ごとの目安と断って書く。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "公差で見る精密板金の目安",
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1687",
+  "kind": "term",
+  "title": "加工硬化",
+  "summary": "金属を曲げたり伸ばしたりするうちに硬くなる性質。ステンレスで起きやすく、曲げの途中で戻りや寸法ずれの原因になる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3216",
+  "kind": "success",
+  "title": "製品一覧を用途・材質・大きさで引ける",
+  "summary": "ステンレス板金の専門サイトは、装置・用途、製品分類、材質、サイズ別に製品一覧を分け、発注者が近い事例を探しやすくしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは？特徴・種類・注意点",
+   "url": "https://stainless-sheetmetal.com/knowledge/precision-sheet-metal/",
+   "publisher": "ステンレス板金の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2209",
+  "kind": "question",
+  "title": "公差の指示がないとどう作られる？",
+  "summary": "一例として、指定がなければ寸法公差±0.5程度で作るとする工場がある。答えには、必要な精度は図面に書いて伝えることを入れるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "公差を書かないとどうなる？",
+  "source": {
+   "title": "精密板金加工とは何か？",
+   "url": "https://stainless-welding.com/tweets/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/",
+   "publisher": "薄板溶接の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3217",
+  "kind": "success",
+  "title": "板金技能士の人数を載せる",
+  "summary": "薄板溶接の専門サイトは、工場板金の1級・2級技能士が何人いるかを示し、腕の確かさを資格の数で伝えている。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "技能士の人数を見せる",
+  "source": {
+   "title": "精密板金加工とは何か？",
+   "url": "https://stainless-welding.com/tweets/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/",
+   "publisher": "薄板溶接の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3218",
+  "kind": "success",
+  "title": "得意分野だけの専門サイトを作る",
+  "summary": "ある金属加工会社は、板厚0.05mmからの薄板溶接に絞った専門サイトを別に立て、技術相談窓口・資料請求・VA/VE事例・よくある質問を集めている。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "得意技術の専門サイト",
+  "source": {
+   "title": "精密板金加工とは何か？",
+   "url": "https://stainless-welding.com/tweets/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%EF%BC%9F/",
+   "publisher": "薄板溶接の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2210",
+  "kind": "question",
+  "title": "精度は高いほど良い？",
+  "summary": "必要以上の精度は過剰品質で、費用が上がる。精密板金に公式の基準はなく会社で捉え方も違うので、本当に必要な公差だけ指示するよう答えるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "必要な公差だけ指示するコツ",
+  "source": {
+   "title": "精密板金とは？",
+   "url": "http://myutech35.co.jp/portfolio/what-is-precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2211",
+  "kind": "question",
+  "title": "抜きと曲げで公差の目安は違う？",
+  "summary": "一般的な目安として、曲げ寸法は0.1〜0.2mm、パンチの抜きは0.05mm程度と説明するページがある。答えには工程ごとに差があることを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "抜き・曲げ・溶接の公差の差",
+  "source": {
+   "title": "精密板金とは？",
+   "url": "http://myutech35.co.jp/portfolio/what-is-precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1631",
+  "kind": "buyer",
+  "title": "必要な公差を出せる実績があるか",
+  "summary": "発注者は、どの業界向けの加工をしてきたか、求める公差を実際に出した事例があるかで工場を選びたい。実績で確かめるよう勧められている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "業界別の実績で工場を選ぶ",
+  "source": {
+   "title": "精密板金とは？",
+   "url": "http://myutech35.co.jp/portfolio/what-is-precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3219",
+  "kind": "success",
+  "title": "工程ごとの実績公差を数字で示す",
+  "summary": "ある精密板金会社は、抜き・曲げ・溶接それぞれで出してきた公差を数字で載せ、「形状による」と添えたうえで即日見積りへ案内している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "実績公差の見せ方",
+  "source": {
+   "title": "精密板金とは？",
+   "url": "http://myutech35.co.jp/portfolio/what-is-precision-sheet-metal-processing/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1688",
+  "kind": "term",
+  "title": "汎用金型と治具で作る精密板金",
+  "summary": "専用の金型を作らず、汎用の型と治具を組み合わせて加工するのが精密板金。多品種で数が少なめ〜中くらいの部品に向く、という説明が基本になる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.hiraide.co.jp/seimitsubankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3220",
+  "kind": "success",
+  "title": "極薄板の作例写真で腕を見せる",
+  "summary": "ごく薄い板で小さな部品を作れることを、位置決めや曲げの精度の数値と作例写真で示すサイトがある。言葉だけより、薄さと細かさが一目で伝わる。",
+  "industries": [
+   "板金",
+   "精密機器"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "薄板でここまで作れる、作例集",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.hiraide.co.jp/seimitsubankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3221",
+  "kind": "success",
+  "title": "課題解決事例をコスト・納期別に並べる",
+  "summary": "事例を「コスト」「品質」「納期」「技術」の悩み別に分けて載せるサイトがある。発注者は自分の悩みから事例を探せるので、問い合わせにつながりやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.hiraide.co.jp/seimitsubankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3222",
+  "kind": "success",
+  "title": "設計者向け講習会と資料で入口を作る",
+  "summary": "問い合わせボタンに加え、設計相談・設計者向けの講習会・資料ダウンロードを用意するサイトがある。今すぐ発注しない設計者とも接点を持てる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.hiraide.co.jp/seimitsubankin/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2212",
+  "kind": "question",
+  "title": "精密板金と普通の板金は何が違う？",
+  "summary": "答えには、扱う板の厚み（精密は薄板が中心とされる）、公差の厳しさ、タップ・皿もみ・バリ取り・カシメなど曲げ以外の仕上げまで行うかを入れるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金と一般板金の違いを表で",
+  "source": {
+   "title": "精密板金加工とは？一般的な板金加工との違い",
+   "url": "https://bankin-labo.com/column/657",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1566",
+  "kind": "pain",
+  "title": "ステンレスのばね材は曲げ寸法が出にくい",
+  "summary": "SUS304のばね材は普通のステンレスより曲げた後の戻りが大きく、曲げ寸法の精度を出しにくいとされる。材質を決める前に加工先へ相談するのが安全。",
+  "industries": [
+   "板金",
+   "ばね・線材"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "ばね材を板金で曲げる注意点",
+  "source": {
+   "title": "精密板金加工とは？一般的な板金加工との違い",
+   "url": "https://bankin-labo.com/column/657",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1567",
+  "kind": "pain",
+  "title": "銅・真鍮はレーザーや溶接が難しい",
+  "summary": "銅や真鍮は熱が逃げやすく、レーザー切断や溶接が難しい材料とされる。電気部品などで銅を使うときは、加工できる設備があるかを先に確かめたい。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは？一般的な板金加工との違い",
+   "url": "https://bankin-labo.com/column/657",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1632",
+  "kind": "buyer",
+  "title": "商社を通さず直接頼んで早くしたい",
+  "summary": "商社を介さず加工会社と直接やりとりしたことで、図面作りから数百個の納入までを短期間で終えた事例を載せるサイトがある。急ぎの発注者は直接取引を魅力に感じる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "直接取引で納期が縮む理由",
+  "source": {
+   "title": "精密板金加工とは？一般的な板金加工との違い",
+   "url": "https://bankin-labo.com/column/657",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3223",
+  "kind": "success",
+  "title": "サンプル申し込みと技術資料で背中を押す",
+  "summary": "問い合わせフォームに加え、サンプルの申し込み・技術資料・FAQ・問い合わせの流れを並べるサイトがある。初めての発注者の不安を一つずつ減らせる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは？一般的な板金加工との違い",
+   "url": "https://bankin-labo.com/column/657",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2213",
+  "kind": "question",
+  "title": "精密板金は1個から頼める？",
+  "summary": "答えには、1個から頼めることが多いこと、ただし数が少ないほど1個の単価は上がること、試作のあと数を増やす進め方もあることを入れるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "1個からの板金、単価はどうなる？",
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2214",
+  "kind": "question",
+  "title": "板金の見積りに何を伝えればいい？",
+  "summary": "答えには、図面か寸法の分かる資料、材質、板厚、数量、希望納期、表面処理の有無を入れる。用途や使う環境を伝えると材質や工法の提案がもらえることも書くとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金見積りの依頼チェックリスト",
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2215",
+  "kind": "question",
+  "title": "精密板金とプレス、何個から逆転する？",
+  "summary": "答えには、プレスは金型の費用と製作期間がかかり大量向き、精密板金は専用金型が要らず数個〜数百個向き、という考え方を入れる。金額や期間はページの目安として示す。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金とプレスの分かれ目を解説",
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2216",
+  "kind": "question",
+  "title": "精密板金ではどこまで精度が出る？",
+  "summary": "答えには、曲げと抜きで出せる精度の目安が違うこと、100分の1mm単位を求めるなら切削の方が合う場合があることを入れる。数値はページの目安として扱う。",
+  "industries": [
+   "板金",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金で無理な精度、切削との境目",
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1689",
+  "kind": "term",
+  "title": "設計変更はプログラム修正で済む",
+  "summary": "精密板金は加工機のプログラムを直せば形を変えられるので、金型を作り直すプレスより設計変更の時間と費用を抑えやすい。試作で形が変わる段階に向く理由になる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "試作中の設計変更に強い工法",
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1633",
+  "kind": "buyer",
+  "title": "材料費を減らす設計の助言がほしい",
+  "summary": "材料費は原価の大きな部分を占めるため、強度を必要以上にしないことや、材料の板から無駄なく取れる設計がコスト削減になる。そうした助言をくれる加工先が選ばれやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金の材料費を下げる設計のコツ",
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1634",
+  "kind": "buyer",
+  "title": "組立用の基準穴を設計で決めておく",
+  "summary": "曲げの展開寸法や、組み立てのときに基準になる穴・面を設計の段階で考えておくと、組立で寸法が合いやすい。発注者はこの相談に乗れる加工先を求めている。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは？特徴や板金加工との違い",
+   "url": "https://www.takion21.co.jp/column/precision-sheet-metal-processing/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3224",
+  "kind": "success",
+  "title": "小ロットから量産までを一言で示す",
+  "summary": "板厚の範囲・対応材質・用途分野・ロットの幅を短い箇条書きで示し、電話番号と問い合わせボタンを上下に繰り返すサイトがある。分かりやすいが、事例の中身を同じページに置くとさらに強い。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは？",
+   "url": "https://sanada-inc.com/archives/651",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3225",
+  "kind": "success",
+  "title": "分野ごとに作った製品例を挙げる",
+  "summary": "医療機器・電子機器・半導体製造装置など分野ごとに、実際に作った製品の例を挙げるサイトがある。発注者は自分の業界の実績があるかをすぐ確かめられる。",
+  "industries": [
+   "板金",
+   "医療機器",
+   "半導体"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "分野別の板金製作実績まとめ",
+  "source": {
+   "title": "これから始める精密板金加工ガイド",
+   "url": "https://finessecorp.com/post-1744/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3226",
+  "kind": "success",
+  "title": "設計から組立まで社内一貫と自社工場を明記",
+  "summary": "設計から組立・仕上げまで社内で一貫して行うこと、自社工場の所在地、量産品から一品物まで対応することを書くサイトがある。外注の多さを心配する発注者に効く。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "これから始める精密板金加工ガイド",
+   "url": "https://finessecorp.com/post-1744/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3227",
+  "kind": "success",
+  "title": "基本記事から見積り・Q&A記事へつなぐ",
+  "summary": "精密板金の基本を説明する記事から、見積り方法・依頼時のチェックリスト・Q&Aなどの関連記事へ案内するサイトがある。調べものの順番に沿って読ませ、最後に相談へ導ける。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "これから始める精密板金加工ガイド",
+   "url": "https://finessecorp.com/post-1744/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3228",
+  "kind": "success",
+  "title": "加工の流れを工程順に見せる",
+  "summary": "材料準備からレーザー加工・バリ取り・曲げ・溶接・仕上げ・検査までを順番に並べ、各工程で気をつけることを書くサイトがある。発注者が社内の仕事の全体像をつかめる。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金ができるまでの工程を順に",
+  "source": {
+   "title": "精密板金加工",
+   "url": "https://enokido.co.jp/business-sheetmetal.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1690",
+  "kind": "term",
+  "title": "曲げ・溶接を見越した加工データ",
+  "summary": "板金では、切る段階のデータを後の曲げや溶接を考えて作ることが大事とされる。曲げの位置・角度・順番・材料の性質が仕上がりを左右する。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工",
+   "url": "https://enokido.co.jp/business-sheetmetal.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2217",
+  "kind": "question",
+  "title": "クリーンルームで使う板金のキズ対策は？",
+  "summary": "答えには、材料を動かすときの擦りキズを防ぐ工夫、全数のバリ取りと面取り、保護フィルムを貼ったまま加工できるかを入れるとよい。半導体・精密機器向けで重視される。",
+  "industries": [
+   "板金",
+   "半導体",
+   "精密機器"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "クリーン環境向け板金の外観品質",
+  "source": {
+   "title": "半導体・精密機器向け精密板金",
+   "url": "https://yoshioka-mfg.co.jp/technical/precision-sheet-metal-semiconductor-cluster/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2218",
+  "kind": "question",
+  "title": "アルミを曲げたら割れたのはなぜ？",
+  "summary": "答えには、板厚に対して曲げRが小さすぎることや、材料の圧延方向を考えずに曲げたことが原因になりやすいことを入れる。図面や現物を見せてRと材料の向きを相談するとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "アルミ板金の曲げ割れを防ぐには",
+  "source": {
+   "title": "半導体・精密機器向け精密板金",
+   "url": "https://yoshioka-mfg.co.jp/technical/precision-sheet-metal-semiconductor-cluster/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2219",
+  "kind": "question",
+  "title": "3Dデータだけで板金を見積れる？",
+  "summary": "答えには、STEPやIGESの3Dデータがあれば2D図面なしで展開して見積る加工会社があること、急ぎの見積りに応じる所もあることを入れるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "3Dだけで板金見積り、その流れ",
+  "source": {
+   "title": "半導体・精密機器向け精密板金",
+   "url": "https://yoshioka-mfg.co.jp/technical/precision-sheet-metal-semiconductor-cluster/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2220",
+  "kind": "question",
+  "title": "真空・気密が要る箱も板金で作れる？",
+  "summary": "答えには、全周をレーザー溶接して気密性を確保した例があること、気密の要求は最初の相談で伝えるべきことを入れるとよい。",
+  "industries": [
+   "板金",
+   "溶接",
+   "半導体"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "気密が要る板金容器の頼み方",
+  "source": {
+   "title": "半導体・精密機器向け精密板金",
+   "url": "https://yoshioka-mfg.co.jp/technical/precision-sheet-metal-semiconductor-cluster/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3229",
+  "kind": "success",
+  "title": "悩みから書き始め設備名と結びつける",
+  "summary": "「手戻り」「割れ」「キズ・発塵」など発注者の悩みから書き始め、それを解く設備名を一つずつ結びつけて説明するサイトがある。業種と地域を伏せた事例で裏付けている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "発注者の悩み別、設備でできること",
+  "source": {
+   "title": "半導体・精密機器向け精密板金",
+   "url": "https://yoshioka-mfg.co.jp/technical/precision-sheet-metal-semiconductor-cluster/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3230",
+  "kind": "success",
+  "title": "対応エリアを市区町村で一覧にする",
+  "summary": "受注・訪問できるエリアを市区町村ごとに一覧にし、フォーム・電話・FAQの3つの問い合わせ口を用意するサイトがある。近くの業者を探す検索にも引っかかりやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "半導体・精密機器向け精密板金",
+   "url": "https://yoshioka-mfg.co.jp/technical/precision-sheet-metal-semiconductor-cluster/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3231",
+  "kind": "success",
+  "title": "事例ごとに納期を書いて速さを示す",
+  "summary": "作例の写真に、かかった日数・使った技術・設備を表で添えるサイトがある。レーザー品は数日、プレス品は数週間など、品物ごとの納期の目安が発注者に伝わる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "品物別に見る試作の納期の目安",
+  "source": {
+   "title": "板金加工（事例と納期）",
+   "url": "https://www.nissinsangyo.jp/technical_cat/bankin/",
+   "publisher": "試作板金・プレス会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3232",
+  "kind": "success",
+  "title": "「なぜ速いか」を説明する欄を置く",
+  "summary": "特急試作を売りにし、速さの理由と特急対応の事例をまとめた欄を置くサイトがある。「速い」と言うだけでなく理由を示すと信じてもらいやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工（事例と納期）",
+   "url": "https://www.nissinsangyo.jp/technical_cat/bankin/",
+   "publisher": "試作板金・プレス会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1691",
+  "kind": "term",
+  "title": "簡易型（ZAS型など）",
+  "summary": "本格的な金型より安く早く作れる簡易な型。板金の試作とプレス量産の中間で、少しまとまった数を安く作りたいときの選択肢として紹介される。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "簡易型で試作と量産の間を埋める",
+  "source": {
+   "title": "板金加工（事例と納期）",
+   "url": "https://www.nissinsangyo.jp/technical_cat/bankin/",
+   "publisher": "試作板金・プレス会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3233",
+  "kind": "success",
+  "title": "設備を加工の種類別に整理して載せる",
+  "summary": "レーザー・プレス・板金・機械加工・樹脂・CAD/CAM・計測器など、設備をカテゴリに分けて載せるサイトがある。発注者は必要な工程がそろっているかを確かめやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工（事例と納期）",
+   "url": "https://www.nissinsangyo.jp/technical_cat/bankin/",
+   "publisher": "試作板金・プレス会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1692",
+  "kind": "term",
+  "title": "機械板金と手板金",
+  "summary": "機械板金は板金機械で加工し位置合わせは人が行うもの、手板金はハンマーやはさみで職人が形を作るもの。手作業が多いほど職人の腕で仕上がりに差が出やすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "機械板金と手板金、どう使い分ける",
+  "source": {
+   "title": "板金加工（機械板金と手板金）",
+   "url": "https://fujikinzoku.com/bankin/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2221",
+  "kind": "question",
+  "title": "板金は大量生産に向かないの？",
+  "summary": "答えには、プレスのような専用金型を使わない分、量が多いと時間がかかること、逆に少量多品種や金型では難しい細かな調整・曲面に強いことを入れるとよい。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金が得意な数、苦手な数",
+  "source": {
+   "title": "板金加工（機械板金と手板金）",
+   "url": "https://fujikinzoku.com/bankin/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1568",
+  "kind": "pain",
+  "title": "曲げで板が薄くなり強度が落ちる",
+  "summary": "加工で板の厚みが変わり、材料本来の強度が下がることがある。曲げの前にねじ穴加工やバリ取りが要る場合もあり、工程の順番も品質に関わる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工（機械板金と手板金）",
+   "url": "https://fujikinzoku.com/bankin/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3234",
+  "kind": "success",
+  "title": "製作例を箱物・架台・金物に分ける",
+  "summary": "製作例を「箱物の筐体」「架台」「製作金物」の3つに分け、設備ページへつなぐサイトがある。何を作れる会社かが一目で分かる。",
+  "industries": [
+   "板金",
+   "建材・金物"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "板金加工（機械板金と手板金）",
+   "url": "https://fujikinzoku.com/bankin/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1693",
+  "kind": "term",
+  "title": "板金の基本4加工（抜き・絞り・曲げ・切断）",
+  "summary": "板金加工でできることは、打ち抜き（パンチ加工）、絞り、曲げ、切断が基本とされる。初めての発注者向け記事の出だしに使える整理。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工とは？",
+   "url": "https://www.taiyoparts.co.jp/blog/4222/",
+   "publisher": "金属部品メーカーのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2222",
+  "kind": "question",
+  "title": "金型を作らずに小ロットを安くできる？",
+  "summary": "答えには、新しく金型を作ると費用が高くなるため、汎用の型に治具を足して補う方法があること、量が多いほど1個の費用は下がることを入れるとよい。",
+  "industries": [
+   "板金",
+   "金型",
+   "治具"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "型を作らない小ロット板金のしくみ",
+  "source": {
+   "title": "板金加工とは？",
+   "url": "https://www.taiyoparts.co.jp/blog/4222/",
+   "publisher": "金属部品メーカーのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3235",
+  "kind": "success",
+  "title": "他社で断られた品も相談歓迎と書く",
+  "summary": "精密板金の強みページで「他社で断られた加工もまず相談を」と呼びかけ、難しい依頼を持つ設計者の背中を押している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "他社で断られた板金、こう作りました",
+  "source": {
+   "title": "精密板金加工の強み",
+   "url": "https://dainichi-k.co.jp/strength/sheet-metal",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3236",
+  "kind": "success",
+  "title": "延べ製作点数で経験を見せる",
+  "summary": "製作点数の累計を前に出し、工法ごとの見出しと写真で切断・溶接などの設備を並べて、対応の広さを一目で伝えている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工の強み",
+   "url": "https://dainichi-k.co.jp/strength/sheet-metal",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1635",
+  "kind": "buyer",
+  "title": "最短即日と対応板厚を明記する",
+  "summary": "板金工場のサイトが、切断できる板厚の幅（一例でt0.05〜12）と最短即日製作を書き、急ぐ発注者の判断材料にしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工の強み",
+   "url": "https://dainichi-k.co.jp/strength/sheet-metal",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3237",
+  "kind": "success",
+  "title": "自社製の特殊な曲げ型を見せる",
+  "summary": "既製の金型で曲げられない形に備え、自社設計の特型を数十種そろえていると紹介し、難形状への対応力を示している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "既製の型で曲げられない形の作り方",
+  "source": {
+   "title": "精密板金加工の強み",
+   "url": "https://dainichi-k.co.jp/strength/sheet-metal",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1636",
+  "kind": "buyer",
+  "title": "受け付ける図面データ形式を並べる",
+  "summary": "DXF・DWG・STEP・IGESなど受け付けるCAD形式を書き、量産前は立ち会いで確認できると示して、発注前の不安を減らしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "精密板金加工の強み",
+   "url": "https://dainichi-k.co.jp/strength/sheet-metal",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2223",
+  "kind": "question",
+  "title": "溶接方法は何を伝えれば選べる？",
+  "summary": "答えには、強度・水漏れ防止・見た目のどれを重視するかで溶接の方法が変わるので、用途を先に伝えると良いことを入れる。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の溶接、用途の伝え方",
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://kimpou-meltech.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1694",
+  "kind": "term",
+  "title": "厚板・中板・薄板の目安",
+  "summary": "板の厚さで呼び方が変わる。ある板金会社の解説では一例として3mm未満を薄板、3〜6mmを中板、6mm以上を厚板とし、薄板を精密板金と呼ぶ。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://kimpou-meltech.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1695",
+  "kind": "term",
+  "title": "手板金と機械板金",
+  "summary": "ハンマーなどで手作業で形を出すのが手板金、プレスブレーキなど機械で曲げるのが機械板金。両方できると形の幅が広がる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://kimpou-meltech.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3238",
+  "kind": "success",
+  "title": "工程写真つき解説で初心者を案内",
+  "summary": "切断・曲げ・溶接・塗装の工程を写真つきで説明し、問い合わせボタンを上下に何度も置いて、読み終えた人を相談へ導いている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://kimpou-meltech.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2224",
+  "kind": "question",
+  "title": "塗装やめっきは何を伝えて選ぶ？",
+  "summary": "答えには、防錆・見た目・機能のどれが目的かを伝えると、仕上げの方法を選びやすいことを入れる。",
+  "industries": [
+   "板金",
+   "塗装",
+   "表面処理"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://kimpou-meltech.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E3%81%A8%E3%81%AF/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2225",
+  "kind": "question",
+  "title": "精密板金は量産に向かない？",
+  "summary": "答えには、汎用の型と職人の腕に頼るため数が増えても安くなりにくく、数千個規模ならプレス型を検討する、という線引きを入れる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "何個からプレスに切り替える？",
+  "source": {
+   "title": "精密板金とは？加工の流れや強み弱み - Mitsuri",
+   "url": "https://mitsu-ri.net/articles/precision-sheet-metal",
+   "publisher": "Mitsuri",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1637",
+  "kind": "buyer",
+  "title": "型ができるまでの間は板金でつなぐ",
+  "summary": "量産用の型を作っている間や、数量が読めない最初のロットは精密板金で作り、あとでプレスへ移す頼み方が紹介されている。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "型ができるまで板金でつなぐ方法",
+  "source": {
+   "title": "精密板金とは？加工の流れや強み弱み - Mitsuri",
+   "url": "https://mitsu-ri.net/articles/precision-sheet-metal",
+   "publisher": "Mitsuri",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1569",
+  "kind": "pain",
+  "title": "溶接点が多いと仕上げ代がかさむ",
+  "summary": "溶接の箇所が増えるほど歪みとりや磨きの手間が増え、費用が上がる。設計の段階で溶接点を減らす工夫が求められる。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "溶接点を減らす板金設計",
+  "source": {
+   "title": "精密板金とは？加工の流れや強み弱み - Mitsuri",
+   "url": "https://mitsu-ri.net/articles/precision-sheet-metal",
+   "publisher": "Mitsuri",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1638",
+  "kind": "buyer",
+  "title": "図面確定前でも条件を伝えて相見積り",
+  "summary": "図面が固まる前でも、分かっている条件を伝えて複数の工場へまとめて相談できるという、マッチングサイト側の頼み方。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは？加工の流れや強み弱み - Mitsuri",
+   "url": "https://mitsu-ri.net/articles/precision-sheet-metal",
+   "publisher": "Mitsuri",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2226",
+  "kind": "question",
+  "title": "精密板金と一般板金は精度がどう違う？",
+  "summary": "答えには、精密板金は曲げ±0.1〜0.2mm・抜き±0.05mm以下、一般板金は±0.5〜2mmという目安と、図面の公差の決め方を入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金と一般板金の精度の差",
+  "source": {
+   "title": "精密板金加工とは？主な工程やメーカー選定のポイント",
+   "url": "https://evort.jp/article/precision-sheet-metal-fabrication",
+   "publisher": "evort",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1570",
+  "kind": "pain",
+  "title": "見積りの安さだけで選んで失敗",
+  "summary": "見積りが安い理由を説明できない業者を選ぶと、品質や納期で困ることがある。金額の根拠を聞いて比べることがすすめられている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "安い板金見積りで確かめる3点",
+  "source": {
+   "title": "精密板金加工とは？主な工程やメーカー選定のポイント",
+   "url": "https://evort.jp/article/precision-sheet-metal-fabrication",
+   "publisher": "evort",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1639",
+  "kind": "buyer",
+  "title": "板金業者選びは同業界の実績から",
+  "summary": "選ぶ観点として、同じ業界での加工実績、保有設備、ISO9001など品質の仕組み、検査体制、VA/VE提案の力が挙げられている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは？主な工程やメーカー選定のポイント",
+   "url": "https://evort.jp/article/precision-sheet-metal-fabrication",
+   "publisher": "evort",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2227",
+  "kind": "question",
+  "title": "板金を頼むとき何を用意する？",
+  "summary": "答えには、2Dか3Dの図面、材質、必要数量、希望納期の4つと、仕上げ（バリ取りなど）の要件も伝えることを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金を頼む前の準備リスト",
+  "source": {
+   "title": "精密板金加工とは？主な工程やメーカー選定のポイント",
+   "url": "https://evort.jp/article/precision-sheet-metal-fabrication",
+   "publisher": "evort",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2228",
+  "kind": "question",
+  "title": "新しい板金部品はまず試作1個？",
+  "summary": "答えには、新規や複雑な部品は量産前に試作品で確かめるのが一般的で、試作の短納期対応ができるかも業者選びの点になることを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工とは？主な工程やメーカー選定のポイント",
+   "url": "https://evort.jp/article/precision-sheet-metal-fabrication",
+   "publisher": "evort",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3239",
+  "kind": "success",
+  "title": "用語集やCAD拡張子辞典を置く",
+  "summary": "精密板金会社が用語集・CAD拡張子の辞典・圧入ナットのまとめを公開し、発注前の小さな疑問を自社サイトで解決させている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "板金発注の用語ミニ辞典",
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://wakaiss.com/top/cp/technical/page-2955",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2229",
+  "kind": "question",
+  "title": "少量ならレーザー、量産ならタレパン？",
+  "summary": "答えには、少量はレーザー切断が安いことが多く、数が増えるとタレパンやプレスが有利になるという、数量で工法が変わる考え方を入れる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://wakaiss.com/top/cp/technical/page-2955",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1571",
+  "kind": "pain",
+  "title": "図面の公差が規格を守っていない",
+  "summary": "他社品の手直し依頼で、図面がJISの寸法公差を守っていない例が多かったという。曲げ精度は材料・タップ・面取りの条件がそろって初めて出る。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金図面の公差で多いミス",
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://wakaiss.com/top/cp/technical/page-2955",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3240",
+  "kind": "success",
+  "title": "曲げ型の割り付け自動化で短納期",
+  "summary": "社内ソフトで曲げ工程の型の割り付けを自動化し、多品種の短納期に対応していると、仕組みとして説明している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://wakaiss.com/top/cp/technical/page-2955",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1640",
+  "kind": "buyer",
+  "title": "工程ごとに機械名と写真を出す",
+  "summary": "図面展開・ブランク・曲げ・溶接・表面処理・検査の工程ごとに機械の写真と機種名を載せ、発注者が設備を確かめられるようにしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://wakaiss.com/top/cp/technical/page-2955",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2230",
+  "kind": "question",
+  "title": "試作板金と精密板金は何が違う？",
+  "summary": "答えには、試作板金は量産前の確認用、精密板金は公差の厳しい品を指す呼び方で、発注側は区別しなくてもよいことを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金・試作板金とはなにか",
+   "url": "https://www.shisaku.com/blog/machining/post-146.html",
+   "publisher": "試作加工の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1641",
+  "kind": "buyer",
+  "title": "一番難しい工程が得意な業者を選ぶ",
+  "summary": "部品の中で最も難しい工程を洗い出し、それが得意な業者を選ぶ。実績・工程ごとの設備・熟練者の有無、大ロットなら生産能力も確認する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "板金業者は一番難しい工程で選ぶ",
+  "source": {
+   "title": "精密板金・試作板金とはなにか",
+   "url": "https://www.shisaku.com/blog/machining/post-146.html",
+   "publisher": "試作加工の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1572",
+  "kind": "pain",
+  "title": "業者ごとに呼び名がばらばら",
+  "summary": "「精密板金」「試作板金」「精密試作板金」など、業者のサイトで呼び方がそろわず、発注者がどこに頼めばよいか迷いやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "articleIdea": "精密・試作・板金、呼び名の違い",
+  "source": {
+   "title": "精密板金・試作板金とはなにか",
+   "url": "https://www.shisaku.com/blog/machining/post-146.html",
+   "publisher": "試作加工の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1696",
+  "kind": "term",
+  "title": "超精密板金",
+  "summary": "精密板金の中でも、さらに細かい公差（一例で0.01mm前後）を求める加工を指す呼び方として紹介されている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金・試作板金とはなにか",
+   "url": "https://www.shisaku.com/blog/machining/post-146.html",
+   "publisher": "試作加工の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3241",
+  "kind": "success",
+  "title": "ISOとJISQ9100を前面に出す",
+  "summary": "精密板金会社が、創業からの年数とISO9001・JISQ9100の取得を冒頭に置き、品質の厳しい発注者への信頼の根拠にしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.marui-k.co.jp/process/page-721/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3242",
+  "kind": "success",
+  "title": "14工程を番号つきで見せる",
+  "summary": "CAD/CAMから切断・曲げ・溶接・検査・出荷まで工程を番号つきで並べ、不良データの分析や改善まで説明して管理の深さを示している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.marui-k.co.jp/process/page-721/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1642",
+  "kind": "buyer",
+  "title": "トレーサビリティや文書管理を相談",
+  "summary": "短納期で筐体を調達したい、品質要求が高い、トレーサビリティや文書管理が要る、といった相談例を挙げて発注者を呼び込んでいる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.marui-k.co.jp/process/page-721/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3243",
+  "kind": "success",
+  "title": "保有金型一覧を公開する",
+  "summary": "タレパン（NCT）の保有金型一覧や標準加工情報、板金材料のページを分けて公開し、設計者が自分で加工できるか確かめられるようにしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "保有金型一覧の見せ方",
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.marui-k.co.jp/process/page-721/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2231",
+  "kind": "question",
+  "title": "樹脂ケースより板金が向くのは？",
+  "summary": "答えには、同じ形を樹脂で作るより板金は初期費用が少なく丈夫で長持ち、という比較を、材料ごとの特徴とあわせて入れる。",
+  "industries": [
+   "板金",
+   "樹脂成形"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://www.marui-k.co.jp/process/page-721/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3244",
+  "kind": "success",
+  "title": "工程を経た部品の写真で伝える",
+  "summary": "工場を紹介する記事で、いくつかの工程を経た電気機器の部品の写真を添え、精密板金が何に使われるかを一目で伝えている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "工場レポート（精密）板金加工",
+   "url": "http://www.factoryproject.jp/report/pj11/vol95.html",
+   "publisher": "ファクトリープロジェクト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1697",
+  "kind": "term",
+  "title": "自動車・建築・工場板金",
+  "summary": "板金は大きく自動車板金・建築板金・工場板金に分かれ、精密板金は工場板金に入る。検索で車の修理と混ざらない書き方が要る。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "精密板金加工と他の板金加工との違い",
+   "url": "https://ts-taisei.co.jp/jigmatch/blog/precision_sheet_metal_processing/",
+   "publisher": "加工マッチングサービスのブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2232",
+  "kind": "question",
+  "title": "精密板金は他の板金と何が違う？",
+  "summary": "答えには、精度・板厚と材質（銅・真鍮・ばね材も対象）・費用の3点で違うことと、プレスより初期費用を抑えやすいことを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工と他の板金加工との違い",
+   "url": "https://ts-taisei.co.jp/jigmatch/blog/precision_sheet_metal_processing/",
+   "publisher": "加工マッチングサービスのブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3245",
+  "kind": "success",
+  "title": "監修者の経歴で記事の信頼を補う",
+  "summary": "解説記事に監修者の業界経験を載せ、記事の途中と末尾に図面アップロードでの依頼導線を置いて、読者を相談へつなげている。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工と他の板金加工との違い",
+   "url": "https://ts-taisei.co.jp/jigmatch/blog/precision_sheet_metal_processing/",
+   "publisher": "加工マッチングサービスのブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1643",
+  "kind": "buyer",
+  "title": "第三角法と展開を意識した図面",
+  "summary": "精密板金の図面は第三角法で描き、平らな板に展開できるかを意識して作ると、加工しやすく費用も工程も読みやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "精密板金加工と他の板金加工との違い",
+   "url": "https://ts-taisei.co.jp/jigmatch/blog/precision_sheet_metal_processing/",
+   "publisher": "加工マッチングサービスのブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2233",
+  "kind": "question",
+  "title": "材料を替えると板金は安くなる？",
+  "summary": "鉄板をめっき鋼板に替えて後のめっきを省くなど、材料の選び直しで費用と納期を縮めた例がある。用途と見た目の条件を先に伝えると提案を受けやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "材料変更で板金の費用を下げた例",
+  "source": {
+   "title": "精密板金加工.com",
+   "url": "https://seimitubankin.com/",
+   "publisher": "精密板金加工の会社の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2234",
+  "kind": "question",
+  "title": "溶接を減らすと板金は安くなる？",
+  "summary": "全周溶接を点やとびとびの溶接に変える、曲げで一体にする、リベット留めにするなどで溶接の手間を減らす方法がある。強度と見た目の条件を確かめてから選ぶ。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "溶接を減らす板金設計の工夫",
+  "source": {
+   "title": "精密板金加工.com",
+   "url": "https://seimitubankin.com/",
+   "publisher": "精密板金加工の会社の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3246",
+  "kind": "success",
+  "title": "VA/VE事例を狙い別に並べる",
+  "summary": "品質・コスト・見た目・筐体のように、設計の狙いごとに改善事例を分けて載せる板金会社のサイトがある。設計者が自分の課題から事例を探しやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "狙い別に見るコストダウン事例集",
+  "source": {
+   "title": "精密板金加工.com",
+   "url": "https://seimitubankin.com/",
+   "publisher": "精密板金加工の会社の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3247",
+  "kind": "success",
+  "title": "設計ハンドブックで相談へつなぐ",
+  "summary": "板金設計の手引きを無料で配り、技術相談の窓口とあわせて案内する見せ方。図面を描く前の設計者と早く接点を持てる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工.com",
+   "url": "https://seimitubankin.com/",
+   "publisher": "精密板金加工の会社の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1644",
+  "kind": "buyer",
+  "title": "公差を見直せば安くなるか聞く",
+  "summary": "必要以上に厳しい寸法公差は工程を増やす。板金会社の事例では公差の見直しも費用を下げる手として挙がっており、発注前に相談する価値がある。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "その公差、本当に必要？",
+  "source": {
+   "title": "精密板金加工.com",
+   "url": "https://seimitubankin.com/",
+   "publisher": "精密板金加工の会社の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2235",
+  "kind": "question",
+  "title": "板金は作っている途中で設計変更できる？",
+  "summary": "汎用の金型で曲げや抜きをする板金は、専用型を使う加工より途中の仕様変更に応じやすいと説明する会社がある。変更の締め切りは事前に確認する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "試作中の設計変更に強い板金",
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://www.musasikougyou.co.jp/info/industry/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1645",
+  "kind": "buyer",
+  "title": "専用型ができるまで汎用型でつなぐ",
+  "summary": "量産用の専用金型が仕上がるまでの間、汎用金型の板金で先に生産する提案をする会社がある。立ち上げを急ぐ発注者に向いた選択肢。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "金型完成前の立ち上げを板金でつなぐ",
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://www.musasikougyou.co.jp/info/industry/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3248",
+  "kind": "success",
+  "title": "急ぎの品は量産と別ラインで受ける",
+  "summary": "突発的な依頼を量産ラインとは別に処理すると打ち出し、急ぎでも既存の量産に影響しないことを示す見せ方。短納期を頼みたい購買担当に響く。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://www.musasikougyou.co.jp/info/industry/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3249",
+  "kind": "success",
+  "title": "事例を加工・材質・ロット・納期の表に",
+  "summary": "1件ごとに加工内容、材質、部品点数、ロット、納期を表で示し、写真に曲げ工程の数を添える。発注者が自社の案件と比べやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://www.musasikougyou.co.jp/info/industry/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3250",
+  "kind": "success",
+  "title": "お悩みの一覧からサイトに入らせる",
+  "summary": "短納期・精度・設計変更など発注者の困りごとを先に並べ、それぞれの解決ページへ誘導する構成。対応時間や認証、全国対応もあわせて明記している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工とは",
+   "url": "https://www.musasikougyou.co.jp/info/industry/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2236",
+  "kind": "question",
+  "title": "薄くて長い板は反らずに作れる？",
+  "summary": "薄板の長尺品は反りやゆがみが出やすい。自社製の治具で材料を押さえ、加工の順番を工夫して抑えると説明する会社がある。長さと許せる反りを伝えて相談する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "薄板長尺の反りを抑える工夫",
+  "source": {
+   "title": "薄板長尺・高精度な溶接・曲げ加工",
+   "url": "https://www.daimei-sheetmetal.com/service/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1698",
+  "kind": "term",
+  "title": "ファイバーレーザー溶接",
+  "summary": "レーザーで細く深く溶かす溶接。熱が広がりにくく、見た目を重視する精密筐体に使われる。保安部品などではTIG溶接と使い分ける会社もある。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "薄板長尺・高精度な溶接・曲げ加工",
+   "url": "https://www.daimei-sheetmetal.com/service/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3251",
+  "kind": "success",
+  "title": "他社が断る案件を前面に出す",
+  "summary": "薄板長尺のように他社が受けにくい加工を看板にし、治具の工夫や熟練者で差を示す見せ方。言われた物を作るだけでなく設計段階から提案する姿勢も打ち出す。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "薄板長尺・高精度な溶接・曲げ加工",
+   "url": "https://www.daimei-sheetmetal.com/service/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1646",
+  "kind": "buyer",
+  "title": "保安部品の溶接は資格と検査を確認",
+  "summary": "鉄道車両の保安部品などでは、資格者による溶接と非破壊検査を行うと明記する会社がある。安全に関わる部品では、誰が溶接しどう検査するかを聞いて選ぶ。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "溶接品の検査体制の聞き方",
+  "source": {
+   "title": "薄板長尺・高精度な溶接・曲げ加工",
+   "url": "https://www.daimei-sheetmetal.com/service/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1647",
+  "kind": "buyer",
+  "title": "事例表で材質・板厚・公差を比べる",
+  "summary": "発注者向け掲載サイトでは、材質・サイズ・板厚・精度・数量・納期を並べた事例表が多い。自社の部品に近い条件の事例がある会社から当たると早い。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金加工 メーカー・企業214社 - イプロス",
+   "url": "https://mono.ipros.com/cg2/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1573",
+  "kind": "pain",
+  "title": "熱処理やめっきで寸法が変わる",
+  "summary": "板金の後に熱処理・溶接・めっき・塗装をすると、寸法や平らさが変わることがある。後工程を含めた精度を誰が保証するかで、納期と費用も変わる。",
+  "industries": [
+   "板金",
+   "熱処理",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "後工程で寸法が狂う理由",
+  "source": {
+   "title": "精密板金加工 メーカー・企業214社 - イプロス",
+   "url": "https://mono.ipros.com/cg2/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2237",
+  "kind": "question",
+  "title": "公差を厳しくすると納期はのびる？",
+  "summary": "掲載事例は±0.02〜±0.2のように精度の幅が広い。厳しい公差ほど工程や検査が増えやすいので、本当に必要な箇所だけに絞ると費用と納期を抑えやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "公差と納期・費用の関係",
+  "source": {
+   "title": "精密板金加工 メーカー・企業214社 - イプロス",
+   "url": "https://mono.ipros.com/cg2/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3252",
+  "kind": "success",
+  "title": "簡易型を自社でつくり工程を減らす",
+  "summary": "曲げと切断を一度に行う型や簡易型を内製し、工程を減らして納期を縮めた事例を載せる会社がある。工夫の中身まで書くと技術力が伝わる。",
+  "industries": [
+   "板金",
+   "金型"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金加工 メーカー・企業214社 - イプロス",
+   "url": "https://mono.ipros.com/cg2/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2238",
+  "kind": "question",
+  "title": "試作の後の数百個も同じ所に頼める？",
+  "summary": "1個の試作から数百個、限定製作なら2000個ほどまでを目安として示す薄板加工の会社がある。量産になると作り方が変わるため、数量の見込みを最初に伝える。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "試作から小量産まで続けて頼む",
+  "source": {
+   "title": "精密板金・微細板金加工",
+   "url": "https://www.kodama-tec.com/technology/th_021.html",
+   "publisher": "薄板金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1699",
+  "kind": "term",
+  "title": "金型レス（手持ちの型で作る）",
+  "summary": "専用の金型を作らず、工場が持っている汎用の型を組み合わせて加工する方法。できない形だけ簡易金型で補い、初期費用を抑える。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金・微細板金加工",
+   "url": "https://www.kodama-tec.com/technology/th_021.html",
+   "publisher": "薄板金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1574",
+  "kind": "pain",
+  "title": "相手の設計待ちで見切り発車すると高くつく",
+  "summary": "シールドケースのように相手側の設計と並行して決まる部品は、形が固まる前に作り始めると製作費が想定を超えることがある。量産を見越した形を先に相談したい。",
+  "industries": [
+   "板金",
+   "電子部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "形が決まる前に発注するリスク",
+  "source": {
+   "title": "精密板金・微細板金加工",
+   "url": "https://www.kodama-tec.com/technology/th_021.html",
+   "publisher": "薄板金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2239",
+  "kind": "question",
+  "title": "手書きの絵でも板金の見積もりは出る？",
+  "summary": "仕様・数量・精度がわかれば、簡単なイラスト程度の図でも見積もると案内する会社がある。正式図面が無い段階でも相談できるかを確かめるとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "図面前でも見積もりを頼むコツ",
+  "source": {
+   "title": "精密板金・微細板金加工",
+   "url": "https://www.kodama-tec.com/technology/th_021.html",
+   "publisher": "薄板金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3253",
+  "kind": "success",
+  "title": "難しい材料の在庫と分析を見せる",
+  "summary": "チタンやニッケル合金など扱いにくい材料の在庫や材料分析ができることを示す薄板加工のサイトがある。材料探しから困っている開発者に選ばれやすい。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金・微細板金加工",
+   "url": "https://www.kodama-tec.com/technology/th_021.html",
+   "publisher": "薄板金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1700",
+  "kind": "term",
+  "title": "精密板金（一般板金とのちがい）",
+  "summary": "薄い金属板を細かい寸法管理で加工する板金。数ミリ単位で足りる一般板金より精度を求め、電子機器や医療機器の部品・筐体に使われる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とは？高精度加工の技術と特徴",
+   "url": "https://seizogyo-channel.com/news/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "製造業チャンネル",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2240",
+  "kind": "question",
+  "title": "板金の見積もりは何が含まれている？",
+  "summary": "加工費・材料費・表面処理や組立などの後工程・納期が入っているかを確かめるよう勧める解説がある。項目がそろっていないと比べられない。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "板金見積もりの内訳の読み方",
+  "source": {
+   "title": "精密板金とは？高精度加工の技術と特徴",
+   "url": "https://seizogyo-channel.com/news/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "製造業チャンネル",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2241",
+  "kind": "question",
+  "title": "繁忙期だと板金の納期や値段は変わる？",
+  "summary": "工場の忙しい時期と空いている時期で、納期や費用が変わることがあると解説されている。急がない品は時期を相談すると条件がよくなる場合がある。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "発注の時期で納期は変わる？",
+  "source": {
+   "title": "精密板金とは？高精度加工の技術と特徴",
+   "url": "https://seizogyo-channel.com/news/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "製造業チャンネル",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1648",
+  "kind": "buyer",
+  "title": "設備・業界実績・説明力で選ぶ",
+  "summary": "業者選びでは、持っている機械、自動車や医療機器などの実績、設計変更への対応、担当者の説明のわかりやすさを見るよう勧めている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金業者を選ぶ4つの目",
+  "source": {
+   "title": "精密板金とは？高精度加工の技術と特徴",
+   "url": "https://seizogyo-channel.com/news/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "製造業チャンネル",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1701",
+  "kind": "term",
+  "title": "ファイバーレーザーとCO2レーザー",
+  "summary": "どちらも板を切るレーザー加工機。解説ではファイバーは薄板、CO2は厚板に向くとされる。会社が持つ機械で得意な板厚がわかる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とは？高精度加工の技術と特徴",
+   "url": "https://seizogyo-channel.com/news/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "製造業チャンネル",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2128",
+  "kind": "trend",
+  "official": false,
+  "title": "EV部品で精密板金の出番が増える",
+  "summary": "電動車のバッテリーを支える構造体や冷却の部品、車体の軽量化に精密板金が使われていると製造業メディアが紹介している。",
+  "industries": [
+   "板金",
+   "自動車部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "EV部品と精密板金",
+  "source": {
+   "title": "精密板金とは？高精度加工の技術と特徴",
+   "url": "https://seizogyo-channel.com/news/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "製造業チャンネル",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2242",
+  "kind": "question",
+  "title": "板金の塗装色はどう指定する？",
+  "summary": "色見本帳の番号やマンセル値で色を指定できると案内する板金会社がある。口頭の色名だけでなく番号で伝えると食い違いを防げる。",
+  "industries": [
+   "板金",
+   "塗装"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の色指定で失敗しない方法",
+  "source": {
+   "title": "精密板金について",
+   "url": "https://azuma-kogyo.com/seimitsubankin-what.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2243",
+  "kind": "question",
+  "title": "厚い板にもネジ穴はあけられる？",
+  "summary": "厚い材料は抜き加工の機械で穴をあけられないことがあり、その場合はボール盤で加工すると説明する会社がある。板厚とネジ径を図面に明記して相談する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板厚とネジ穴加工の関係",
+  "source": {
+   "title": "精密板金について",
+   "url": "https://azuma-kogyo.com/seimitsubankin-what.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3254",
+  "kind": "success",
+  "title": "加工の流れを写真つきで順に示す",
+  "summary": "展開図から表面処理まで、工程を段階ごとに写真と機械の説明で見せる板金会社のサイトがある。初めて発注する人にも中身が伝わる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金について",
+   "url": "https://azuma-kogyo.com/seimitsubankin-what.html",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1702",
+  "kind": "term",
+  "title": "自動車板金と精密板金は別物",
+  "summary": "同じ板金でも、車の修理をする板金や大きな缶体を作る製缶板金と、機械設計の部品を作る精密板金は業態も加工内容も違うと説明されている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://hikari-ltd.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3255",
+  "kind": "success",
+  "title": "バーチャル工場見学で設備を見せる",
+  "summary": "サイトにバーチャル工場見学や動画への入口を置き、行かなくても設備や現場がわかるようにする見せ方。創業年数と拠点も前面に出している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金とは",
+   "url": "https://hikari-ltd.com/%E7%B2%BE%E5%AF%86%E6%9D%BF%E9%87%91%E3%81%A8%E3%81%AF/",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2244",
+  "kind": "question",
+  "title": "精密板金は普通の板金より高い？",
+  "summary": "一般の板金より生産コストが高くなる場合があるが、細かい形や高い精度が付加価値になると説明されている。必要な精度に見合うかで選ぶ。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "精密板金と一般板金の費用差",
+  "source": {
+   "title": "精密板金とはどういうもの？",
+   "url": "https://www.wakiss.net/news/374787.html",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3256",
+  "kind": "success",
+  "title": "用語解説の終わりに相談窓口を置く",
+  "summary": "精密板金の解説記事の最後に問い合わせボタンと電話番号、受付時間を並べ、読んだ流れで相談できるようにしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密板金とはどういうもの？",
+   "url": "https://www.wakiss.net/news/374787.html",
+   "publisher": "精密板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2245",
+  "kind": "question",
+  "title": "図面がなくても板金を頼める？",
+  "summary": "手書きのスケッチや現物、3Dデータからでも見積もると案内する板金会社がある。寸法の基準や必要な精度を補って伝えると話が早い。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "図面なしで板金を頼む方法",
+  "source": {
+   "title": "板金加工とは？種類・工程・特徴",
+   "url": "https://bankin-works.co.jp/tech-info/metal-basics/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2246",
+  "kind": "question",
+  "title": "TIGとCO2溶接で費用はどう違う？",
+  "summary": "一例として、TIGはCO2溶接の2〜3倍ほどの加工費とする会社がある。ただし後の仕上げが減るため、仕上げまで含めると差が縮むこともあるという。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "溶接方法で見積もりが変わる理由",
+  "source": {
+   "title": "板金加工とは？種類・工程・特徴",
+   "url": "https://bankin-works.co.jp/tech-info/metal-basics/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2247",
+  "kind": "question",
+  "title": "板金の標準納期はどのくらい？",
+  "summary": "一例として標準2〜3週間ほどとする会社がある。形の複雑さ、表面処理の有無、ロット数で変わるので、急ぎなら問い合わせ時に伝える。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の納期が決まる3つの要素",
+  "source": {
+   "title": "板金加工とは？種類・工程・特徴",
+   "url": "https://bankin-works.co.jp/tech-info/metal-basics/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3257",
+  "kind": "success",
+  "title": "設備一覧と検査体制をPDFで配る",
+  "summary": "機械の一覧や検査体制を資料にしてダウンロードできるようにし、購買担当が社内で回せる形にしている板金会社のサイトがある。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工とは？種類・工程・特徴",
+   "url": "https://bankin-works.co.jp/tech-info/metal-basics/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
  }
 ]
