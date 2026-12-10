@@ -290999,5 +290999,4429 @@
    "publisher": "Enterprise Europe Network",
    "date": "2015"
   }
+ },
+ {
+  "id": "question-2284",
+  "kind": "question",
+  "title": "内側の角を直角に削れる？",
+  "summary": "刃物が丸いため切削では内角に丸み（R）が残る。放電加工なら直角に近づけられるが費用は上がる。設計で逃げを入れると機能を保ったまま安くできる場合がある、と答える。",
+  "industries": [
+   "切削加工",
+   "放電加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "内角Rと逃げの入れ方を図で説明",
+  "source": {
+   "title": "金属加工費の相場はいくら？費用相場の考え方やコスト削減方法も解説",
+   "url": "https://www.agency-assist.co.jp/column/13768/",
+   "publisher": "部品調達会社のサイト",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "term-1740",
+  "kind": "term",
+  "title": "加工工数に入るもの",
+  "summary": "加工工数は削っている時間だけでなく、プログラム作成・段取り・工具交換・測定の時間も含むのが一般的。形が複雑・公差が厳しいほど検査や手直しも増える。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "見積の「工数」の中身を分解する",
+  "source": {
+   "title": "金属加工費の相場はいくら？費用相場の考え方やコスト削減方法も解説",
+   "url": "https://www.agency-assist.co.jp/column/13768/",
+   "publisher": "部品調達会社のサイト",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "term-1741",
+  "kind": "term",
+  "title": "材料費は削り代込みの重さで決まる",
+  "summary": "切削の材料費は「キロ単価×重さ」で、完成品の重さではなく、つかみ代や削り代を含むブロックの重さで考える。小物でも材料費が思ったより高くなる理由になる。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "材料費が完成重量より高い理由",
+  "source": {
+   "title": "金属加工費の相場はいくら？費用相場の考え方やコスト削減方法も解説",
+   "url": "https://www.agency-assist.co.jp/column/13768/",
+   "publisher": "部品調達会社のサイト",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "buyer-1708",
+  "kind": "buyer",
+  "title": "見積比較は工程と時間で確かめる",
+  "summary": "相場の数字だけで比べず、「どの工程に何時間か」「検査や仕上げは含むか」を確認すると、安い見積に工程の抜けがないか分かる、と発注者向けに勧めている。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "金属加工費の相場はいくら？費用相場の考え方やコスト削減方法も解説",
+   "url": "https://www.agency-assist.co.jp/column/13768/",
+   "publisher": "部品調達会社のサイト",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "term-1742",
+  "kind": "term",
+  "title": "材料単価を見直す3つの目安",
+  "summary": "材料単価は市況で動くため、金属相場（LMEなど）、国内の物価指数（企業物価指数など）、商社・材料店の実際の見積の3つを見て定期的に見直すとよいとしている。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "材料高騰時の見積の考え方",
+  "source": {
+   "title": "金属加工費の相場はいくら？費用相場の考え方やコスト削減方法も解説",
+   "url": "https://www.agency-assist.co.jp/column/13768/",
+   "publisher": "部品調達会社のサイト",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "question-2285",
+  "kind": "question",
+  "title": "公差を厳しくするとなぜ高い？",
+  "summary": "ゆっくり削る、研削などの工程が増える、治具や測定具が要る、検査時間が延びる、不良率が上がる、が重なり費用と納期が増える。必要な所だけ厳しくするよう答える。",
+  "industries": [
+   "切削加工",
+   "研削",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "公差と費用の関係をやさしく解説",
+  "source": {
+   "title": "金属加工費の相場はいくら？費用相場の考え方やコスト削減方法も解説",
+   "url": "https://www.agency-assist.co.jp/column/13768/",
+   "publisher": "部品調達会社のサイト",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "buyer-1709",
+  "kind": "buyer",
+  "title": "後工程まで頼めるかを先に洗い出す",
+  "summary": "切削の後に熱処理・表面処理・追加工が要ることが多い。工程ごとに別会社へ頼むと手間と費用が増えるため、打ち合わせで必要な処理を洗い出し、1社で完結できるか確かめるよう勧めている。",
+  "industries": [
+   "切削加工",
+   "熱処理",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "切削後に要る処理の一覧",
+  "source": {
+   "title": "金属切削加工を賢く依頼する方法とは？依頼のコツから基本知識まで徹底解説",
+   "url": "https://www.fukasawa.co.jp/column/2553/",
+   "publisher": "部品・ねじ商社のサイト",
+   "date": "2026-06"
+  }
+ },
+ {
+  "id": "buyer-1710",
+  "kind": "buyer",
+  "title": "継続発注なら相手の将来性も見る",
+  "summary": "定期的に外注するつもりなら、相手先が続かなくなると選び直しになるため、業者の将来性も検討材料にするよう発注者向けに書いている。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "金属切削加工を賢く依頼する方法とは？依頼のコツから基本知識まで徹底解説",
+   "url": "https://www.fukasawa.co.jp/column/2553/",
+   "publisher": "部品・ねじ商社のサイト",
+   "date": "2026-06"
+  }
+ },
+ {
+  "id": "buyer-1711",
+  "kind": "buyer",
+  "title": "得意な加工は設備と実績で見極める",
+  "summary": "発注者は、相手がその形の切削を得意かどうかを、サイトの事業案内・設備・製作実績で確かめ、分からなければ電話やメールで聞く、という手順を勧められている。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "得意な形状を実績写真で見せる",
+  "source": {
+   "title": "金属切削加工を賢く依頼する方法とは？依頼のコツから基本知識まで徹底解説",
+   "url": "https://www.fukasawa.co.jp/column/2553/",
+   "publisher": "部品・ねじ商社のサイト",
+   "date": "2026-06"
+  }
+ },
+ {
+  "id": "buyer-1712",
+  "kind": "buyer",
+  "title": "提案力は問い合わせの返答で測る",
+  "summary": "材料や工法の提案をくれるかはサイトでは見極めにくく、問い合わせへの対応や打ち合わせの提案内容で判断するしかない、と書かれている。最初の返答の質が選ばれる決め手になる。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "金属切削加工を賢く依頼する方法とは？依頼のコツから基本知識まで徹底解説",
+   "url": "https://www.fukasawa.co.jp/column/2553/",
+   "publisher": "部品・ねじ商社のサイト",
+   "date": "2026-06"
+  }
+ },
+ {
+  "id": "success-3382",
+  "kind": "success",
+  "title": "別々の発注先を1社にまとめた事例",
+  "summary": "アルミ加工の会社は、切削とアルマイトを別業者に出していた放熱部品を、社内で一括対応してコストと納期を縮めた事例を載せている。発注者の手間が減る話として伝わる。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "外注先を1社にまとめた事例の書き方",
+  "source": {
+   "title": "アルミ製品を加工から表面処理まで一貫対応でコストダウンを提案",
+   "url": "https://kobayashi.sankohki.co.jp/skill.html",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3383",
+  "kind": "success",
+  "title": "数と形で切削かプレスかを提案",
+  "summary": "切削とプレスの両方を持つアルミ加工の会社は、形が複雑なら切削、数が多ければプレス、と品質と費用の釣り合いで工法を選んで提案すると打ち出している。",
+  "industries": [
+   "切削加工",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "数量別に切削とプレスを比べる",
+  "source": {
+   "title": "アルミ製品を加工から表面処理まで一貫対応でコストダウンを提案",
+   "url": "https://kobayashi.sankohki.co.jp/skill.html",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3384",
+  "kind": "success",
+  "title": "品質目標と計測を数字で掲げる",
+  "summary": "アルミ加工の会社は、不良率0%・納期遵守率100%を目標とし、品質や満足度を数えて改善していると書く。目標と測り方を出すことで安定供給を伝えている。",
+  "industries": [
+   "切削加工",
+   "プレス",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "アルミ製品を加工から表面処理まで一貫対応でコストダウンを提案",
+   "url": "https://kobayashi.sankohki.co.jp/skill.html",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3385",
+  "kind": "success",
+  "title": "遠方の取引実績を一言添える",
+  "summary": "地方のアルミ加工の会社は、離れた地方の客にも対応した実績を書き「遠方もまず相談を」と添えている。距離で候補から外されるのを防ぐ一文になる。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "アルミ製品を加工から表面処理まで一貫対応でコストダウンを提案",
+   "url": "https://kobayashi.sankohki.co.jp/skill.html",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3386",
+  "kind": "success",
+  "title": "一品ずつの梱包写真で丁寧さを示す",
+  "summary": "傷が付きやすいアルミ製品を一品ずつ梱包している写真を品質管理の説明に添えている。見えにくい品質への気配りを写真で伝える工夫。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "アルミ製品を加工から表面処理まで一貫対応でコストダウンを提案",
+   "url": "https://kobayashi.sankohki.co.jp/skill.html",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3387",
+  "kind": "success",
+  "title": "品目ごとに受注後の日数を例示",
+  "summary": "板金部品の会社は、カバーなら受注後5営業日、L型ブラケットなら7営業日など、品目と材質ごとに納期の例を並べている。発注者が自分の部品に当てはめやすい。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "よくある部品別の納期の目安",
+  "source": {
+   "title": "板金加工を平均リードタイム1週間で対応。レーザーカット、曲げ加工による部品製作",
+   "url": "https://dainichi-seiki.com/sheet-metal/",
+   "publisher": "金属部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2286",
+  "kind": "question",
+  "title": "レーザーカットだけなら何日？",
+  "summary": "ある板金部品の会社は、レーザーカットのみや簡単な曲げなら受注後2〜3営業日で発送できる例を示している。工程が少ないほど早いこと、急ぎは相談できることを答えに入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "工程数で変わる板金の納期",
+  "source": {
+   "title": "板金加工を平均リードタイム1週間で対応。レーザーカット、曲げ加工による部品製作",
+   "url": "https://dainichi-seiki.com/sheet-metal/",
+   "publisher": "金属部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2287",
+  "kind": "question",
+  "title": "表面処理を付けると何日延びる？",
+  "summary": "一例として、無電解ニッケル・黒染め・アルマイトは加工に2〜3営業日ほど上乗せと示す会社がある。社内か外注か、特急の可否も答えに入れるとよい。",
+  "industries": [
+   "板金",
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "表面処理込みの納期の考え方",
+  "source": {
+   "title": "板金加工を平均リードタイム1週間で対応。レーザーカット、曲げ加工による部品製作",
+   "url": "https://dainichi-seiki.com/sheet-metal/",
+   "publisher": "金属部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3388",
+  "kind": "success",
+  "title": "板金と切削部品をまとめて納品",
+  "summary": "切削と板金の両方を手がける会社は、板金部品を切削品と一緒に納められること、表面処理も一括で管理の手間が減ることを強みに挙げている。",
+  "industries": [
+   "板金",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金と切削を一緒に頼む利点",
+  "source": {
+   "title": "板金加工を平均リードタイム1週間で対応。レーザーカット、曲げ加工による部品製作",
+   "url": "https://dainichi-seiki.com/sheet-metal/",
+   "publisher": "金属部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2288",
+  "kind": "question",
+  "title": "研削仕上げまで要るのはどんな時？",
+  "summary": "丸い部品の多くは旋盤で十分な精度が出るが、μm単位の寸法や面の仕上げが要る所は研削を足す。研削は砥石と専用機を使うため費用は上がる。必要な面だけ指定するよう答える。",
+  "industries": [
+   "切削加工",
+   "研削",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "旋削で足りる精度と研削が要る精度",
+  "source": {
+   "title": "旋盤加工とは？用途や他の加工との使い分けを紹介",
+   "url": "http://www.punch.co.jp/column/lathe_processing.html",
+   "publisher": "金型部品メーカーのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1743",
+  "kind": "term",
+  "title": "ビビリ（チャターマーク）",
+  "summary": "削っている最中に工具や材料が細かく振動し、表面に周期的な模様が出る現象。精度や仕上げが悪くなり、工具の傷みも早まる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "旋盤加工とは？用途や他の加工との使い分けを紹介",
+   "url": "http://www.punch.co.jp/column/lathe_processing.html",
+   "publisher": "金型部品メーカーのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2289",
+  "kind": "question",
+  "title": "細長いシャフトは精度が出にくい？",
+  "summary": "長いものや突き出しの大きいものは振動（ビビリ）が出やすい。工具の太さ、つかみ方、センター押さえ、切削条件で抑える。対策の経験があるかを答えに入れる。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "長い軸の加工で気をつけること",
+  "source": {
+   "title": "旋盤加工とは？用途や他の加工との使い分けを紹介",
+   "url": "http://www.punch.co.jp/column/lathe_processing.html",
+   "publisher": "金型部品メーカーのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2290",
+  "kind": "question",
+  "title": "ステンレスの旋盤加工は難しい？",
+  "summary": "SUS304などは粘りがあり加工硬化しやすいため、刃物選びと切削条件の調整が必要で、熱を抑える工夫が要る。アルミは逆に高速で削れるが切りくずとバリに注意。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "材質で変わる旋盤加工の難しさ",
+  "source": {
+   "title": "旋盤加工とは？用途や他の加工との使い分けを紹介",
+   "url": "http://www.punch.co.jp/column/lathe_processing.html",
+   "publisher": "金型部品メーカーのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2291",
+  "kind": "question",
+  "title": "簡易金型はどれくらい安く早い？",
+  "summary": "精密板金の会社の一例では、費用は本金型の約1/10、製作期間は約半分〜1/3としている。1個〜数百個向きで、量や形によって変わることも添えて答える。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "簡易金型の費用と期間の目安",
+  "source": {
+   "title": "簡易金型で短納期・低コストを実現 - 精密板金加工コラム",
+   "url": "https://daiichikinzoku.co.jp/column/20250730",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1713",
+  "kind": "buyer",
+  "title": "量産前に簡易金型で形を確かめる",
+  "summary": "簡易金型で作った部品で組み付けや不具合を先に確認すると、本金型の設計のやり直しを減らせる。試作と量産の間の段階として発注者に勧められている。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "本金型の前に簡易金型を挟む理由",
+  "source": {
+   "title": "簡易金型で短納期・低コストを実現 - 精密板金加工コラム",
+   "url": "https://daiichikinzoku.co.jp/column/20250730",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3389",
+  "kind": "success",
+  "title": "向いている人を箇条書きで示す",
+  "summary": "精密板金の会社は「試作を安く」「小ロットの方法を探している」「量産前に形を確かめたい」と、その方法が合う人を並べてから自社の対応範囲を書いている。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "簡易金型で短納期・低コストを実現 - 精密板金加工コラム",
+   "url": "https://daiichikinzoku.co.jp/column/20250730",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3390",
+  "kind": "success",
+  "title": "「こんなお困りごと」で入口を作る",
+  "summary": "長野の町工場は、製品事例のページに「既存の取引先の納期遅れ」「精度に満足できない」などの悩みを7つ並べ、すぐ下に電話とメールの問い合わせを置いている。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "発注者の悩み別に答える記事",
+  "source": {
+   "title": "PRODUCTS製品事例",
+   "url": "https://miyao-ss.jp/products/",
+   "publisher": "金属加工の町工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1714",
+  "kind": "buyer",
+  "title": "外注先を変える理由は納期と精度",
+  "summary": "町工場のサイトが想定する新規客の悩みは、今の取引先の納期遅れや、図面通りでも精度に不満があることなど。乗り換えを考える人に向けた言葉が並ぶ。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "外注先を変える前に確かめること",
+  "source": {
+   "title": "PRODUCTS製品事例",
+   "url": "https://miyao-ss.jp/products/",
+   "publisher": "金属加工の町工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3391",
+  "kind": "success",
+  "title": "小物から大物まで加工範囲を書く",
+  "summary": "長野の町工場は、マシニング・旋盤・3次元測定を挙げ、小物から大型の機械部品まで、試作・小ロットから量産までと対応の幅を一文で示している。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "PRODUCTS製品事例",
+   "url": "https://miyao-ss.jp/products/",
+   "publisher": "金属加工の町工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2292",
+  "kind": "question",
+  "title": "放熱部品はどの作り方がいい？",
+  "summary": "押出は単純な形を大量に安く、ダイカストは複雑形状だが型代がかかる、切削は小ロットや高精度向き、鍛造は設備投資が要る、金属3Dは複雑だが高価、と数と形で選ぶ。",
+  "industries": [
+   "切削加工",
+   "鋳造",
+   "鍛造",
+   "3Dプリンタ",
+   "電子部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "ヒートシンク製法を数量別に比べる",
+  "source": {
+   "title": "アルミ・ヒートシンクの試作加工・小ロット生産",
+   "url": "https://www.bantec2022.com/archives/845",
+   "publisher": "試作加工会社のサイト",
+   "date": "2024-09"
+  }
+ },
+ {
+  "id": "success-3392",
+  "kind": "success",
+  "title": "製法比較の中で自社の担当を示す",
+  "summary": "試作加工の会社は、放熱部品の作り方を5つ比べた上で、自社が対応する方法に印を付けている。公平な解説が信頼になり、どこを頼めるかも一目で分かる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "工法比較で自社の得意を示す",
+  "source": {
+   "title": "アルミ・ヒートシンクの試作加工・小ロット生産",
+   "url": "https://www.bantec2022.com/archives/845",
+   "publisher": "試作加工会社のサイト",
+   "date": "2024-09"
+  }
+ },
+ {
+  "id": "success-3393",
+  "kind": "success",
+  "title": "熱設計に困る技術者へ呼びかける",
+  "summary": "試作加工の会社は、電子機器の熱設計に困っている技術者を名指しして相談を呼びかけ、黒アルマイトなど放熱に効く仕上げまで対応すると書いている。",
+  "industries": [
+   "切削加工",
+   "表面処理",
+   "電子部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "アルミ・ヒートシンクの試作加工・小ロット生産",
+   "url": "https://www.bantec2022.com/archives/845",
+   "publisher": "試作加工会社のサイト",
+   "date": "2024-09"
+  }
+ },
+ {
+  "id": "term-1744",
+  "kind": "term",
+  "title": "ヒートシンク",
+  "summary": "電子部品などの熱を逃がす部品。多数のフィンで表面積を増やし空気に熱を渡す。アルミは軽く加工しやすく熱を伝えやすいため多く使われる。",
+  "industries": [
+   "切削加工",
+   "電子部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "アルミ・ヒートシンクの試作加工・小ロット生産",
+   "url": "https://www.bantec2022.com/archives/845",
+   "publisher": "試作加工会社のサイト",
+   "date": "2024-09"
+  }
+ },
+ {
+  "id": "success-3394",
+  "kind": "success",
+  "title": "短納期で受けられる大きさを表で示す",
+  "summary": "加工機ごとの対応サイズを表にし、「短納期で受けられる範囲」「形状によっては範囲内でも不可」「超える場合は相談」と注記して、発注者が自分で当てはまるか判断できるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "うちで急ぎに対応できる部品の大きさ",
+  "source": {
+   "title": "精密切削加工の依頼を1個から | 短納期対応の切削加工サービス",
+   "url": "https://yumoparts.com/services/machining",
+   "publisher": "切削加工サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1715",
+  "kind": "buyer",
+  "title": "削った後の処理も同じ窓口で頼みたい",
+  "summary": "試作部品を探す設計者は、切削だけでなくアルマイト・めっき・研磨・ブラストなど後の処理まで一度に頼めるかを見る。サイトは対応できる表面処理を加工ページに並べている。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "切削と表面処理をまとめて頼むと何が楽か",
+  "source": {
+   "title": "精密切削加工の依頼を1個から | 短納期対応の切削加工サービス",
+   "url": "https://yumoparts.com/services/machining",
+   "publisher": "切削加工サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2293",
+  "kind": "question",
+  "title": "製作費は何で大きく変わる？",
+  "summary": "答えには、形状・材質・納期・その他の条件で大きく変わることと、図面か3Dデータを送れば個別に見積もると入れる。1個からの試作のほか、千個程度までの量産を得意とする会社もあると添えるとよい。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "切削の見積もりが変わる4つの条件",
+  "source": {
+   "title": "精密切削加工の依頼を1個から | 短納期対応の切削加工サービス",
+   "url": "https://yumoparts.com/services/machining",
+   "publisher": "切削加工サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3395",
+  "kind": "success",
+  "title": "価格表をダウンロードできるようにする",
+  "summary": "金属加工会社のサイトは、メニューに「価格表ダウンロード」を置き、問い合わせ前に値段の目安を知りたい購買担当の不安を減らしている。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "価格の目安を出すと問い合わせが変わる",
+  "source": {
+   "title": "切削加工・機械加工、試作・小ロット1個から製作",
+   "url": "https://www.kinzoku-kakou.net/6785272",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1716",
+  "kind": "buyer",
+  "title": "数日で切削品が欲しい試作担当",
+  "summary": "試作や設備の急な修理で、当日〜3日ほどで切削品を求める発注者がいる。サイトは特急の対応日数の一例と、旋盤・マシニングそれぞれの事例ページへの入口を並べている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "急ぎの切削品、最短で何日かかる？",
+  "source": {
+   "title": "切削加工・機械加工、試作・小ロット1個から製作",
+   "url": "https://www.kinzoku-kakou.net/6785272",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1745",
+  "kind": "term",
+  "title": "挽き物（ひきもの）",
+  "summary": "旋盤などで材料を回して削った部品の呼び名。切削加工の別名として使われることもある。発注者と工場で呼び方がずれないよう、記事でひと言説明すると親切。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "切削加工・機械加工、試作・小ロット1個から製作",
+   "url": "https://www.kinzoku-kakou.net/6785272",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2294",
+  "kind": "question",
+  "title": "試作で直しが出たら作り直してくれる？",
+  "summary": "答えには、試作→修正→再試作の流れがあると最初から伝えること、試作に慣れた会社なら修正にも応じやすいこと、費用と納期の現実的な線を事前に共有することを入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "試作の修正、何回まで相談できる？",
+  "source": {
+   "title": "旋盤加工の試作を1個から依頼したい方へ｜短納期対応の …",
+   "url": "https://www.eiwakogyo1953.co.jp/post/%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A9%A6%E4%BD%9C%E3%82%921%E5%80%8B%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%97%E3%81%9F%E3%81%84%E6%96%B9%E3%81%B8-%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%AF%BE%E5%BF%9C%E3%81%AE%E6%B0%B8%E5%92%8C%E5%B7%A5%E6%A5%AD",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1622",
+  "kind": "pain",
+  "title": "試作を断られ、納期も読めない",
+  "summary": "1個の旋盤試作を頼もうとすると、断られる・納期が読めない・修正に再対応してもらえない、といった困りごとが起きやすい。発注者は試作に慣れた会社を探している。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "試作で困らない旋盤加工の頼み方",
+  "source": {
+   "title": "旋盤加工の試作を1個から依頼したい方へ｜短納期対応の …",
+   "url": "https://www.eiwakogyo1953.co.jp/post/%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A9%A6%E4%BD%9C%E3%82%921%E5%80%8B%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%97%E3%81%9F%E3%81%84%E6%96%B9%E3%81%B8-%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%AF%BE%E5%BF%9C%E3%81%AE%E6%B0%B8%E5%92%8C%E5%B7%A5%E6%A5%AD",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3396",
+  "kind": "success",
+  "title": "受けられる条件を冒頭と末尾で繰り返す",
+  "summary": "旋盤加工会社のサイトは「1個から」「図面が未完成でも可」「短納期は相談」を冒頭と末尾の両方に書き、数量（1個〜数十個）・材質を箇条書きで整理している。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "うちが受けられる数量と材質の一覧",
+  "source": {
+   "title": "旋盤加工の試作を1個から依頼したい方へ｜短納期対応の …",
+   "url": "https://www.eiwakogyo1953.co.jp/post/%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A9%A6%E4%BD%9C%E3%82%921%E5%80%8B%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%97%E3%81%9F%E3%81%84%E6%96%B9%E3%81%B8-%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%AF%BE%E5%BF%9C%E3%81%AE%E6%B0%B8%E5%92%8C%E5%B7%A5%E6%A5%AD",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3397",
+  "kind": "success",
+  "title": "汎用旋盤とNC旋盤の使い分けを書く",
+  "summary": "旋盤の試作ページで、汎用旋盤とNC旋盤を部品に合わせて使い分けると明記し、作業風景や試作品の写真を添えて、何で作るかが発注者に伝わるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "汎用とNC、どちらで作るかの決め方",
+  "source": {
+   "title": "旋盤加工の試作を1個から依頼したい方へ｜短納期対応の …",
+   "url": "https://www.eiwakogyo1953.co.jp/post/%E6%97%8B%E7%9B%A4%E5%8A%A0%E5%B7%A5%E3%81%AE%E8%A9%A6%E4%BD%9C%E3%82%921%E5%80%8B%E3%81%8B%E3%82%89%E4%BE%9D%E9%A0%BC%E3%81%97%E3%81%9F%E3%81%84%E6%96%B9%E3%81%B8-%E7%9F%AD%E7%B4%8D%E6%9C%9F%E5%AF%BE%E5%BF%9C%E3%81%AE%E6%B0%B8%E5%92%8C%E5%B7%A5%E6%A5%AD",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2295",
+  "kind": "question",
+  "title": "板金は工法しだいで値段が変わる？",
+  "summary": "答えには、同じ部品でもレーザー・タレパン・プレスなど工法の選び方で値段が大きく変わること、数量に合った工法かどうかが最大の分かれ目だと入れる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の見積もりが割れる理由",
+  "source": {
+   "title": "板金加工の基礎知識——プレス・レーザー・曲げ加工の特徴とコスト構造",
+   "url": "https://yuifab.com/sodanshitsu/bankin",
+   "publisher": "部品調達サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2296",
+  "kind": "question",
+  "title": "板厚は標準の厚みにしたほうが安い？",
+  "summary": "答えには、市場に多く出回る標準の板厚を使うと材料の手配が早く、最低購入量も小さく済むこと、特殊な厚みは調達日数とロットが増えることを入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "板厚を選ぶときに知っておきたいこと",
+  "source": {
+   "title": "板金加工の基礎知識——プレス・レーザー・曲げ加工の特徴とコスト構造",
+   "url": "https://yuifab.com/sodanshitsu/bankin",
+   "publisher": "部品調達サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1717",
+  "kind": "buyer",
+  "title": "工法・製造先を横断で見直したい購買",
+  "summary": "量産部品のコストを下げたい購買担当は、図面と数量を渡して工法と製造先をまとめて比べてほしいと考える。設計段階の見直しが最も効くとされる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "図面と数量だけで工法を提案できます",
+  "source": {
+   "title": "板金加工の基礎知識——プレス・レーザー・曲げ加工の特徴とコスト構造",
+   "url": "https://yuifab.com/sodanshitsu/bankin",
+   "publisher": "部品調達サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1623",
+  "kind": "pain",
+  "title": "削りとアルマイトで発注先が分かれる",
+  "summary": "ヒートシンクなどの試作で、切削会社と表面処理会社が別だと手配の手間と運ぶ時間が増え、全体の納期が延びる。小ロットだと断られる悩みも重なる。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "切削から表面処理まで一貫で頼む利点",
+  "source": {
+   "title": "ヒートシンク加工（アルミ切削） 試作1個・小ロットから短納期で対応します！",
+   "url": "https://www.kinzoku-express.jp/technology/%E3%83%92%E3%83%BC%E3%83%88%E3%82%B7%E3%83%B3%E3%82%AF%E5%8A%A0%E5%B7%A5%EF%BC%88%E3%82%A2%E3%83%AB%E3%83%9F%E5%88%87%E5%89%8A%EF%BC%89-%E8%A9%A6%E4%BD%9C1%E5%80%8B%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3398",
+  "kind": "success",
+  "title": "困りごとのチェック欄からページを始める",
+  "summary": "金属加工会社のヒートシンクのページは「1個だけ早く」「発注先が分かれて手間」「小ロットで断られる」など発注者の悩みをチェック形式で並べ、その下に対応範囲の表を置いている。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "こんなお困りごとはありませんか",
+  "source": {
+   "title": "ヒートシンク加工（アルミ切削） 試作1個・小ロットから短納期で対応します！",
+   "url": "https://www.kinzoku-express.jp/technology/%E3%83%92%E3%83%BC%E3%83%88%E3%82%B7%E3%83%B3%E3%82%AF%E5%8A%A0%E5%B7%A5%EF%BC%88%E3%82%A2%E3%83%AB%E3%83%9F%E5%88%87%E5%89%8A%EF%BC%89-%E8%A9%A6%E4%BD%9C1%E5%80%8B%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3399",
+  "kind": "success",
+  "title": "実績ごとに寸法と処理を書き添える",
+  "summary": "加工実績を写真だけでなく、外形寸法・母材（押出材やダイカスト）・アルマイトの色を1件ずつ添えて並べ、発注者が自分の部品と大きさを比べられるようにしている。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "ヒートシンク加工（アルミ切削） 試作1個・小ロットから短納期で対応します！",
+   "url": "https://www.kinzoku-express.jp/technology/%E3%83%92%E3%83%BC%E3%83%88%E3%82%B7%E3%83%B3%E3%82%AF%E5%8A%A0%E5%B7%A5%EF%BC%88%E3%82%A2%E3%83%AB%E3%83%9F%E5%88%87%E5%89%8A%EF%BC%89-%E8%A9%A6%E4%BD%9C1%E5%80%8B%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2297",
+  "kind": "question",
+  "title": "ヒートシンクを1個だけ作れる？",
+  "summary": "答えには、試作1個から受けられるか、切断・切削・アルマイトを一貫で頼めるか、白・黒・カラーの色指定ができるか、図面がなければ現物から採寸できるかを入れる。",
+  "industries": [
+   "切削加工",
+   "表面処理",
+   "電子部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "放熱部品を1個から作るときの流れ",
+  "source": {
+   "title": "ヒートシンク加工（アルミ切削） 試作1個・小ロットから短納期で対応します！",
+   "url": "https://www.kinzoku-express.jp/technology/%E3%83%92%E3%83%BC%E3%83%88%E3%82%B7%E3%83%B3%E3%82%AF%E5%8A%A0%E5%B7%A5%EF%BC%88%E3%82%A2%E3%83%AB%E3%83%9F%E5%88%87%E5%89%8A%EF%BC%89-%E8%A9%A6%E4%BD%9C1%E5%80%8B%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1718",
+  "kind": "buyer",
+  "title": "廃番部品を現物から作り直したい",
+  "summary": "図面が残っていない既存品や廃番部品を、現物を採寸して図面化し、複製してほしいという発注者がいる。サイトはリバースエンジニアリングと部品調達の代行を案内している。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "図面のない古い部品を作り直す方法",
+  "source": {
+   "title": "ヒートシンク加工（アルミ切削） 試作1個・小ロットから短納期で対応します！",
+   "url": "https://www.kinzoku-express.jp/technology/%E3%83%92%E3%83%BC%E3%83%88%E3%82%B7%E3%83%B3%E3%82%AF%E5%8A%A0%E5%B7%A5%EF%BC%88%E3%82%A2%E3%83%AB%E3%83%9F%E5%88%87%E5%89%8A%EF%BC%89-%E8%A9%A6%E4%BD%9C1%E5%80%8B%E3%83%BB%E5%B0%8F%E3%83%AD%E3%83%83/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2298",
+  "kind": "question",
+  "title": "個人が工場に頼む前に何を決める？",
+  "summary": "答えには、何に使うか・どこで使うか・どんな仕上がりを期待するかを言葉にすること、軽さや雨への強さなど優先順位と、値段次第で譲れる点も伝えると話が早いことを入れる。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "個人のお客様が相談前に決めておくこと",
+  "source": {
+   "title": "東京 大阪で個人が金属加工を依頼できる工場 [5社]",
+   "url": "https://proteg.jp/column/metpro-indiv/",
+   "publisher": "製造業の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1719",
+  "kind": "buyer",
+  "title": "予算を先に伝えてから相談したい個人",
+  "summary": "量産品の値段に慣れた個人は、1個だけの特注が驚くほど高くなりがち。考えている金額を先に伝えてから相談するとよいと、発注者向け記事は勧めている。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "ご予算を先に教えてほしい理由",
+  "source": {
+   "title": "東京 大阪で個人が金属加工を依頼できる工場 [5社]",
+   "url": "https://proteg.jp/column/metpro-indiv/",
+   "publisher": "製造業の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2299",
+  "kind": "question",
+  "title": "手描きの図でも何を書き込めばいい？",
+  "summary": "答えには、手描きでもよいが寸法・板の厚さ・穴の位置と大きさ・材料をできるだけ書き込むこと、同じ物があれば現物を見せる手もあることを入れる。",
+  "industries": [
+   "金属加工",
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "手描き図に書いてほしい5つのこと",
+  "source": {
+   "title": "東京 大阪で個人が金属加工を依頼できる工場 [5社]",
+   "url": "https://proteg.jp/column/metpro-indiv/",
+   "publisher": "製造業の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1624",
+  "kind": "pain",
+  "title": "電話の口約束で内容が食い違う",
+  "summary": "正式に頼む前に見積もりを取らず、電話の口約束だけで進めると、仕様や値段の食い違いが起きやすい。メールなどで履歴を残すよう発注者向け記事は勧めている。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "ご依頼内容はメールで残すと安心",
+  "source": {
+   "title": "東京 大阪で個人が金属加工を依頼できる工場 [5社]",
+   "url": "https://proteg.jp/column/metpro-indiv/",
+   "publisher": "製造業の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3400",
+  "kind": "success",
+  "title": "個人の依頼事例を記事で紹介する",
+  "summary": "個人も歓迎する金属加工会社は、パンに切れ目を入れる道具や倒れない杖など、個人から受けた1点物の事例を記事にし、情報サイトから紹介されるきっかけにしている。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "個人のお客様から頼まれた1点物の話",
+  "source": {
+   "title": "東京 大阪で個人が金属加工を依頼できる工場 [5社]",
+   "url": "https://proteg.jp/column/metpro-indiv/",
+   "publisher": "製造業の情報サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2300",
+  "kind": "question",
+  "title": "旋盤部品を安く作れる設計は？",
+  "summary": "答えには、削る量を減らすため仕上がりに近い太さの材料を選ぶこと、形をシンプルにすること、必要ない所まで厳しい公差を求めないことを入れる。加工時間が値段を左右する。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "旋盤部品のコストを下げる設計のコツ",
+  "source": {
+   "title": "旋盤加工とは？種類・特徴から使用機械、方法・手順まで解説",
+   "url": "https://asiaplanning.com/machining/column/column-3864/",
+   "publisher": "部品商社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2301",
+  "kind": "question",
+  "title": "特殊な溝やねじは高くつく？",
+  "summary": "答えには、市販にない角度の溝や独自ピッチのねじは専用の刃物を作る必要があり、費用と日数が増えること、標準工具で加工できる寸法に寄せると安く早くなることを入れる。",
+  "industries": [
+   "切削加工",
+   "ねじ・締結部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "標準工具で削れる寸法にする理由",
+  "source": {
+   "title": "旋盤加工とは？種類・特徴から使用機械、方法・手順まで解説",
+   "url": "https://asiaplanning.com/machining/column/column-3864/",
+   "publisher": "部品商社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1746",
+  "kind": "term",
+  "title": "正面旋盤・立旋盤",
+  "summary": "直径が大きく長さの短い円盤状の部品を削る旋盤。車輪や大きなフランジなどに使う。さらに大きい物は材料を水平な台に載せて回す立旋盤で加工する。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "旋盤加工とは？種類・特徴から使用機械、方法・手順まで解説",
+   "url": "https://asiaplanning.com/machining/column/column-3864/",
+   "publisher": "部品商社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3401",
+  "kind": "success",
+  "title": "作った品種数を数字で打ち出す",
+  "summary": "アルミ加工会社のサイトは、トップで「仕様が違う特注品を年間2000種類以上」と品種数を数字で示し、小ロットの特注に慣れていることを一目で伝えている（数字は一例）。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "うちが毎年作っている品種の数",
+  "source": {
+   "title": "特注アルミフレーム.com｜小ロットから特注加工まで高品質出荷",
+   "url": "https://order-alumi.com/",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3402",
+  "kind": "success",
+  "title": "ご用聞きでなく提案すると宣言する",
+  "summary": "アルミ加工会社のサイトは、選ばれる理由に「ご用聞きにならず、用途と求める品質を聞いて企画・設計から提案する」と書き、知識の少ない発注者も相談しやすくしている。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "加工方法はこちらから提案します",
+  "source": {
+   "title": "特注アルミフレーム.com｜小ロットから特注加工まで高品質出荷",
+   "url": "https://order-alumi.com/",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3403",
+  "kind": "success",
+  "title": "溶接の担い手を人で見せる",
+  "summary": "アルミ溶接のサービス紹介で、長年溶接に携わる技術者が複数いること、すべて手作業で行うこと、小ロットでも受けることを並べ、難しい作業を誰がするかを示している。",
+  "industries": [
+   "溶接",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "アルミ溶接を任せられる職人の紹介",
+  "source": {
+   "title": "特注アルミフレーム.com｜小ロットから特注加工まで高品質出荷",
+   "url": "https://order-alumi.com/",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1747",
+  "kind": "term",
+  "title": "アルミの押出加工",
+  "summary": "アルミ材を容器に入れて圧力をかけ、金型の穴から押し出して同じ断面の長い材料を作る加工。複雑な断面にもでき、フレームや柱などの部品に使われる。",
+  "industries": [
+   "金属加工",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特注アルミフレーム.com｜小ロットから特注加工まで高品質出荷",
+   "url": "https://order-alumi.com/",
+   "publisher": "アルミ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3404",
+  "kind": "success",
+  "title": "「こんな時はご相談を」で悩みを並べる",
+  "summary": "精密機械加工会社のサイトは、旋盤ページに「今の取引先の納期遅れ」「精度に満足できない」「1個から引き受け先を探す」など、発注者が乗り換えを考える場面を箇条書きにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "こんな時はご相談ください",
+  "source": {
+   "title": "汎用旋盤加工｜精密機械加工",
+   "url": "https://www.yoshii-ss.co.jp/service/lathe.html",
+   "publisher": "精密機械加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2302",
+  "kind": "question",
+  "title": "NCでは難しい薄物や偏芯はどこに頼む？",
+  "summary": "答えには、変形しやすい薄物・深い溝・偏芯した形はNCの自動機より汎用旋盤で職人が1個ずつ削るほうが向く場合があること、専用の工具を自作する工場もあることを入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "汎用旋盤だからできる部品",
+  "source": {
+   "title": "汎用旋盤加工｜精密機械加工",
+   "url": "https://www.yoshii-ss.co.jp/service/lathe.html",
+   "publisher": "精密機械加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1720",
+  "kind": "buyer",
+  "title": "今の仕入れ先の納期遅れで次を探す",
+  "summary": "既存の取引先の納期遅れや、図面通りでも精度に不満がある購買担当が、新しい外注先を探して検索する。部品から組立まで社内で完結するかを確かめたい。",
+  "industries": [
+   "切削加工",
+   "組立"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "外注先を替えるときに確かめたいこと",
+  "source": {
+   "title": "汎用旋盤加工｜精密機械加工",
+   "url": "https://www.yoshii-ss.co.jp/service/lathe.html",
+   "publisher": "精密機械加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3405",
+  "kind": "success",
+  "title": "職人紹介と設備紹介を分けて載せる",
+  "summary": "精密機械加工会社のサイトは、職人紹介・設備紹介・画像事例・動画事例を別のページに分け、メニューから誰が何の機械で作るかをたどれるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "汎用旋盤加工｜精密機械加工",
+   "url": "https://www.yoshii-ss.co.jp/service/lathe.html",
+   "publisher": "精密機械加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2303",
+  "kind": "question",
+  "title": "板金加工に決まった相場はある？",
+  "summary": "答えには、使える金型が既にあるかどうかや、会社ごとの工法の違いで値段の差が大きく、一律の相場はつけにくいことを入れる。工程あたりの目安を示す記事もあるが一例にとどまる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の値段に相場がない理由",
+  "source": {
+   "title": "板金加工の費用について",
+   "url": "https://www.bankin-hakase.com/knowledge/expense.html",
+   "publisher": "板金加工の情報サイト",
+   "date": "2023-04"
+  }
+ },
+ {
+  "id": "buyer-1721",
+  "kind": "buyer",
+  "title": "材料を変えて費用を抑えたい",
+  "summary": "板金の費用を抑えたい発注者は材料から見直す。鉄は安く、真鍮や銅は高く、チタンはさらに高いので、用途が許せば鉄やステンレスを検討するとよいと解説されている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "材料で板金の費用はどれだけ変わる？",
+  "source": {
+   "title": "板金加工の費用について",
+   "url": "https://www.bankin-hakase.com/knowledge/expense.html",
+   "publisher": "板金加工の情報サイト",
+   "date": "2023-04"
+  }
+ },
+ {
+  "id": "question-2304",
+  "kind": "question",
+  "title": "アルミ削り出しは量産にも使える？",
+  "summary": "削り出しは型が要らず早いが1個あたりは高め。小さく単純な形なら量産も相談できる、と書く例がある。型費と単価の比較を答えに入れる。",
+  "industries": [
+   "切削加工",
+   "金型"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "削り出しと型、数量で比べる表",
+  "source": {
+   "title": "小ロットや短納期に対応するMTMのアルミ合金切削加工",
+   "url": "https://www.mtm-al.com/introduce/little.html",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3406",
+  "kind": "success",
+  "title": "1個からと量産相談を同じページで",
+  "summary": "アルミ切削の会社が「最小1個から」と「量産の相談も可」を並べ、試作から先の流れを一つのページで見せている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "小ロットや短納期に対応するMTMのアルミ合金切削加工",
+   "url": "https://www.mtm-al.com/introduce/little.html",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3407",
+  "kind": "success",
+  "title": "電話・FAX・フォーム・無料相談を並べる",
+  "summary": "小さな切削工場のサイトが、電話（受付時間つき）・FAX・フォーム・メール無料相談をページの上下に置き、どこからでも連絡できるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "小ロットや短納期に対応するMTMのアルミ合金切削加工",
+   "url": "https://www.mtm-al.com/introduce/little.html",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3408",
+  "kind": "success",
+  "title": "個人やガレージブランドの試作も受ける",
+  "summary": "小物旋盤の工場が「少量～中量に特化」に加え、個人・ガレージブランドの試作開発も受けると打ち出し、法人以外の客層を呼んでいる。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "個人の試作を受けるときの流れ",
+  "source": {
+   "title": "単品 | 小物部品の少量～中量生産に特化",
+   "url": "https://www.sakakibara-kouki.co.jp/p_cate/%E5%8D%98%E5%93%81/",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3409",
+  "kind": "success",
+  "title": "「安く外注する方法」を自社で書く",
+  "summary": "旋盤の工場が、上手な外注の仕方・安く頼む方法・コストダウンの設計のコツなどを記事にし、発注前の人が読む入口にしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "旋盤部品を安く頼むための5つの準備",
+  "source": {
+   "title": "単品 | 小物部品の少量～中量生産に特化",
+   "url": "https://www.sakakibara-kouki.co.jp/p_cate/%E5%8D%98%E5%93%81/",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3410",
+  "kind": "success",
+  "title": "ネットショップを見積窓口と並べる",
+  "summary": "小物部品の工場が、メニューに「お見積・問合せ」と「オンラインショップ」を並べ、画面右下にも両方のボタンを置いている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "単品 | 小物部品の少量～中量生産に特化",
+   "url": "https://www.sakakibara-kouki.co.jp/p_cate/%E5%8D%98%E5%93%81/",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2305",
+  "kind": "question",
+  "title": "板金のネット見積はいつ届く？",
+  "summary": "図面か3Dデータを上げると短時間で価格が出るサービスがある（一例は最短2時間）。複雑な依頼は担当者の見積に回ることも答えに入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "Web見積と担当者見積の違い",
+  "source": {
+   "title": "板金加工 - 即時見積",
+   "url": "https://www.kabuku.io/quote/sm/",
+   "publisher": "Kabuku Connect",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1722",
+  "kind": "buyer",
+  "title": "板金の最大寸法は材質ごとに確かめる",
+  "summary": "板金のWeb発注では、鋼・ステンレス、アルミ、銅で受けられる大きさが違う。一例では鋼・SUSは長さ2,950mmまで。大物は事前に確認する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "板金加工 - 即時見積",
+   "url": "https://www.kabuku.io/quote/sm/",
+   "publisher": "Kabuku Connect",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2306",
+  "kind": "question",
+  "title": "板金のネット発注、届くまで何日？",
+  "summary": "一例では標準の発送が2～10営業日で、混み具合や内容で変わる。期限があるなら注文前に確かめることを答えに入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の納期が延びる理由",
+  "source": {
+   "title": "板金加工 - 即時見積",
+   "url": "https://www.kabuku.io/quote/sm/",
+   "publisher": "Kabuku Connect",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1723",
+  "kind": "buyer",
+  "title": "抜き・曲げ・溶接・表面処理の範囲を決める",
+  "summary": "板金を頼むとき、切断・曲げ・溶接・表面処理のどこまでを任せるかで見積も納期も変わる。依頼前に工程の範囲をはっきりさせる。",
+  "industries": [
+   "板金",
+   "溶接",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "板金加工 - 即時見積",
+   "url": "https://www.kabuku.io/quote/sm/",
+   "publisher": "Kabuku Connect",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3411",
+  "kind": "success",
+  "title": "ISOと情報セキュリティ認証を並べる",
+  "summary": "Web見積の板金サービスが、品質のISO9001と情報セキュリティの認証を並べ、図面を預ける不安に答えている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工 - 即時見積",
+   "url": "https://www.kabuku.io/quote/sm/",
+   "publisher": "Kabuku Connect",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2307",
+  "kind": "question",
+  "title": "ネットで頼む切削、小さすぎても断られる？",
+  "summary": "オンライン切削には最大寸法だけでなく最小寸法もある。一例では金属の平板は30×10×3mm以上。小物は下限を先に確かめると答える。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "小さな部品を頼む前の確認点",
+  "source": {
+   "title": "オンラインCNC加工サービス",
+   "url": "https://jlccnc.com/jp",
+   "publisher": "JLCCNC",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1625",
+  "kind": "pain",
+  "title": "海外の加工サービスは休みで納期が延びる",
+  "summary": "海外のオンライン加工サービスは、現地の長期休業を告知している。休み明けまで止まると、日本側の日程が狂う。",
+  "industries": [
+   "切削加工",
+   "板金",
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "国内町工場の納期の読みやすさ",
+  "source": {
+   "title": "オンラインCNC加工サービス",
+   "url": "https://jlccnc.com/jp",
+   "publisher": "JLCCNC",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2308",
+  "kind": "question",
+  "title": "ネット見積の価格は何で変わる？",
+  "summary": "3Dデータを上げると、材料・表面仕上げ・仕様を選ぶたびに価格が変わる仕組みがある。答えには材料と仕上げが価格を動かすことを入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "切削の見積を左右する3つの選択",
+  "source": {
+   "title": "オンラインCNC加工サービス",
+   "url": "https://jlccnc.com/jp",
+   "publisher": "JLCCNC",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2212",
+  "kind": "trend",
+  "official": false,
+  "title": "海外のCNCサービスが日本語で集客",
+  "summary": "海外の大規模CNCサービスが日本語ページで1個から・最短3営業日（試作・単純部品）を掲げ、「切削加工 依頼」の上位に出ている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "articleIdea": "海外ネット加工と町工場の違い",
+  "source": {
+   "title": "オンラインCNC加工サービス",
+   "url": "https://jlccnc.com/jp",
+   "publisher": "JLCCNC",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1626",
+  "kind": "pain",
+  "title": "アルミやばね材はすぐ手に入らないことも",
+  "summary": "規格にある材料でも、アルミや板ばね材は硬さの区分などによって在庫がなく、取り寄せで日数がかかることがある。",
+  "industries": [
+   "板金",
+   "ばね・線材"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "板金加工",
+   "url": "https://www.tech-journey.jp/process/%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "試作・加工仲介会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1724",
+  "kind": "buyer",
+  "title": "製作が国内か海外の提携先かを確かめる",
+  "summary": "板金の窓口会社の中には、主な製作を海外の提携工場で行うところがある。品質確認や納期の考え方が変わるので、どこで作るか聞いておく。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "板金加工",
+   "url": "https://www.tech-journey.jp/process/%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "試作・加工仲介会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3412",
+  "kind": "success",
+  "title": "事例に材料・加工機・後工程を添える",
+  "summary": "板金の事例ごとに、材料・使った加工機・塗装や溶接まで対応したかを書き添え、似た部品を探す発注者が判断しやすくしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工",
+   "url": "https://www.tech-journey.jp/process/%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5/",
+   "publisher": "試作・加工仲介会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3413",
+  "kind": "success",
+  "title": "サイズ・ロット・素材・精度・面粗さを一覧に",
+  "summary": "アルミ切削の会社が、加工サイズ・ロット・素材・精度の目安・面粗さを一か所にまとめ、発注者が頼めるかをすぐ判断できるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "アルミ切削加工・旋盤加工 | 少量多品種の複雑形状加工",
+   "url": "https://www.e-koizumi.co.jp/machining/",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3414",
+  "kind": "success",
+  "title": "課題解決をBefore/Afterで見せる",
+  "summary": "アルミ切削の会社が、大物や同軸精度で困った部品を「前と後」で並べ、どう工夫したかを事例として見せている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "同軸が出ない部品をどう直したか",
+  "source": {
+   "title": "アルミ切削加工・旋盤加工 | 少量多品種の複雑形状加工",
+   "url": "https://www.e-koizumi.co.jp/machining/",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2309",
+  "kind": "question",
+  "title": "深い穴はどこまで開けられる？",
+  "summary": "一例では直径の20倍程度までの深穴に対応すると書く会社がある。細い穴ほど高回転の設備が要ることも答えに入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "深穴・微細穴を頼む前に",
+  "source": {
+   "title": "アルミ切削加工・旋盤加工 | 少量多品種の複雑形状加工",
+   "url": "https://www.e-koizumi.co.jp/machining/",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1627",
+  "kind": "pain",
+  "title": "押出材はもとの寸法がばらつく",
+  "summary": "アルミの押出材は規格上の公差が0.1～1mm程度ある（目安）。そのまま削ると位置がずれるため、治具で吸収するなどの工夫が要る。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "アルミ切削加工・旋盤加工 | 少量多品種の複雑形状加工",
+   "url": "https://www.e-koizumi.co.jp/machining/",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2310",
+  "kind": "question",
+  "title": "薄くて深い形はなぜ難しい？",
+  "summary": "薄い壁で深く削ると、刃物が届きにくく振れやすい。スリットも深いほど仕上がりが荒れる。答えには形の工夫や加工方法の相談を入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "薄肉・深溝の部品を作るコツ",
+  "source": {
+   "title": "アルミ切削加工・旋盤加工 | 少量多品種の複雑形状加工",
+   "url": "https://www.e-koizumi.co.jp/machining/",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3415",
+  "kind": "success",
+  "title": "見積から納品までの流れを図で示す",
+  "summary": "切削の会社が、問い合わせ→聞き取り→見積→加工・検査→納品の流れを示し、図面の添付ができるフォームにつないでいる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "アルミ切削加工・旋盤加工 | 少量多品種の複雑形状加工",
+   "url": "https://www.e-koizumi.co.jp/machining/",
+   "publisher": "アルミ切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2311",
+  "kind": "question",
+  "title": "板金の試作、最初に決めることは？",
+  "summary": "形の確認か、組立か、機能か、耐久かで試作の目的を分け、合格の条件を関係者でそろえる。これを先に決めると作り直しが減る。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "試作の目的別に何を確かめるか",
+  "source": {
+   "title": "小ロット板金加工の試作で失敗しない8つの設計ポイント",
+   "url": "https://lefixea.jp/mfg/articles/manufacturing-gap-sheet-metal-035",
+   "publisher": "製造業向け解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1725",
+  "kind": "buyer",
+  "title": "公差は機能に効く寸法にしぼる",
+  "summary": "板金の小ロット試作では、全部に厳しい公差をつけず、機能に効く寸法だけに絞り、基準面と測り方を決めておくと検査で迷わない。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "小ロット板金加工の試作で失敗しない8つの設計ポイント",
+   "url": "https://lefixea.jp/mfg/articles/manufacturing-gap-sheet-metal-035",
+   "publisher": "製造業向け解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1726",
+  "kind": "buyer",
+  "title": "試作の結果は条件ごと記録する",
+  "summary": "試作でうまくいかなかった点は、起きた条件も含めて残す。次は一度に多くを変えないほうが原因をつかみやすい。",
+  "industries": [
+   "板金",
+   "装置"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "小ロット板金加工の試作で失敗しない8つの設計ポイント",
+   "url": "https://lefixea.jp/mfg/articles/manufacturing-gap-sheet-metal-035",
+   "publisher": "製造業向け解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2312",
+  "kind": "question",
+  "title": "板金図面の材料欄に何を書く？",
+  "summary": "材質記号と板厚に加え、調質・表面状態・表面処理の範囲を書く。曲げるなら圧延方向も確かめる、と答えに入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金図面の材料欄の書き方",
+  "source": {
+   "title": "小ロット板金加工の試作で失敗しない8つの設計ポイント",
+   "url": "https://lefixea.jp/mfg/articles/manufacturing-gap-sheet-metal-035",
+   "publisher": "製造業向け解説サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1748",
+  "kind": "term",
+  "title": "突切り加工（つっきり）",
+  "summary": "旋盤で溝を深く入れていき、材料から部品を切り離す加工。溝加工の延長にある。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "旋盤加工とは？5つの種類と加工手順についてわかりやすく解説",
+   "url": "https://www.nanjyo.co.jp/pickup/blog-lathe-manufacturing/",
+   "publisher": "機械加工・製缶会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1749",
+  "kind": "term",
+  "title": "荒加工と仕上げ加工",
+  "summary": "旋盤ではまず大まかに削って形に近づけ（荒加工）、最後に精度を出す（仕上げ）。荒加工で機械と工具の負担を減らす。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "旋盤加工とは？5つの種類と加工手順についてわかりやすく解説",
+   "url": "https://www.nanjyo.co.jp/pickup/blog-lathe-manufacturing/",
+   "publisher": "機械加工・製缶会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2313",
+  "kind": "question",
+  "title": "旋盤の内径加工はなぜ精度が出にくい？",
+  "summary": "穴の内側を広げる内径加工は、長く細い工具を使うため、たわみや振動が出やすい。深い穴ほど精度に注意、と答えに入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "内径の精度を左右するもの",
+  "source": {
+   "title": "旋盤加工とは？5つの種類と加工手順についてわかりやすく解説",
+   "url": "https://www.nanjyo.co.jp/pickup/blog-lathe-manufacturing/",
+   "publisher": "機械加工・製缶会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3416",
+  "kind": "success",
+  "title": "加工の基礎解説で発注前の検索を拾う",
+  "summary": "製缶・機械加工の会社が旋盤加工の種類と手順を解説する記事を書き、「旋盤加工 単品」の検索で上位に出て、無料見積への導線を置いている。",
+  "industries": [
+   "切削加工",
+   "製缶"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "旋盤加工の種類を発注者向けに",
+  "source": {
+   "title": "旋盤加工とは？5つの種類と加工手順についてわかりやすく解説",
+   "url": "https://www.nanjyo.co.jp/pickup/blog-lathe-manufacturing/",
+   "publisher": "機械加工・製缶会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1628",
+  "kind": "pain",
+  "title": "試作は通ったのに少量で製品化を断られる",
+  "summary": "試作ではうまくいったのに、量産に進もうとしたら数が少ないと断られる、という声を少量生産の会社が紹介している。",
+  "industries": [
+   "樹脂成形",
+   "切削加工",
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "数十～数百個の製品化を受ける",
+  "source": {
+   "title": "少量生産 - アーク - ARRK",
+   "url": "https://jp.arrk.com/service/lvp/",
+   "publisher": "アーク（ARRK）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2314",
+  "kind": "question",
+  "title": "数十～数百個の樹脂部品はどう作る？",
+  "summary": "真空注型は型1つで1～20個程度（目安）、型不要の樹脂切削、量産金型の一部を差し替える試作型などがある。数量と材料で選ぶと答える。",
+  "industries": [
+   "樹脂成形",
+   "プラスチック加工品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "少量樹脂部品の工法の選び方",
+  "source": {
+   "title": "少量生産 - アーク - ARRK",
+   "url": "https://jp.arrk.com/service/lvp/",
+   "publisher": "アーク（ARRK）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1750",
+  "kind": "term",
+  "title": "マイクロ波成形",
+  "summary": "マイクロ波で樹脂を溶かして成形する少量向けの工法。一般的な熱可塑性樹脂を使えるため、量産前の強度確認に向くとされる。",
+  "industries": [
+   "樹脂成形"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "少量生産 - アーク - ARRK",
+   "url": "https://jp.arrk.com/service/lvp/",
+   "publisher": "アーク（ARRK）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2315",
+  "kind": "question",
+  "title": "真空注型で使える材料は？",
+  "summary": "シリコン型を使う真空注型は、主に二液性のウレタンやエポキシに限られる。量産と同じ樹脂で試したいなら別の工法も考える、と答える。",
+  "industries": [
+   "樹脂成形"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "真空注型と量産材の違い",
+  "source": {
+   "title": "少量生産 - アーク - ARRK",
+   "url": "https://jp.arrk.com/service/lvp/",
+   "publisher": "アーク（ARRK）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1629",
+  "kind": "pain",
+  "title": "試作の形のままだと量産で加工費が跳ねる",
+  "summary": "切削の試作は抜き勾配なしでも作れるが、量産に移ると形のわずかな違いで加工費が大きく変わる。試作の段階で量産の工法を決めておく。",
+  "industries": [
+   "切削加工",
+   "樹脂成形",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "試作の段階で量産を見すえる",
+  "source": {
+   "title": "少量生産 - アーク - ARRK",
+   "url": "https://jp.arrk.com/service/lvp/",
+   "publisher": "アーク（ARRK）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1751",
+  "kind": "term",
+  "title": "トリムピアス（3Dレーザー）",
+  "summary": "プレス成形品の外周を切ったり穴をあけたりする工程。3次元レーザーで行えば専用の金型を作らずに済む。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "少量生産 - アーク - ARRK",
+   "url": "https://jp.arrk.com/service/lvp/",
+   "publisher": "アーク（ARRK）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3417",
+  "kind": "success",
+  "title": "実績に加工・寸法・材質・日付を載せる",
+  "summary": "小径旋盤の会社が、実績ごとに加工内容・寸法・材質・掲載日を書き、似た部品を探す人が検索で見つけやすくしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "CNC（複合）旋盤加工",
+   "url": "https://www.s-kinzoku.co.jp/cnc",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3418",
+  "kind": "success",
+  "title": "「最短翌日見積もり」を目立たせる",
+  "summary": "旋盤加工の会社が、見積の早さをヘッダー・本文・フッターで繰り返し、受付時間と一緒に示して問い合わせを促している。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "CNC（複合）旋盤加工",
+   "url": "https://www.s-kinzoku.co.jp/cnc",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1727",
+  "kind": "buyer",
+  "title": "小径旋盤は対応径と月産数で選ぶ",
+  "summary": "小径の旋盤部品は、対応できる径（一例はΦ2～Φ50）、長さ、月に作れる数（一例は1万個まで）が書かれている会社から絞ると早い。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "CNC（複合）旋盤加工",
+   "url": "https://www.s-kinzoku.co.jp/cnc",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1728",
+  "kind": "buyer",
+  "title": "特殊な材料は仕入れ先の多さで聞く",
+  "summary": "手に入りにくい材料の部品は、材料の仕入れ先を多く持つ会社に頼むと調達できることがある。一例では10社以上の仕入れルートを示す会社がある。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "CNC（複合）旋盤加工",
+   "url": "https://www.s-kinzoku.co.jp/cnc",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3419",
+  "kind": "success",
+  "title": "特注の比率と年間件数を前に出す",
+  "summary": "精密部品の加工会社のサイトは、特注品が売上の約86%、年約8万件の納入、公差範囲0.003mm、協力先約160社などを数字のパネルで並べ、実力を一目で伝えている。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "自社の実力を数字5つで紹介する",
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3420",
+  "kind": "success",
+  "title": "難しい形ごとに事例を並べる",
+  "summary": "旋盤の事例を「ねじ」「長尺」「焼入れ後」「大径」「小径」など難しさ別に分け、全長や公差（例：全長814mm・公差範囲0.01）を添えて、発注者が自分の部品に近い例を探せるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "難しい形別に見る旋盤の加工事例",
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1729",
+  "kind": "buyer",
+  "title": "社内で手が回らない分を外に出す",
+  "summary": "旋盤加工の外注先を探す人の困りごととして、社内では難しい加工がある、設備が埋まっている、1個だけ作りたい、精度を保証してほしい、が挙げられている。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3421",
+  "kind": "success",
+  "title": "恒温の検査室を精度の根拠にする",
+  "summary": "ミクロン単位の部品は温度で寸法が変わるため、22℃±2℃の恒温検査室を設けていることを書き、精度の主張に裏付けを付けている例。",
+  "industries": [
+   "切削加工",
+   "研削",
+   "精密機器"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "温度で寸法が変わる話と検査室",
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3422",
+  "kind": "success",
+  "title": "材料在庫の一覧で短納期を裏付ける",
+  "summary": "黒皮材やミガキ棒材の在庫一覧をサイトに公開し、「在庫の材質なら短納期で作れる」と短納期の理由を具体的に示している。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "在庫材料で急ぎに応える仕組み",
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3423",
+  "kind": "success",
+  "title": "できない大きさも相談に変える",
+  "summary": "自社の旋盤で削れる径の上限（φ200程度）を示したうえで、それを超えるものは協力工場で対応できると書き、断らずに問い合わせへつなげている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1752",
+  "kind": "term",
+  "title": "焼入れ後の旋盤仕上げ",
+  "summary": "焼入れで硬くなった部品を、研削ではなく旋盤で仕上げる加工。ページの例では硬さHRC60以下程度までなら旋盤で仕上げられるとしており、加工条件のノウハウが要る。",
+  "industries": [
+   "切削加工",
+   "熱処理"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "精密旋盤加工｜単品1個から特注製作可能",
+   "url": "https://www.champ-j.com/custom/cutting/lathe.html",
+   "publisher": "精密部品加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2316",
+  "kind": "question",
+  "title": "板金の試作は3Dデータだけで頼める？",
+  "summary": "展開図や2D図面を起こさず、3Dデータだけで板金の試作を受ける会社もある。図面づくりの時間を減らせる。答えには、受け付けるデータ形式と、精度の目安を書くとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "3Dデータだけで板金試作を頼む方法",
+  "source": {
+   "title": "精密板金・試作板金｜曲げや絞り加工・バネ形状など板金加工全般の試作",
+   "url": "https://www.zen.co.jp/business/358/",
+   "publisher": "試作・小ロット加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2317",
+  "kind": "question",
+  "title": "板金の材料を支給して試作できる？",
+  "summary": "客が用意した材料を使って試作を受ける会社もある。答えには、支給できる材料の条件、余分に必要な量、鏡面材や表面処理済み材の扱いを書くとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "材料支給で板金試作を頼むときの注意",
+  "source": {
+   "title": "精密板金・試作板金｜曲げや絞り加工・バネ形状など板金加工全般の試作",
+   "url": "https://www.zen.co.jp/business/358/",
+   "publisher": "試作・小ロット加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1753",
+  "kind": "term",
+  "title": "精密板金の6つの工程",
+  "summary": "展開図をつくる、平板を切り出す、穴をあける、曲げる、溶接する、バリ取りやめっき等で仕上げる、の順に進む。どこで費用と日数がかかるかの説明に使える。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金部品ができるまでの6工程",
+  "source": {
+   "title": "精密板金・試作板金｜曲げや絞り加工・バネ形状など板金加工全般の試作",
+   "url": "https://www.zen.co.jp/business/358/",
+   "publisher": "試作・小ロット加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3424",
+  "kind": "success",
+  "title": "素材表と精度の目安を載せる",
+  "summary": "試作板金のページに、SPCC・SECC・A5052・SUS304など扱う素材の表と、「サイズや形状によるが±0.05から」という精度の目安を載せ、問い合わせ前の判断材料にしている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "精密板金・試作板金｜曲げや絞り加工・バネ形状など板金加工全般の試作",
+   "url": "https://www.zen.co.jp/business/358/",
+   "publisher": "試作・小ロット加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2318",
+  "kind": "question",
+  "title": "加工方法で板金の値段はどう違う？",
+  "summary": "レーザーは複雑な形に向くが単価は高め、プレスは金型代がかかるが大量なら安い、曲げ（ベンディング）は設備が軽く小ロット向き。数量と形で選ぶと答えるとよい。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "レーザー・プレス・曲げの値段の違い",
+  "source": {
+   "title": "板金加工の価格構造と相場観を理解するのがコストダウンのポイントといえます",
+   "url": "https://www.long-kanazawa.com/topics/439/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2025-06"
+  }
+ },
+ {
+  "id": "question-2319",
+  "kind": "question",
+  "title": "ステンレスやアルミだと材料費は？",
+  "summary": "ある板金会社の目安では、鉄（SPCC）を基準にステンレス（SUS304）は約3倍、アルミは約2倍の材料費。板が厚いほど材料費も加工の難しさも上がる。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "材質で変わる板金の材料費",
+  "source": {
+   "title": "板金加工の価格構造と相場観を理解するのがコストダウンのポイントといえます",
+   "url": "https://www.long-kanazawa.com/topics/439/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2025-06"
+  }
+ },
+ {
+  "id": "term-1754",
+  "kind": "term",
+  "title": "二次加工費",
+  "summary": "切断や曲げのあとに行う溶接・表面処理などの追加工程の費用。製品の仕様で要るかどうかが決まり、見積の差が出やすいところ。",
+  "industries": [
+   "板金",
+   "溶接",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工の価格構造と相場観を理解するのがコストダウンのポイントといえます",
+   "url": "https://www.long-kanazawa.com/topics/439/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2025-06"
+  }
+ },
+ {
+  "id": "question-2320",
+  "kind": "question",
+  "title": "どんな部品なら旋盤で頼む？",
+  "summary": "旋盤は材料を回して削るため、軸・ピン・ねじなど丸い形（回転対称）が得意。角形や平面、斜めの穴は苦手で、マシニングとの組み合わせになると答えるとよい。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "旋盤に向く部品・向かない部品",
+  "source": {
+   "title": "#1 旋盤加工とは？基礎から種類・手順まで徹底解説",
+   "url": "https://machinetools.muratec.net/blog/01",
+   "publisher": "村田機械 工作機械サイト",
+   "date": "2025-12"
+  }
+ },
+ {
+  "id": "term-1755",
+  "kind": "term",
+  "title": "旋盤でできる主な加工",
+  "summary": "外径・内径を削る、テーパー（円すい）、端面、溝入れ、ねじ切り、穴あけ、突っ切り（切り離し）など。1回の取り付けで続けて加工できるのが強み。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "#1 旋盤加工とは？基礎から種類・手順まで徹底解説",
+   "url": "https://machinetools.muratec.net/blog/01",
+   "publisher": "村田機械 工作機械サイト",
+   "date": "2025-12"
+  }
+ },
+ {
+  "id": "pain-1630",
+  "kind": "pain",
+  "title": "個人の依頼は図面がなくて止まる",
+  "summary": "個人からの相談は図面がないことが多く、聞き取りと図面起こしに時間がかかる。図面を描いても見積が想定より高く、注文に至らないことが続くと双方に負担になる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "個人向け部品加工",
+   "url": "https://www.hirano-s.jp/one-off-order",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2321",
+  "kind": "question",
+  "title": "1個だけの金属部品はいくら？",
+  "summary": "ある加工会社によると、単品加工は手のひら大の部品でも数千円〜数万円になることは珍しくない（目安）。量販品の値段と比べると驚かれやすいので先に伝えるとよい。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "1個だけ作る部品が高くなる理由",
+  "source": {
+   "title": "個人向け部品加工",
+   "url": "https://www.hirano-s.jp/one-off-order",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2322",
+  "kind": "question",
+  "title": "手書き図で見積が通る条件は？",
+  "summary": "正面・上・横の3方向の図、全体の縦横高さ、穴や円の中心位置、材質と用途が書いてあれば見積できることが多い。斜めから見た立体スケッチだけ、寸法なしは難しい。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "見積が通る手書き図・通らない手書き図",
+  "source": {
+   "title": "個人向け部品加工",
+   "url": "https://www.hirano-s.jp/one-off-order",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3425",
+  "kind": "success",
+  "title": "個人向けの専用ページを分ける",
+  "summary": "法人とは別に個人向けの依頼ページと問い合わせ窓口を用意し、受けられる範囲（1個〜量産）と、受けられない条件（図面が無い場合）を先に書いて、すれ違いを防いでいる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "個人のお客様向けページの作り方",
+  "source": {
+   "title": "個人向け部品加工",
+   "url": "https://www.hirano-s.jp/one-off-order",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1756",
+  "kind": "term",
+  "title": "三面図",
+  "summary": "部品を正面・上・横など方向ごとに分けて描いた図。斜めから見た図だけでは寸法が読み取れないため、加工の依頼では方向ごとの図に寸法を入れるのが基本。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "個人向け部品加工",
+   "url": "https://www.hirano-s.jp/one-off-order",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3426",
+  "kind": "success",
+  "title": "事例に使い分けの早見表を付ける",
+  "summary": "板金・パイプ加工の町工場が、事例ごとに「溶接一体型と組立式の使い分け」「塗装方法の使い分け」などの早見表と設計の意図を添え、加工現場の目線で解説している。",
+  "industries": [
+   "板金",
+   "パイプ加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "事例を早見表つきで解説する",
+  "source": {
+   "title": "測定機器板金加工小ロットのODK - パイプ（曲げ）加工",
+   "url": "https://odkss.com/2021/07/24/%E3%80%90%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88-com%E3%80%91%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E3%81%AE%E6%9D%BF%E9%87%91/",
+   "publisher": "板金・パイプ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1730",
+  "kind": "buyer",
+  "title": "測定機器の板金は平面度と外観を見る",
+  "summary": "測定機器の筐体やブラケットを頼む側は、平面度・直角度・穴位置の精度に加え、ヘアラインなど外観の仕上げ、小ロット・短納期の試作対応を重く見る。",
+  "industries": [
+   "板金",
+   "精密機器"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "測定機器板金加工小ロットのODK - パイプ（曲げ）加工",
+   "url": "https://odkss.com/2021/07/24/%E3%80%90%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88-com%E3%80%91%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E3%81%AE%E6%9D%BF%E9%87%91/",
+   "publisher": "板金・パイプ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3427",
+  "kind": "success",
+  "title": "Web打ち合わせを窓口に加える",
+  "summary": "問い合わせ先に電話・フォームに加えてWeb打ち合わせとオンライン工場見学を並べ、図面や写真も添えて相談できるようにしている。遠方の発注者も相談しやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "測定機器板金加工小ロットのODK - パイプ（曲げ）加工",
+   "url": "https://odkss.com/2021/07/24/%E3%80%90%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88-com%E3%80%91%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E3%81%AE%E6%9D%BF%E9%87%91/",
+   "publisher": "板金・パイプ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2323",
+  "kind": "question",
+  "title": "溶接しないで板金の箱は作れる？",
+  "summary": "パネルをねじで組む方式なら、溶接の歪みを避け、分解もできる。仕様が変わってもパネル1枚の作り直しで済む。溶接一体型との使い分けを答えに入れるとよい。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "溶接一体と組立式の筐体の選び方",
+  "source": {
+   "title": "測定機器板金加工小ロットのODK - パイプ（曲げ）加工",
+   "url": "https://odkss.com/2021/07/24/%E3%80%90%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E6%9D%BF%E9%87%91%E5%8A%A0%E5%B7%A5%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88-com%E3%80%91%E6%B8%AC%E5%AE%9A%E6%A9%9F%E5%99%A8%E3%81%AE%E6%9D%BF%E9%87%91/",
+   "publisher": "板金・パイプ加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1757",
+  "kind": "term",
+  "title": "材料取りの余白（ロス）",
+  "summary": "板から部品を切り出すとき、部品の大きさぴったりではなく外周に余白をとる。その分も材料費に入る。ブログの例では各辺15mmずつ加えて計算している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "簡単板金見積り超基礎編！必要な知識から4辺曲げまでやってみる",
+   "url": "https://seizou.blog/mitsu01/",
+   "publisher": "製造業の個人ブログ",
+   "date": "2022-09"
+  }
+ },
+ {
+  "id": "buyer-1731",
+  "kind": "buyer",
+  "title": "設計中にざっくり値段を知りたい",
+  "summary": "設計者は、見積を頼んだら高くて設計し直し、という事態を避けたい。工程ごとの値段の考え方が分かれば、設計の段階でおおよその価格をつかめる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "設計者向け・板金の値段の目安",
+  "source": {
+   "title": "簡単板金見積り超基礎編！必要な知識から4辺曲げまでやってみる",
+   "url": "https://seizou.blog/mitsu01/",
+   "publisher": "製造業の個人ブログ",
+   "date": "2022-09"
+  }
+ },
+ {
+  "id": "question-2324",
+  "kind": "question",
+  "title": "試作の目的で作り方は変わる？",
+  "summary": "形と取り付けの確認だけなら塗装を省いて素地で早く安く、耐久試験なら溶接も塗装も量産と同じ条件で作る。何を確かめたいかを最初に伝えるとずれが減る。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "試作の目的を先に伝えるべき理由",
+  "source": {
+   "title": "試作1個・小ロットの板金加工を頼むときに、先に決めておきたいこと",
+   "url": "https://www.nakahide.co.jp/news/prototype-small-lot-order/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "question-2325",
+  "kind": "question",
+  "title": "試作の段階で何を決めておく？",
+  "summary": "材質と板厚（試作だけ別材料にしない）、溶接の範囲と寸法を守る箇所、塗装の有無、量産時の1回の数と年間見込み。数が分かると治具やロボット溶接も検討できる。",
+  "industries": [
+   "板金",
+   "溶接",
+   "塗装"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "試作前に決めておく4つのこと",
+  "source": {
+   "title": "試作1個・小ロットの板金加工を頼むときに、先に決めておきたいこと",
+   "url": "https://www.nakahide.co.jp/news/prototype-small-lot-order/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "pain-1631",
+  "kind": "pain",
+  "title": "試作後の修正が口頭で終わる",
+  "summary": "試作品を見て穴位置などを直したのに、電話やメールだけで図面が更新されず量産の注文が来ると、どの版が正しいか分からなくなる。注文書に図面の版を書くと防げる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "図面の版を管理して取り違えを防ぐ",
+  "source": {
+   "title": "試作1個・小ロットの板金加工を頼むときに、先に決めておきたいこと",
+   "url": "https://www.nakahide.co.jp/news/prototype-small-lot-order/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "question-2326",
+  "kind": "question",
+  "title": "試作品が届いたら何を確かめる？",
+  "summary": "寸法だけでなく、実際に組み付けてボルトが通るか、周りに当たらないか、バリが残っていないかを見る。合わないときは「どこが・どれだけ」を写真付きで伝えると原因を切り分けやすい。",
+  "industries": [
+   "板金",
+   "組立"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "試作品の受け取りチェックのしかた",
+  "source": {
+   "title": "試作1個・小ロットの板金加工を頼むときに、先に決めておきたいこと",
+   "url": "https://www.nakahide.co.jp/news/prototype-small-lot-order/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "success-3428",
+  "kind": "success",
+  "title": "前回の仕様をこちらから伝える",
+  "summary": "中厚板金の工場が、年間約6,000アイテムを自社システムで管理し、間が空いたリピート注文でも前回の図面の版や塗装色をこちらから伝えて確認してから作ると打ち出している。",
+  "industries": [
+   "板金",
+   "塗装"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "久しぶりの追加注文でも困らない理由",
+  "source": {
+   "title": "試作1個・小ロットの板金加工を頼むときに、先に決めておきたいこと",
+   "url": "https://www.nakahide.co.jp/news/prototype-small-lot-order/",
+   "publisher": "板金加工会社のサイト",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "success-3429",
+  "kind": "success",
+  "title": "建設・農業設備の特注を1個から",
+  "summary": "板金工場のサイトが、量産体制とは別に「1個からの試作・ワンオフ」のページを設け、建設資材や農業設備などの特注品の例を並べている。量産と単品で入口を分けると、探している人が迷わない。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "ワンオフ板金で作った設備部品の例",
+  "source": {
+   "title": "小ロッド精密板金・試作・ワンオフ板金加工｜鉄・ステンレスなどの精密板金・試作板金加工は1個からでも可能",
+   "url": "https://technica.jp/content/bankin",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1732",
+  "kind": "buyer",
+  "title": "試作は簡易型や治具で安く早く",
+  "summary": "板金の試作を頼む人は、本型を作らずに簡易金型や治具、レーザー・ロボット溶接を組み合わせて費用と期間を抑える提案を期待している。サイトに「試作向けの作り方」を書くと相談の理由になる。",
+  "industries": [
+   "板金",
+   "金型",
+   "治具"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "板金試作を安くする3つの作り方",
+  "source": {
+   "title": "小ロッド精密板金・試作・ワンオフ板金加工｜鉄・ステンレスなどの精密板金・試作板金加工は1個からでも可能",
+   "url": "https://technica.jp/content/bankin",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3430",
+  "kind": "success",
+  "title": "リピート品と特急品を分けて書く",
+  "summary": "板金工場のサイトが、多品種・小ロットの生産管理の仕組みを説明したうえで「リピート品」と「特急品」にも対応すると書き分けている。急ぎの客と継続の客、両方に向けた言葉を置いている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "小ロッド精密板金・試作・ワンオフ板金加工｜鉄・ステンレスなどの精密板金・試作板金加工は1個からでも可能",
+   "url": "https://technica.jp/content/bankin",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2327",
+  "kind": "question",
+  "title": "材料で板金の値段はどう変わる？",
+  "summary": "比較サイトによると、母材の単価は鉄が安く、ステンレスやアルミも比較的抑えやすい。真鍮や銅は高く、チタン合金は銅の数倍になる。答えには、使える材料に替えられないか相談できると書く。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金の材料選びで費用を抑える",
+  "source": {
+   "title": "板金加工の費用について",
+   "url": "https://www.sheemetaly.com/knowledge/expense.html",
+   "publisher": "板金加工業者の選び方ガイド（比較サイト）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1632",
+  "kind": "pain",
+  "title": "加工ごとの値段は外から見えない",
+  "summary": "比較サイトは、どの加工にいくらかかるかを公開している板金会社はほとんどなく、問い合わせて見積もりを取るしかないと書く。発注者は相場が分からず、最初の一歩でつまずきやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金の見積もりの目安を公開する",
+  "source": {
+   "title": "板金加工の費用について",
+   "url": "https://www.sheemetaly.com/knowledge/expense.html",
+   "publisher": "板金加工業者の選び方ガイド（比較サイト）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1733",
+  "kind": "buyer",
+  "title": "24時間稼働をQCDの手がかりに",
+  "summary": "板金業者の比較サイトは、品質・費用・納期を満たす条件として「24時間稼働」と「創業50年以上」を選ぶ基準にしている。発注者は設備の動かし方や歴史も見て選んでいる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "板金加工の費用について",
+   "url": "https://www.sheemetaly.com/knowledge/expense.html",
+   "publisher": "板金加工業者の選び方ガイド（比較サイト）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1758",
+  "kind": "term",
+  "title": "母材単価",
+  "summary": "板などの元になる金属材料そのものの単価。鉄・ステンレス・アルミ・銅・チタンなど材料の種類で大きく変わり、見積もりの材料費の土台になる。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工の費用について",
+   "url": "https://www.sheemetaly.com/knowledge/expense.html",
+   "publisher": "板金加工業者の選び方ガイド（比較サイト）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3431",
+  "kind": "success",
+  "title": "単品から月1万個まで数で示す",
+  "summary": "切削加工会社のサイトが、単品〜5個の小ロット、ステンレス品で300個程度、ロボット付きNC旋盤で月1万個程度と、受けられる数を具体的に並べている。「小ロットから量産まで」を数字で裏づける見せ方。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "受けられる個数の幅を数字で書く",
+  "source": {
+   "title": "事業内容（精密切削加工）",
+   "url": "https://www.yamashita-seisakusyo.co.jp/about",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3432",
+  "kind": "success",
+  "title": "作っている部品の分野を並べる",
+  "summary": "切削加工会社のサイトが、半導体製造装置部品、継手、バルブ部品、圧力センサー部品など、実際に作っている部品の種類を挙げている。発注者が自分の部品と近いかを判断しやすい。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "事業内容（精密切削加工）",
+   "url": "https://www.yamashita-seisakusyo.co.jp/about",
+   "publisher": "切削加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1734",
+  "kind": "buyer",
+  "title": "掲載社の所在国を確かめる",
+  "summary": "工場検索サイトには、日本市場向けに日本語で部品加工を載せる海外の工場もある。発注者は会社情報の所在地を見て、国内か海外か、輸送や連絡の手間を事前に確かめたい。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "旋盤加工品 単品 部品加工 細物旋盤加工【小ロットにも対応！】",
+   "url": "https://ja.nc-net.or.jp/company/93905/product/detail/80780/",
+   "publisher": "エミダス工場検索（NCネットワーク）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1735",
+  "kind": "buyer",
+  "title": "工場検索は素材・ロット・精度で見る",
+  "summary": "工場検索サイトの製品ページは、業界、素材、ロット（例：1〜100個）、精度などの欄で仕様が整理されている。発注者はこの欄で頼めるかを素早く判断するので、自社サイトにも同じ項目を書くとよい。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "自社の対応表を素材・数・精度で作る",
+  "source": {
+   "title": "旋盤加工品 単品 部品加工 細物旋盤加工【小ロットにも対応！】",
+   "url": "https://ja.nc-net.or.jp/company/93905/product/detail/80780/",
+   "publisher": "エミダス工場検索（NCネットワーク）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2328",
+  "kind": "question",
+  "title": "切削で作りにくい形は？",
+  "summary": "工具が届かない内部の空洞、横に回り込むアンダーカット、極端に薄い壁は切削では難しい。答えには、部品を分けて溶接・組立にする方法や、別の工法を相談できることを添える。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "削り出しが苦手な形と代わりの方法",
+  "source": {
+   "title": "切削加工を依頼したい…流れや費用相場・依頼先選びまで徹底解説",
+   "url": "https://www.kyushu-seimitsukiki.co.jp/blog/503/",
+   "publisher": "金属粉末射出成形メーカーのブログ",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "question-2329",
+  "kind": "question",
+  "title": "切削は何個くらいまで向く？",
+  "summary": "切削は金型が要らないので1個の試作や数十〜数百個の小ロットに向くが、数千・数万個になると1個ずつ削る時間がかかり割高になりやすい。答えには、数量で工法を見直す目安を書く。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "数量で選ぶ切削と量産工法",
+  "source": {
+   "title": "切削加工を依頼したい…流れや費用相場・依頼先選びまで徹底解説",
+   "url": "https://www.kyushu-seimitsukiki.co.jp/blog/503/",
+   "publisher": "金属粉末射出成形メーカーのブログ",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "term-1759",
+  "kind": "term",
+  "title": "プログラム費",
+  "summary": "NC加工機を動かすデータを作る費用。切削の見積もりでは材料費・加工費と並ぶ項目で、ふつうは初回だけかかる。数が増えると1個あたりの負担が薄まる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "切削加工を依頼したい…流れや費用相場・依頼先選びまで徹底解説",
+   "url": "https://www.kyushu-seimitsukiki.co.jp/blog/503/",
+   "publisher": "金属粉末射出成形メーカーのブログ",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "term-1760",
+  "kind": "term",
+  "title": "MIM（金属粉末射出成形）",
+  "summary": "金属の細かい粉と樹脂を混ぜて金型に射出し、樹脂を抜いて焼き固める工法。複雑で小さな金属部品を大量に作るのに向き、複数の切削部品を一体にできる場合がある。",
+  "industries": [
+   "切削加工",
+   "金型",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "切削加工を依頼したい…流れや費用相場・依頼先選びまで徹底解説",
+   "url": "https://www.kyushu-seimitsukiki.co.jp/blog/503/",
+   "publisher": "金属粉末射出成形メーカーのブログ",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "buyer-1736",
+  "kind": "buyer",
+  "title": "提案のない加工先は物足りない",
+  "summary": "発注者向けの解説は、依頼先選びの失敗例として、安さだけで選んだ品質不良、意思疎通の不足、納期遅れに加え、コストダウンや品質向上の提案が一切ないことを挙げている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "見積もりに改善提案を一つ添える",
+  "source": {
+   "title": "切削加工を依頼したい…流れや費用相場・依頼先選びまで徹底解説",
+   "url": "https://www.kyushu-seimitsukiki.co.jp/blog/503/",
+   "publisher": "金属粉末射出成形メーカーのブログ",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "buyer-1737",
+  "kind": "buyer",
+  "title": "図面に加え材質の理由も伝える",
+  "summary": "依頼前の準備として、数量・材質・外形寸法・希望納期に加え、なぜその材質か（強度・耐熱など）を伝えると代わりの材料を提案してもらいやすいと解説されている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "切削加工を依頼したい…流れや費用相場・依頼先選びまで徹底解説",
+   "url": "https://www.kyushu-seimitsukiki.co.jp/blog/503/",
+   "publisher": "金属粉末射出成形メーカーのブログ",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "question-2330",
+  "kind": "question",
+  "title": "板金品は何個からプレスにする？",
+  "summary": "プレス会社の一例では、板金で1個600円の部品も1,000個なら60万円になり、金型費50万円をかけてもプレスで1個100円以下なら安くなる場合がある。答えには、継続して出る部品かも条件に入れる。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "板金からプレスに切り替える目安",
+  "source": {
+   "title": "板金加工とプレス加工 | 0.01mm～6.0mmまで対応",
+   "url": "https://masaopress.co.jp/sheetmetal_press/",
+   "publisher": "プレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3433",
+  "kind": "success",
+  "title": "板金からプレスへの切替事例を載せる",
+  "summary": "プレス会社のサイトが、試作を兼ねて板金で作っていた部品が定期発注になったため、金型を起こしてプレスに切り替え、品質が安定し納期も早まった事例を載せている。両方できる強みが伝わる。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "板金からプレスへ切り替えた事例",
+  "source": {
+   "title": "板金加工とプレス加工 | 0.01mm～6.0mmまで対応",
+   "url": "https://masaopress.co.jp/sheetmetal_press/",
+   "publisher": "プレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1761",
+  "kind": "term",
+  "title": "仮型",
+  "summary": "入り組んだ形を板金で作るときに使う、本格的な金型より簡単な型。少ない数でもプレスに近い形を出すために使われる。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工とプレス加工 | 0.01mm～6.0mmまで対応",
+   "url": "https://masaopress.co.jp/sheetmetal_press/",
+   "publisher": "プレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3434",
+  "kind": "success",
+  "title": "板金とプレスの比較表を載せる",
+  "summary": "プレス会社のサイトが、形状・精度・量産性・品質・納期・コストの6項目で板金とプレスを〇△で比べた表を載せ、どちらが向くかを提案すると書いている。迷う発注者に判断の材料を渡す。",
+  "industries": [
+   "板金",
+   "プレス"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "板金とプレスを6項目で比べる",
+  "source": {
+   "title": "板金加工とプレス加工 | 0.01mm～6.0mmまで対応",
+   "url": "https://masaopress.co.jp/sheetmetal_press/",
+   "publisher": "プレス加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3435",
+  "kind": "success",
+  "title": "「中途半端な仕事」を看板にする",
+  "summary": "金属加工会社のサイトが、数・大きさ・内容が中途半端で他社に断られがちな加工をあえて看板にしている。困りごとの例を発注者の言葉で並べ、自分のことだと思わせる作り方。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "よそで断られた加工の相談例",
+  "source": {
+   "title": "旋盤加工/金属加工 少量から単品まで対応可能加工業者",
+   "url": "https://chutohanpa.com/landing/senban.html",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3436",
+  "kind": "success",
+  "title": "予算を先に聞く指値加工を受ける",
+  "summary": "金属加工会社のサイトが、予算が決まっているときは「指値加工」として予算に合わせた作り方を相談できると打ち出している。値段から逆算したい発注者の入口になる。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "旋盤加工/金属加工 少量から単品まで対応可能加工業者",
+   "url": "https://chutohanpa.com/landing/senban.html",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3437",
+  "kind": "success",
+  "title": "ポンチ絵から図面を無料で起こす",
+  "summary": "金属加工会社のサイトが、部品加工ならおおまかな絵しかなくても自社で図面を描き、その費用は取らないと明記している（装置一式の構想設計は別料金）。図面がない人の不安を先に消す。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "旋盤加工/金属加工 少量から単品まで対応可能加工業者",
+   "url": "https://chutohanpa.com/landing/senban.html",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1738",
+  "kind": "buyer",
+  "title": "「あと4個だけ」を作れる先を探す",
+  "summary": "発注者の困りごととして、納品する部品があと数個足りないが数が半端でどこも受けてくれない、納期も迫っている、という声がある。少数の追加製作を受けると書くことが選ばれる理由になる。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "数個だけ足りない部品の頼み方",
+  "source": {
+   "title": "旋盤加工/金属加工 少量から単品まで対応可能加工業者",
+   "url": "https://chutohanpa.com/landing/senban.html",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1739",
+  "kind": "buyer",
+  "title": "今ある部品を少し加工して流用したい",
+  "summary": "一から作るより、予備の部品をちょっと加工して使い回したいという発注者がいる。メーカーや新旧を問わない追加工を受けると書くと、この相談を拾える。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "旋盤加工/金属加工 少量から単品まで対応可能加工業者",
+   "url": "https://chutohanpa.com/landing/senban.html",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1633",
+  "kind": "pain",
+  "title": "「個人歓迎」でも割高・面倒がられる",
+  "summary": "個人の利用者の声として、「個人歓迎」「1点から」とうたう会社に問い合わせても、1個だと割高だったり面倒がられたりしたという経験が紹介されている。うたい文句と実際の対応のずれが不信を生む。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "旋盤加工/金属加工 少量から単品まで対応可能加工業者",
+   "url": "https://chutohanpa.com/landing/senban.html",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1634",
+  "kind": "pain",
+  "title": "アルミ加工の外注先があふれている",
+  "summary": "試作・治具の会社のサイトによると、アルミ加工会社の統廃合・縮小・廃業が続き、外注先がいっぱいで納期が守れない、生産計画が立たないという声が増えている（会社の見立て）。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "外注先が足りないときの探し方",
+  "source": {
+   "title": "アルミ切削加工｜短納期・試作から小ロット量産まで",
+   "url": "https://arice-world0917.jp/topics/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E3%81%A7%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E6%B2%BB%E5%85%B7%E3%82%84%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E4%BD%9C%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F/",
+   "publisher": "試作・治具製作会社のサイト",
+   "date": "2022-09"
+  }
+ },
+ {
+  "id": "question-2331",
+  "kind": "question",
+  "title": "ダイカスト用の材料で試作を削れる？",
+  "summary": "量産をダイカストで考えている部品を、試作の段階からダイカスト材（ADC12）のブロックで削り出したいという要望がある。答えには、対応できる会社は多くないので事前に確かめることを入れる。",
+  "industries": [
+   "切削加工",
+   "鋳造"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "量産と同じ材料で試作する方法",
+  "source": {
+   "title": "アルミ切削加工｜短納期・試作から小ロット量産まで",
+   "url": "https://arice-world0917.jp/topics/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E3%81%A7%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E6%B2%BB%E5%85%B7%E3%82%84%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E4%BD%9C%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F/",
+   "publisher": "試作・治具製作会社のサイト",
+   "date": "2022-09"
+  }
+ },
+ {
+  "id": "success-3438",
+  "kind": "success",
+  "title": "材料の在庫と入荷日で短納期を示す",
+  "summary": "試作会社のサイトが、アルミ材の在庫が多いこと、仕入先から基本翌日入荷（16時以降の注文は翌々日）であることを書き、短納期の根拠にしている。「短納期」の言葉だけより信じてもらえる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "アルミ切削加工｜短納期・試作から小ロット量産まで",
+   "url": "https://arice-world0917.jp/topics/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E3%81%A7%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E6%B2%BB%E5%85%B7%E3%82%84%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E4%BD%9C%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F/",
+   "publisher": "試作・治具製作会社のサイト",
+   "date": "2022-09"
+  }
+ },
+ {
+  "id": "buyer-1740",
+  "kind": "buyer",
+  "title": "10種類を各1個ずつ頼みたい",
+  "summary": "開発の現場には、同じ物を多く作るのではなく「10種類を各1個ずつ」のような多品種・極少量の依頼がある。試作の会社はこうした頼み方ができると明記すると相談が来やすい。",
+  "industries": [
+   "切削加工",
+   "治具"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "アルミ切削加工｜短納期・試作から小ロット量産まで",
+   "url": "https://arice-world0917.jp/topics/%E7%9F%AD%E7%B4%8D%E6%9C%9F%E3%81%A7%E3%82%A2%E3%83%AB%E3%83%9F%E3%81%AE%E6%B2%BB%E5%85%B7%E3%82%84%E9%83%A8%E5%93%81%E3%82%92%E8%A3%BD%E4%BD%9C%E5%87%BA%E6%9D%A5%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F/",
+   "publisher": "試作・治具製作会社のサイト",
+   "date": "2022-09"
+  }
+ },
+ {
+  "id": "question-2332",
+  "kind": "question",
+  "title": "曲げの回数で見積もりは変わる？",
+  "summary": "曲げ回数が増えると段取りや作業時間が増え加工費が上がる。答えには、設計段階で形をシンプルにし曲げを減らす、流通の多い材料を選ぶ、公差を機能に必要な範囲にとどめる工夫を入れる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "曲げを減らして板金を安くする設計",
+  "source": {
+   "title": "板金の曲げ加工の見積もり、損しないためのコツを解説",
+   "url": "https://ryo-u.com/column/magekakou-mitsumori/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2333",
+  "kind": "question",
+  "title": "2回目の注文は安くなる？",
+  "summary": "板金会社の解説では、一度にまとめて頼めない場合でも、再発注（リピート）なら割安にしてもらえる例が多いという。答えには、初回にかかる段取りや準備が2回目は減ることを説明する。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "リピート注文が安くなる理由",
+  "source": {
+   "title": "板金の曲げ加工の見積もり、損しないためのコツを解説",
+   "url": "https://ryo-u.com/column/magekakou-mitsumori/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1741",
+  "kind": "buyer",
+  "title": "設計途中でも仮図面で納期を聞く",
+  "summary": "発注者向けの解説は、設計が終わっていなくても仮の図面やCADデータを送り、おおまかな納期を早めに確かめるよう勧めている。加工会社ごとに忙しい時期が違うからだ。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "仮図面で相談してよいと伝える",
+  "source": {
+   "title": "板金の曲げ加工の見積もり、損しないためのコツを解説",
+   "url": "https://ryo-u.com/column/magekakou-mitsumori/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1742",
+  "kind": "buyer",
+  "title": "寸法検査の結果添付は費用も増える",
+  "summary": "高い精度の部品では寸法検査の結果を添付してもらえるが、その分費用も上がる。発注者は部品に必要な品質に合わせて、付けるかどうかを決めている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金の曲げ加工の見積もり、損しないためのコツを解説",
+   "url": "https://ryo-u.com/column/magekakou-mitsumori/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2334",
+  "kind": "question",
+  "title": "板金の費用の中身は何？",
+  "summary": "板金の加工費は主に人件費と諸費用。機械でも人が加工の様子を見張るので人件費がかかり、諸費用には設備の保守代が入る。見積書でどこまで含むか示すと安心される。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "板金の見積に入っている費用の正体",
+  "source": {
+   "title": "板金加工にかかる費用と内訳とは",
+   "url": "https://www.pro-bankin.jp/news/1474/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1635",
+  "kind": "pain",
+  "title": "安さで選ぶと後から追加料金",
+  "summary": "料金の安さだけで板金業者を選ぶと、支払いの段階で追加料金が乗ることがある。料金の決め方が分かりやすく、追加が出にくい会社が選ばれやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "追加料金が出ない見積の書き方",
+  "source": {
+   "title": "板金加工にかかる費用と内訳とは",
+   "url": "https://www.pro-bankin.jp/news/1474/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2335",
+  "kind": "question",
+  "title": "アルミとステンレスで板金代は違う？",
+  "summary": "違う。アルミは軽く加工しやすいが、ステンレスは硬く加工に手間がかかるため費用に差が出る。形でも変わる。素材ごとの違いを例で示すとよい。",
+  "industries": [
+   "板金",
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "材質で板金の値段が変わる理由",
+  "source": {
+   "title": "板金加工にかかる費用と内訳とは",
+   "url": "https://www.pro-bankin.jp/news/1474/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3439",
+  "kind": "success",
+  "title": "工場直営と受付時間を前面に",
+  "summary": "板金会社の解説記事は、工場直営・短納期・全国対応を見出しで打ち出し、記事末尾に電話・メール・LINEの相談先と受付時間を置いて、読んだ人をそのまま相談へつないでいる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金加工にかかる費用と内訳とは",
+   "url": "https://www.pro-bankin.jp/news/1474/",
+   "publisher": "板金加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3440",
+  "kind": "success",
+  "title": "大学への納入実績を一覧で見せる",
+  "summary": "1品から受ける金属加工会社のサイトは、大学への納入実績を地域・材質・加工内容つきで一覧にし、研究室の発注者が自分の案件に近い例を探せるようにしている。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "研究室向けの納入事例の載せ方",
+  "source": {
+   "title": "金属加工1品から製作します｜アルミ・ステンレス・樹脂加工",
+   "url": "https://metal-kakou.com/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1743",
+  "kind": "buyer",
+  "title": "受けられない物を先に書いておく",
+  "summary": "1品加工の会社は、オブジェ・アクセサリー・美術品・車やバイクの部品などは受けにくいと明記。発注前に対象外が分かると、発注者も工場も無駄なやりとりが減る。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "うちで受けられない仕事の一覧",
+  "source": {
+   "title": "金属加工1品から製作します｜アルミ・ステンレス・樹脂加工",
+   "url": "https://metal-kakou.com/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2336",
+  "kind": "question",
+  "title": "検査表には何が書かれてくる？",
+  "summary": "この会社では、通常は図面に実測値を書き込んだものが検査表になり、頼めば三次元測定のデータも付けられる。何が標準で何が追加かを分けて書くとよい。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "標準の検査表とオプションの違い",
+  "source": {
+   "title": "金属加工1品から製作します｜アルミ・ステンレス・樹脂加工",
+   "url": "https://metal-kakou.com/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1744",
+  "kind": "buyer",
+  "title": "重さ・長さ・精度の上限を明記",
+  "summary": "発注者が事前に判断できるよう、重さ20kg以下・長さ1000mm程度まで・公差±0.02mmといった上限を箇条書きで示す例。数字はその会社の目安で、自社の値に置き換えて書く。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "金属加工1品から製作します｜アルミ・ステンレス・樹脂加工",
+   "url": "https://metal-kakou.com/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1636",
+  "kind": "pain",
+  "title": "読めない図面では見積できない",
+  "summary": "数字や文字が読み取れない図面は見積もりできない、と断る会社がある。送るのはPDFのみ・容量上限ありなど、ファイルの決まりも先に案内すると行き違いが減る。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "見積が早く返る図面の送り方",
+  "source": {
+   "title": "金属加工1品から製作します｜アルミ・ステンレス・樹脂加工",
+   "url": "https://metal-kakou.com/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3441",
+  "kind": "success",
+  "title": "社内だけのネットで図面を守る",
+  "summary": "単品・小ロットの切削会社は、図面などのデータを社内のネットワークだけで管理し、新製品の図面が外に出ない体制だと説明。試作を頼む開発者の不安に先回りしている。",
+  "industries": [
+   "切削加工",
+   "研削",
+   "放電加工"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "試作図面を外に出さない仕組み",
+  "source": {
+   "title": "単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D",
+   "url": "https://hayakawa-mfg.jp/technology/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3442",
+  "kind": "success",
+  "title": "工程ごとに設備と写真を並べる",
+  "summary": "旋削・切削・放電・研削・検査と工程ごとに班の名前・写真・設備名を並べ、旋盤1台で始めた創業の話とあわせて、何をどこまで社内でできるかを見せている。",
+  "industries": [
+   "切削加工",
+   "研削",
+   "放電加工"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D",
+   "url": "https://hayakawa-mfg.jp/technology/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2337",
+  "kind": "question",
+  "title": "切削できない形はどうする？",
+  "summary": "切削で届かない形や、熱処理後に硬くなった部品は放電加工に切り替えることがある。形と材質で加工法が変わることを、発注者向けに例で説明するとよい。",
+  "industries": [
+   "切削加工",
+   "放電加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "削れない形は放電加工で作る",
+  "source": {
+   "title": "単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D",
+   "url": "https://hayakawa-mfg.jp/technology/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1745",
+  "kind": "buyer",
+  "title": "めっき・熱処理までまとめて頼みたい",
+  "summary": "単品加工の会社は、溶接・めっき・熱処理・コーティングを協力会社と組んで一括で受けると打ち出す。発注者は窓口を一つにして手配の手間を減らしたい。",
+  "industries": [
+   "切削加工",
+   "表面処理",
+   "熱処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "後処理まで一括で頼めると何が楽か",
+  "source": {
+   "title": "単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D",
+   "url": "https://hayakawa-mfg.jp/technology/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1746",
+  "kind": "buyer",
+  "title": "使い道を伝えると提案が変わる",
+  "summary": "強度・見た目・使い道・費用を聞いたうえで、材質や加工法、仕上げを提案する方針の会社が多い。発注者は用途を先に伝えるほど、合った提案を受けやすい。",
+  "industries": [
+   "切削加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "単品･小ロット加工｜旋盤･マシニング･切削･研削･放電・3D",
+   "url": "https://hayakawa-mfg.jp/technology/",
+   "publisher": "金属加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2338",
+  "kind": "question",
+  "title": "板金の1個あたりの原価はどう出す？",
+  "summary": "工程ごとに材料費（体積×密度×単価）と加工費（時間単価×時間）を足して出すという考え方がある。あくまで簡単な目安で、正確な額は図面で見積もる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "板金の原価の出し方を図で説明",
+  "source": {
+   "title": "板金製造コストを削減するための重要なヒント",
+   "url": "https://www.rapiddirect.com/ja/blog/sheet-metal-fabrication-cost-calculator/",
+   "publisher": "RapidDirect",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1762",
+  "kind": "term",
+  "title": "標準ゲージ",
+  "summary": "板金でよく使われる決まった板厚のこと。在庫が多く安く手に入りやすい。特殊な板厚を指定すると材料が割高になりやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金製造コストを削減するための重要なヒント",
+   "url": "https://www.rapiddirect.com/ja/blog/sheet-metal-fabrication-cost-calculator/",
+   "publisher": "RapidDirect",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2339",
+  "kind": "question",
+  "title": "曲げの内側の半径はどう決める？",
+  "summary": "内側の曲げ半径は板厚と同じくらいにし、部品内でそろえると加工しやすい。小さすぎる曲げは精度が落ちやすい。図面を書く人向けに具体例で示すとよい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "曲げ半径をそろえると安くなる理由",
+  "source": {
+   "title": "板金製造コストを削減するための重要なヒント",
+   "url": "https://www.rapiddirect.com/ja/blog/sheet-metal-fabrication-cost-calculator/",
+   "publisher": "RapidDirect",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1637",
+  "kind": "pain",
+  "title": "めっき済みの板を溶接すると手間増",
+  "summary": "めっき済みの板金を溶接すると安全面の手間が増え、溶接後の防さび処理でも費用と納期が伸びる。溶接する部品はめっき前の材料を選ぶのが無難とされる。",
+  "industries": [
+   "板金",
+   "溶接",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "溶接部品の材料とめっきの順番",
+  "source": {
+   "title": "板金製造コストを削減するための重要なヒント",
+   "url": "https://www.rapiddirect.com/ja/blog/sheet-metal-fabrication-cost-calculator/",
+   "publisher": "RapidDirect",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1747",
+  "kind": "buyer",
+  "title": "彫刻やシルク印刷は最後に決める",
+  "summary": "彫刻やシルク印刷などの仕上げは、製品開発の最後まで決めるのを待つほうがむだが少ないという助言。設計変更のたびに版や工程をやり直さずに済む。",
+  "industries": [
+   "板金",
+   "印刷",
+   "塗装"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "板金製造コストを削減するための重要なヒント",
+   "url": "https://www.rapiddirect.com/ja/blog/sheet-metal-fabrication-cost-calculator/",
+   "publisher": "RapidDirect",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2340",
+  "kind": "question",
+  "title": "旋盤とフライスの違いは？",
+  "summary": "旋盤は材料を回して刃物を当てて削り、フライスは材料を固定して回る刃物で削る。旋盤は丸い部品が得意。発注者が加工先を選ぶ入口になる質問。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "旋盤とフライス、頼み分けの基本",
+  "source": {
+   "title": "旋盤加工とは ｜ 特徴を知ってQCDを高める",
+   "url": "https://lathe-processing.com/blog/839",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2341",
+  "kind": "question",
+  "title": "樹脂でも金属並みの精度は出る？",
+  "summary": "樹脂は柔らかく、ぴったりの寸法を出しにくい。一例として、アルミは±0.005mm程度まで狙えるが樹脂で±0.01mmは難しいとする会社もある。材質ごとに目標を変える。",
+  "industries": [
+   "切削加工",
+   "プラスチック加工品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "材質ごとの精度の目安",
+  "source": {
+   "title": "旋盤加工とは ｜ 特徴を知ってQCDを高める",
+   "url": "https://lathe-processing.com/blog/839",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1763",
+  "kind": "term",
+  "title": "複合旋盤",
+  "summary": "削る機能に加えてフライスのような加工もできる旋盤。角物も一台で作れるが、工程をまとめる分だけ機械を長く使うので、数や形によっては別の機械が向く。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "旋盤加工とは ｜ 特徴を知ってQCDを高める",
+   "url": "https://lathe-processing.com/blog/839",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3443",
+  "kind": "success",
+  "title": "材質変更でコストを下げた例を出す",
+  "summary": "旋盤加工の会社は、快削アルミへの切り替えや、内面研磨をやめてバニシング加工にした例など、設計に踏み込む値下げ提案を記事で見せ、相談先として信頼を得ている。",
+  "industries": [
+   "切削加工",
+   "研削"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "材質を変えて安くした事例",
+  "source": {
+   "title": "旋盤加工とは ｜ 特徴を知ってQCDを高める",
+   "url": "https://lathe-processing.com/blog/839",
+   "publisher": "旋盤加工会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1748",
+  "kind": "buyer",
+  "title": "一式見積だと比べられない",
+  "summary": "依頼先選びでは、材料費・加工費・表面処理費・検査費の内訳が出ているかを見る。一式だけの見積は他社と比べにくく、判断材料にならない。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "内訳を出す見積書の見本",
+  "source": {
+   "title": "金属加工の依頼先の選び方｜会社選定で迷わない5つの確認",
+   "url": "https://jeicreate.net/media/metal-processing/request/",
+   "publisher": "金属加工会社のサイト（解説記事）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2342",
+  "kind": "question",
+  "title": "追加費用はどんなときに出る？",
+  "summary": "図面の変更、数の変更、納期の前倒し、特別な検査の要求などで追加費用が出やすい。契約前にどんな場合にいくらかかるかを決めて書いておくとよい。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "追加費用が出る4つの場面",
+  "source": {
+   "title": "金属加工の依頼先の選び方｜会社選定で迷わない5つの確認",
+   "url": "https://jeicreate.net/media/metal-processing/request/",
+   "publisher": "金属加工会社のサイト（解説記事）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1749",
+  "kind": "buyer",
+  "title": "依頼前にそろえておく3つ",
+  "summary": "発注者は、図面か3Dデータ（公差・粗さ・材料・処理）、数量と希望納期、予算と譲れない品質の箇所をそろえると話が早い。図面が無ければスケッチや現物でも相談できる。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "見積依頼の前に用意するもの",
+  "source": {
+   "title": "金属加工の依頼先の選び方｜会社選定で迷わない5つの確認",
+   "url": "https://jeicreate.net/media/metal-processing/request/",
+   "publisher": "金属加工会社のサイト（解説記事）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1638",
+  "kind": "pain",
+  "title": "相談に乗れず開発が遅れた",
+  "summary": "よくある失敗は、精度が出ない、追加費用で予算超え、納期遅れに加え、技術相談や変更に応じてもらえず製品開発が遅れること。発注者は対応力も見ている。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "発注で失敗しないための確認",
+  "source": {
+   "title": "金属加工の依頼先の選び方｜会社選定で迷わない5つの確認",
+   "url": "https://jeicreate.net/media/metal-processing/request/",
+   "publisher": "金属加工会社のサイト（解説記事）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1750",
+  "kind": "buyer",
+  "title": "進み具合をどう知らせるか",
+  "summary": "依頼先の比較では、進捗を誰がどの頻度でどう知らせるか、トラブル時の連絡方法を事前に決めておけるかも見られる。工場側はその決まりをサイトに書いておける。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "articleIdea": "進捗連絡のルールを公開する",
+  "source": {
+   "title": "金属加工の依頼先の選び方｜会社選定で迷わない5つの確認",
+   "url": "https://jeicreate.net/media/metal-processing/request/",
+   "publisher": "金属加工会社のサイト（解説記事）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2343",
+  "kind": "question",
+  "title": "写真や現物だけでも頼める？",
+  "summary": "図面が無くても、写真や現物、1点だけの試作、材質や加工法の相談から受けるサービスがある。2次元図面を3次元データに起こすことも請け負う。",
+  "industries": [
+   "切削加工",
+   "金属加工",
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "図面なしで頼むときの流れ",
+  "source": {
+   "title": "METALWORKS（メタルワークス） » オンデマンド製造サービス",
+   "url": "https://norion.tech/",
+   "publisher": "オンデマンド製造サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3444",
+  "kind": "success",
+  "title": "客層ごとに頼める物を書き分け",
+  "summary": "オンデマンド製造のサイトは、個人（趣味の部品など）と法人・教育機関（試作・治具・研究用）で頼める物を分けて書き、法人向けには専用の電話窓口を用意している。",
+  "industries": [
+   "切削加工",
+   "金属加工",
+   "治具"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "個人と法人で入口を分ける",
+  "source": {
+   "title": "METALWORKS（メタルワークス） » オンデマンド製造サービス",
+   "url": "https://norion.tech/",
+   "publisher": "オンデマンド製造サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1751",
+  "kind": "buyer",
+  "title": "添付ファイルの決まりを先に知りたい",
+  "summary": "問い合わせフォームの添付は形式と容量に上限があり、超える時はメールで送るよう案内する例。発注者は送れないと止まるので、決まりを分かりやすく書くとよい。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "METALWORKS（メタルワークス） » オンデマンド製造サービス",
+   "url": "https://norion.tech/",
+   "publisher": "オンデマンド製造サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2344",
+  "kind": "question",
+  "title": "研究用の一品物も頼める？",
+  "summary": "教育機関の研究用の部品や、鋼材を切るだけの依頼にも応じるサービスがある。大学や研究所向けに、受けられる例を並べて説明すると問い合わせにつながる。",
+  "industries": [
+   "金属加工",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "研究室からの一品物の受け方",
+  "source": {
+   "title": "METALWORKS（メタルワークス） » オンデマンド製造サービス",
+   "url": "https://norion.tech/",
+   "publisher": "オンデマンド製造サービスのサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3445",
+  "kind": "success",
+  "title": "納期を平均と最短の数字で示す",
+  "summary": "精密板金会社の短納期ページは、受注から平均3日前後・最短半日、朝に図面を受けて午後に出荷した例など、納期を具体的な数字で見せている（数字はその会社の一例）。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "articleIdea": "うちの納期を数字で書く",
+  "source": {
+   "title": "短納期対応 ｜ 神奈川県の精密板金",
+   "url": "https://fukasawa-ss.jp/scheduled/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1764",
+  "kind": "term",
+  "title": "金型レス板金",
+  "summary": "プレス用の金型を作らずに板金部品を作る方法。金型の費用と待ち時間を大きく減らせるため、試作や少量で使われる。",
+  "industries": [
+   "板金",
+   "プレス",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "短納期対応 ｜ 神奈川県の精密板金",
+   "url": "https://fukasawa-ss.jp/scheduled/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "term-1765",
+  "kind": "term",
+  "title": "オートベンダー",
+  "summary": "曲げ作業を自動で行う機械。曲げの多い部品をたくさん作るときに人手を減らし、長時間動かせる。人の手の工程が多いほど費用と納期は増えやすい。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "短納期対応 ｜ 神奈川県の精密板金",
+   "url": "https://fukasawa-ss.jp/scheduled/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1752",
+  "kind": "buyer",
+  "title": "極薄の板と細かい公差を知りたい",
+  "summary": "精密板金を探す発注者は、どこまで薄い板と細かい寸法に応じられるかを見る。この会社は板厚0.03mm、0.1mm単位の公差を例に挙げている（その会社の一例）。",
+  "industries": [
+   "板金",
+   "精密機器"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "短納期対応 ｜ 神奈川県の精密板金",
+   "url": "https://fukasawa-ss.jp/scheduled/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3446",
+  "kind": "success",
+  "title": "工法ごとに実績ページを分ける",
+  "summary": "精密板金会社は、薄物レーザー・タレットパンチ・金型レス・自動曲げなど工法ごとに実績ページを分け、特急見積の窓口も別に用意して、急ぐ発注者の入口を作っている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "工法別の実績ページの作り方",
+  "source": {
+   "title": "短納期対応 ｜ 神奈川県の精密板金",
+   "url": "https://fukasawa-ss.jp/scheduled/",
+   "publisher": "精密板金会社のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3447",
+  "kind": "success",
+  "title": "個人専用の窓口を別サイトで",
+  "summary": "精密部品工場が、個人のお客さま専用の別サイトを作り、1個から受けると明記。運営会社と工場の場所を出し、作例（真ちゅうのアダプターなど）を並べて安心感を出している。",
+  "industries": [
+   "切削加工",
+   "精密機器"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "個人向けの入口を作った理由",
+  "source": {
+   "title": "ワンオフ.jp 個人のお客様専用 精密部品工場",
+   "url": "https://1-off.jp/",
+   "publisher": "精密部品工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2345",
+  "kind": "question",
+  "title": "正式な図面が無い個人でも大丈夫？",
+  "summary": "手書きのスケッチでもよく、3D-CADでの製図は無料という工場がある。ただしサイズと形が分かる図、材質、数量は必ず伝える必要がある。",
+  "industries": [
+   "切削加工",
+   "精密機器"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "手書きの絵から部品ができるまで",
+  "source": {
+   "title": "ワンオフ.jp 個人のお客様専用 精密部品工場",
+   "url": "https://1-off.jp/",
+   "publisher": "精密部品工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-1753",
+  "kind": "buyer",
+  "title": "支払い方で加工の始まりが変わる",
+  "summary": "個人向けの部品加工では、前払いなら入金確認後、代引きなら注文後すぐに加工が始まる例がある。個人の発注者は支払い方と納期の関係を知りたい。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "ワンオフ.jp 個人のお客様専用 精密部品工場",
+   "url": "https://1-off.jp/",
+   "publisher": "精密部品工場のサイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-3448",
+  "kind": "success",
+  "title": "左のメニューで料金とQ&Aへ",
+  "summary": "個人向け加工サイトは、案内・料金・ブログ・設計・Q&A・見積・問い合わせを常に左側に並べ、どのページからでも料金と見積に進めるようにしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "ワンオフ.jp 個人のお客様専用 精密部品工場",
+   "url": "https://1-off.jp/",
+   "publisher": "精密部品工場のサイト",
+   "date": null
+  }
  }
 ]
