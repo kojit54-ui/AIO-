@@ -29,10 +29,22 @@ export interface AioNewsItem {
 }
 
 /** 知識表を最後に見直した日。docs/AIO.md の「最終更新」と同じ日にする（テストで確かめる） */
-export const AIO_NEWS_UPDATED = "2026-11-29";
+export const AIO_NEWS_UPDATED = "2026-12-06";
 
 /** 新しい順に並べる */
 export const AIO_NEWS: AioNewsItem[] = [
+  {
+    id: "2026-12-01-search-console-ai-clicks",
+    date: "2026-12-01",
+    source: "official",
+    sourceName: "Google 公式ブログ（Search Central）",
+    url: "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    title: "GoogleのAIから、何人が読みに来たか分かるようになりました",
+    forClient:
+      "Google の Search Console で、AIによる概要とAIモードに自社のページが出た回数に加えて、そこからクリックして読みに来てくれた回数も見られるようになりました。AIに紹介されても、読みに来てもらえなければお問い合わせにはつながりません。読んだ人が「ここに頼みたい」と思える体験と、すぐ相談できる次の一歩を書いておくことが、これまで以上に大切です。",
+    point: "action",
+    soWeAsk: "読んだ人に、次に何をしてほしいか",
+  },
   {
     id: "2026-11-24-google-attribution-docs",
     date: "2026-11-24",
