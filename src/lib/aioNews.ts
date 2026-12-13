@@ -29,10 +29,26 @@ export interface AioNewsItem {
 }
 
 /** 知識表を最後に見直した日。docs/AIO.md の「最終更新」と同じ日にする（テストで確かめる） */
-export const AIO_NEWS_UPDATED = "2026-12-06";
+export const AIO_NEWS_UPDATED = "2026-12-13";
 
 /** 新しい順に並べる */
 export const AIO_NEWS: AioNewsItem[] = [
+  {
+    id: "2026-12-02-google-ai-optimization-guide",
+    date: "2026-12-02",
+    source: "official",
+    sourceName: "Google 検索セントラル（AI最適化ガイド）",
+    url: "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    title: "Googleは「AI向けの特別な技より、ほかでは読めない内容が大事」",
+    forClient:
+      "Google は、AIの答えに出るための案内を1つのガイドにまとめ直しました（2026年12月）。AI向けの特別なファイルや、記事を細かく区切る書き方は要らず、大事なのは「ありふれていない、その会社ならではの内容を、読む人のために書くこと」だとしています。",
+    point: "experience",
+    soWeAsk: "ほかの会社には書けない、実際の体験",
+    forWriter:
+      "AI向けの小手先の工夫（記事を不自然に細かく区切る、キーワードを詰め込む、AI専用の書き方）はしない。どの会社にも当てはまる一般論で埋めず、素材にあるその会社ならではの体験と答えを、読む人に役立つ形で書く。",
+    forReviewer:
+      "AI向けの小手先の工夫（不自然な細切れ、キーワードの詰め込み）になっていないか。どの会社にも当てはまる一般論ばかりでなく、その会社にしかない内容が中心になっているか。",
+  },
   {
     id: "2026-12-01-search-console-ai-clicks",
     date: "2026-12-01",
@@ -128,20 +144,6 @@ export const AIO_NEWS: AioNewsItem[] = [
     title: "AIの答えに、自分のサイトが何回出たか見られるようになりました",
     forClient:
       "Google の Search Console で、AIによる概要とAIモードに自分のサイトが出た回数を見られるようになりました（2026年8月31日からすべてのサイト）。書いた記事の効果が、少しずつ見えるようになります。",
-  },
-  {
-    id: "2026-05-15-google-ai-is-seo",
-    date: "2026-05-15",
-    source: "official",
-    sourceName: "Google 検索セントラル",
-    url: "https://developers.google.com/search/docs/appearance/ai-features",
-    title: "Googleは「AI向けの特別な技より、その会社だけの内容が大事」",
-    forClient:
-      "Google は、AIの答えに出るための工夫もふつうの検索と同じで、AI向けの特別なファイルや、記事を細かく区切る書き方は要らない、と案内しています。大事なのは、ほかでは読めない内容です。",
-    point: "experience",
-    soWeAsk: "ほかの会社には書けない、実際の体験",
-    forWriter: "AI向けの小手先の工夫（記事を不自然に細かく区切る、キーワードを詰め込む、AI専用の書き方）はしない。その会社にしかない体験と答えを、読む人に役立つ形で書く。",
-    forReviewer: "AI向けの小手先の工夫（不自然な細切れ、キーワードの詰め込み）になっていないか。その会社にしかない内容が中心になっているか。",
   },
 ];
 
