@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Shiori, type ShioriMood } from "./fun";
-import { WaitingScreen } from "./WaitingScreen";
+import { WaitingScreen, type WaitingLeave } from "./WaitingScreen";
 import type { ArticleStatus } from "@/types/domain";
 import { STATUS_LABEL } from "@/lib/workflow";
 
@@ -108,8 +108,8 @@ export function monthLabel(ym: string) {
 }
 
 /** 生成中の表示。待ち時間はゲームのような画面とワンポイントコラム（WaitingScreen）。画面を閉じても続く前提の文言にする */
-export function GeneratingOverlay({ label, note }: { label: string; note?: string }) {
-  return <WaitingScreen label={label} note={note} />;
+export function GeneratingOverlay({ label, note, leave }: { label: string; note?: string; leave?: WaitingLeave }) {
+  return <WaitingScreen label={label} note={note} leave={leave} />;
 }
 
 export function Dialog({ title, children, onClose, wide = false }: { title: string; children: React.ReactNode; onClose: () => void; wide?: boolean }) {

@@ -28,7 +28,10 @@ export type WaitingFocus = { question: string; point: AioPoint; progress: string
 
 const CLOSE_NOTE = "この画面を閉じても続きます。現場に戻って大丈夫です。";
 
-export function WaitingScreen({ label: rawLabel, note: rawNote = CLOSE_NOTE, focus }: { label: string; note?: string; focus?: WaitingFocus }) {
+/** leave：待たずに離れるボタン（できあがったらメールで知らせる処理のときだけ。2026-12-14 田村さん「終わったらメールします、でいい」） */
+export type WaitingLeave = { label: string; href: string };
+
+export function WaitingScreen({ label: rawLabel, note: rawNote = CLOSE_NOTE, focus, leave }: { label: string; note?: string; focus?: WaitingFocus; leave?: WaitingLeave }) {
   const named = useGuideText();
   const label = named(rawLabel);
   const note = named(rawNote);
@@ -100,10 +103,15 @@ export function WaitingScreen({ label: rawLabel, note: rawNote = CLOSE_NOTE, foc
           </>
         )}
         {/* 「閉じても大丈夫か」がいちばん気になる（2026-12-13 お客様役の通し）。目立たせる */}
-        {rawNote.includes("閉じても") ? (
+        {rawNote.includes("閉じて") ? (
           <p className="rounded-xl bg-ok-soft px-3 py-2 text-sm font-bold text-ok">📱 {note}</p>
         ) : (
           <p className="text-xs text-muted">{note}</p>
+        )}
+        {leave && (
+          <a href={leave.href} className="btn-primary w-full">
+            {leave.label}
+          </a>
         )}
       </div>
     </div>
