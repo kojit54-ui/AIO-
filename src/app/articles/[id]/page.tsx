@@ -1055,7 +1055,7 @@ function PublishDialog({ article, onCopy, onSend, onClose, onError }: { article:
           <label htmlFor="published-url" className="field-label">
             公開したページのURL
           </label>
-          <input id="published-url" type="url" className="field" placeholder="例：https://www.sakura-reform.jp/blog/winter-bath/" value={url} onChange={(e) => setUrl(e.target.value)} />
+          <input id="published-url" type="url" className="field" placeholder="例：https://www.example-kakou.jp/blog/1-piece/" value={url} onChange={(e) => setUrl(e.target.value)} />
           <button type="button" className="btn-primary" disabled={busy || !valid} onClick={register}>
             登録する
           </button>

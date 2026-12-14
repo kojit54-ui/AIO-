@@ -103,7 +103,7 @@ export default function SearchConsolePage() {
           <label htmlFor="sc-site" className="field-label">
             サイトのURL
           </label>
-          <input id="sc-site" className="field" inputMode="url" placeholder="例：https://www.sakura-reform.jp/" value={site} onChange={(e) => setSite(e.target.value)} />
+          <input id="sc-site" className="field" inputMode="url" placeholder="例：https://www.example-kakou.jp/" value={site} onChange={(e) => setSite(e.target.value)} />
           {error && <Notice tone="warn" title={error} />}
           <button type="button" className="btn-primary" disabled={busy || !site.trim()} onClick={connect}>
             つなぐ
