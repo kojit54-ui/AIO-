@@ -19,6 +19,7 @@ export interface HearingAnswerRow {
   follow_ups: unknown;
   is_draft: boolean;
   deep_dive_done?: boolean | null;
+  updated_at?: string | null;
 }
 
 export function answerFromDb(r: HearingAnswerRow): HearingAnswer {
@@ -37,7 +38,7 @@ export function answerFromDb(r: HearingAnswerRow): HearingAnswer {
         ];
       })
     : [];
-  return { questionId: r.question_id, text: r.text, followUps, ...(r.is_draft ? { draft: true } : {}), ...(r.deep_dive_done ? { deepDiveDone: true } : {}) };
+  return { questionId: r.question_id, text: r.text, followUps, ...(r.is_draft ? { draft: true } : {}), ...(r.deep_dive_done ? { deepDiveDone: true } : {}), ...(r.updated_at ? { updatedAt: r.updated_at } : {}) };
 }
 
 export function answerToDb(orgId: string, a: HearingAnswer) {
@@ -202,12 +203,12 @@ const PROPOSAL_ERROR = "おすすめを作れませんでした。少し待っ�
 
 export function createGrowRemote(client: SupabaseClient, organizationId: string, fetchImpl: typeof fetch = (...a) => fetch(...a)): GrowRemote {
   async function loadPlan(): Promise<KeywordPlan | null> {
-    const { data: plan, error } = await client.from("keyword_plans").select("id").eq("organization_id", organizationId).is("archived_at", null).maybeSingle();
+    const { data: plan, error } = await client.from("keyword_plans").select("id, chosen_at").eq("organization_id", organizationId).is("archived_at", null).maybeSingle();
     if (error) fail(error);
     if (!plan) return null;
     const { data: rows, error: e2 } = await client.from("keyword_rows").select(ROW_COLUMNS).eq("plan_id", plan.id).order("sort_order");
     if (e2) fail(e2);
-    return { proposalId: plan.id as string, rows: ((rows ?? []) as KeywordRowRecord[]).map(rowFromDb) };
+    return { proposalId: plan.id as string, rows: ((rows ?? []) as KeywordRowRecord[]).map(rowFromDb), ...(plan.chosen_at ? { chosenAt: plan.chosen_at as string } : {}) };
   }
 
   async function loadSellItems(): Promise<SellItem[] | null> {

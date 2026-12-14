@@ -17,8 +17,9 @@ const NAV = [
   { href: "/prototype/strengths", label: "強みの帳面" },
   { href: "/prototype/plan", label: "書く記事を決める" },
   { href: "/prototype/keywords", label: "書く記事リスト" },
-  { href: "/prototype/coach", label: "コタムの画面" },
 ];
+/** 担当者だけに出す（お客様の画面に「コタムの画面」が出ていた。2026-12-13 お客様役の通し） */
+const COACH_NAV = { href: "/prototype/coach", label: "担当者の画面" };
 
 const ORG_KEY = "cotam-grow-org-v1";
 
@@ -38,6 +39,19 @@ export default function PrototypeLayout({ children }: { children: React.ReactNod
   const orgId = remoteMode ? (orgs.find((o) => o.id === picked)?.id ?? orgs[0]?.id ?? null) : null;
   const orgName = remoteMode ? (orgs.find((o) => o.id === orgId)?.name ?? "") : "さくら住まい工房（架空）";
   const sync = useGrowSync();
+  const nav = store.user?.role === "coach" ? [...NAV, COACH_NAV] : NAV;
+  // 「保存しました」は保存した直後だけ出す（何もしていないのにずっと出ていて、本当に保存できたか分からなかった）
+  const [savedFlash, setSavedFlash] = useState(false);
+  const [wasSaving, setWasSaving] = useState(false);
+  if (sync.saving !== wasSaving) {
+    setWasSaving(sync.saving);
+    if (!sync.saving && !sync.error) setSavedFlash(true);
+  }
+  useEffect(() => {
+    if (!savedFlash) return;
+    const t = setTimeout(() => setSavedFlash(false), 2500);
+    return () => clearTimeout(t);
+  }, [savedFlash]);
 
   useEffect(() => {
     const env = getSupabaseEnv();
@@ -65,7 +79,7 @@ export default function PrototypeLayout({ children }: { children: React.ReactNod
     return (
       <main className="page space-y-3">
         <h1 className="text-2xl font-bold">会社の登録がまだです</h1>
-        <p className="text-muted">このアカウントには、まだ会社がひもづいていません。コタムの担当者にお知らせください。</p>
+        <p className="text-muted">このアカウントには、まだ会社がひもづいていません。お問い合わせ窓口にお知らせください。</p>
       </main>
     );
   }
@@ -86,7 +100,7 @@ export default function PrototypeLayout({ children }: { children: React.ReactNod
           {remoteMode ? (
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm text-muted" role="status" aria-live="polite">
-                {sync.saving ? "保存しています…" : sync.loaded ? "保存しました" : sync.error ? "読み込めませんでした" : "読み込んでいます…"}
+                {sync.saving ? "保存しています…" : sync.error ? "読み込めませんでした" : !sync.loaded ? "読み込んでいます…" : savedFlash ? "✓ 保存しました" : ""}
               </span>
               {orgs.length > 1 && (
                 <label className="flex items-center gap-1 text-sm">
@@ -124,16 +138,17 @@ export default function PrototypeLayout({ children }: { children: React.ReactNod
             </button>
           )}
         </div>
-        <nav className="mx-auto max-w-6xl overflow-x-auto px-4 sm:px-6" aria-label="試作の画面">
-          <ul className="flex gap-1">
-            {NAV.map((n) => {
+        {/* スマホでは2段に折り返し、右側が隠れないようにする（2026-12-13「書く記事を決める」から右が見えなかった） */}
+        <nav className="mx-auto max-w-6xl px-4 sm:px-6" aria-label="画面の切りかえ">
+          <ul className="flex flex-wrap gap-x-1">
+            {nav.map((n) => {
               const active = n.href === "/prototype" ? pathname === n.href : pathname.startsWith(n.href);
               return (
                 <li key={n.href}>
                   <Link
                     href={n.href}
                     aria-current={active ? "page" : undefined}
-                    className={`inline-block whitespace-nowrap border-b-2 px-3 py-2 text-sm ${active ? "border-brand font-semibold text-brand-dark" : "border-transparent text-muted"}`}
+                    className={`inline-block whitespace-nowrap border-b-2 px-2 py-2 text-sm sm:px-3 ${active ? "border-brand font-semibold text-brand-dark" : "border-transparent text-muted"}`}
                   >
                     {n.label}
                   </Link>

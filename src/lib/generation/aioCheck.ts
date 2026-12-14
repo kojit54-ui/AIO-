@@ -11,6 +11,9 @@ import { type AiProvider, type AiUsage, failureReason } from "@/lib/ai/provider"
 import { parseBodyResult } from "@/lib/ai/prompt";
 import { fromArticle, toAioCheck, toArticle } from "@/lib/remote/mapping";
 import { applyAction } from "@/lib/workflow";
+import { ensureQuestions, keepAnswered } from "@/lib/aioCheck";
+import { factRows } from "@/lib/facts/autoConfirm";
+import type { AioCheckKey } from "@/types/domain";
 import { loadGenerationContext, TIMEOUT_MS } from "./server";
 
 type Outcome<T> = ({ ok: true } & T) | { ok: false; status: number; code: string; message: string };
@@ -18,8 +21,8 @@ const fail = (status: number, code: string, message: string) => ({ ok: false as 
 
 const START_ERRORS: Record<string, [number, string]> = {
   busy: [409, "同じ会社でAIが作業している途中です。終わってからもう一度お試しください"],
-  limit_reached: [429, "この記事でAIOのチェックができる回数を使い切りました。コタムにご相談ください"],
-  budget_exceeded: [429, "今月はAIを使えなくなっています。コタムにご連絡ください"],
+  limit_reached: [429, "この記事でAIOのチェックができる回数を使い切りました。サポート窓口にご相談ください"],
+  budget_exceeded: [429, "今月はAIを使えなくなっています。サポート窓口にご連絡ください"],
   // お試しもご契約も切れた会社（DBの guard_billing）
   billing_inactive: [402, "ご契約が終わっているため、AIを使えません。マイページの「お支払い」をご確認ください"],
   invalid_input: [400, "入力の内容を確認してください"],
@@ -27,8 +30,8 @@ const START_ERRORS: Record<string, [number, string]> = {
 };
 
 const FAIL_MESSAGES: Record<string, string> = {
-  auth: "チェック役のAIのキーが使えません。コタムにご連絡ください",
-  billing: "AIのクレジット残高が足りません。コタムにご連絡ください",
+  auth: "チェック役のAIのキーが使えません。サポート窓口にご連絡ください",
+  billing: "AIのクレジット残高が足りません。サポート窓口にご連絡ください",
   rate_limited: "AIの利用上限に達しました。少し待ってからもう一度お試しください",
   timeout: "時間内に終わりませんでした。もう一度お試しください",
 };
@@ -115,16 +118,28 @@ export async function runAioCheck(deps: Deps, req: { articleId: string; idempote
   let usage: AiUsage = { inputTokens: 0, outputTokens: 0 };
   try {
     const { count } = await admin.from("fact_checks").select("id", { count: "exact", head: true }).eq("version_id", base.id).eq("status", "unchecked");
+    // この版が、前のチェックの答えを書き込んで作った版なら、答えた項目と答えを引き継ぐ
+    const { data: prevRow } = await admin.from("aio_checks").select("*").eq("result_version_id", base.id).order("created_at", { ascending: false }).limit(1).maybeSingle();
+    const prev = prevRow ? toAioCheck(prevRow) : null;
+    const prevQa = prev
+      ? prev.questions.flatMap((q) => {
+          const a = prev.answers.find((x) => x.questionId === q.id);
+          return a && !a.unknown && a.text.trim() ? [{ key: q.key, question: q.text, answer: a.text.trim() }] : [];
+        })
+      : [];
     const input = buildGenerationInput(b.loaded.ctx);
     const res = await deps.provider.complete({
       kind: "aio_check",
       system: AIO_CHECK_SYSTEM_PROMPT,
-      user: buildAioCheckPrompt(input, { title: base.title, body: base.body }, count ?? 0),
+      user: buildAioCheckPrompt(input, { title: base.title, body: base.body }, count ?? 0, prevQa.map(({ question, answer }) => ({ question, answer }))),
       maxOutputTokens: 4000,
       signal,
     });
     usage = res.usage;
-    const r = parseAioCheck(res.text);
+    const parsed = parseAioCheck(res.text);
+    // 答えた項目は「足りない」に戻さず、足りない項目には必ず答える欄（質問）をつける（2026-12-13 点数の上げ方が行き止まりだった）
+    const items = keepAnswered(parsed.items, new Set<AioCheckKey>(prevQa.map((x) => x.key)));
+    const r = { ...parsed, items, questions: ensureQuestions(items, parsed.questions.filter((q) => items.some((i) => i.key === q.key && !i.ok))) };
     const { data: saved, error } = await admin
       .from("aio_checks")
       .insert({
@@ -203,7 +218,11 @@ export async function applyAioCheck(deps: Deps, req: { articleId: string; checkI
       .single();
     if (saveError || !saved) throw new Error("version insert failed");
     if (r.factChecks.length) {
-      await admin.from("fact_checks").insert(r.factChecks.map((c) => ({ version_id: saved.id, organization_id: b.article.organizationId, excerpt: c.excerpt, kind: c.kind })));
+      // 答えのとおりの数字は、はじめから確認済み（AIOのチェックで答えた内容も含める）
+      const sources = [...b.loaded.answerSources, ...check.answers.filter((a) => !a.unknown).map((a) => a.text)];
+      await admin
+        .from("fact_checks")
+        .insert(factRows(r.factChecks, sources).map((c) => ({ version_id: saved.id, organization_id: b.article.organizationId, excerpt: c.excerpt, kind: c.kind, ...(c.status ? { status: c.status, location: c.location } : {}) })));
     }
     for (let attempt = 0; attempt < 2; attempt++) {
       const { data: fresh } = await admin.from("articles").select("*").eq("id", b.article.id).single();

@@ -84,6 +84,20 @@ export default function StrengthBookPage() {
     };
   }, [remoteMode, orgId]);
 
+  // 会社のことに答えてあって帳面が空なら、開いたときに答えから下書きを作る（8問答えたのに帳面が空のままだった。2026-12-13）
+  const hearingAnswered = Object.values(grow.answers).some((a) => a.text.trim() && !a.draft);
+  const [autoDrafted, setAutoDrafted] = useState(false);
+  useEffect(() => {
+    if (!saved || autoDrafted || busy || !hearingAnswered || !isEmptyBook(saved.book)) return;
+    const t = setTimeout(() => {
+      setAutoDrafted(true);
+      void draft();
+    }, 0);
+    return () => clearTimeout(t);
+    // draft は毎回作り直される関数なので、依存に入れない
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [saved, autoDrafted, busy, hearingAnswered]);
+
   const gaps = useMemo(() => bookGaps(book), [book]);
   const gap = gaps[0] ?? null;
   const score = bookScore(book);
@@ -338,7 +352,8 @@ export default function StrengthBookPage() {
           <pre className="mt-3 whitespace-pre-wrap break-words text-sm text-muted">{bookToPrompt(normalizeBook(book)) || "まだ何も書かれていません"}</pre>
         </details>
 
-        <div className="sticky bottom-3 z-10 flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-surface/95 p-3 shadow-lg backdrop-blur">
+        {/* 直した所があるときだけ下に貼りつける。いつも貼りつくと、スマホで入力欄が隠れた（2026-12-13） */}
+        <div className={`${dirty ? "sticky bottom-3 z-10 shadow-lg" : ""} flex flex-wrap items-center gap-3 rounded-2xl border border-line bg-surface/95 p-3 backdrop-blur`}>
           <button type="submit" className="btn-primary" disabled={!!busy || (!dirty && inUse)}>
             {busy === "save" ? "保存しています…" : "保存して、AIに使ってもらう"}
           </button>

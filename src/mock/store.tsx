@@ -226,7 +226,7 @@ function createApi(
     const db = getDb();
     const org = db.organizations.find((o) => o.id === orgId)!;
     if (org.generationsUsedThisMonth >= org.monthlyGenerationLimit) {
-      throw new ApiError("limit_reached", "今月、AIで文章を作れる回数を使い切りました。コタムにご相談ください");
+      throw new ApiError("limit_reached", "今月、AIで文章を作れる回数を使い切りました。サポート窓口にご相談ください");
     }
     await delay(1600);
     if (getSim().generationError) {
@@ -458,6 +458,15 @@ function createApi(
       await delay(200);
       const db = getDb();
       commit({ ...db, factChecks: db.factChecks.map((f) => (f.id === factCheckId ? { ...f, status } : f)) });
+    },
+
+    /** まとめて確かめる（1つずつ25回押させない。2026-12-13） */
+    async setFactChecks(factCheckIds: string[], status: FactCheckStatus) {
+      requireUser();
+      await delay(200);
+      const db = getDb();
+      const ids = new Set(factCheckIds);
+      commit({ ...db, factChecks: db.factChecks.map((f) => (ids.has(f.id) ? { ...f, status } : f)) });
     },
 
     async requestReview(articleId: string) {

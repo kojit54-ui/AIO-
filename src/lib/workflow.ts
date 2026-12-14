@@ -18,9 +18,9 @@ export class TransitionError extends Error {
 
 export const STATUS_LABEL: Record<ArticleStatus, string> = {
   drafting: "書いている",
-  in_review: "コタムが確認中",
+  in_review: "担当が確認中",
   changes_requested: "直してほしい所あり",
-  approved: "コタムのOK",
+  approved: "担当のOK",
   published: "ブログに載せた",
 };
 
@@ -51,9 +51,9 @@ export function applyAction(article: Article, action: ArticleAction, role: Role,
       return next;
     }
     case "request_review": {
-      if (role !== "client_member") throw new TransitionError("forbidden", "コタムに見てもらう依頼は、会社の担当の方が行います");
+      if (role !== "client_member") throw new TransitionError("forbidden", "担当に見てもらう依頼は、会社の担当の方が行います");
       if (article.status !== "drafting" && article.status !== "changes_requested") {
-        throw new TransitionError("invalid_state", "今はコタムに見てもらう依頼ができません");
+        throw new TransitionError("invalid_state", "今は担当に見てもらう依頼ができません");
       }
       next.status = "in_review";
       next.reviewRequestedVersionId = article.currentVersionId;
@@ -80,7 +80,7 @@ export function applyAction(article: Article, action: ArticleAction, role: Role,
       if (article.status === "approved") {
         next.publishedWithoutApproval = false;
       } else if (policy === "required") {
-        throw new TransitionError("approval_required", "この会社では、コタムのOKが出た記事だけをブログに載せられます");
+        throw new TransitionError("approval_required", "この会社では、担当のOKが出た記事だけをブログに載せられます");
       } else if (article.status === "drafting") {
         next.publishedWithoutApproval = true;
       } else {

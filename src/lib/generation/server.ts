@@ -13,6 +13,7 @@ import { FOLLOW_UP_QUESTION, PREVIOUS_CASE_QUESTION, QUESTIONS } from "@/mock/da
 import { PLAN_QUESTIONS, planOf } from "@/lib/articlePlan";
 import { ARTICLES_PER_MONTH_MAX } from "@/lib/articleQuota";
 import { normalizeBook } from "@/lib/strength/book";
+import { factRows } from "@/lib/facts/autoConfirm";
 import { buildKnowledge, editPairs, pickKnowledge, type KnowledgeItem, type PastArticle } from "@/lib/growth/knowledge";
 import { type HearingAnswer } from "@/prototype/growth";
 import { answerFromDb, type HearingAnswerRow } from "@/prototype/remote";
@@ -38,8 +39,8 @@ const START_ERRORS: Record<string, [number, string]> = {
   // 記事の本数（毎月10本まで）。回数の上限より先に見る（どちらも limit_reached として返す）
   article_limit: [429, `今月は記事を${ARTICLES_PER_MONTH_MAX}本作りました。新しい記事は来月から作れます。今月の記事の書き直しはできます`],
   busy: [409, "同じ会社で文章を作っている途中です。終わってからもう一度お試しください"],
-  limit_reached: [429, "今月の生成回数の上限に達しました。コタムにご相談ください"],
-  budget_exceeded: [429, "今月は新しい文章を作れなくなっています。コタムにご連絡ください"],
+  limit_reached: [429, "今月の生成回数の上限に達しました。サポート窓口にご相談ください"],
+  budget_exceeded: [429, "今月は新しい文章を作れなくなっています。サポート窓口にご連絡ください"],
   // お試しもご契約も切れた会社（DBの guard_billing）
   billing_inactive: [402, "ご契約が終わっているため、AIを使えません。マイページの「お支払い」をご確認ください"],
   invalid_input: [400, "入力の内容を確認してください"],
@@ -213,9 +214,10 @@ export async function runGeneration(
       .single();
     if (saveError || !saved) throw new Error("version insert failed");
     if (checks.length) {
+      // 答えのとおりの数字は、はじめから確認済みにする（src/lib/facts/autoConfirm.ts）
       await admin
         .from("fact_checks")
-        .insert(checks.map((c) => ({ version_id: saved.id, organization_id: orgId, excerpt: c.excerpt, kind: c.kind })));
+        .insert(factRows(checks, loaded.answerSources).map((c) => ({ version_id: saved.id, organization_id: orgId, excerpt: c.excerpt, kind: c.kind, ...(c.status ? { status: c.status, location: c.location } : {}) })));
     }
 
     // 記事の状態は画面と同じ規則（src/lib/workflow.ts）で進める。読み直して1回だけやり直す
@@ -248,8 +250,8 @@ export async function runGeneration(
 
 /** 画像の提案の作り直しで、失敗の種類ごとに画面へ出す文 */
 const IDEA_ERRORS: Record<string, string> = {
-  auth: "画像の提案役のAIのキーが使えません。コタムにご連絡ください",
-  billing: "画像の提案役のAI（Google）のクレジット残高が足りません。コタムにご連絡ください",
+  auth: "画像の提案役のAIのキーが使えません。サポート窓口にご連絡ください",
+  billing: "画像の提案役のAI（Google）のクレジット残高が足りません。サポート窓口にご連絡ください",
   rate_limited: "AIの利用上限に達しました。少し待ってからもう一度お試しください",
   timeout: "時間内に画像の提案を作れませんでした。もう一度お試しください",
   truncated: "画像の提案を作れませんでした（AIの返事が途中で切れました）。もう一度お試しください",
@@ -384,7 +386,16 @@ export async function loadGenerationContext(db: SupabaseClient, articleRow: Reco
     knowledge,
     strengthBook: !bookRes?.error && bookRes?.data?.confirmed_at ? normalizeBook(bookRes.data.book) : null,
   };
-  return { ok: true as const, ctx, org, theme, base, answers };
+  // お客様が自分で答えた文（記事の質問・会社のこと・AIOのチェックの答え）。答えのとおりの数字を確認済みにするのに使う
+  const answerSources = [
+    ...answers.filter((a) => !a.unknown).map((a) => a.text),
+    ...((hearingRes.data ?? []) as HearingAnswerRow[]).flatMap((r) => {
+      const h = answerFromDb(r);
+      return [h.text, ...h.followUps.map((f) => f.answer)];
+    }),
+    ...((aioRes.data ?? []) as { answers: Answer[] | null }[]).flatMap((c) => (c.answers ?? []).filter((x) => !x.unknown).map((x) => x.text)),
+  ].filter((t) => t?.trim());
+  return { ok: true as const, ctx, org, theme, base, answers, answerSources };
 }
 
 /** 会社の知識を集める。どれかが読めなくても、読めた分だけで作る（記事づくりは止めない） */

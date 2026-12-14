@@ -89,8 +89,8 @@ describe("キーワードの提案", () => {
   it("3つの提案を作り、柱とクラスターにヒアリングの言葉を使う", () => {
     const ps = sampleProposals(full);
     expect(ps).toHaveLength(3);
-    expect(ps[0].pillar.keyword).toContain("さくら市");
-    expect(ps[0].pillar.keyword).toContain("内窓の取り付け");
+    expect(ps[0].pillar.keyword).toContain("〇〇市");
+    expect(ps[0].pillar.keyword).toContain("図面のない部品の作り直し");
     for (const p of ps) {
       expect(p.clusters.length).toBeGreaterThanOrEqual(3);
       expect(new Set([p.pillar.id, ...p.clusters.map((c) => c.id)]).size).toBe(p.clusters.length + 1);

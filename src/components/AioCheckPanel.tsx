@@ -101,7 +101,7 @@ function CountUp({ to }: { to: number }) {
 const scoreTone = (score: number) => (score >= 85 ? "text-ok" : score >= 60 ? "text-brand-dark" : "text-ink");
 
 /** いまの点数（100点満点）と、点数を上げるには。関門ではなく、目安として見せる */
-export function ScoreCard({ s, delta, compact = false }: { s: ArticleScore; delta?: number | null; compact?: boolean }) {
+export function ScoreCard({ s, delta, compact = false, onRaise, raiseLabel }: { s: ArticleScore; delta?: number | null; compact?: boolean; onRaise?: () => void; raiseLabel?: string }) {
   return (
     <div className="space-y-2 rounded-2xl bg-canvas p-3" aria-live="polite">
       <div className="flex flex-wrap items-end justify-between gap-2">
@@ -144,6 +144,16 @@ export function ScoreCard({ s, delta, compact = false }: { s: ArticleScore; delt
             ))}
           </ul>
           {s.tips.length > 3 && <p className="text-xs text-muted">ほかに{s.tips.length - 3}つあります（下の一覧の「！」）。</p>}
+          {s.tips.some((t) => t.key === "facts") && <p className="text-xs text-muted">「数字・実績の確かさ」は、右の「確かめる」で数字を確かめると上がります。</p>}
+          {/* 「点数を上げるには」に答える欄が無く、行き止まりだった（2026-12-13）。押せば必ず答える欄が開く */}
+          {onRaise && s.tips.some((t) => t.key !== "facts") && (
+            <button type="button" className="btn-primary w-full" onClick={onRaise}>
+              {raiseLabel ?? "質問に答えて、点数を上げる"}
+              <span className="inline-block animate-nudge" aria-hidden>
+                →
+              </span>
+            </button>
+          )}
         </div>
       )}
       <p className="text-xs text-muted">点数が低くても、ブログには載せられます。</p>
@@ -151,13 +161,13 @@ export function ScoreCard({ s, delta, compact = false }: { s: ArticleScore; delt
   );
 }
 
-function CheckResult({ check, applied, delta }: { check: AioCheck; applied: boolean; delta: number | null }) {
+function CheckResult({ check, applied, delta, onRaise, raiseLabel }: { check: AioCheck; applied: boolean; delta: number | null; onRaise?: () => void; raiseLabel?: string }) {
   // 答えを書き足した項目は、書き足したことが分かるようにする
   const items = effectiveItems(check, applied);
   const s = articleScore(check, applied);
   return (
     <div className="space-y-3">
-      <ScoreCard s={s} delta={delta} />
+      <ScoreCard s={s} delta={delta} onRaise={onRaise} raiseLabel={raiseLabel} />
       {check.summary && !applied && <p className="text-sm">{check.summary}</p>}
       {check.isSample && <p className="text-xs text-warn">サンプル（AIは未接続）</p>}
       <p className="text-sm font-bold">
@@ -501,19 +511,19 @@ export function AioCheckPanel({ ctl, isCoach, dirty }: { ctl: AioCheckControl; i
               <Shiori mood={applied ? "welldone" : "right"} className="h-24 w-auto shrink-0" />
               <p className="mb-3 text-sm font-bold">
                 {applied ? "答えを記事に書き込みました。読んで、自分の言葉になっているか確かめてください。" : "チェック完了！このままブログに載せられます。"}
-                {!isCoach && articleScore(forCurrent, applied).score < 100 && " もう一度チェックすると、残りの項目もAIが質問して、さらに点数を上げられます。"}
+                {!isCoach && articleScore(forCurrent, applied).tips.some((t) => t.key !== "facts") && " 下のボタンで、残りの項目の質問に答えると、さらに点数を上げられます。"}
               </p>
             </div>
           )}
-          <CheckResult check={forCurrent} applied={applied} delta={applied ? scoreOf(effectiveItems(forCurrent, true)) - scoreOf(forCurrent.items) : (() => {
+          <CheckResult
+            check={forCurrent}
+            applied={applied}
+            onRaise={isCoach || busy !== null || dirty ? undefined : forCurrent.status === "asking" ? () => ctl.setAskOpen(true) : run}
+            raiseLabel={forCurrent.status === "asking" ? `AIからの質問に答える（${forCurrent.questions.length}問）` : "残りの項目の質問を出してもらう（30秒ほど）"}
+            delta={applied ? scoreOf(effectiveItems(forCurrent, true)) - scoreOf(forCurrent.items) : (() => {
             const prev = previousScore(checks, forCurrent.articleId, forCurrent.id);
             return prev == null ? null : articleScore(forCurrent, false).score - prev;
           })()} />
-          {forCurrent.status === "asking" && !isCoach && (
-            <button type="button" className="btn-primary w-full" onClick={() => ctl.setAskOpen(true)}>
-              AIからの質問に答える（{forCurrent.questions.length}問）
-            </button>
-          )}
           {(isCoach || forCurrent.status === "done") && <QaLog check={forCurrent} />}
           {!isCoach && forCurrent.status === "done" && (
             <button type="button" className="btn-secondary w-full" disabled={busy !== null || dirty} onClick={run}>

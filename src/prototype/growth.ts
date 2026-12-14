@@ -29,6 +29,11 @@ export interface HearingQuestion {
   tip: string;
   /** 答えが短いときに返す深掘りの質問（順に使う） */
   deepDives: string[];
+  /**
+   * AIが深掘りで聞いてよい範囲。ほかの質問と同じこと（値段と日数など）をくり返し聞かないように、質問ごとに受け持ちを分ける
+   * （2026-12-13「値段と日数」を5回聞かれた）。無ければ深掘りしない
+   */
+  focus?: string;
 }
 
 export const HEARING_QUESTIONS: HearingQuestion[] = [
@@ -36,64 +41,80 @@ export const HEARING_QUESTIONS: HearingQuestion[] = [
     id: "business",
     label: "どんなお仕事をしていますか",
     aio: "entity",
-    example: "例：戸建て住宅のリフォーム。断熱、水回り、手すりの取り付けが多い",
+    example: "例：金属部品の切削加工。旋盤とマシニングで、試作や1個からの部品が多い",
     tip: "初めて会う人に30秒で説明するつもりで。業界の言葉でなくて大丈夫です。",
-    deepDives: ["いちばん依頼が多いお仕事は何ですか", "このお仕事をしていて、いちばんうれしいのはどんなときですか", "反対に、受けていないお仕事はありますか"],
+    deepDives: ["いちばん依頼が多いお仕事は何ですか", "反対に、受けていないお仕事はありますか"],
+    focus: "受けている仕事と受けていない仕事の範囲、いちばん多い依頼、使っている設備や材料",
   },
   {
     id: "services",
     label: "これから特に売りたい商品やサービスは何ですか",
     aio: "action",
-    example: "例：内窓の取り付け、浴室の断熱リフォーム",
+    example: "例：図面のない部品の作り直し、試作品の小ロット加工",
     tip: "2〜3個までで大丈夫です。利益が出やすいもの、もっと知ってほしいものを優先してください。",
-    deepDives: ["それを選んだお客様は、最初にどんな困りごとを話されますか", "おおよその価格帯や工期を教えてください（書ける範囲で）"],
+    deepDives: ["それを選んだお客様は、最初にどんな困りごとを話されますか", "おおよその価格や日数、何個からかを教えてください（書ける範囲で）"],
+    focus: "その商品やサービスの価格の目安・日数・何個から受けるか・頼むまでの流れ（価格と日数を聞くのはこの質問だけ）",
   },
   {
     id: "customers",
     label: "どんなお客様が多いですか",
     aio: "qa",
-    example: "例：市内の60代のご夫婦。子どもが独立して、家を住みやすくしたい",
+    example: "例：近くの工場の設備保全の担当者。古い機械の部品が壊れて、メーカーにもう無いと言われて困っている",
     tip: "実際によく来るお客様の中で、うちがいちばん力になれる人を1人思い浮かべてください。業種や年代、規模、きっかけなど。「どなたでも」より、1人にしぼるほうが選ばれます。",
     deepDives: ["そのお客様は、何がきっかけで相談に来られますか", "依頼の前に、どんなことで迷われたり、不安に思われたりしていましたか"],
+    focus: "いちばん力になれるお客様の業種・規模・相談のきっかけ・依頼の前の迷いや不安",
   },
   {
     id: "area",
     label: "お仕事をしている地域はどこですか",
     aio: "entity",
-    example: "例：さくら市と、となりの南町・北町",
+    example: "例：〇〇市と、となりの△△町。部品を送ってもらえれば全国",
     tip: "市や町の名前で。検索されるときの地名になります。",
     deepDives: ["特に力を入れたい地域はありますか"],
+    focus: "特に力を入れたい地域、遠くのお客様の受け方（送ってもらう・出張など）",
   },
   {
     id: "strengths",
     label: "ほかの会社ではなく、選ばれる理由は何ですか",
     aio: "experience",
-    example: "例：一級建築士が現地調査から工事の管理まで担当する。工事後の点検が無料",
+    example: "例：職人が3人いて、細かい精度の仕上げが得意。急ぎの1個にも応えている",
     tip: "お客様に言われてうれしかった言葉を思い出すと書きやすいです。「丁寧」「親身」だけでなく、何をしているか・なぜそう言えるか・数字（年数や件数）まで書けると、ほかの会社との違いが伝わります。",
     deepDives: ["その強みが伝わったお客様の、具体的なエピソードを1つ教えてください", "そのとき、お客様はどんな言葉をかけてくれましたか", "その強みを数字で表せますか（年数、件数など）"],
+    focus: "強みが伝わった実際の1件（いつ・どんな相談・どうなった）、そのときのお客様の言葉、そう言える根拠と数字（年数・件数）",
   },
   {
     id: "competitors",
     label: "よく比べられる会社やサービスはありますか",
     aio: "comparison",
-    example: "例：大手のリフォームチェーン、ホームセンターの工事受付",
+    example: "例：大きな加工会社、ネットで注文できる加工サービス",
     tip: "会社名でなくても、「ネットの格安業者」のような書き方で大丈夫です。",
     deepDives: ["比べられたとき、お客様はどこを気にされますか"],
+    focus: "比べられたときにお客様が気にする点と、この会社との違い",
   },
   {
     id: "faq",
     label: "お客様からよく聞かれる質問は何ですか",
     aio: "qa",
-    example: "例：工事中も住めますか／補助金は使えますか／どのくらい暖かくなりますか",
+    example: "例：図面がなくても頼めますか／1個だけでも作ってもらえますか／どのくらいで届きますか",
     tip: "そのまま記事のテーマになります。思いつくだけ箇条書きで並べてください。",
     deepDives: ["その中で、答えるのにいちばん時間がかかる質問はどれですか"],
+    focus: "よく聞かれる質問のうち、答えるのに時間がかかるもの（答えの中身は記事で聞くので、質問を集めることに絞る）",
   },
   {
     id: "avoid",
     label: "記事で使ってほしくない言葉や、気をつけることはありますか",
     aio: "trust",
-    example: "例：「業界最安」「絶対」は使わない。お客様の名前は出さない",
+    example: "例：「業界最安」「絶対」は使わない。取引先の会社名は出さない",
     tip: "無ければ「特になし」で大丈夫です。",
+    deepDives: [],
+  },
+  {
+    // 問い合わせ先は最後のAIOのチェックで初めて聞かれていた（2026-12-13 お客様役の通し）。最初に聞いて、記事の最後の「ご相談はこちら」に使う
+    id: "contact",
+    label: "お問い合わせを受ける方法を教えてください（電話・フォーム・メールなど）",
+    aio: "action",
+    example: "例：電話 000-000-0000（平日8時〜17時）、ホームページのお問い合わせフォーム",
+    tip: "記事の最後の「ご相談はこちら」に載せます。載せたくないものは書かなくて大丈夫です。",
     deepDives: [],
   },
 ];
@@ -107,6 +128,29 @@ export interface HearingAnswer {
   draft?: boolean;
   /** AIが「もう深掘りは要らない」と決めたか、深掘りを飛ばした */
   deepDiveDone?: boolean;
+  /** 最後に答えを決めた時刻（DBの updated_at、この画面で答えたときはその時刻）。記事のセットが古くなったかを見る */
+  updatedAt?: string;
+}
+
+/** 決まった答え（書きかけでない）のうち、いちばん新しい時刻。無ければ null */
+export function latestAnswerAt(answers: Record<string, HearingAnswer>): string | null {
+  return Object.values(answers)
+    .filter((a) => !NOT_FOR_PROPOSALS.includes(a.questionId))
+    .reduce<string | null>((m, a) => (!a.draft && a.updatedAt && (!m || a.updatedAt > m) ? a.updatedAt : m), null);
+}
+/** 記事のセットの中身に関わらない問い（変えても、選び直しをすすめない） */
+const NOT_FOR_PROPOSALS = ["avoid", "contact"];
+
+/**
+ * 会社のことの答えが、記事のセットやおすすめを作ったあとに変わったか。
+ * 端末とサーバーの時計のずれで作り直しをくり返さないよう、1分の幅を見る（2026-12-13 答え直しても前の会社のおすすめのままだった）
+ */
+export function answersNewerThan(answers: Record<string, HearingAnswer>, at: string | null | undefined): boolean {
+  const latest = latestAnswerAt(answers);
+  if (!latest || !at) return false;
+  const a = Date.parse(latest);
+  const b = Date.parse(at);
+  return Number.isFinite(a) && Number.isFinite(b) && a - b > 60_000;
 }
 
 export interface HearingFollowUp {
@@ -308,6 +352,8 @@ export interface KeywordRow extends KeywordIdea {
 export interface KeywordPlan {
   proposalId: string;
   rows: KeywordRow[];
+  /** 選んだ時刻（本物のデータのとき） */
+  chosenAt?: string;
 }
 
 /**
@@ -456,4 +502,25 @@ export function hearingCheer({ remaining, deepNo, count }: { remaining: number; 
     `いいペースです。あと${remaining}問です`,
   ];
   return lines[count % lines.length];
+}
+
+/**
+ * 記事の質問のうち、会社のこと（ヒアリング）ですでに答えてもらった内容。記事の質問の前に「前はこう伺いました」と出し、
+ * 押すだけで答えに入れられるようにする（2026-12-13 値段と日数・事例を何度も聞かれた）。無ければ null
+ */
+const CARRY_FROM: Record<string, { from: string; followUpsOnly?: boolean; label: string }> = {
+  a1: { from: "strengths", followUpsOnly: true, label: "「選ばれる理由」で話してくれた事例" },
+  a8: { from: "strengths", label: "「選ばれる理由」の答え" },
+  a7: { from: "services", label: "「売りたい商品やサービス」で教えてくれた値段・日数" },
+  a5: { from: "contact", label: "「お問い合わせを受ける方法」の答え" },
+};
+
+export function hearingCarry(questionId: string, answers: Record<string, HearingAnswer>): { label: string; text: string } | null {
+  const c = CARRY_FROM[questionId];
+  const a = c ? answers[c.from] : undefined;
+  if (!c || !a || a.draft || !a.text.trim()) return null;
+  const more = a.followUps.filter((f) => !f.pending && f.answer.trim()).map((f) => f.answer.trim());
+  const lines = c.followUpsOnly ? more : [a.text.trim(), ...more];
+  const text = cutText(lines.join("\n"), 600).trim();
+  return text ? { label: c.label, text } : null;
 }

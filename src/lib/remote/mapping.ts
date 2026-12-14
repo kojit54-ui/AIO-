@@ -140,6 +140,7 @@ export const toFactCheck = (r: Row): FactCheck => ({
   excerpt: r.excerpt,
   kind: r.kind,
   status: r.status,
+  ...(r.location?.auto === "answers" ? { auto: true } : {}),
 });
 
 export const toReview = (r: Row): Review => ({

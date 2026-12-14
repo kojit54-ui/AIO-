@@ -58,7 +58,7 @@ export default function MyPage() {
         <p className="break-all text-lg font-bold">{email ?? "…"}</p>
         <p className="text-sm text-muted">
           ログインのメールは、このアドレスに届きます。
-          {org ? "変えたいときは、コタムの担当者にお知らせください。" : "Googleでログインするときも、このアドレスのアカウントを選んでください。"}
+          {org ? "変えたいときは、担当者にお知らせください。" : "Googleでログインするときも、このアドレスのアカウントを選んでください。"}
         </p>
       </section>
 

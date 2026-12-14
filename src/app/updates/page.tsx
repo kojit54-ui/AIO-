@@ -13,7 +13,7 @@ export default function UpdatesPage() {
         ホームへ戻る
       </Link>
       <h1 className="text-2xl font-black sm:text-3xl">新しくなったこと</h1>
-      <ShioriTalk mood="point" lines={["このサービスは、毎週のように良くしています。", "使ってみて困ったことがあれば、コタムの担当者に教えてくださいね。"]} />
+      <ShioriTalk mood="point" lines={["このサービスは、毎週のように良くしています。", "使ってみて困ったことがあれば、担当者に教えてくださいね。"]} />
       <ol className="space-y-3">
         {UPDATES.map((u, i) => (
           <li key={u.id} className="card animate-rise space-y-1" style={{ animationDelay: `${Math.min(i, 6) * 0.05}s` }}>

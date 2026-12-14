@@ -356,7 +356,9 @@ function changeRow(rowId: string, patch: { status?: RowStatus; parked?: boolean 
 }
 
 export const growActions = {
-  saveAnswer(answer: HearingAnswer) {
+  saveAnswer(input: HearingAnswer) {
+    // 決まった答えには時刻をつける（記事のセットが古くなったかを見るため。DBには送らない）
+    const answer: HearingAnswer = input.draft ? input : { ...input, updatedAt: new Date().toISOString() };
     const r = remote;
     if (!r) {
       const s = load();
@@ -393,12 +395,14 @@ export const growActions = {
    * コタムからの提案を新しく作ってもらう（本物のデータのときだけ）。できた提案はDBに残り、同じ会社の画面に出る。
    * auto のときは、その会社でまだ1回も頼んでいなければ頼む（画面を開いただけで何度も作らない）
    */
-  requestProposals(opts: { auto?: boolean } = {}) {
+  requestProposals(opts: { auto?: boolean; stamp?: string | null } = {}) {
     const r = remote;
     if (!r || sync.proposing) return;
     if (opts.auto) {
-      if (autoProposed.has(r.organizationId)) return;
-      autoProposed.add(r.organizationId);
+      // 答えが変わったら（stamp が変わったら）、もう一度だけ自動で作る
+      const key = `${r.organizationId}:${opts.stamp ?? ""}`;
+      if (autoProposed.has(key)) return;
+      autoProposed.add(key);
     }
     setSync({ proposing: true });
     // 先に並んでいる答えの保存が終わってから頼む（サーバーはDBの答えを読む）。あとの保存は待たせない

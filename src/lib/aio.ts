@@ -11,7 +11,7 @@ import type { AioPoint } from "@/types/domain";
  */
 export const AIO_POINTS: Record<AioPoint, { label: string; why: string; people: string; stage: ChosenStage; cheer: string }> = {
   experience: {
-    label: "体験（一次情報）",
+    label: "実際にあった仕事の話",
     why: "AIは一般論よりも、その会社にしかない体験を紹介したがります。ほかの会社には書けない、いちばんの武器です。",
     people: "読んだ人が「うちと同じ悩みだ。ここなら分かってくれる」と思えます。",
     stage: "ai",
@@ -39,14 +39,14 @@ export const AIO_POINTS: Record<AioPoint, { label: string; why: string; people: 
     cheer: "お客様の質問が集まりました。そのままAIに聞かれる質問です。",
   },
   comparison: {
-    label: "比べる材料",
+    label: "ほかとの違い",
     why: "「どこに頼むか」で迷っている人は、AIに違いや選び方を聞きます。比べる材料があると、選ばれる理由が伝わります。",
     people: "ほかと比べた違いが分かると、「ここにしよう」と決めてもらえます。",
     stage: "people",
     cheer: "選ばれる理由がはっきりしてきました。比べて迷っている人に届きます。",
   },
   expertise: {
-    label: "プロの知見",
+    label: "プロならではの注意点",
     why: "注意点やよくある誤解は、プロだから書けることです。AIは信頼できる情報源として扱いやすくなります。",
     people: "プロの注意点は、「この人なら任せられる」という安心になります。",
     stage: "ai",
@@ -60,14 +60,14 @@ export const AIO_POINTS: Record<AioPoint, { label: string; why: string; people: 
     cheer: "心が動く材料です！読んだ人が「この人に頼みたい」と思える記事になります。",
   },
   action: {
-    label: "次の一歩",
+    label: "読んだ人にしてほしいこと",
     why: "AIに紹介されて来た人が、迷わず問い合わせできるようにします。ここが売上につながる出口です。",
     people: "連絡のしかたがすぐ分かれば、「頼みたい」と思った気持ちのまま問い合わせてもらえます。",
     stage: "people",
     cheer: "出口ができました。読んだ人が問い合わせしやすくなります。",
   },
   trust: {
-    label: "信頼",
+    label: "信頼できる書き方",
     why: "大げさな言葉や根拠のない言い切りは、読む人にもAIにも信頼されにくくなります。正確さが紹介される近道です。",
     people: "正直な言葉の記事は、読んだ人に信頼されて、選ばれる理由になります。",
     stage: "people",
@@ -80,5 +80,19 @@ export function collectedAio(questions: { id: string; aio?: AioPoint }[], answer
   return [...new Set(questions.filter((q) => q.aio && answered(q.id)).map((q) => q.aio!))];
 }
 
-/** AIへの指示に入れる材料の一覧（「体験（一次情報）」→「体験」） */
-export const AIO_MATERIAL_NAMES = (Object.keys(AIO_POINTS) as AioPoint[]).map((k) => AIO_POINTS[k].label.split("（")[0]);
+/**
+ * AIへの指示に入れる材料の呼び名。画面の言葉（AIO_POINTS の label）は社長向けにやさしくしたので、
+ * AIへの指示（src/lib/ai/prompt.ts など）で使ってきた呼び名はここで固定する（2026-12-14）
+ */
+const AI_NAMES: Record<AioPoint, string> = {
+  experience: "体験",
+  numbers: "具体的な数字",
+  entity: "誰が・どこで",
+  qa: "質問と答え",
+  comparison: "比べる材料",
+  expertise: "プロの知見",
+  feeling: "気持ちと想い",
+  action: "次の一歩",
+  trust: "信頼",
+};
+export const AIO_MATERIAL_NAMES = (Object.keys(AIO_POINTS) as AioPoint[]).map((k) => AI_NAMES[k]);

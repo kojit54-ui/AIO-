@@ -5,7 +5,7 @@ import { useParams, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { NotFound, Notice, PageSkeleton } from "@/components/ui";
 import { AioMeter, AioWhy, Cheer, ProgressBar, WhyAio } from "@/prototype/components";
-import { KIND_LABEL, articleQuestions, collectedAio, computeGrowth } from "@/prototype/growth";
+import { KIND_LABEL, articleQuestions, collectedAio, computeGrowth, hearingCarry } from "@/prototype/growth";
 import { growActions, resolveRowId, useGrow, useGrowSync } from "@/prototype/store";
 import { ApiError, useStore } from "@/mock/store";
 import { WaitingScreen } from "@/components/WaitingScreen";
@@ -195,6 +195,28 @@ export default function WritePage() {
           <div className="mb-2">
             <AioWhy point={q.aio} />
           </div>
+          {(() => {
+            // 会社のことで答えてもらった内容は、押すだけで使えるようにする（同じことを2度打たせない。2026-12-13）
+            const carry = hearingCarry(q.id, g.answers);
+            if (!carry || value.includes(carry.text.split("\n")[0])) return null;
+            return (
+              <div className="mb-2 animate-pop space-y-2 rounded-2xl border-2 border-ok-bright bg-ok-soft px-3 py-2">
+                <p className="text-sm font-bold text-ok">前に{carry.label}があります。今回も同じなら、押すだけで入ります。</p>
+                <p className="line-clamp-4 whitespace-pre-wrap text-sm">{carry.text}</p>
+                <button
+                  type="button"
+                  className="btn-primary min-h-11"
+                  onClick={() => {
+                    setStep(step);
+                    save({ ...answers, [q.id]: insertIdea(value, carry.text) });
+                    inputRef.current?.focus();
+                  }}
+                >
+                  この答えを使う（あとで直せます）
+                </button>
+              </div>
+            );
+          })()}
           <AnswerIdeas key={q.id} orgId={orgId} keyword={row.keyword} question={q.label} point={q.aio} onPick={(idea) => { setStep(step); save({ ...answers, [q.id]: insertIdea(value, idea) }); inputRef.current?.focus(); }} />
           {q.id === "a8" && (
             <div className="mb-2">

@@ -31,7 +31,7 @@ const fail = (status: number, code: string, message: string): Extract<ProposalOu
 const START_ERRORS: Record<string, [number, string]> = {
   busy: [409, "同じ会社で文章を作っている途中です。終わってからもう一度お試しください"],
   limit_reached: [429, "今月のおすすめを作れる回数に達しました。来月またお試しください"],
-  budget_exceeded: [429, "今月は新しいおすすめを作れなくなっています。コタムにご連絡ください"],
+  budget_exceeded: [429, "今月は新しいおすすめを作れなくなっています。サポート窓口にご連絡ください"],
   // お試しもご契約も切れた会社（DBの guard_billing）
   billing_inactive: [402, "ご契約が終わっているため、AIを使えません。マイページの「お支払い」をご確認ください"],
   invalid_input: [400, "入力の内容を確認してください"],
@@ -39,8 +39,8 @@ const START_ERRORS: Record<string, [number, string]> = {
 };
 
 const AI_ERRORS: Record<string, string> = {
-  auth: "AIのキーが使えません。コタムにご連絡ください",
-  billing: "AIのクレジット残高が足りません。コタムにご連絡ください",
+  auth: "AIのキーが使えません。サポート窓口にご連絡ください",
+  billing: "AIのクレジット残高が足りません。サポート窓口にご連絡ください",
   rate_limited: "AIの利用上限に達しました。少し待ってからもう一度お試しください",
   timeout: "時間内におすすめを作れませんでした。もう一度お試しください",
   truncated: "おすすめを作れませんでした（AIの返事が途中で切れました）。もう一度お試しください",

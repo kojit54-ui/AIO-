@@ -9,9 +9,9 @@ import type { AcceptResult, InvitationLetter } from "@/lib/auth/invitations";
 import { acceptInvite } from "./actions";
 
 const FAILED: Record<Exclude<Exclude<AcceptResult, { ok: true }>["reason"], "valid">, string> = {
-  expired: "招待リンクの有効期限が切れています。コタムの担当者に招待の再送をご依頼ください。",
+  expired: "招待リンクの有効期限が切れています。担当者に招待の再送をご依頼ください。",
   used: "この招待リンクはすでに使われています。ログイン画面からメールアドレスでログインしてください。",
-  invalid: "この招待リンクは使えません。コタムの担当者にお問い合わせください。",
+  invalid: "この招待リンクは使えません。担当者にお問い合わせください。",
   error: "受け付けられませんでした。時間をおいてもう一度お試しください。",
 };
 

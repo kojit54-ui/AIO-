@@ -145,7 +145,7 @@ export default function SearchConsolePage() {
           }
         />
       </section>
-      <p className="text-xs text-muted">Search Console をまだ使っていない場合は、ホームページを作った会社か、コタムにご相談ください。つながなくても、記事づくりはいつもどおり使えます。</p>
+      <p className="text-xs text-muted">Search Console をまだ使っていない場合は、ホームページを作った会社か、サポート窓口にご相談ください。つながなくても、記事づくりはいつもどおり使えます。</p>
     </main>
   );
 }

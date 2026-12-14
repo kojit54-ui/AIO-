@@ -26,8 +26,8 @@ const fail = (status: number, code: string, message: string): Fail => ({ ok: fal
 
 const START_ERRORS: Record<string, [number, string]> = {
   busy: [409, "AIがほかの作業をしています。少し待ってからもう一度お試しください"],
-  limit_reached: [429, "今月、AIに聞き返してもらえる回数に達しました。コタムにご相談ください"],
-  budget_exceeded: [429, "今月はAIを使えなくなっています。コタムにご連絡ください"],
+  limit_reached: [429, "今月、AIに聞き返してもらえる回数に達しました。サポート窓口にご相談ください"],
+  budget_exceeded: [429, "今月はAIを使えなくなっています。サポート窓口にご連絡ください"],
   // お試しもご契約も切れた会社（DBの guard_billing）
   billing_inactive: [402, "ご契約が終わっているため、AIを使えません。マイページの「お支払い」をご確認ください"],
   invalid_input: [400, "入力の内容を確認してください"],
@@ -35,8 +35,8 @@ const START_ERRORS: Record<string, [number, string]> = {
 };
 
 const AI_ERRORS: Record<string, string> = {
-  auth: "AIのキーが使えません。コタムにご連絡ください",
-  billing: "AIのクレジット残高が足りません。コタムにご連絡ください",
+  auth: "AIのキーが使えません。サポート窓口にご連絡ください",
+  billing: "AIのクレジット残高が足りません。サポート窓口にご連絡ください",
   rate_limited: "AIの利用上限に達しました。少し待ってからもう一度お試しください",
   timeout: "時間内に終わりませんでした。もう一度お試しください",
 };
@@ -108,7 +108,19 @@ export async function runHearingFollowUp(deps: HearingDeps, req: FollowUpRequest
   // 深掘りは1問につき決まった回数まで。飛ばした深掘り（空の答え）があれば、その問いではもう聞かない
   if (followUps.length >= MAX_AI_DEEP_DIVES || followUps.some((f) => !f.answer.trim())) return { ok: true, followUp: null };
 
-  const input = { question: q.label, aio: q.aio, answer: text, followUps };
+  // 深掘りの範囲が無い問い（使ってほしくない言葉・問い合わせ先）は聞き返さない
+  if (!q.focus) return { ok: true, followUp: null };
+  // ほかの質問への答えも渡し、同じこと（値段と日数・事例など）を聞き直さないようにする（2026-12-13 値段と日数を5回聞かれた）
+  const { data: otherRows } = await deps.user.from("hearing_answers").select("*").eq("organization_id", req.organizationId);
+  const otherAnswers = ((otherRows ?? []) as HearingAnswerRow[])
+    .filter((r) => r.question_id !== q.id && !r.is_draft && r.text?.trim())
+    .map((r) => {
+      const a = answerFromDb(r);
+      const label = HEARING_QUESTIONS.find((x) => x.id === r.question_id)?.label ?? r.question_id;
+      const more = a.followUps.filter((f) => f.answer.trim()).map((f) => `${f.question}：${f.answer}`);
+      return { question: label, answer: [a.text, ...more].join("\n").slice(0, 1200) };
+    });
+  const input = { question: q.label, aio: q.aio, answer: text, followUps, focus: q.focus, otherAnswers };
   // 製造業の会社なら、発注する人がよく気にすることを聞き返しの参考に足す（会社の情報が読めなければ答えだけで見る）
   const loaded = await profileForIdeas(deps.user, req.organizationId).catch(() => null);
   const business = loaded?.ok ? JSON.stringify(loaded.profile).slice(0, 4000) : "";
@@ -274,11 +286,12 @@ async function profileForIdeas(db: HearingDeps["user"], organizationId: string):
   if (error || !org) return fail(404, "not_found", "会社が見つかりません");
   const { questionExamples: _old, ...profile } = (org.profile as CompanyProfile | null) ?? ({} as CompanyProfile);
   void _old;
-  if (profile.business) return { ok: true, profile };
+  // まとめ（profile）には事例や数字が落ちていることがあるので、ヒアリングの答えも添える（2026-12-13 前に答えた事例が案に出なかった）
   const { data: rows } = await db.from("hearing_answers").select("*").eq("organization_id", organizationId);
   const answers: Record<string, HearingAnswer> = {};
   for (const r of (rows ?? []) as HearingAnswerRow[]) answers[r.question_id] = answerFromDb(r);
   const hearing = hearingForPrompt(answers, []);
+  if (profile.business) return { ok: true, profile: Object.keys(hearing).length ? { ...profile, hearing } : profile };
   if (!Object.keys(hearing).length) return fail(400, "invalid_input", "先に「会社のことを教える」に答えてください");
   return { ok: true, profile: { hearing } };
 }
