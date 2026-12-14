@@ -114,7 +114,7 @@ export function SellRanking({ items, onChange, onMoved }: { items: SellItem[]; o
         <input
           id="new-sell"
           className="field min-w-[10rem] flex-1"
-          placeholder="例：浴室の断熱リフォーム"
+          placeholder="例：図面の無い部品の作り直し"
           value={draft}
           maxLength={MAX_SELL_NAME}
           onChange={(e) => setDraft(e.target.value)}

@@ -76,7 +76,7 @@ export default function WritePage() {
   if (finished) {
     return (
       <main className="page max-w-3xl space-y-4">
-        <p className="text-sm text-muted">{KIND_LABEL[row.kind]}：{row.keyword}</p>
+        <p className="text-sm text-muted">{KIND_LABEL[row.kind]}：{row.question || row.keyword}</p>
         {result ? (
           <Notice tone="ok" title={result}>
             書く記事リストに「やった」が1本増えました。次の記事も1本ずつ増やしていきましょう。
@@ -162,7 +162,7 @@ export default function WritePage() {
     <main className="page max-w-3xl space-y-5">
       <div>
         <p className="text-sm text-muted">
-          {KIND_LABEL[row.kind]}：{row.keyword}
+          {KIND_LABEL[row.kind]}：{row.question || row.keyword}
         </p>
         <h1 className="text-2xl font-bold">質問に答える</h1>
         <p className="text-muted">文章を考える必要はありません。短い言葉や箇条書きで大丈夫です。</p>

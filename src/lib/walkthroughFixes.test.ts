@@ -48,6 +48,10 @@ describe("同じことを何度も聞かない", () => {
     expect(hearingCarry("a1", answers)?.text).toBe("去年、止まったラインの部品を2日で");
     expect(hearingCarry("a5", answers)?.text).toContain("000-000-0000");
     expect(hearingCarry("a4", answers)).toBeNull();
+    const fromCustomers: Record<string, HearingAnswer> = {
+      customers: { questionId: "customers", text: "保全担当", followUps: [{ question: "頼む前の心配は？", answer: "1個でいいか" }, { question: "印象に残っている相談を1つ教えてください", answer: "包装機の軸が折れた" }] },
+    };
+    expect(hearingCarry("a1", fromCustomers)?.text).toBe("包装機の軸が折れた");
   });
   it("問い合わせ先を会社のことで聞く", () => {
     expect(HEARING_QUESTIONS.some((q) => q.id === "contact")).toBe(true);

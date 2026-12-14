@@ -52,7 +52,7 @@ export async function getInvitation(token: string): Promise<InvitationView> {
   };
 }
 
-export type AcceptResult = { ok: true } | { ok: false; reason: InvitationStatus | "error" };
+export type AcceptResult = { ok: true; email?: string } | { ok: false; reason: InvitationStatus | "error" };
 
 export async function acceptInvitation(token: string, origin: string): Promise<AcceptResult> {
   if (!isWellFormedToken(token)) return { ok: false, reason: "invalid" };
@@ -79,5 +79,5 @@ export async function acceptInvitation(token: string, origin: string): Promise<A
     options: { shouldCreateUser: false, emailRedirectTo: `${origin}/auth/confirm?next=/` },
   });
   if (sent.error) return { ok: false, reason: "error" };
-  return { ok: true };
+  return { ok: true, email: inv.email };
 }

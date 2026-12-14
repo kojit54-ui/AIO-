@@ -26,13 +26,21 @@ function writeSeen(id: string) {
   }
 }
 
-export function WhatsNew() {
+/**
+ * @param newcomer まだ記事が無い、使い始めたばかりの会社。前からの変更（データの置き場所を移した等）は関係がなく、
+ *   初めての画面で「インドから移しました」と出て不安になった（2026-12-14 お客様役の通し）。見たことにして出さない
+ */
+export function WhatsNew({ newcomer = false }: { newcomer?: boolean }) {
   const [items, setItems] = useState<AppUpdate[] | null>(null);
   const [step, setStep] = useState(0);
   useEffect(() => {
+    if (newcomer) {
+      writeSeen(UPDATES[0].id);
+      return;
+    }
     const t = setTimeout(() => setItems(unseenUpdates(readSeen())), 0);
     return () => clearTimeout(t);
-  }, []);
+  }, [newcomer]);
   if (!items || items.length === 0 || step >= items.length) return null;
 
   const item = items[step];

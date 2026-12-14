@@ -93,7 +93,8 @@ export function PillarDiagram({ rows }: { rows: KeywordRow[] }) {
   });
   const node = (r: KeywordRow, big: boolean) => (
     <>
-      <span className={`block font-semibold ${big ? "text-base" : "text-sm"}`}>{r.keyword}</span>
+      {/* 検索の言葉の並びではなく、読む人の疑問で見せる（2026-12-14 お客様役の通し「単語の並びで何の記事か分からない」） */}
+      <span className={`block font-semibold ${big ? "text-base" : "line-clamp-3 text-sm sm:line-clamp-2"}`}>{r.question || r.keyword}</span>
       <span className="block text-xs">{ROW_STATUS_LABEL[r.status]}</span>
     </>
   );
@@ -146,10 +147,10 @@ export function PillarExplainer() {
       <summary className="cursor-pointer font-semibold">「まとめ記事」と「くわしい記事」とは？</summary>
       <div className="mt-3 space-y-2">
         <p>
-          <strong>まとめ記事</strong>は、大きなテーマをひととおり説明する記事です。例えば「さくら市の断熱リフォーム」。
+          <strong>まとめ記事</strong>は、大きなテーマをひととおり説明する記事です。例えば「図面の無い部品の作り直し」。
         </p>
         <p>
-          <strong>くわしい記事</strong>は、そのテーマの細かい疑問に1つずつ答える記事です。例えば「断熱リフォームの費用」「工事の期間」。
+          <strong>くわしい記事</strong>は、そのテーマの細かい疑問に1つずつ答える記事です。例えば「作り直しの費用」「何日でできるか」。
         </p>
         <p>
           まとめ記事とくわしい記事をリンクでつなぐと、Google や AI に「この会社はこのテーマにくわしい」と伝わりやすくなります。AIに紹介してもらうための土台です。1本ずつ書いていくと、図の色が変わっていきます。

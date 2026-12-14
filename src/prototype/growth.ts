@@ -443,18 +443,18 @@ export interface ArticleQuestion {
 
 /** 1本の記事を書くときの一問一答。キーワードの「読む人が知りたいこと」に合わせて言い方を変える */
 /**
- * どの業種でも当てはまる記入例。本物の会社（試作の架空会社でない）では、リフォーム向けの例だと
- * 「うちの話じゃない」と感じるので、こちらを使う（2026-11-03 昇文堂さんで「脱衣所が寒い」が出ていた）
+ * 本物の会社で使う記入例。お客様は製造業なので、町工場の例にそろえる（2026-12-14 お客様役の通し：
+ * どの業種でも当てはまる例は「うちの話じゃない」と感じた。2026-11-03 昇文堂さんでも「脱衣所が寒い」が出ていた）
  */
 export const GENERIC_ARTICLE_EXAMPLES: Record<string, string> = {
-  a1: "例：去年の秋、地元の会社の社長から「何から頼めばいいか分からない」と相談された",
-  a2: "例：・まず今の困りごとを聞いた\n・できること、できないことを説明した\n・見積もりを2案出した",
-  a3: "例：「思っていたより早く、分かりやすかった」と言われた。問い合わせが前より増えた",
+  a1: "例：去年の秋、近くの食品工場の保全担当の方から「古い機械の部品が壊れて、メーカーにもう無いと言われた」と相談された",
+  a2: "例：・まず現物を預かって寸法を測った\n・すり減りやすい所だけ材質を変える案を出した\n・図面も起こして渡した",
+  a3: "例：3日で機械が動き出し、「次からはここに頼む」と言われた",
   a8: "例：ほかで「うちでは難しい」と言われていた。最初の電話で、できる方法と日数をすぐ伝えたら決まった",
   a7: "例：ふつうは1個から。費用は大きさで変わり、多いのは3〜5万円。日数は2週間ほど",
-  a4: "例：安さだけで選ぶと、あとで直す手間とお金がかかることがある",
-  a6: "例：「相談してよかった」と言われた。相手の言葉をそのまま形にすることを大切にした",
-  a5: "例：まずは電話かフォームで、気軽に相談してほしい",
+  a4: "例：図面が無くても作れるが、すり減った所は元の寸法が分からないので、相手の部品と合わせて確かめる必要がある",
+  a6: "例：「止まっていたラインがすぐ動いた」と喜ばれた。急ぎでも寸法の確かめだけは省かないことを大切にした",
+  a5: "例：まずは電話か、部品の写真をメールで送ってほしい",
 };
 
 export function articleQuestions(row: KeywordIdea, opts: { generic?: boolean } = {}): ArticleQuestion[] {
@@ -488,7 +488,7 @@ export function hearingCheer({ remaining, deepNo, count }: { remaining: number; 
     const lines = [
       "いい答えです！しおりがもっと知りたくなっています",
       "その調子です。ほかの会社には書けないお話が集まっています",
-      "この質問はもうすぐおしまいです。あと少しだけ",
+      "具体的なお話ほど、記事が強くなります",
       "答えは保存されています。疲れたら、あとからでも大丈夫です",
     ];
     return lines[count % lines.length];
@@ -496,10 +496,11 @@ export function hearingCheer({ remaining, deepNo, count }: { remaining: number; 
   if (remaining <= 1) return "これが最後の質問です！ここまで本当におつかれさまです";
   if (count === 0) return "1問ずつで大丈夫です。答えは自動で保存されます";
   const lines = [
-    `進んでいますよ！あと${remaining}問です`,
-    `がんばっていますね。あと${remaining}問で、記事の材料がそろいます`,
+    // 残りの問いの数は、すぐ下の「このあと N問」に任せる。数え方が違う数字が2つ並んで迷った（2026-12-14 お客様役の通し）
+    "進んでいますよ！この調子です",
+    "がんばっていますね。答えるほど、記事の材料がそろいます",
     "答えは保存されています。続きはあとからでも大丈夫です",
-    `いいペースです。あと${remaining}問です`,
+    "いいペースです。ほかの会社には書けない材料が増えています",
   ];
   return lines[count % lines.length];
 }
@@ -508,19 +509,24 @@ export function hearingCheer({ remaining, deepNo, count }: { remaining: number; 
  * 記事の質問のうち、会社のこと（ヒアリング）ですでに答えてもらった内容。記事の質問の前に「前はこう伺いました」と出し、
  * 押すだけで答えに入れられるようにする（2026-12-13 値段と日数・事例を何度も聞かれた）。無ければ null
  */
-const CARRY_FROM: Record<string, { from: string; followUpsOnly?: boolean; label: string }> = {
-  a1: { from: "strengths", followUpsOnly: true, label: "「選ばれる理由」で話してくれた事例" },
-  a8: { from: "strengths", label: "「選ばれる理由」の答え" },
-  a7: { from: "services", label: "「売りたい商品やサービス」で教えてくれた値段・日数" },
-  a5: { from: "contact", label: "「お問い合わせを受ける方法」の答え" },
+const CARRY_FROM: Record<string, { from: string[]; followUpsOnly?: boolean; pick?: RegExp; label: string }> = {
+  // 事例は「選ばれる理由」だけでなく「お客様」の深掘りで話してくれることも多い（2026-12-14 お客様役の通し）
+  a1: { from: ["strengths", "customers"], followUpsOnly: true, pick: /相談|エピソード|事例|1件|1つ|ひとつ|印象/, label: "会社のことで話してくれた事例" },
+  a8: { from: ["strengths"], label: "「選ばれる理由」の答え" },
+  a7: { from: ["services"], label: "「売りたい商品やサービス」で教えてくれた値段・日数" },
+  a5: { from: ["contact"], label: "「お問い合わせを受ける方法」の答え" },
 };
 
 export function hearingCarry(questionId: string, answers: Record<string, HearingAnswer>): { label: string; text: string } | null {
   const c = CARRY_FROM[questionId];
-  const a = c ? answers[c.from] : undefined;
-  if (!c || !a || a.draft || !a.text.trim()) return null;
-  const more = a.followUps.filter((f) => !f.pending && f.answer.trim()).map((f) => f.answer.trim());
-  const lines = c.followUpsOnly ? more : [a.text.trim(), ...more];
+  if (!c) return null;
+  const lines: string[] = [];
+  for (const id of c.from) {
+    const a = answers[id];
+    if (!a || a.draft || !a.text.trim()) continue;
+    const more = a.followUps.filter((f) => !f.pending && f.answer.trim() && (!c.pick || c.pick.test(f.question))).map((f) => f.answer.trim());
+    lines.push(...(c.followUpsOnly ? more : [a.text.trim(), ...more]));
+  }
   const text = cutText(lines.join("\n"), 600).trim();
   return text ? { label: c.label, text } : null;
 }

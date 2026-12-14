@@ -142,7 +142,7 @@ describe("ヒアリングの進み具合と励まし", () => {
     const { hearingCheer } = await import("./growth");
     expect(hearingCheer({ remaining: 4, deepNo: 1, count: 1 })).not.toBe(hearingCheer({ remaining: 4, deepNo: 2, count: 2 }));
     expect(hearingCheer({ remaining: 1, deepNo: 0, count: 5 })).toContain("最後");
-    expect(hearingCheer({ remaining: 5, deepNo: 0, count: 1 })).toContain("5問");
+    expect(hearingCheer({ remaining: 5, deepNo: 0, count: 1 })).not.toMatch(/\d問/);
   });
 });
 

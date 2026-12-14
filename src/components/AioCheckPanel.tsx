@@ -344,11 +344,14 @@ export function useAioCheck(article: Article, version: ArticleVersion, onError: 
     try {
       await api.applyAioCheck(check.id);
       setAskOpen(false);
-      setCelebrate("答えを記事に書き込みました！");
+      setCelebrate("答えを記事に書き込みました！続けて点数を付け直します");
     } catch (e) {
       onError(e, "記事に反映できませんでした。答えは残っています");
       setBusy(null);
+      return;
     }
+    // 書き込んだら、そのまま点数を付け直す。点数が消えて「もう一度チェック」を押すまで分からなかった（2026-12-14 お客様役の通し）
+    await run();
   }
 
   return { checks, latest, forCurrent, applied, busy, celebrate, askOpen, setAskOpen, run, apply, onError };
