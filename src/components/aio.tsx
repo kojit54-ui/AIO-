@@ -53,17 +53,23 @@ export function AioIcon({ point, className = "h-6 w-6" }: { point: AioPoint; cla
   );
 }
 
-/** 質問の横に出す「なぜ聞くの？」。AIOのどの材料のために聞いているかを伝える */
+/**
+ * 質問の横に出す「なぜ聞くの？」。AIOのどの材料のために聞いているかを伝える。
+ * 毎問の長い説明でスマホの画面が長くなったので、理由のひとことだけ見せて、くわしくは押して開く（2026-12-14 社長役の採点）
+ */
 export function AioWhy({ point }: { point: AioPoint }) {
   const p = AIO_POINTS[point];
   const news = aioNewsFor(point);
   return (
-    <div className="flex gap-3 rounded-2xl bg-ok-soft px-4 py-3 text-[0.95rem]">
-      <span className="mt-0.5 flex h-10 w-10 shrink-0 animate-nod items-center justify-center rounded-xl bg-ok-bright text-white">
-        <AioIcon point={point} className="h-6 w-6" />
-      </span>
-      <p>
-        <span className="block font-bold text-ok">なぜ聞くの？　「{p.label}」が集まるからです</span>
+    <details className="group rounded-2xl bg-ok-soft px-4 py-2 text-[0.95rem]">
+      <summary className="flex cursor-pointer list-none items-center gap-3">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-ok-bright text-white">
+          <AioIcon point={point} className="h-5 w-5" />
+        </span>
+        <span className="min-w-0 flex-1 font-bold text-ok">なぜ聞くの？　「{p.label}」が集まるからです</span>
+        <span className="shrink-0 text-xs text-muted group-open:hidden">くわしく</span>
+      </summary>
+      <p className="mt-2 pb-1">
         <span className="mt-1 flex flex-col items-start gap-0.5 sm:flex-row sm:gap-2">
           <span className="h-6 shrink-0 self-start whitespace-nowrap rounded-full bg-surface px-2 text-xs font-black leading-6 text-brand-dark">AIに選ばれる</span>
           <span>{p.why}</span>
@@ -78,7 +84,7 @@ export function AioWhy({ point }: { point: AioPoint }) {
           </span>
         )}
       </p>
-    </div>
+    </details>
   );
 }
 

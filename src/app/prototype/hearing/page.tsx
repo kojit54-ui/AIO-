@@ -78,13 +78,13 @@ export default function HearingPage() {
     return (
       <main className="page max-w-3xl space-y-4">
         <Notice tone="ok" title="答え終わりました">
-          おつかれさまでした！AIに「どこの、どんな会社か」を伝える材料がそろいました。この内容をもとに、しおりが書く記事をおすすめします。答えはあとから直せます。
+          おつかれさまでした！AIに「どこの、どんな会社か」を伝える材料がそろいました。この内容をもとに、しおりが書く記事をおすすめします。会社のことは最初の1回だけです。来月からは聞き直さず、記事の質問（3分ほど）だけで書けます。変わったときは、あとから直せます。
         </Notice>
         <div className="flex flex-wrap gap-2">
           <Link href="/prototype/plan" className="btn-primary">
             書く記事を決める
           </Link>
-          <button type="button" className="btn-secondary" onClick={() => { setStep(0); setDeep(null); setText(g.answers[HEARING_QUESTIONS[0].id]?.text ?? ""); }}>
+          <button type="button" className="btn-secondary" onClick={() => go(0)}>
             答えを見直す
           </button>
         </div>
@@ -194,7 +194,7 @@ export default function HearingPage() {
     <main className="page max-w-3xl space-y-5">
       <div>
         <h1 className="text-2xl font-bold">会社のことを教える</h1>
-        <p className="text-muted">文章を考える必要はありません。短い言葉や箇条書きで大丈夫です。分からない問いは「あとで答える」で進めます。</p>
+        <p className="text-muted">文章を考える必要はありません。短い言葉や箇条書きで大丈夫です。分からない問いは「あとで答える」で進めます。会社のことを聞くのは最初の1回だけで、来月からは記事の質問だけです。</p>
       </div>
 
       <div className="space-y-2">
@@ -217,7 +217,8 @@ export default function HearingPage() {
           {cheerLine}
         </p>
         <p className="text-xs text-muted">
-          {remainingAfter === 0 ? "これが最後の質問です" : `このあと ${remainingAfter}問`}・全体であと約{minutesLeft}分
+          {/* 全部答えたあとの見直しで「これが最後の質問です」と出ていた（2026-12-14 お客様役の通し） */}
+          {HEARING_QUESTIONS.every((x) => isAnswerDone(x, g.answers[x.id])) ? "見直し中です。直したい所だけ直して「次へ」で進めます" : `${remainingAfter === 0 ? "これが最後の質問です" : `このあと ${remainingAfter}問`}・全体であと約${minutesLeft}分`}
           {activeDeep && `・この質問の「もう少しだけ」は多くてあと${Math.max(0, maxDeep - deepNo)}回`}
         </p>
       </div>
