@@ -152,7 +152,13 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
 
   return (
     <main className="page">
-      {busy === "generate" && <GeneratingOverlay label={outlineMode ? "本文を作っています" : "もう一度書いています"} note="4分ほどかかります。この画面を閉じても続きます。閉じたときは、できあがったらメールでお知らせします。" />}
+      {busy === "generate" && (
+        <GeneratingOverlay
+          label={outlineMode ? "本文を作っています" : "もう一度書いています"}
+          note="できあがったら、メールでお知らせします（4分ほど）。この画面は閉じて、ほかの仕事に戻って大丈夫です。"
+          leave={{ label: "閉じて、ほかの仕事に戻る", href: "/" }}
+        />
+      )}
       {fresh && !outlineMode && <Confetti count={50} />}
       {fresh && outlineMode && <Toast>記事の流れができました！読む人の疑問の順に並んでいます</Toast>}
       {banner?.tone === "ok" && <Toast key={banner.message}>{banner.message}</Toast>}
@@ -280,8 +286,10 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
               </button>
               {dirty && <p className="text-xs text-muted">先に下書きを保存してください。</p>}
               {/* スマホで作って、貼るのは事務所のパソコンや事務の人、という社長が多い（2026-12-14 社長役の採点） */}
-              <button type="button" className="btn-secondary w-full" disabled={dirty} onClick={() => void sendPackage()}>
-                📨 この記事を、ホームページの担当の方に送る
+              {/* 担当の方への送付は有料オプションにする予定（2026-12-14 田村さん）。sendPackage は残す */}
+              <button type="button" className="btn-secondary w-full flex-col gap-0.5 py-2" disabled>
+                <span>📨 この記事を、ホームページの担当の方に送る</span>
+                <span className="text-xs font-bold text-muted">有料オプション（準備中）</span>
               </button>
               <details className="space-y-2">
                 <summary className="cursor-pointer text-sm text-brand-dark">コピーだけしたいとき</summary>
@@ -938,6 +946,12 @@ function CoachComment({ article, onError }: { article: Article; onError: (e: unk
 }
 
 type CopyKind = "title" | "description" | "body" | "html";
+/** 有料のオプションにする載せ方（いまは選べない。2026-12-14 田村さん「課金として認識させる」） */
+const PAID_PUBLISH_OPTIONS = [
+  { key: "send", label: "📨 担当の方・制作会社にお願いする", enabled: false },
+  { key: "wordpress", label: "⚡ WordPressに直接投稿する", enabled: false },
+] as const;
+
 /** 「ブログに載せる」の手順の数（だれが載せるか・開く・タイトル・説明文・本文・画像・公開・URL）。登録できたら全部できた画面へ */
 const PUBLISH_STEPS = 8;
 
@@ -987,15 +1001,22 @@ function PublishDialog({ article, onCopy, onSend, onClose, onError }: { article:
     {
       title: "だれが載せる",
       mood: "ask",
-      say: ["ブログに載せるのは、どなたですか？", "ご自分で載せるなら、1つずつ案内します（5分ほど）。ホームページの担当の方や制作会社にお願いするなら、記事をそのまま送れます。相手の方はログインしなくて大丈夫です。"],
+      say: ["ブログへの載せ方を選んでください。", "ご自分で載せるなら、1つずつ案内します（5分ほど）。"],
       body: (
         <div className="grid gap-2">
           <button type="button" className="btn-primary" onClick={() => setStep(1)}>
             自分で載せる（1つずつ案内）
           </button>
-          <button type="button" className="btn-secondary" onClick={() => void ask()}>
-            📨 担当の方・制作会社にお願いする
-          </button>
+          {/* 有料のオプションにする予定（2026-12-14 田村さん）。いまは選べないが、あることは見せる */}
+          {PAID_PUBLISH_OPTIONS.map((o) => (
+            <button key={o.key} type="button" className="btn-secondary flex-col gap-0.5 py-2" disabled={!o.enabled} aria-describedby="paid-publish-note" onClick={o.key === "send" ? () => void ask() : undefined}>
+              <span>{o.label}</span>
+              {!o.enabled && <span className="text-xs font-bold text-muted">有料オプション（準備中）</span>}
+            </button>
+          ))}
+          <p id="paid-publish-note" className="text-xs text-muted">
+            有料オプションは、使えるようになったらお知らせします。
+          </p>
         </div>
       ),
       next: null,
