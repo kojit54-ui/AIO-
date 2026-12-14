@@ -368,7 +368,7 @@ export function AioCheckBanner({ ctl, dirty }: { ctl: AioCheckControl; dirty: bo
     <div className={`mb-4 flex animate-rise flex-wrap items-end gap-3 rounded-3xl border-2 px-4 pt-2 ${asking ? "border-sun bg-sun-soft" : "border-brand bg-brand-soft"}`}>
       <Shiori mood={asking ? "ask" : "point"} className="h-24 w-auto shrink-0" />
       <div className="mb-3 min-w-0 flex-1 basis-56">
-        <p className="text-lg font-black">{asking ? `AIから質問が${forCurrent.questions.length}つ届いています` : "ブログに載せる前に、AIOのチェックをしましょう"}</p>
+        <p className="text-lg font-black">{asking ? `AIから質問が${forCurrent.questions.length}つ届いています` : "ブログに載せる前に、AIOのチェック（問い合わせにつながる記事かの点検）をしましょう"}</p>
         {asking && (() => {
           const sc = articleScore(forCurrent, false);
           return (
@@ -396,7 +396,7 @@ export function AioCheckBanner({ ctl, dirty }: { ctl: AioCheckControl; dirty: bo
         disabled={busy !== null || (!asking && dirty)}
         onClick={() => (asking ? ctl.setAskOpen(true) : ctl.run())}
       >
-        {asking ? "質問に答える" : "AIOのチェックを実施"}
+        {asking ? "質問に答える" : "AIOのチェックをする（30秒ほど）"}
         <span className="inline-block animate-nudge" aria-hidden>
           {asking ? "→" : "✨"}
         </span>
@@ -480,8 +480,9 @@ export function AioCheckPanel({ ctl, isCoach, dirty }: { ctl: AioCheckControl; i
   const { checks, latest, forCurrent, applied, busy, run } = ctl;
   return (
     <section className="card space-y-3" aria-labelledby="aio-check-heading">
-      <h2 id="aio-check-heading" className="flex items-center gap-2 text-lg font-bold">
+      <h2 id="aio-check-heading" className="flex flex-wrap items-center gap-x-2 gap-y-1 text-lg font-bold">
         AIOのチェック
+        <span className="text-xs font-normal text-muted">（AIに紹介され、問い合わせにつながる記事かの点検）</span>
         {forCurrent && <span className={`rounded-full px-2.5 text-sm ${forCurrent.status === "done" ? "bg-ok-soft text-ok" : "bg-sun-soft"}`}>{forCurrent.status === "done" ? "チェック済み" : "答え待ち"}</span>}
       </h2>
 
@@ -496,7 +497,7 @@ export function AioCheckPanel({ ctl, isCoach, dirty }: { ctl: AioCheckControl; i
           {!isCoach && (
             <>
               <button type="button" className="btn-primary w-full" disabled={busy !== null || dirty} onClick={run}>
-                AIOのチェックを実施
+                AIOのチェックをする（30秒ほど）
                 <span className="inline-block animate-nudge" aria-hidden>
                   ✨
                 </span>
