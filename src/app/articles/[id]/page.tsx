@@ -15,6 +15,7 @@ import { FOLLOW_UP_QUESTION, QUESTIONS } from "@/mock/data";
 import { PLAN_LABELS, PLAN_QUESTIONS, planOf } from "@/lib/articlePlan";
 import { ApiError, useStore } from "@/mock/store";
 import { blocksToHtml, blocksToMarkedText, metaDescription } from "@/lib/exportText";
+import { publishPackage, publishPackageSubject } from "@/lib/publishPackage";
 import { slotOf } from "@/lib/imageSlot";
 import { MAX_HEADINGS } from "@/lib/limits";
 import { MAX_IMAGE_MOOD, type ImageStyle } from "@/lib/ai/images";
@@ -136,6 +137,15 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
       setBanner({ tone: "danger", message: "コピーできませんでした。ブラウザの設定を確認してください" });
       return false;
     }
+  }
+
+  /** ホームページの担当の方や制作会社に、記事をそのまま送る（相手はログインしなくてよい） */
+  async function sendPackage(): Promise<boolean> {
+    const text = publishPackage({ title, description: metaDescription(blocks), body: blocksToMarkedText(blocks), company: org.name });
+    const r = await sharePackage(publishPackageSubject(title), text);
+    if (r === "copied") setBanner({ tone: "ok", message: "記事をコピーしました。メールやLINEに貼って送ってください" });
+    if (r === "failed") setBanner({ tone: "danger", message: "送れませんでした。「コピーだけしたいとき」から1つずつコピーしてください" });
+    return r !== "failed" && r !== "cancel";
   }
 
   const canPublish = !isCoach && !dirty && canApply(article, { type: "publish", url: "https://example.com", at: "" }, "client_member", policy);
@@ -270,8 +280,8 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
               </button>
               {dirty && <p className="text-xs text-muted">先に下書きを保存してください。</p>}
               {/* スマホで作って、貼るのは事務所のパソコンや事務の人、という社長が多い（2026-12-14 社長役の採点） */}
-              <button type="button" className="btn-secondary w-full" onClick={() => void sendToPc(version.title)}>
-                📨 この記事を、パソコンや事務の方に送る
+              <button type="button" className="btn-secondary w-full" disabled={dirty} onClick={() => void sendPackage()}>
+                📨 この記事を、ホームページの担当の方に送る
               </button>
               <details className="space-y-2">
                 <summary className="cursor-pointer text-sm text-brand-dark">コピーだけしたいとき</summary>
@@ -347,7 +357,7 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
           </div>
         </Dialog>
       )}
-      {publishOpen && <PublishDialog article={article} onCopy={copy} onClose={() => setPublishOpen(false)} onError={handleError} />}
+      {publishOpen && <PublishDialog article={article} onCopy={copy} onSend={sendPackage} onClose={() => setPublishOpen(false)} onError={handleError} />}
       {historyOpen && <HistoryDialog article={article} isCoach={isCoach} dirty={dirty} onClose={() => setHistoryOpen(false)} onError={handleError} />}
     </main>
   );
@@ -928,11 +938,11 @@ function CoachComment({ article, onError }: { article: Article; onError: (e: unk
 }
 
 type CopyKind = "title" | "description" | "body" | "html";
-/** 「ブログに載せる」の手順の数（開く・タイトル・説明文・本文・画像・公開・URL）。登録できたら全部できた画面へ */
-const PUBLISH_STEPS = 7;
+/** 「ブログに載せる」の手順の数（だれが載せるか・開く・タイトル・説明文・本文・画像・公開・URL）。登録できたら全部できた画面へ */
+const PUBLISH_STEPS = 8;
 
 /** ブログに載せる案内。ブログを開く → タイトル → 本文 → 画像 → 公開 → URL を、1つずつ進める（2026-11-02 田村さん） */
-function PublishDialog({ article, onCopy, onClose, onError }: { article: Article; onCopy: (k: CopyKind) => Promise<boolean>; onClose: () => void; onError: (e: unknown, f: string) => void }) {
+function PublishDialog({ article, onCopy, onSend, onClose, onError }: { article: Article; onCopy: (k: CopyKind) => Promise<boolean>; onSend: () => Promise<boolean>; onClose: () => void; onError: (e: unknown, f: string) => void }) {
   const { api, db } = useStore();
   const version = db.versions.find((v) => v.id === article.currentVersionId);
   const [url, setUrl] = useState("");
@@ -940,6 +950,17 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
   const [step, setStep] = useState(0);
   const [openedAt] = useState(() => Date.now());
   const [copied, setCopied] = useState<Partial<Record<CopyKind, boolean>>>({});
+  // 担当の方にお願いした（自分では貼らない）
+  const [asked, setAsked] = useState(false);
+  // スマホは Ctrl+V ではなく長押しで貼る（2026-12-14 社長はスマホで使う）
+  const [touch] = useState(() => typeof window !== "undefined" && window.matchMedia?.("(pointer: coarse)").matches);
+  const pasteHow = touch ? "貼るときは、欄を長く押して「ペースト（貼り付け）」を押します。" : "貼るときは、欄を押してから Ctrl と V を同時に押します。";
+  async function ask() {
+    if (await onSend()) {
+      setAsked(true);
+      setStep(PUBLISH_STEPS - 1);
+    }
+  }
   const copy = async (k: CopyKind) => {
     if (await onCopy(k)) setCopied((c) => ({ ...c, [k]: true }));
   };
@@ -964,6 +985,22 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
 
   const steps: GuideStep[] = [
     {
+      title: "だれが載せる",
+      mood: "ask",
+      say: ["ブログに載せるのは、どなたですか？", "ご自分で載せるなら、1つずつ案内します（5分ほど）。ホームページの担当の方や制作会社にお願いするなら、記事をそのまま送れます。相手の方はログインしなくて大丈夫です。"],
+      body: (
+        <div className="grid gap-2">
+          <button type="button" className="btn-primary" onClick={() => setStep(1)}>
+            自分で載せる（1つずつ案内）
+          </button>
+          <button type="button" className="btn-secondary" onClick={() => void ask()}>
+            📨 担当の方・制作会社にお願いする
+          </button>
+        </div>
+      ),
+      next: null,
+    },
+    {
       title: "ブログを開く",
       mood: "point",
       say: ["いつも記事を書いているブログの管理画面を、新しい画面で開いてください。", "「新しく書く」を押します。WordPress なら「投稿」→「新規投稿を追加」です。"],
@@ -972,7 +1009,7 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
     {
       title: "タイトル",
       mood: "right",
-      say: ["まずタイトルです。下のボタンでコピーして、ブログの「タイトル」の欄に貼ってください。", "貼るときは、欄を押してから Ctrl と V を同時に押します。"],
+      say: ["まずタイトルです。下のボタンでコピーして、ブログの「タイトル」の欄に貼ってください。", pasteHow],
       body: copyButton("title", "タイトル"),
       next: copied.title ? "貼れた！" : null,
     },
@@ -1004,13 +1041,15 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
     {
       title: "公開",
       mood: "jersey-cheer",
-      say: ["いよいよです！ブログの「公開」ボタンを押してください。"],
+      say: ["いよいよです！ブログの「公開」ボタンを押してください。", "公開したあとでも、文字を直したり、非公開に戻したりできます。心配なときは、先に「プレビュー」で見た目を確かめてからで大丈夫です。"],
       next: "公開した！",
     },
     {
       title: "URL",
       mood: "ask",
-      say: ["最後に、公開したページのアドレス（URL）を教えてください。", "ブログで公開したページを開いて、画面のいちばん上のアドレスをコピーして貼ります。", "このあと「ホームページを見て」と連絡が来たら、ホームの「お問い合わせの記録」に残してください。どの記事が効いたかが分かります。"],
+      say: asked
+        ? ["送れました！あとは担当の方にお任せです。", "載せてもらえたら、教えてもらったページのアドレス（URL）を下に貼ってください。いまは閉じて、あとからで大丈夫です。", "「ホームページを見て」と連絡が来たら、ホームの「お問い合わせの記録」に残してください。"]
+        : ["最後に、公開したページのアドレス（URL）を教えてください。", "ブログで公開したページを開いて、画面のいちばん上のアドレスをコピーして貼ります。", "このあと「ホームページを見て」と連絡が来たら、ホームの「お問い合わせの記録」に残してください。どの記事が効いたかが分かります。"],
       body: (
         <div className="space-y-2">
           <label htmlFor="published-url" className="field-label">
@@ -1021,6 +1060,10 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
             登録する
           </button>
           {url.trim() && !valid && <p className="text-xs text-warn">https:// から始まるアドレスを貼ってください</p>}
+          <button type="button" className="btn-secondary" onClick={onClose}>
+            あとで登録する（閉じる）
+          </button>
+          <p className="text-xs text-muted">あとから、この記事の「ブログに載せる」でいつでも登録できます。</p>
         </div>
       ),
       next: null,
@@ -1095,17 +1138,23 @@ function HistoryDialog({ article, isCoach, dirty, onClose, onError }: { article:
 }
 
 /** 記事の画面のリンクを、メールやLINEで送る。スマホなら共有の画面、パソコンならメールを開く */
-async function sendToPc(title: string) {
-  const url = window.location.href;
-  const text = `記事「${title}」ができました。パソコンで開いて、ブログに載せてください（ログインが必要です）。`;
+/** 共有（スマホならLINE・メールを選べる）。使えないときはコピーしてメールを開く */
+async function sharePackage(subject: string, text: string): Promise<"shared" | "copied" | "cancel" | "failed"> {
   if (navigator.share) {
     try {
-      await navigator.share({ title, text, url });
-      return;
-    } catch {
-      // 閉じたときは何もしない
-      return;
+      await navigator.share({ title: subject, text });
+      return "shared";
+    } catch (e) {
+      if (e instanceof DOMException && e.name === "AbortError") return "cancel";
     }
   }
-  window.location.href = `mailto:?subject=${encodeURIComponent(`記事ができました：${title}`)}&body=${encodeURIComponent(`${text}\n${url}`)}`;
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    return "failed";
+  }
+  // メールの本文は長いと途中で切れるので、短いときだけ全部入れる。長いときは貼ってもらう
+  const body = text.length <= 1500 ? text : "（ここに貼り付けてください。記事はコピーしてあります）";
+  window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  return "copied";
 }
