@@ -148,3 +148,44 @@ export function mfgShowcase(): MfgShowcase {
     samples,
   };
 }
+
+/** お客様の画面「製造業データベース」に出す中身。データ全体はブラウザに送らず、数字と少しの例だけ（2026-12-14 田村さん） */
+export interface MfgDatabaseView {
+  total: number;
+  industries: number;
+  counts: Record<MfgKind, number>;
+  updatedAt: string;
+  /** 直近30日で増えた件数 */
+  addedLast30: number;
+  history: { date: string; domestic: number }[];
+  /** 会社の業種に合うもの（製造業らしくなければ null） */
+  mine: { industries: string[]; count: number; examples: { kind: MfgKind; title: string }[] } | null;
+}
+
+export function mfgDatabaseView(business: string | null | undefined, today: string, history: { date: string; domestic: number }[]): MfgDatabaseView {
+  const latest = history[0];
+  const monthAgo = new Date(new Date(`${today}T00:00:00+09:00`).getTime() - 30 * 86400_000).toISOString().slice(0, 10);
+  const before = history.find((h) => h.date <= monthAgo) ?? history[history.length - 1];
+  const inds = detectIndustries(business);
+  let mine: MfgDatabaseView["mine"] = null;
+  if (isManufacturing(business) && inds.length) {
+    const own = MFG_DOMESTIC.filter((x) => x.industries.some((i) => inds.includes(i)));
+    // 種類ごとに1つずつ、業種に合う例を見せる（発注する人の疑問・悩み・同業の取り組み・言葉の説明）
+    const kinds: MfgKind[] = ["question", "pain", "case", "term", "buyer"];
+    const examples = kinds.flatMap((k) => {
+      const hit = own.filter((x) => x.kind === k);
+      const pick = hit[hash(`${today}:${k}`) % Math.max(hit.length, 1)];
+      return pick ? [{ kind: k, title: pick.title }] : [];
+    });
+    mine = { industries: inds, count: own.length, examples };
+  }
+  return {
+    total: MFG_DOMESTIC.length,
+    industries: new Set(MFG_DOMESTIC.flatMap((x) => x.industries).filter((i) => i !== "all")).size,
+    counts: mfgCounts(),
+    updatedAt: latest?.date ?? MFG_COLLECTED_AT,
+    addedLast30: latest && before ? Math.max(0, latest.domestic - before.domestic) : 0,
+    history: history.slice(0, 8),
+    mine,
+  };
+}
