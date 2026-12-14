@@ -7,15 +7,15 @@ import type { AioCheck, AioCheckItem, AioCheckKey, AioCheckQuestion, AioPoint, A
 
 // AIOの材料ごとの聞き返し（試作のサンプルと、AIが質問を作れなかったときの控え）
 const ASK: Record<AioPoint, { ask: string; example: string }> = {
-  experience: { ask: "このご相談で、お客様が一番困っていたことは何でしたか", example: "例：冬の朝、脱衣所が寒くてお風呂に入るのがつらかった" },
-  numbers: { ask: "費用・日数・件数など、分かる数字を1つ教えてください", example: "例：工事は2日、費用は約45万円" },
-  entity: { ask: "どの地域のお客様からのご相談でしたか", example: "例：さくら市内、築30年の戸建て" },
-  qa: { ask: "お客様からよく聞かれる質問と、そのときの答えを1つ教えてください", example: "例：「住みながら工事できる？」→「できます。1部屋ずつ進めます」" },
-  comparison: { ask: "ほかの頼み先や方法と比べて、選ばれる理由は何ですか", example: "例：現地調査から工事まで同じ一級建築士が担当する" },
-  expertise: { ask: "プロとして、よくある誤解や注意点を1つ教えてください", example: "例：暖房を強くするだけでは、床からの冷えは残る" },
-  feeling: { ask: "お客様が喜んでくれた言葉や、この仕事で大切にしたことを教えてください", example: "例：「朝のお風呂が怖くなくなった」と言われた。お年寄りの家なので段差には特に気をつけた" },
-  action: { ask: "読んだ人に、次に何をしてほしいですか", example: "例：無料の住まい点検に申し込んでほしい（電話かフォーム）" },
-  trust: { ask: "書いた内容の裏付けになること（資格・年数・お客様の声など）はありますか", example: "例：創業25年、一級建築士が2名" },
+  experience: { ask: "このご相談で、お客様が一番困っていたことは何でしたか", example: "例：機械の部品が壊れたが、メーカーにもう在庫が無く、図面も残っていなかった" },
+  numbers: { ask: "費用・日数・件数など、分かる数字を1つ教えてください", example: "例：1個から受けている。届くまでは、ふつう1週間ほど" },
+  entity: { ask: "どの地域のお客様からのご相談でしたか", example: "例：となりの市の工場から。部品を送ってもらった" },
+  qa: { ask: "お客様からよく聞かれる質問と、そのときの答えを1つ教えてください", example: "例：「図面がなくても頼める？」→「現物があれば測って作れます」" },
+  comparison: { ask: "ほかの頼み先や方法と比べて、選ばれる理由は何ですか", example: "例：大きな会社では受けない1個だけの注文でも、同じ職人が最後まで担当する" },
+  expertise: { ask: "プロとして、よくある誤解や注意点を1つ教えてください", example: "例：材料を変えると、同じ形でも強さや削りやすさが変わる" },
+  feeling: { ask: "お客様が喜んでくれた言葉や、この仕事で大切にしたことを教えてください", example: "例：「これで機械がまた動く」と言われた。止まった現場の焦りが分かるので、急ぎを優先した" },
+  action: { ask: "読んだ人に、次に何をしてほしいですか（電話・フォームなど、連絡のしかたも）", example: "例：部品の写真と大きさを、フォームか電話で送ってほしい" },
+  trust: { ask: "書いた内容の裏付けになること（資格・年数・お客様の声など）はありますか", example: "例：創業40年、技能検定1級の職人が2名" },
 };
 
 /**
@@ -34,10 +34,10 @@ export const AIO_CHECK_LIST: { key: AioCheckKey; stage: ChosenStage; label: stri
     // 2026-11-07 CVRの資料（docs/AIO.md「選ばれる決め手」）。AIに紹介されて来た人は、ほとんど決めて最後の確認に来る
     key: "proof",
     stage: "people",
-    label: "強みの根拠",
+    label: "強みと、そう言える理由",
     what: "誰に向けた強みか、なぜそう言えるか（根拠）、数字が書かれているか。「丁寧な対応」「豊富な実績」のような、どの会社にも書ける言葉だけになっていないか。AIに紹介されて来た人は、ここを読んで頼むかを決めます。",
     ask: "このお客様に、ほかの会社ではなく選ばれる理由は何ですか。そう言える理由や数字も教えてください",
-    example: "例：同じ職人が現地調査から仕上げまで担当するので、打ち合わせのずれが起きにくい。この10年で約300件",
+    example: "例：同じ職人が測るところから仕上げまで担当するので、作り直しが少ない。この10年で約300点",
   },
   {
     key: "facts",
@@ -45,7 +45,7 @@ export const AIO_CHECK_LIST: { key: AioCheckKey; stage: ChosenStage; label: stri
     label: "数字・実績の確かさ",
     what: "価格・期間・件数・実績が、実際の話どおりか。間違った数字はAIにも読む人にも信頼を失います。",
     ask: "記事の中の数字や実績で、確かめておきたいものはありますか。正しい数字を教えてください",
-    example: "例：費用は45万円ではなく、48万円でした",
+    example: "例：費用は8,000円ではなく、9,000円からでした",
   },
   {
     key: "words",
@@ -53,7 +53,7 @@ export const AIO_CHECK_LIST: { key: AioCheckKey; stage: ChosenStage; label: stri
     label: "使ってほしくない言葉",
     what: "会社で決めた「使わない言葉」や、根拠を示せない言い切り（業界最安・絶対に など）が入っていないか。",
     ask: "言い切りすぎている所を、実際の言い方に直すとどうなりますか",
-    example: "例：「絶対に寒くならない」→「寒さがかなり和らいだと言っていただけた」",
+    example: "例：「どんな部品でも作れます」→「現物があれば、多くの部品は測って作れます」",
   },
   {
     key: "ai_tone",
@@ -61,7 +61,7 @@ export const AIO_CHECK_LIST: { key: AioCheckKey; stage: ChosenStage; label: stri
     label: "AIっぽさ",
     what: "どこかで見たような決まり文句や、中身のないまとめになっていないか。その会社の人の言葉で書かれているか。人柄が伝わる文は、読んだお客様に選ばれる理由になります。",
     ask: "お客様にいつも話している言い方で、ひとこと添えるなら何と言いますか",
-    example: "例：「冬の朝、脱衣所でヒヤッとしたら一度ご相談ください」",
+    example: "例：「止まった機械の部品のことなら、まず写真を送ってください」",
   },
 ];
 
@@ -71,7 +71,31 @@ export const AIO_CHECK_GROUPS = CHOSEN_STAGES.map((s) => ({ ...s, keys: AIO_CHEC
 export const aioCheckLabel = (key: AioCheckKey) => AIO_CHECK_LIST.find((c) => c.key === key)?.label ?? key;
 
 /** 一度に聞き返す質問の数。答える負担を増やさない */
-export const MAX_AIO_QUESTIONS = 3;
+export const MAX_AIO_QUESTIONS = 5;
+
+/**
+ * 足りない項目（数字の確かさは別の画面で確かめるので除く）に、必ず1つは質問をつける。
+ * 「点数を上げるには」に出た項目に答える欄が無く、もう一度チェックしても質問が出ずに行き止まりになっていた（2026-12-13）。
+ * AIが質問を作らなかった項目には、決まった質問（AIO_CHECK_LIST の ask）を足す
+ */
+export function ensureQuestions(items: AioCheckItem[], questions: AioCheckQuestion[]): AioCheckQuestion[] {
+  const asked = new Set(questions.map((q) => q.key));
+  const extra = items
+    .filter((i) => !i.ok && i.key !== "facts" && !asked.has(i.key))
+    .map((i) => {
+      const c = AIO_CHECK_LIST.find((x) => x.key === i.key)!;
+      return { key: i.key, text: c.ask, example: c.example };
+    });
+  return [...questions, ...extra].slice(0, MAX_AIO_QUESTIONS).map((q, n) => ({ ...q, id: `aq${n + 1}` }));
+}
+
+/**
+ * 答えを書き込んで作った版をもう一度チェックしたとき、答えた項目は「足りない」に戻さない。
+ * 答えたのに点数が77点のままで「答えても意味がない」と感じた（2026-12-13）
+ */
+export function keepAnswered(items: AioCheckItem[], answeredKeys: Set<AioCheckKey>): AioCheckItem[] {
+  return items.map((i) => (!i.ok && i.key !== "facts" && answeredKeys.has(i.key) ? { ...i, ok: true, note: "答えてもらった内容が入っています" } : i));
+}
 
 const plain = (blocks: Block[]) => blocks.flatMap((b) => (b.type === "list" ? b.items : [b.text])).join("\n");
 const answered = (answers: Answer[], id: string) => answers.some((a) => a.questionId === id && !a.unknown && a.text.trim());

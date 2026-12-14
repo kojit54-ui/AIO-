@@ -35,6 +35,18 @@ export default function HearingPage() {
   // 取り込んだ知識で答えが分かった質問（飛ばした数と、自分で答えると決めたか）
   const [skipped, setSkipped] = useState<string[] | null>(null);
   const [ownWords, setOwnWords] = useState(false);
+  const starsKey = `cotam-hearing-stars-v1:${orgId ?? "local"}`;
+  const [starsSeen, setStarsSeen] = useState(0);
+  useEffect(() => {
+    const t = setTimeout(() => {
+      try {
+        setStarsSeen(Number(window.localStorage.getItem(starsKey)) || 0);
+      } catch {
+        // 覚えられなくても答えられる
+      }
+    }, 0);
+    return () => clearTimeout(t);
+  }, [starsKey]);
   useEffect(() => {
     const t = setTimeout(() => setCarry(loadTryCarry()), 0);
     return () => clearTimeout(t);
@@ -43,6 +55,18 @@ export default function HearingPage() {
   useEffect(() => {
     inputRef.current?.focus();
   }, [step, deep]);
+  // 答えた回数のいちばん多かった数を覚える（⭐を減らさないため）
+  const answeredNow = Object.values(g.answers).reduce((n, a) => n + (a.text.trim() && !a.draft ? 1 : 0) + a.followUps.filter((f) => f.answer.trim()).length, 0);
+  useEffect(() => {
+    if (!g.ready || answeredNow <= starsSeen) return;
+    try {
+      window.localStorage.setItem(starsKey, String(answeredNow));
+    } catch {
+      // 覚えられなくても答えられる
+    }
+    const t = setTimeout(() => setStarsSeen(answeredNow), 0);
+    return () => clearTimeout(t);
+  }, [g.ready, answeredNow, starsSeen, starsKey]);
 
   if (!g.ready) return <PageSkeleton />;
   const total = HEARING_QUESTIONS.length;
@@ -79,7 +103,13 @@ export default function HearingPage() {
   const answeredTimes = Object.values(g.answers).reduce((n, a) => n + (a.text.trim() && !a.draft ? 1 : 0) + a.followUps.filter((f) => f.answer.trim()).length, 0);
   // 取り込んだ内容で飛ばした質問があっても、残りの数が合うように数える
   const remaining = HEARING_QUESTIONS.filter((x) => !isAnswerDone(x, g.answers[x.id])).length || total - current;
+  // いまの問いを除いた残り（1問目に答えた直後に「あと8問」と出ていた。2026-12-13）
+  const remainingAfter = HEARING_QUESTIONS.filter((x, i) => i !== current && !isAnswerDone(x, g.answers[x.id])).length;
   const cheerLine = hearingCheer({ remaining, deepNo, count: answeredTimes });
+  // ⭐は答えた回数。答え直しても減らさない（減ると「減点された」と感じる。2026-12-13）
+  const stars = Math.max(answeredTimes, starsSeen);
+  // 全体のめやす（1問1分半）。「あと何分か」が分からないと不安になる
+  const minutesLeft = Math.max(1, Math.round((remainingAfter + (activeDeep ? 0.5 : 1)) * 1.5));
 
   function go(to: number, cheerFor: AioPoint | null = null) {
     setCheer(cheerFor);
@@ -172,8 +202,8 @@ export default function HearingPage() {
           <span className="font-bold text-ink">
             {current + 1}問目 / {total}問{deepNo > 0 && <span className="font-normal text-muted">（もう少しだけ {deepNo}回目）</span>}
           </span>
-          <span key={answeredTimes} className="animate-pop rounded-full bg-sun-soft px-3 py-0.5 font-bold text-ink" aria-label={`答えた回数 ${answeredTimes}回`}>
-            ⭐ {answeredTimes}
+          <span key={stars} className="animate-pop rounded-full bg-sun-soft px-3 py-0.5 font-bold text-ink" aria-label={`答えた回数 ${stars}回`}>
+            ⭐ {stars}
           </span>
         </div>
         <div className="flex gap-1" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={Math.round(progress * 10) / 10} aria-label="答えた進み具合">
@@ -185,6 +215,10 @@ export default function HearingPage() {
         </div>
         <p key={cheerLine} className="animate-rise text-sm font-bold text-brand-dark" aria-live="polite">
           {cheerLine}
+        </p>
+        <p className="text-xs text-muted">
+          {remainingAfter === 0 ? "これが最後の質問です" : `このあと ${remainingAfter}問`}・全体であと約{minutesLeft}分
+          {activeDeep && `・この質問の「もう少しだけ」は多くてあと${Math.max(0, maxDeep - deepNo)}回`}
         </p>
       </div>
 
@@ -273,7 +307,7 @@ export default function HearingPage() {
         <WaitingScreen
           label="しおりが答えを読んでいます"
           note="答えを読んで、もう少し聞きたいことがあるか考えています。答えは保存されています。"
-          focus={{ question: q.label, point: q.aio, progress: `${current + 1}問目 / ${total}問・⭐ ${answeredTimes}`, remaining: total - current }}
+          focus={{ question: q.label, point: q.aio, progress: `${current + 1}問目 / ${total}問・⭐ ${stars}`, remaining: remainingAfter }}
         />
       )}
 
@@ -286,9 +320,19 @@ export default function HearingPage() {
       >
         {activeDeep ? (
           <>
-            <div className="rounded-lg bg-canvas px-3 py-2 text-sm">
+            {/* 前の深掘りの答えも見えるようにする（答えると画面から消えて「消えたのか」と不安になった。2026-12-13） */}
+            <div className="space-y-1.5 rounded-lg bg-canvas px-3 py-2 text-sm">
               <p className="text-muted">{q.label}</p>
               <p className="whitespace-pre-wrap">{saved.text}</p>
+              {saved.followUps
+                .filter((f) => !f.pending && f.answer.trim())
+                .map((f, i) => (
+                  <div key={i} className="border-t border-line pt-1.5">
+                    <p className="text-muted">{f.question}</p>
+                    <p className="whitespace-pre-wrap">{f.answer}</p>
+                  </div>
+                ))}
+              <p className="text-xs font-bold text-ok">✓ ここまでの答えは保存されています</p>
             </div>
             <ShioriTalk
               mood="think"
@@ -299,7 +343,7 @@ export default function HearingPage() {
               <label htmlFor="answer" className="field-label text-lg">
                 {activeDeep}
               </label>
-              <textarea maxLength={MAX_ANSWER} id="answer" ref={inputRef} className="field min-h-28" placeholder={pendingDeepDive(saved)?.example || "例：去年の冬に、築30年のお宅で。お客様は「朝の脱衣所がつらい」と話していた"} value={value} onChange={(e) => setText(e.target.value)} />
+              <textarea maxLength={MAX_ANSWER} id="answer" ref={inputRef} className="field min-h-28" placeholder={pendingDeepDive(saved)?.example || "例：去年の秋、近くの工場から。壊れた部品の現物だけを持って相談に来られた"} value={value} onChange={(e) => setText(e.target.value)} />
             </div>
           </>
         ) : (

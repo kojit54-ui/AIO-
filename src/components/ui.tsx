@@ -108,8 +108,8 @@ export function monthLabel(ym: string) {
 }
 
 /** 生成中の表示。待ち時間はゲームのような画面とワンポイントコラム（WaitingScreen）。画面を閉じても続く前提の文言にする */
-export function GeneratingOverlay({ label }: { label: string }) {
-  return <WaitingScreen label={label} />;
+export function GeneratingOverlay({ label, note }: { label: string; note?: string }) {
+  return <WaitingScreen label={label} note={note} />;
 }
 
 export function Dialog({ title, children, onClose, wide = false }: { title: string; children: React.ReactNode; onClose: () => void; wide?: boolean }) {

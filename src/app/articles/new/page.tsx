@@ -83,7 +83,7 @@ export default function NewArticlePage() {
       <div>
         <h1 className="text-2xl font-black sm:text-3xl">どのテーマで書きますか？</h1>
         <p className="text-muted">
-          <GuideText text={themes.length > 0 ? `${monthLabel(month)}にコタムと決めたテーマです。書きやすいものを1つ選んでください。` : "書きたいテーマを自分で決めるか、しおりのおすすめから選べます。"} />
+          <GuideText text={themes.length > 0 ? `${monthLabel(month)}に担当と決めたテーマです。書きやすいものを1つ選んでください。` : "書きたいテーマを自分で決めるか、しおりのおすすめから選べます。"} />
         </p>
         {themes.length === 0 && (
           <Link href="/prototype/plan" className="mt-2 inline-block font-bold text-brand-dark underline">

@@ -54,11 +54,11 @@ describe("AIOのチェック（AIの返答の検査）", () => {
     const questions = [
       { key: "facts", text: "数字は正しい？" },
       { key: "numbers", text: "" },
-      ...["experience", "qa", "comparison", "expertise"].map((key) => ({ key, text: `${key}?`, example: "例：" })),
+      ...["experience", "qa", "comparison", "expertise", "feeling", "action"].map((key) => ({ key, text: `${key}?`, example: "例：" })),
     ];
     const r = parseAioCheck(JSON.stringify({ items: [], questions }));
-    expect(r.questions.map((q) => q.key)).toEqual(["experience", "qa", "comparison"]);
-    expect(r.questions.map((q) => q.id)).toEqual(["aq1", "aq2", "aq3"]);
+    expect(r.questions.map((q) => q.key)).toEqual(["experience", "qa", "comparison", "expertise", "feeling"]);
+    expect(r.questions.map((q) => q.id)).toEqual(["aq1", "aq2", "aq3", "aq4", "aq5"]);
   });
 
   it("指示文の素材と答えは、区切りを閉じられないようにデータとして入れる", () => {

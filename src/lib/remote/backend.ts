@@ -60,9 +60,9 @@ const EMPTY_DB: MockDb = {
 const NO_SIM: Simulation = { saveError: false, generationError: false, conflict: false, sessionExpired: false, slow: false };
 
 const GENERATION_MESSAGES: Record<GenerationErrorCode, string> = {
-  limit_reached: "今月、AIで文章を作れる回数を使い切りました。コタムにご相談ください",
+  limit_reached: "今月、AIで文章を作れる回数を使い切りました。サポート窓口にご相談ください",
   busy: "同じ会社で文章を作っている途中です。終わってからもう一度お試しください",
-  budget_exceeded: "今月は新しい文章を作れなくなっています。コタムにご連絡ください",
+  budget_exceeded: "今月は新しい文章を作れなくなっています。サポート窓口にご連絡ください",
   timeout: "時間内に文章を作れませんでした。入力内容は残っています",
   provider_error: "文章を作れませんでした。入力内容は残っています",
   invalid_input: "入力の内容を確認してください",
@@ -167,7 +167,7 @@ export class RemoteBackend {
         ? null
         : isAdmin
           ? "会社がまだありません。招待と所属の管理（/admin/invitations）から会社を追加してください"
-          : "この会社の情報を表示する権限がありません。コタムの担当者にお問い合わせください",
+          : "この会社の情報を表示する権限がありません。担当者にお問い合わせください",
       month,
       user,
       db: {
@@ -486,6 +486,17 @@ export class RemoteBackend {
         .from("fact_checks")
         .update({ status, checked_by: user.id, checked_at: new Date().toISOString() })
         .eq("id", factCheckId);
+      if (error) throw toApiError(error);
+      await this.load();
+    },
+
+    setFactChecks: async (factCheckIds: string[], status: FactCheckStatus) => {
+      const user = this.requireUser();
+      if (!factCheckIds.length) return;
+      const { error } = await this.client
+        .from("fact_checks")
+        .update({ status, checked_by: user.id, checked_at: new Date().toISOString() })
+        .in("id", factCheckIds);
       if (error) throw toApiError(error);
       await this.load();
     },

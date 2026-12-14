@@ -129,7 +129,7 @@ export async function runMentionCheck(
     .single<{ id: string; status: string }>();
   if (error || !run) {
     const code = ["busy", "limit_reached", "budget_exceeded", "billing_inactive", "forbidden"].find((k) => error?.message?.includes(k)) ?? "provider_error";
-    return fail(code === "forbidden" ? 403 : 429, code, code === "busy" ? "AIがほかの作業をしています。少し待ってからお試しください" : "今は調べられません。コタムにご相談ください");
+    return fail(code === "forbidden" ? 403 : 429, code, code === "busy" ? "AIがほかの作業をしています。少し待ってからお試しください" : "今は調べられません。サポート窓口にご相談ください");
   }
   if (run.status !== "queued") return fail(409, "busy", "同じ受付が実行中です");
   await admin.from("generation_runs").update({ status: "running" }).eq("id", run.id).eq("status", "queued");

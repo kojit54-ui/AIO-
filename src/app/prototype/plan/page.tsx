@@ -2,14 +2,16 @@
 
 import Link from "next/link";
 import { WaitingScreen } from "@/components/WaitingScreen";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Notice, PageSkeleton } from "@/components/ui";
 import { PillarDiagram, PillarExplainer } from "@/prototype/components";
 import {
   KIND_LABEL,
   REASON_LABEL,
   SAMPLE_LABEL,
+  answersNewerThan,
   canPropose,
+  latestAnswerAt,
   planFromProposal,
   sampleProposals,
 } from "@/prototype/growth";
@@ -22,10 +24,16 @@ export default function PlanPage() {
   const sync = useGrowSync();
   const remote = sync.mode === "remote";
   const ready = g.ready && canPropose(g.answers);
-  // 本物のデータでは、答えがそろって提案がまだ無ければ、開いただけでコタムからの提案を作ってもらう（人の手を介さない）
+  const [confirmReset, setConfirmReset] = useState(false);
+  const [keepPlan, setKeepPlan] = useState(false);
+  // 会社のことを答え直したあとのおすすめ・記事のセットは古い（2026-12-13 答え直しても前の会社の提案のままだった）
+  const stamp = latestAnswerAt(g.answers);
+  const proposalsStale = !!g.proposals && answersNewerThan(g.answers, g.proposalInfo?.createdAt);
+  const planStale = !!g.plan && answersNewerThan(g.answers, g.plan.chosenAt);
+  // 本物のデータでは、答えがそろって提案がまだ無いか古ければ、開いただけで新しい提案を作ってもらう（人の手を介さない）
   useEffect(() => {
-    if (remote && ready && !g.plan && !g.proposals) growActions.requestProposals({ auto: true });
-  }, [remote, ready, g.plan, g.proposals]);
+    if (remote && ready && !g.plan && (!g.proposals || proposalsStale)) growActions.requestProposals({ auto: true, stamp });
+  }, [remote, ready, g.plan, g.proposals, proposalsStale, stamp]);
   if (!g.ready) return <PageSkeleton />;
   const propose = () => (remote ? growActions.requestProposals() : growActions.setProposals(sampleProposals(g.answers)));
 
@@ -48,10 +56,10 @@ export default function PlanPage() {
       <main className="page space-y-5">
         <div>
           <h1 className="text-2xl font-bold">書く記事を決める</h1>
-          <p className="text-muted">教えてもらった内容から、記事のセットを3つおすすめします。いちばん「書けそう」「売りたい」に近いものを選んでください。</p>
+          <p className="text-muted">教えてもらった内容から、記事のセットを3つおすすめします。いちばん「書けそう」「売りたい」に近いものを選んでください。選んだセットの中から、毎月1本ずつ書いていきます。</p>
         </div>
         <PillarExplainer />
-        {sync.proposing && <WaitingScreen label="しおりがおすすめを考えています" note="教えてもらった内容と、実際に検索されている言葉から考えています。1分ほどお待ちください。" />}
+        {sync.proposing && <WaitingScreen label="しおりがおすすめを考えています" note={proposalsStale ? "会社のことの新しい答えで、おすすめを作り直しています。1分ほどお待ちください。" : "教えてもらった内容と、実際に検索されている言葉から考えています。1分ほどお待ちください。"} />}
         {sync.proposing ? (
           <div className="card flex items-center gap-3" role="status" aria-live="polite">
             <span className="inline-block h-5 w-5 animate-spin rounded-full border-2 border-brand border-t-transparent motion-reduce:animate-none" aria-hidden="true" />
@@ -65,7 +73,7 @@ export default function PlanPage() {
           <>
             {remote && g.proposalInfo && !g.proposalInfo.isSample ? (
               <div>
-                <h2 className="text-lg font-bold">コタムからの提案</h2>
+                <h2 className="text-lg font-bold">しおりからのおすすめ</h2>
                 <p className="text-sm text-muted">
                   教えてもらった内容{g.proposalInfo.usedResearch ? "と、実際に検索されている言葉" : ""}をもとに、AIが作りました。
                 </p>
@@ -83,19 +91,21 @@ export default function PlanPage() {
                       </li>
                     ))}
                   </ul>
+                  {/* 単語の並びではなく、読む人の問いの形で見せる（2026-12-13「図面なし 部品 作り直し…」が読みにくかった） */}
                   <div>
                     <p className="text-sm text-muted">{KIND_LABEL.pillar}</p>
-                    <p className="text-lg font-bold">{p.pillar.keyword}</p>
+                    <p className="text-lg font-bold leading-snug">{p.pillar.question || p.pillar.keyword}</p>
+                    {p.pillar.question && <p className="text-xs text-muted">検索される言葉：{p.pillar.keyword}</p>}
                   </div>
                   <div className="flex-1">
                     <p className="text-sm text-muted">{KIND_LABEL.cluster}（{p.clusters.length}本）</p>
-                    <ul className="list-disc pl-5">
+                    <ul className="list-disc space-y-0.5 pl-5">
                       {p.clusters.map((c) => (
-                        <li key={c.id}>{c.keyword}</li>
+                        <li key={c.id}>{c.question || c.keyword}</li>
                       ))}
                     </ul>
                   </div>
-                  <p className="text-sm text-muted">{p.why}</p>
+                  <WhyText text={p.why} />
                   <button type="button" className="btn-primary" onClick={() => growActions.choosePlan(planFromProposal(p), p)}>
                     このセットで書いていく
                   </button>
@@ -103,7 +113,7 @@ export default function PlanPage() {
               ))}
             </ul>
             <button type="button" className="btn-secondary" onClick={propose}>
-              おすすめを出し直す
+              ほかのおすすめも見る（1分ほど）
             </button>
           </>
         )}
@@ -123,16 +133,45 @@ export default function PlanPage() {
           <h1 className="text-2xl font-bold">書いていく記事</h1>
           <p className="text-muted">真ん中がまとめ記事、まわりが細かい疑問に答えるくわしい記事です。書いた記事から色が変わります。</p>
         </div>
-        <button
-          type="button"
-          className="btn-secondary"
-          onClick={() => {
-            if (window.confirm("いまの記事のセットと進み具合を消して、おすすめから選び直します。よろしいですか？")) growActions.choosePlan(null);
-          }}
-        >
+        <button type="button" className="btn-secondary" onClick={() => setConfirmReset(true)}>
           記事のセットを選び直す
         </button>
       </div>
+      {/* ブラウザの確認窓（OK／キャンセル）はシステムっぽく止まりやすいので、画面の中で聞く（2026-12-13） */}
+      {(confirmReset || (planStale && !keepPlan)) && (
+        <section className="card animate-pop space-y-3 border-2 border-sun bg-sun-soft" aria-live="polite">
+          <ShioriTalk
+            mood="ask"
+            lines={
+              planStale && !confirmReset
+                ? ["会社のことの答えが変わりました。", "新しい答えに合わせて、記事のセットを選び直しますか？ 書いた記事は消えません。"]
+                : ["記事のセットを選び直しますか？", "いまのリストの「やった・まだ」は消えて、新しい答えでおすすめを作り直します。書いた記事は消えません。"]
+            }
+          />
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              className="btn-primary"
+              onClick={() => {
+                setConfirmReset(false);
+                growActions.choosePlan(null);
+              }}
+            >
+              選び直す
+            </button>
+            <button
+              type="button"
+              className="btn-secondary"
+              onClick={() => {
+                setConfirmReset(false);
+                setKeepPlan(true);
+              }}
+            >
+              {confirmReset ? "やめておく" : "このままにする"}
+            </button>
+          </div>
+        </section>
+      )}
       {next && (
         <section className="flex animate-rise flex-col gap-3 rounded-2xl border-2 border-brand bg-gradient-to-r from-brand-soft to-surface p-4 sm:flex-row sm:items-center" aria-labelledby="first-heading">
           <ShioriTalk mood="cheer" className="w-full min-w-0 sm:flex-1" lines={[first ? "記事のセットが決まりました！さっそく1本目を書きましょう" : "次の1本はこれがおすすめです", `「${next.keyword}」`]} />
@@ -163,5 +202,21 @@ export default function PlanPage() {
         </Link>
       </section>
     </main>
+  );
+}
+
+/** おすすめの説明。長いときは2行で切り、押すと全部出す（1案400字あり、3案読むのが重かった。2026-12-13） */
+function WhyText({ text }: { text: string }) {
+  const [open, setOpen] = useState(false);
+  const long = Array.from(text).length > 80;
+  return (
+    <div className="text-sm text-muted">
+      <p className={open || !long ? "" : "line-clamp-2"}>{text}</p>
+      {long && (
+        <button type="button" className="font-bold text-brand-dark underline" onClick={() => setOpen(!open)}>
+          {open ? "たたむ" : "くわしく読む"}
+        </button>
+      )}
+    </div>
   );
 }

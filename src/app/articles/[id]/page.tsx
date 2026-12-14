@@ -14,7 +14,7 @@ import { Dialog, Forbidden, GeneratingOverlay, NotFound, Notice, SampleNotice, S
 import { FOLLOW_UP_QUESTION, QUESTIONS } from "@/mock/data";
 import { PLAN_LABELS, PLAN_QUESTIONS, planOf } from "@/lib/articlePlan";
 import { ApiError, useStore } from "@/mock/store";
-import { blocksToHtml, blocksToPlainText } from "@/lib/exportText";
+import { blocksToHtml, blocksToMarkedText, metaDescription } from "@/lib/exportText";
 import { slotOf } from "@/lib/imageSlot";
 import { MAX_HEADINGS } from "@/lib/limits";
 import { MAX_IMAGE_MOOD, type ImageStyle } from "@/lib/ai/images";
@@ -122,10 +122,14 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
 
 
   async function copy(kind: CopyKind): Promise<boolean> {
-    const text = kind === "title" ? title : kind === "body" ? blocksToPlainText(blocks) : blocksToHtml(blocks);
+    const text = kind === "title" ? title : kind === "description" ? metaDescription(blocks) : kind === "body" ? blocksToMarkedText(blocks) : blocksToHtml(blocks);
     try {
-      await navigator.clipboard.writeText(text);
-      const label = { title: "タイトル", body: "本文", html: "HTML" }[kind];
+      // 本文は、見出しのついた形（HTML）と見出しに印のついた文の両方を入れる。ブログの本文の欄に貼ると見出しがそのまま見出しになる
+      // （2026-12-13「本文」は見出しがふつうの行になり、「HTML」はどちらを押せばよいか分からなかった）
+      if (kind === "body" && typeof ClipboardItem !== "undefined" && navigator.clipboard.write) {
+        await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([blocksToHtml(blocks)], { type: "text/html" }), "text/plain": new Blob([text], { type: "text/plain" }) })]);
+      } else await navigator.clipboard.writeText(text);
+      const label = { title: "タイトル", description: "検索結果に出る説明文", body: "本文", html: "WordPressのコード用の本文" }[kind];
       setBanner({ tone: "ok", message: `${label}をコピーしました${approved ? "" : "（承認前の下書きです）"}` });
       return true;
     } catch {
@@ -138,7 +142,7 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
 
   return (
     <main className="page">
-      {busy === "generate" && <GeneratingOverlay label={outlineMode ? "本文を作っています" : "もう一度書いています"} />}
+      {busy === "generate" && <GeneratingOverlay label={outlineMode ? "本文を作っています" : "もう一度書いています"} note="4分ほどかかります。この画面を閉じても続きます。閉じたときは、できあがったらメールでお知らせします。" />}
       {fresh && !outlineMode && <Confetti count={50} />}
       {fresh && outlineMode && <Toast>記事の流れができました！読む人の疑問の順に並んでいます</Toast>}
       {banner?.tone === "ok" && <Toast key={banner.message}>{banner.message}</Toast>}
@@ -199,7 +203,7 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
         <div className="mb-4 flex animate-rise items-start gap-3 rounded-3xl border-2 border-sun bg-sun-soft px-4 py-3" role="status">
           <ShioriFace className="h-12 w-12" />
           <div className="min-w-0 flex-1">
-            <p className="font-bold">コタムからコメントが届いています</p>
+            <p className="font-bold">担当からコメントが届いています</p>
             <p className="whitespace-pre-wrap">{reviews[0].comment}</p>
             <p className="text-xs text-muted">
               {reviews[0].reviewerName}・{formatDate(reviews[0].createdAt)}
@@ -267,17 +271,21 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
               {dirty && <p className="text-xs text-muted">先に下書きを保存してください。</p>}
               <details className="space-y-2">
                 <summary className="cursor-pointer text-sm text-brand-dark">コピーだけしたいとき</summary>
-                <div className="mt-2 grid grid-cols-3 gap-2">
+                <div className="mt-2 grid grid-cols-2 gap-2">
                   <button type="button" className="btn-secondary px-2 text-sm" disabled={dirty} onClick={() => copy("title")}>
                     タイトル
                   </button>
                   <button type="button" className="btn-secondary px-2 text-sm" disabled={dirty} onClick={() => copy("body")}>
-                    本文
+                    本文（見出しつき）
+                  </button>
+                  <button type="button" className="btn-secondary px-2 text-sm" disabled={dirty} onClick={() => copy("description")}>
+                    検索結果の説明文
                   </button>
                   <button type="button" className="btn-secondary px-2 text-sm" disabled={dirty} onClick={() => copy("html")}>
-                    HTML
+                    WordPressの「コード」用
                   </button>
                 </div>
+                <p className="text-xs text-muted">ふつうは「本文（見出しつき）」で大丈夫です。WordPress で見出しがくずれたときだけ、「コード」用を、編集画面の「コードエディター」に貼ってください。</p>
               </details>
             </div>
           )}
@@ -286,7 +294,7 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
 
           <section className="card" aria-labelledby="images-heading">
             <h2 id="images-heading" className="mb-1 text-lg font-bold">画像</h2>
-            <p className="mb-3 text-sm text-muted">記事のいちばん上の画像（アイキャッチ）と、見出しごとの画像です。</p>
+            <p className="mb-3 text-sm text-muted">記事のいちばん上の画像と、見出しごとの画像です。月々のご利用料金のほかに、お金はかかりません。</p>
             <ImagePanel article={article} version={version} canGenerate={!isCoach} />
           </section>
 
@@ -347,7 +355,7 @@ function ShioriNote({ status, fresh }: { status: Article["status"]; fresh: boole
     status === "published"
       ? { mood: "jersey-done" as const, text: "公開おめでとうございます！次の1本も、いっしょに書きましょう。" }
       : status === "in_review"
-        ? { mood: "coffee" as const, text: "コタムが確認しています。おつかれさまでした。ひと息ついてくださいね。" }
+        ? { mood: "coffee" as const, text: "担当が確認しています。おつかれさまでした。ひと息ついてくださいね。" }
         : fresh
           ? { mood: "jersey-done" as const, text: "記事ができました！読みながら、言葉を自分らしく整えましょう。" }
           : null;
@@ -392,17 +400,17 @@ function StatusNotice({ article, frozenNo, isCoach, hasNewer }: { article: Artic
   switch (article.status) {
     case "in_review":
       return (
-        <Notice tone="info" title={isCoach ? "確認を依頼されています" : "コタムが確認しています"}>
-          {isCoach ? `第${frozenNo}版が確認の対象です。` : `コタムが見ているのは${frozenNo}回目の保存の内容です。ここで直しても、コタムが見ている内容は変わりません。`}
+        <Notice tone="info" title={isCoach ? "確認を依頼されています" : "担当が確認しています"}>
+          {isCoach ? `第${frozenNo}版が確認の対象です。` : `担当が見ているのは${frozenNo}回目の保存の内容です。ここで直しても、担当が見ている内容は変わりません。`}
         </Notice>
       );
     case "changes_requested":
       return <Notice tone="warn" title="修正の依頼があります">「コメント」を見て直してください。直したら、もう一度コタムに見てもらえます。</Notice>;
     case "approved":
       return (
-        <Notice tone="ok" title={isCoach ? "承認済みです" : "コタムのOKが出ました"}>
-          {!isCoach && "ここから直すと、もう一度コタムに見てもらうことになります。"}
-          {hasNewer && (isCoach ? " 確認中に作った新しい版は「前の内容に戻す」に残っています。" : " コタムが見ている間に直した内容は「前の内容に戻す」に残っています。")}
+        <Notice tone="ok" title={isCoach ? "承認済みです" : "担当のOKが出ました"}>
+          {!isCoach && "ここから直すと、もう一度担当に見てもらうことになります。"}
+          {hasNewer && (isCoach ? " 確認中に作った新しい版は「前の内容に戻す」に残っています。" : " 担当が見ている間に直した内容は「前の内容に戻す」に残っています。")}
         </Notice>
       );
     case "published":
@@ -543,33 +551,76 @@ const FACT_STATUS: { value: FactCheckStatus; label: string }[] = [
 
 function FactPanel({ facts, readOnly }: { facts: ReturnType<typeof useStore>["db"]["factChecks"]; readOnly: boolean }) {
   const { api } = useStore();
+  const [busy, setBusy] = useState(false);
   if (facts.length === 0) return <p className="text-sm text-muted">確かめてほしいところは見つかりませんでした。</p>;
+  // 自分で答えた数字のとおりの所は、はじめから確認済み。AIが補った所だけを上に出す（2026-12-13 25か所を1つずつ押させていた）
+  const auto = facts.filter((f) => f.auto && f.status === "confirmed");
+  const rest = facts.filter((f) => !(f.auto && f.status === "confirmed"));
+  const open = rest.filter((f) => f.status === "unchecked");
+  const item = (f: (typeof facts)[number]) => (
+    <li key={f.id} className={`animate-rise rounded-2xl border-2 p-3 transition-colors ${f.status === "unchecked" ? "border-sun bg-sun-soft" : "border-line"}`}>
+      <p className="text-xs text-muted">{KIND_LABEL[f.kind]}</p>
+      <p className="font-semibold">「{f.excerpt}」</p>
+      {readOnly ? (
+        <p className="text-sm">{f.status === "unchecked" ? "まだ確かめていない" : FACT_STATUS.find((s) => s.value === f.status)?.label}</p>
+      ) : (
+        <div className="mt-2 flex flex-wrap gap-1" role="group" aria-label={`「${f.excerpt}」の確認`}>
+          {FACT_STATUS.map((s) => (
+            <button
+              key={s.value}
+              type="button"
+              aria-pressed={f.status === s.value}
+              className={`rounded-full border-2 px-3 py-1 text-sm font-bold transition-transform active:scale-95 ${f.status === s.value ? "border-ok bg-ok-soft text-ok" : "border-line bg-surface"}`}
+              onClick={() => api.setFactCheck(f.id, f.status === s.value ? "unchecked" : s.value)}
+            >
+              {s.label}
+            </button>
+          ))}
+        </div>
+      )}
+    </li>
+  );
   return (
-    <ul className="space-y-3">
-      {facts.map((f) => (
-        <li key={f.id} className={`animate-rise rounded-2xl border-2 p-3 transition-colors ${f.status === "unchecked" ? "border-sun bg-sun-soft" : "border-line"}`}>
-          <p className="text-xs text-muted">{KIND_LABEL[f.kind]}</p>
-          <p className="font-semibold">「{f.excerpt}」</p>
-          {readOnly ? (
-            <p className="text-sm">{f.status === "unchecked" ? "まだ確かめていない" : FACT_STATUS.find((s) => s.value === f.status)?.label}</p>
-          ) : (
-            <div className="mt-2 flex flex-wrap gap-1" role="group" aria-label={`「${f.excerpt}」の確認`}>
-              {FACT_STATUS.map((s) => (
-                <button
-                  key={s.value}
-                  type="button"
-                  aria-pressed={f.status === s.value}
-                  className={`rounded-full border-2 px-3 py-1 text-sm font-bold transition-transform active:scale-95 ${f.status === s.value ? "border-ok bg-ok-soft text-ok" : "border-line bg-surface"}`}
-                  onClick={() => api.setFactCheck(f.id, f.status === s.value ? "unchecked" : s.value)}
-                >
-                  {s.label}
-                </button>
-              ))}
-            </div>
+    <div className="space-y-3">
+      {rest.length > 0 && (
+        <>
+          <p className="text-sm">
+            AIが言い換えたり補ったりした所です。本文を読んで、正しければ「確認した」、直したら「修正した」、消したら「削除した」を押してください。
+          </p>
+          <ul className="space-y-3">{rest.map(item)}</ul>
+          {!readOnly && open.length > 1 && (
+            <button
+              type="button"
+              className="btn-secondary w-full"
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                try {
+                  await api.setFactChecks(
+                    open.map((f) => f.id),
+                    "confirmed",
+                  );
+                } finally {
+                  setBusy(false);
+                }
+              }}
+            >
+              {busy ? "まとめています…" : `本文を読んで正しかったので、残り${open.length}か所をまとめて「確認した」にする`}
+            </button>
           )}
-        </li>
-      ))}
-    </ul>
+        </>
+      )}
+      {auto.length > 0 && (
+        <details className="rounded-2xl bg-ok-soft p-3 text-sm">
+          <summary className="cursor-pointer font-bold text-ok">✓ あなたが答えた数字のとおりの所（{auto.length}か所）は、確認済みにしました</summary>
+          <ul className="mt-2 space-y-1">
+            {auto.map((f) => (
+              <li key={f.id}>「{f.excerpt}」</li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </div>
   );
 }
 
@@ -644,7 +695,6 @@ function ImagePanel({ article, version, canGenerate }: { article: Article; versi
   const { api } = useStore();
   const [images, setImages] = useState<ArticleImage[]>([]);
   const [enabled, setEnabled] = useState(false);
-  const [unitCost, setUnitCost] = useState(0);
   const [busy, setBusy] = useState<string | null>(null);
   const [message, setMessage] = useState<{ tone: "danger" | "warn"; text: string } | null>(null);
   const lookKey = `imageLook:${article.organizationId}`;
@@ -664,7 +714,8 @@ function ImagePanel({ article, version, canGenerate }: { article: Article; versi
     let alive = true;
     api
       .listImages(article.id)
-      .then((r) => alive && (setImages(r.images), setEnabled(r.enabled), setUnitCost(r.unitCostYen)))
+      // 1枚あたりの費用はお客様には出さない（「約11円」が月額と別払いか分からなかった。2026-12-13）
+      .then((r) => alive && (setImages(r.images), setEnabled(r.enabled)))
       .catch(() => alive && setMessage({ tone: "danger", text: "画像を読み込めませんでした" }));
     return () => {
       alive = false;
@@ -699,7 +750,7 @@ function ImagePanel({ article, version, canGenerate }: { article: Article; versi
       </div>
     );
   }
-  const items = [...(ideas.eyecatch ? [{ ...ideas.eyecatch, slot: "eyecatch", label: "アイキャッチ" }] : []), ...ideas.perHeading.map((i) => ({ ...i, slot: slotOf(i.heading), label: i.heading }))];
+  const items = [...(ideas.eyecatch ? [{ ...ideas.eyecatch, slot: "eyecatch", label: "記事のいちばん上の画像" }] : []), ...ideas.perHeading.map((i) => ({ ...i, slot: slotOf(i.heading), label: i.heading }))];
   const missing = items.filter((i) => !images.some((m) => m.slot === i.slot));
 
   async function generate(slots: string[], key: string) {
@@ -752,7 +803,7 @@ function ImagePanel({ article, version, canGenerate }: { article: Article; versi
       {showButtons && (
         <div className="space-y-1">
           <button type="button" className="btn-primary w-full" disabled={busy !== null || !missing.length || (look.style === "site" && !look.mood.trim())} onClick={() => generate(missing.map((i) => i.slot), "all")}>
-            {busy === "all" ? "画像を作っています…" : missing.length ? `まだ無い画像を作る（${missing.length}枚${unitCost ? `・約${missing.length * unitCost}円` : ""}）` : "すべての画像があります"}
+            {busy === "all" ? "画像を作っています…" : missing.length ? `まだ無い画像を作る（${missing.length}枚）` : "すべての画像があります"}
           </button>
           <p className="text-xs text-muted">文字は入れずに作ります。実際の写真があれば、そちらを使ってください。</p>
         </div>
@@ -772,7 +823,7 @@ function ImagePanel({ article, version, canGenerate }: { article: Article; versi
                 </figure>
               )}
               <p>{s.photoIdea}</p>
-              <p className="text-xs text-muted">画像の説明（代替テキスト）：{s.alt}</p>
+              <p className="text-xs text-muted">画像の説明（画像が見えない人や検索に、画像の中身を伝える文）：{s.alt}</p>
               {(img || showButtons) && (
                 <div className="flex flex-wrap gap-2">
                   {img && (
@@ -782,7 +833,7 @@ function ImagePanel({ article, version, canGenerate }: { article: Article; versi
                   )}
                   {showButtons && (
                     <button type="button" className="btn-secondary min-h-9 px-3 py-1 text-sm" disabled={busy !== null || (look.style === "site" && !look.mood.trim())} onClick={() => generate([s.slot], s.slot)}>
-                      {busy === s.slot ? "作っています…" : `${img ? "作り直す" : "この画像を作る"}${unitCost ? `（約${unitCost}円）` : ""}`}
+                      {busy === s.slot ? "作っています…" : img ? "作り直す" : "この画像を作る"}
                     </button>
                   )}
                 </div>
@@ -872,7 +923,9 @@ function CoachComment({ article, onError }: { article: Article; onError: (e: unk
   );
 }
 
-type CopyKind = "title" | "body" | "html";
+type CopyKind = "title" | "description" | "body" | "html";
+/** 「ブログに載せる」の手順の数（開く・タイトル・説明文・本文・画像・公開・URL）。登録できたら全部できた画面へ */
+const PUBLISH_STEPS = 7;
 
 /** ブログに載せる案内。ブログを開く → タイトル → 本文 → 画像 → 公開 → URL を、1つずつ進める（2026-11-02 田村さん） */
 function PublishDialog({ article, onCopy, onClose, onError }: { article: Article; onCopy: (k: CopyKind) => Promise<boolean>; onClose: () => void; onError: (e: unknown, f: string) => void }) {
@@ -897,7 +950,7 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
     setBusy(true);
     try {
       await api.markPublished(article.id, url.trim());
-      setStep(6);
+      setStep(PUBLISH_STEPS);
     } catch (err) {
       onError(err, "登録できませんでした");
       onClose();
@@ -920,13 +973,20 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
       next: copied.title ? "貼れた！" : null,
     },
     {
+      title: "説明文",
+      mood: "idea",
+      say: ["検索結果でタイトルの下に出る、短い説明文です。", "ブログに「抜粋」や「メタディスクリプション」の欄があれば貼ってください。欄が無ければ、飛ばして大丈夫です。"],
+      body: copyButton("description", "説明文"),
+      next: copied.description ? "貼れた！" : "欄が無いので飛ばす",
+    },
+    {
       title: "本文",
       mood: "right",
-      say: ["次は本文です。コピーして、ブログの本文の欄に貼ってください。", "見出しの太さがくずれたら、「HTMLでコピー」を使ってみてくださいね。"],
+      say: ["次は本文です。コピーして、ブログの本文の欄に貼ってください。見出しもそのまま入ります。", "WordPress で見出しがくずれたときだけ、下の「コード用」を、編集画面の「コードエディター」に貼ってくださいね。"],
       body: (
         <div className="flex flex-wrap gap-2">
           {copyButton("body", "本文")}
-          {copyButton("html", "HTMLで", false)}
+          {copyButton("html", "WordPressのコード用の本文", false)}
         </div>
       ),
       next: copied.body || copied.html ? "貼れた！" : null,
@@ -934,7 +994,7 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
     {
       title: "画像",
       mood: "idea",
-      say: ["画像を作ってあれば、記事のいちばん上の画像（アイキャッチ）に入れましょう。", "この画面の「画像」から保存できます。画像がなくても大丈夫ですよ。"],
+      say: ["画像を作ってあれば、記事のいちばん上の画像に入れましょう。WordPress では「アイキャッチ画像」という欄です。", "この画面の「画像」から保存できます。画像がなくても大丈夫ですよ。"],
       next: "できた！（なしでもOK）",
     },
     {

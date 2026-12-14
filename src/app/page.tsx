@@ -55,10 +55,11 @@ export default function HomePage() {
 
   return (
     <main className="page space-y-6">
-      <FirstAiQuestion hasKnowledge={(db.knowledgeNotes ?? []).some((n) => n.organizationId === orgId)} />
+      {/* もう使い始めている会社（記事か会社の答えがある）には聞かない。別の端末でログインするたびに出て「データが消えた？」と不安になった（2026-12-13） */}
+      <FirstAiQuestion hasKnowledge={(db.knowledgeNotes ?? []).some((n) => n.organizationId === orgId) || mine.length > 0 || Object.values(db.hearing ?? {}).some((a) => a.text.trim())} />
       {org?.profile && !org.profileApprovedAt && (
         <Notice tone="warn" title="まず、会社の情報を確かめてください">
-          記事を書き始める前に、コタムが登録した会社の情報に間違いがないか見てください。{" "}
+          記事を書き始める前に、登録した会社の情報に間違いがないか見てください。{" "}
           <Link href="/profile" className="font-semibold underline">
             確認する
           </Link>
@@ -69,17 +70,20 @@ export default function HomePage() {
           {/* 名前を入れていない人はメールアドレスが入るので、そのときは名前を出さない */}
           {user.name && !user.name.includes("@") ? `${user.name}さん、` : ""}こんにちは <Wave />
         </h1>
+      </div>
+      {/* いま押すボタンを、いちばん上に（ホームが長くて「続きから」を探した。2026-12-13） */}
+      <NextStepCard step={step} href={step.articleId ? articleHref(db, step.articleId) : "/articles/new"} />
+      <div className="space-y-1">
         <ShioriTalk mood={homeMood(tone, situation)} size="lg" lines={lines} />
         <ChosenPath className="mt-2" />
       </div>
-      <NextStepCard step={step} href={step.articleId ? articleHref(db, step.articleId) : "/articles/new"} />
       <NextWritingDay orgId={orgId} nowMs={nowMs} />
       <WhatsNew />
       {/* コタムの方針は、あるときだけ出す（無いときに「準備中」と出して待たせない。2026-11-03） */}
       {note && (
         <section className="card animate-rise [animation-delay:.1s]" aria-labelledby="policy-heading">
           <h2 id="policy-heading" className="inline-block rounded-full bg-sun-soft px-3 text-sm font-bold">
-            {monthLabel(month)}の方針（コタムより）
+            {monthLabel(month)}の方針（担当より）
           </h2>
           <p className="mt-1 text-xl font-bold">{note.focus}</p>
           <p className="mt-2">{note.clientVisibleNote}</p>

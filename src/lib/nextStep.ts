@@ -37,7 +37,7 @@ export function shortTitle(title: string, max = 18): string {
  */
 export function nextStep(list: NextStepArticle[], publishedThisMonth: number): NextStep {
   const fix = list.find((a) => a.status === "changes_requested");
-  if (fix) return { kind: "fix", lead: "コタムから、直してほしい所が届いています", label: "直してほしい所を見る", title: shortTitle(fix.title, 30), articleId: fix.id };
+  if (fix) return { kind: "fix", lead: "担当から、直してほしい所が届いています", label: "直してほしい所を見る", title: shortTitle(fix.title, 30), articleId: fix.id };
   const draft = list.find((a) => a.status === "drafting");
   if (draft) return { kind: "continue", lead: "答えは残っています。前回の続きからできます", label: "前回の続きに答える", title: shortTitle(draft.title, 30), articleId: draft.id };
   if (publishedThisMonth === 0) return { kind: "start", lead: "質問に答えるだけで、記事になります", label: "今月の1本を書き始める" };

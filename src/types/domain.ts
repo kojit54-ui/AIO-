@@ -144,6 +144,8 @@ export interface FactCheck {
   excerpt: string;
   kind: FactCheckKind;
   status: FactCheckStatus;
+  /** お客様の答えのとおりの数字なので、はじめから確認済みにしたもの（src/lib/facts/autoConfirm.ts） */
+  auto?: boolean;
 }
 
 export type ReviewDecision = "comment" | "changes_requested" | "approved";

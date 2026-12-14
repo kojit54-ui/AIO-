@@ -23,9 +23,12 @@ const COLUMNS: { kind: "service" | "aio"; title: string; body: string }[] = Arra
  * ヒアリングの待ち時間に見せる中身。コラムの代わりに「いまの答えが何に使われるか」と、○×クイズで点を集める仕掛けを出す
  * （2026-11-03 田村さん「コラムじゃなくて、聞いている意味とモチベーションを上げる仕掛けがほしい」）
  */
+/** remaining は、いまの問いを除いた残りの問いの数 */
 export type WaitingFocus = { question: string; point: AioPoint; progress: string; remaining: number };
 
-export function WaitingScreen({ label: rawLabel, note: rawNote = "この画面を閉じても続きます。", focus }: { label: string; note?: string; focus?: WaitingFocus }) {
+const CLOSE_NOTE = "この画面を閉じても続きます。現場に戻って大丈夫です。";
+
+export function WaitingScreen({ label: rawLabel, note: rawNote = CLOSE_NOTE, focus }: { label: string; note?: string; focus?: WaitingFocus }) {
   const named = useGuideText();
   const label = named(rawLabel);
   const note = named(rawNote);
@@ -81,7 +84,7 @@ export function WaitingScreen({ label: rawLabel, note: rawNote = "この画面�
           <>
         <div key={tip} className={`animate-enter rounded-2xl border-2 p-4 text-left ${service ? "border-brand bg-brand-soft" : "border-sun bg-sun-soft"}`}>
           <p className="mb-1 flex items-center justify-between gap-2 text-xs font-bold">
-            <span className={`rounded-full px-2.5 py-0.5 ${service ? "bg-brand text-white" : "bg-sun text-ink"}`}>{service ? "✨ コタムのこだわり" : "💡 AIOワンポイント"}</span>
+            <span className={`rounded-full px-2.5 py-0.5 ${service ? "bg-brand text-white" : "bg-sun text-ink"}`}>{service ? "✨ しおりのこだわり" : "💡 AIOワンポイント"}</span>
             <span className="tabular-nums text-muted">
               {tip + 1} / {COLUMNS.length}
             </span>
@@ -96,7 +99,12 @@ export function WaitingScreen({ label: rawLabel, note: rawNote = "この画面�
         </div>
           </>
         )}
-        <p className="text-xs text-muted">{note}</p>
+        {/* 「閉じても大丈夫か」がいちばん気になる（2026-12-13 お客様役の通し）。目立たせる */}
+        {rawNote.includes("閉じても") ? (
+          <p className="rounded-xl bg-ok-soft px-3 py-2 text-sm font-bold text-ok">📱 {note}</p>
+        ) : (
+          <p className="text-xs text-muted">{note}</p>
+        )}
       </div>
     </div>
   );
@@ -132,7 +140,7 @@ function HearingFocus({ focus }: { focus: WaitingFocus }) {
           </li>
         </ul>
         <p className="mt-2 text-sm font-bold text-brand-dark">
-          {focus.remaining <= 1 ? "これが最後の質問です。もうひと息！" : `あと${focus.remaining}問で、記事を書く材料がそろいます。`}
+          {focus.remaining <= 0 ? "これが最後の質問です。もうひと息！" : `このあと${focus.remaining}問で、記事を書く材料がそろいます。`}
         </p>
       </div>
 
