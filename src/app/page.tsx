@@ -78,7 +78,7 @@ export default function HomePage() {
         <ChosenPath className="mt-2" />
       </div>
       <NextWritingDay orgId={orgId} nowMs={nowMs} />
-      <WhatsNew />
+      <WhatsNew newcomer={mine.length === 0} />
       {/* コタムの方針は、あるときだけ出す（無いときに「準備中」と出して待たせない。2026-11-03） */}
       {note && (
         <section className="card animate-rise [animation-delay:.1s]" aria-labelledby="policy-heading">

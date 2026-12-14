@@ -269,6 +269,10 @@ function ArticleWorkspace({ article, version }: { article: Article; version: Art
                 ブログに載せる（1つずつ案内します）
               </button>
               {dirty && <p className="text-xs text-muted">先に下書きを保存してください。</p>}
+              {/* スマホで作って、貼るのは事務所のパソコンや事務の人、という社長が多い（2026-12-14 社長役の採点） */}
+              <button type="button" className="btn-secondary w-full" onClick={() => void sendToPc(version.title)}>
+                📨 この記事を、パソコンや事務の方に送る
+              </button>
               <details className="space-y-2">
                 <summary className="cursor-pointer text-sm text-brand-dark">コピーだけしたいとき</summary>
                 <div className="mt-2 grid grid-cols-2 gap-2">
@@ -1088,4 +1092,20 @@ function HistoryDialog({ article, isCoach, dirty, onClose, onError }: { article:
       </div>
     </Dialog>
   );
+}
+
+/** 記事の画面のリンクを、メールやLINEで送る。スマホなら共有の画面、パソコンならメールを開く */
+async function sendToPc(title: string) {
+  const url = window.location.href;
+  const text = `記事「${title}」ができました。パソコンで開いて、ブログに載せてください（ログインが必要です）。`;
+  if (navigator.share) {
+    try {
+      await navigator.share({ title, text, url });
+      return;
+    } catch {
+      // 閉じたときは何もしない
+      return;
+    }
+  }
+  window.location.href = `mailto:?subject=${encodeURIComponent(`記事ができました：${title}`)}&body=${encodeURIComponent(`${text}\n${url}`)}`;
 }

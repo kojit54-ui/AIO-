@@ -1,8 +1,12 @@
+import { cookies } from "next/headers";
 import Link from "next/link";
 import { EmptyState } from "@/components/ui";
 import { getInvitation } from "@/lib/auth/invitations";
 import { isSupabaseConfigured } from "@/lib/supabase/env";
 import { AcceptInvite } from "./AcceptInvite";
+import { INVITE_EMAIL_COOKIE } from "./cookie";
+import { InviteCodeEntry } from "./InviteCodeEntry";
+import { maskEmail } from "@/lib/auth/invitations";
 import { MockInvite } from "./MockInvite";
 
 /** 招待リンクの受け先。期限（7日）と使用済みはサーバーとDBで検査する */
@@ -19,6 +23,9 @@ export default async function InvitePage({ params }: { params: Promise<{ token: 
     );
   }
   if (inv.status === "used") {
+    // このブラウザで受け付けたばかりなら、番号を入れる欄を出す（使用済みの案内を出さない）
+    const accepted = (await cookies()).get(INVITE_EMAIL_COOKIE)?.value;
+    if (accepted) return <InviteCodeEntry email={accepted} maskedEmail={maskEmail(accepted)} />;
     return (
       <main className="page max-w-xl">
         <EmptyState

@@ -128,22 +128,24 @@ export function ShioriGrowth({ db, orgId }: { db: MockDb; orgId: string }) {
   );
 }
 
-/** 記事の画面の「今回使った、あなたの会社の知識」 */
+/** 記事の画面の「今回使った、あなたの会社の知識」。スマホで本文までが遠くなるので、中身は畳んでおく（2026-12-14 社長役の採点） */
 export function KnowledgeUsed({ labels }: { labels: string[] }) {
   if (!labels.length) return null;
   return (
-    <section className="mb-4 flex animate-rise flex-wrap items-start gap-3 rounded-3xl border-2 border-brand-soft bg-surface/80 px-4 py-3" aria-label="今回使った会社の知識">
-      <Shiori mood="idea" className="h-16 w-auto shrink-0" />
-      <div className="min-w-0 flex-1">
-        <p className="font-bold"><GuideName />が今回使った、あなたの会社の知識（{labels.length}件）</p>
-        <ul className="mt-1 flex flex-wrap gap-1.5 text-xs">
-          {labels.map((l, i) => (
-            <li key={l} className="animate-pop rounded-full bg-brand-soft px-2.5 py-1 font-bold text-brand-dark" style={{ animationDelay: `${i * 0.05}s` }}>
-              🧠 {l}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </section>
+    <details className="mb-4 animate-rise rounded-3xl border-2 border-brand-soft bg-surface/80 px-4 py-2" aria-label="今回使った会社の知識">
+      <summary className="flex cursor-pointer items-center gap-2 font-bold">
+        <Shiori mood="idea" className="h-10 w-auto shrink-0" />
+        <span className="min-w-0 flex-1">
+          <GuideName />が今回使った、あなたの会社の知識（{labels.length}件）<span className="ml-1 text-xs font-normal text-muted">押すと見られます</span>
+        </span>
+      </summary>
+      <ul className="mb-1 mt-2 flex flex-wrap gap-1.5 text-xs">
+        {labels.map((l) => (
+          <li key={l} className="rounded-full bg-brand-soft px-2.5 py-1 font-bold text-brand-dark">
+            🧠 {l}
+          </li>
+        ))}
+      </ul>
+    </details>
   );
 }

@@ -6,20 +6,26 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { type GuideStep, StepGuide } from "@/components/talk";
 import { GeneratingOverlay, Notice } from "@/components/ui";
 import { localHearing } from "@/lib/growth/localKnowledge";
 import { ApiError, useStore } from "@/mock/store";
 import { canPropose } from "@/prototype/growth";
+import { currentGrowOrgId, useGrow } from "@/prototype/store";
 
 export function ProfileSetup({ orgId }: { orgId: string }) {
   const { db, api } = useStore();
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const answered = canPropose(db.hearing ?? localHearing());
-  const [step, setStep] = useState(answered ? 1 : 0);
+  // 答えは「会社のことを教える」の画面で保存される（g.answers）。db.hearing はログインしたときの写しなので、
+  // 答えたあとに画面の中だけで移ってくると空のままで、「答え終わった！」が出ず先へ進めなかった（2026-12-14 お客様役の通し）
+  const g = useGrow();
+  const answers = g.ready && currentGrowOrgId() === orgId && Object.keys(g.answers).length > 0 ? g.answers : (db.hearing ?? localHearing());
+  const answered = canPropose(answers);
+  const [picked, setStep] = useState<number | null>(null);
+  const step = picked ?? (answered ? 1 : 0);
 
   async function build() {
     setBusy(true);
@@ -33,6 +39,16 @@ export function ProfileSetup({ orgId }: { orgId: string }) {
       setBusy(false);
     }
   }
+
+  // 答え終わっていれば、押さなくてもまとめ始める（記事を書く画面から「会社の情報を確かめる」で来たとき、1手へらす）
+  const started = useRef(false);
+  useEffect(() => {
+    if (!answered || started.current || picked !== null) return;
+    started.current = true;
+    setTimeout(() => void build(), 0);
+    // build は毎回作り直されるが、1回だけ走らせる
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [answered, picked]);
 
   const steps: GuideStep[] = [
     {
@@ -52,7 +68,7 @@ export function ProfileSetup({ orgId }: { orgId: string }) {
     {
       title: "まとめる",
       mood: "jersey-cheer",
-      say: ["答えてくれて、ありがとうございます！", "答えから、記事づくりに使う会社の情報を、しおりがまとめますね。下のボタンを押してください。"],
+      say: ["答えてくれて、ありがとうございます！", "答えから、記事づくりに使う会社の情報を、しおりがまとめます（30秒ほど）。止まってしまったときは、下のボタンを押してください。"],
       body: (
         <div className="space-y-2">
           {error && <Notice tone="warn" title={error} />}

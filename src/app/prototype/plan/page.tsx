@@ -174,7 +174,7 @@ export default function PlanPage() {
       )}
       {next && (
         <section className="flex animate-rise flex-col gap-3 rounded-2xl border-2 border-brand bg-gradient-to-r from-brand-soft to-surface p-4 sm:flex-row sm:items-center" aria-labelledby="first-heading">
-          <ShioriTalk mood="cheer" className="w-full min-w-0 sm:flex-1" lines={[first ? "記事のセットが決まりました！さっそく1本目を書きましょう" : "次の1本はこれがおすすめです", `「${next.keyword}」`]} />
+          <ShioriTalk mood="cheer" className="w-full min-w-0 sm:flex-1" lines={[first ? "記事のセットが決まりました！さっそく1本目を書きましょう" : "次の1本はこれがおすすめです", `「${next.question || next.keyword}」`]} />
           <h2 id="first-heading" className="sr-only">
             {first ? "まず書く1本" : "次に書く1本"}
           </h2>
