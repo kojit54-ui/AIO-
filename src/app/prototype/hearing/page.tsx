@@ -84,7 +84,7 @@ export default function HearingPage() {
           <Link href="/prototype/plan" className="btn-primary">
             書く記事を決める
           </Link>
-          <button type="button" className="btn-secondary" onClick={() => { setStep(0); setDeep(null); setText(g.answers[HEARING_QUESTIONS[0].id]?.text ?? ""); }}>
+          <button type="button" className="btn-secondary" onClick={() => go(0)}>
             答えを見直す
           </button>
         </div>
@@ -217,7 +217,8 @@ export default function HearingPage() {
           {cheerLine}
         </p>
         <p className="text-xs text-muted">
-          {remainingAfter === 0 ? "これが最後の質問です" : `このあと ${remainingAfter}問`}・全体であと約{minutesLeft}分
+          {/* 全部答えたあとの見直しで「これが最後の質問です」と出ていた（2026-12-14 お客様役の通し） */}
+          {HEARING_QUESTIONS.every((x) => isAnswerDone(x, g.answers[x.id])) ? "見直し中です。直したい所だけ直して「次へ」で進めます" : `${remainingAfter === 0 ? "これが最後の質問です" : `このあと ${remainingAfter}問`}・全体であと約${minutesLeft}分`}
           {activeDeep && `・この質問の「もう少しだけ」は多くてあと${Math.max(0, maxDeep - deepNo)}回`}
         </p>
       </div>
