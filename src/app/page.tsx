@@ -11,6 +11,7 @@ import { MonthlyGrowth } from "@/components/MonthlyGrowth";
 import { SearchConsoleCard } from "@/components/SearchConsoleCard";
 import { ShioriGrowth } from "@/components/ShioriGrowth";
 import { TownBoard } from "@/components/TownBoard";
+import { InquiryLog } from "@/components/InquiryLog";
 import { WhatsNew } from "@/components/WhatsNew";
 import { MfgTip } from "@/components/MfgTip";
 import { MoreOnHome, NextStepCard } from "@/components/NextStep";
@@ -29,6 +30,7 @@ export default function HomePage() {
   const router = useRouter();
   const [tone] = useShioriTone();
   const [nowMs] = useState(() => Date.now());
+  const [inquiryCount, setInquiryCount] = useState(0);
 
   useEffect(() => {
     if (user?.role === "coach") router.replace("/coach");
@@ -91,7 +93,13 @@ export default function HomePage() {
       )}
 
 
-      <TownBoard db={db} orgId={orgId} orgName={org?.name ?? ""} />
+      <TownBoard db={db} orgId={orgId} orgName={org?.name ?? ""} inquiryCount={inquiryCount} />
+      {/* 記事を載せたら、問い合わせの記録を残せるように（続けるかの判断と効果の実証。2026-12-14 田村さん） */}
+      {mine.length > 0 && (
+        <div id="inquiry-log" className="scroll-mt-4">
+          <InquiryLog orgId={orgId} month={month} articles={list.map((a) => ({ id: a.id, title: a.title }))} onCount={setInquiryCount} />
+        </div>
+      )}
 
       {/* 読み物と記録は畳む（3AIの検討：ホームが長くて「次の1手」が埋もれる。2026-11-07） */}
       <MoreOnHome>
