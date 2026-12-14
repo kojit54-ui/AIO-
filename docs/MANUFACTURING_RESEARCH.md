@@ -14,7 +14,7 @@
 4. 6つの班（サブエージェント）に分けて調べる。各班に、このファイルの「班への指示」をそのまま渡し、担当の角度とファイル名（`/tmp/mfg-research/NN_角度.json`。海外は `ovNN_角度.json`）を伝える。
    - WebSearch は1ターン全体で200回が上限。**1班25回まで**と必ず書く（10班×40回にしたら全班が20回前後で止まった）。
 5. 全班がそろったら、まず見るだけで件数を確かめる：`python3 scripts/manufacturing/merge.py /tmp/mfg-research`
-   問題なければ `--write` で data.json に書き込む（`| head` でつなぐと最後の書き込みの前に止まる。最後に written と出たか確かめる）。
+   問題なければ `--write` で data.json に書き込む（お客様の画面「製造業データベース」の増え方 src/lib/manufacturing/history.ts にも、今日の国内の件数が自動で入る。一緒にコミットする）（`| head` でつなぐと最後の書き込みの前に止まる。最後に written と出たか確かめる）。
    班の報告で「出典の当てはめが推測」とされたもののうち、数字を含むものは外す。
 6. `npm run lint`・`npm run typecheck`・`npm test` を通す。
 7. docs/MANUFACTURING.md の「収集」の節に1行（何回目・何件・どの角度）、このファイルの「調べ先の記録」に使った角度を足す。docs/HANDOFF.md にも1行。

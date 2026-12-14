@@ -15,6 +15,7 @@ import { useGuide, useGuideOutfit, GuideName } from "@/components/useGuide";
 import { Shiori, ShioriFace } from "@/components/fun";
 import { useShioriTone } from "@/components/useShioriTone";
 import { useStore } from "@/mock/store";
+import { UPDATES, updateDateLabel } from "@/lib/updates";
 import { PortalButton, useBilling } from "@/components/BillingGate";
 import { CONFIRM_PATH, PRICE_LABEL } from "@/lib/billing/plan";
 
@@ -83,6 +84,8 @@ export default function MyPage() {
           </Link>
         </section>
       )}
+
+      {org && <ServiceNowCard />}
 
       <section className="card flex flex-wrap items-center justify-end gap-3">
         <button type="button" className="btn-secondary" onClick={logout}>
@@ -488,6 +491,44 @@ function BillingCard() {
             {billing.status === "incomplete" ? "カードを登録する" : "もう一度申し込む"}
           </Link>
         )}
+      </div>
+    </section>
+  );
+}
+
+/**
+ * このサービスのいま：製造業データベースと、新しくなったこと（2026-12-14 田村さん「利用者の管理画面に知識表やアップデートした内容が見えるように」）
+ */
+function ServiceNowCard() {
+  return (
+    <section className="card space-y-3">
+      <h2 className="font-black">このサービスのいま</h2>
+      <Link href="/database" className="flex items-center gap-3 rounded-2xl border-2 border-line bg-surface px-3 py-2 transition hover:border-brand">
+        <span className="text-2xl" aria-hidden>
+          🏭
+        </span>
+        <span className="min-w-0">
+          <b className="block">製造業データベース</b>
+          <span className="text-sm text-muted">記事づくりに使っている知識の数と、あなたの業種の例</span>
+        </span>
+      </Link>
+      <div className="space-y-2 rounded-2xl border-2 border-line px-3 py-2">
+        <p className="flex items-center gap-2 font-bold">
+          <span className="text-2xl" aria-hidden>
+            ✨
+          </span>
+          新しくなったこと
+        </p>
+        <ul className="space-y-1 text-sm">
+          {UPDATES.slice(0, 3).map((u) => (
+            <li key={u.id}>
+              <span className="text-muted">{updateDateLabel(u.date)}</span> {u.title}
+            </li>
+          ))}
+        </ul>
+        <Link href="/updates" className="inline-block text-sm font-bold text-brand-dark underline">
+          ぜんぶ見る
+        </Link>
       </div>
     </section>
   );

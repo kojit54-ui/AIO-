@@ -104,3 +104,13 @@ if "--write" in sys.argv:
         json.dump(allx, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print("written")
+    # お客様の画面「製造業データベース」の増え方に、今日（日本時間）の国内の件数を足す（同じ日なら置きかえ）
+    import datetime
+    HIST = os.path.join(ROOT, "src/lib/manufacturing/history.ts")
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime("%Y-%m-%d")
+    domestic = sum(1 for x in allx if x.get("region") != "overseas")
+    h = open(HIST, encoding="utf-8").read()
+    h = re.sub(r'\n  \{ date: "%s", domestic: \d+ \},' % today, "", h)
+    h = h.replace("export const MFG_HISTORY: MfgHistoryPoint[] = [\n", 'export const MFG_HISTORY: MfgHistoryPoint[] = [\n  { date: "%s", domestic: %d },\n' % (today, domestic), 1)
+    open(HIST, "w", encoding="utf-8").write(h)
+    print("history", today, domestic)
