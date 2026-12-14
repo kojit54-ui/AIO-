@@ -1010,7 +1010,7 @@ function PublishDialog({ article, onCopy, onClose, onError }: { article: Article
     {
       title: "URL",
       mood: "ask",
-      say: ["最後に、公開したページのアドレス（URL）を教えてください。", "ブログで公開したページを開いて、画面のいちばん上のアドレスをコピーして貼ります。"],
+      say: ["最後に、公開したページのアドレス（URL）を教えてください。", "ブログで公開したページを開いて、画面のいちばん上のアドレスをコピーして貼ります。", "このあと「ホームページを見て」と連絡が来たら、ホームの「お問い合わせの記録」に残してください。どの記事が効いたかが分かります。"],
       body: (
         <div className="space-y-2">
           <label htmlFor="published-url" className="field-label">

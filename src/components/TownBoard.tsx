@@ -39,7 +39,7 @@ const NEXT_LABEL: Record<string, string> = {
   five: "次の記事を書く",
 };
 
-export function TownBoard({ db, orgId, orgName }: { db: MockDb; orgId: string; orgName: string }) {
+export function TownBoard({ db, orgId, orgName, inquiryCount = 0 }: { db: MockDb; orgId: string; orgName: string; inquiryCount?: number }) {
   // マスごとの行き先。チェック・載せるは、いちばん新しい記事へ
   const latest = db.articles.filter((a) => a.organizationId === orgId).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
   const nextHref = (id: string): string | null =>
@@ -54,7 +54,8 @@ export function TownBoard({ db, orgId, orgName }: { db: MockDb; orgId: string; o
     return () => clearTimeout(t);
   }, [orgId]);
 
-  const steps = townSteps(db, orgId, inquiry);
+  // 「お問い合わせの記録」に1件でもあれば進む（2026-12-14）。前に押した印（この端末）も生かす
+  const steps = townSteps(db, orgId, inquiry || inquiryCount > 0);
   const published = publishedCount(db, orgId);
   const side = badges(db, orgId).filter((b) => SIDE_STAMP_IDS.includes(b.id));
   return <TownView steps={steps} published={published} orgId={orgId} orgName={orgName} loaded={loaded} side={side} nextHref={nextHref} onInquiry={(v) => {
@@ -157,18 +158,11 @@ export function TownView({
             </a>
           )}
           {!preview && current.id === "inquiry" && onInquiry && (
-            <button type="button" className="btn-primary min-h-11 px-4 text-sm" onClick={() => onInquiry(true)}>
-              🎉 お問い合わせが来た！
-            </button>
+            <a href="#inquiry-log" className="btn-primary min-h-11 px-4 text-sm">
+              🎉 お問い合わせが来たら、下で記録 ↓
+            </a>
           )}
         </div>
-      )}
-      {!preview && inquired && onInquiry && (
-        <p className="text-right text-xs">
-          <button type="button" className="font-bold text-muted underline" onClick={() => onInquiry(false)}>
-            「お問い合わせが来た」を取り消す
-          </button>
-        </p>
       )}
       {side.length > 0 && (
         <div className="rounded-2xl border border-line px-3 py-2">
@@ -189,7 +183,7 @@ export function TownView({
         </div>
       )}
       <p className="text-xs text-muted">
-        マスは、書いた・載せた・チェックした記録で進みます。建物は、ブログに載せた本数で{TOWN_LEVELS.length}段階に育ちます。お問い合わせはこのサービスでは分からないので、来たらご自分で押してください（いま使っているスマホ・パソコンに記録されます）。
+        マスは、書いた・載せた・チェックした記録で進みます。建物は、ブログに載せた本数で{TOWN_LEVELS.length}段階に育ちます。お問い合わせはこのサービスでは分からないので、来たら下の「お問い合わせの記録」に残してください。
       </p>
     </section>
   );
