@@ -29,7 +29,7 @@ export interface AioNewsItem {
 }
 
 /** 知識表を最後に見直した日。docs/AIO.md の「最終更新」と同じ日にする（テストで確かめる） */
-export const AIO_NEWS_UPDATED = "2026-12-13";
+export const AIO_NEWS_UPDATED = "2026-12-15";
 
 /** 新しい順に並べる */
 export const AIO_NEWS: AioNewsItem[] = [
@@ -136,6 +136,30 @@ export const AIO_NEWS: AioNewsItem[] = [
     soWeAsk: "実際にあったご相談と、どう対応したか",
   },
   {
+    id: "2026-09-29-vaer-ai-big-chains",
+    date: "2026-09-29",
+    source: "report",
+    sourceName: "調査（Vaer AI、米国・カナダの小売）",
+    url: "https://vaer.ai/insights/ai-retailer-bias-study/",
+    title: "AIは、名の知れた大手を先にすすめやすい、という調査",
+    forClient:
+      "米国・カナダのお店選びで、AIの答え約50万件を調べたところ、大手チェーンの名前が挙がる割合は小さなお店よりずっと高かった、という調査があります（小売の話で、日本の製造業に同じ傾向があるかは分かっていません）。「近くの」と聞いても変わらず、大手が名乗れない言葉で聞かれたときに答えが変わりました。小さな会社は「何の専門で、どこで、どんな相談に強いか」を、大手には言えない言葉と実績ではっきり書いておくことが大切です。",
+    point: "entity",
+    soWeAsk: "何の専門で、どこで、どんな相談に強いか",
+  },
+  {
+    id: "2026-09-24-itera-ai-shopping-japan",
+    date: "2026-09-24",
+    source: "report",
+    sourceName: "調査（株式会社Itera、国内のアンケート）",
+    url: "https://itera.co.jp/news/shopping-ai-survey",
+    title: "AIの答えを見て、頼む先を変えた人が約半数、という国内の調査",
+    forClient:
+      "国内の調査で、買い物にAIを使った人の約半数（50.3%）が、AIの答えをきっかけに買うのをやめたり、別の会社の商品に変えたりしたことがあるそうです。きっかけは評判や口コミの書かれ方が多く、AIは「比べたときにどう見えるか」まで伝えています。検索で上にいても、比べられたときの違いと、実際にあったお客様とのやりとりが書かれていないと選ばれにくくなります。",
+    point: "experience",
+    soWeAsk: "実際にあったご相談と、ほかではなくあなたの会社が選ばれた理由",
+  },
+  {
     id: "2026-06-03-search-console-ai-report",
     date: "2026-06-03",
     source: "official",
@@ -144,6 +168,18 @@ export const AIO_NEWS: AioNewsItem[] = [
     title: "AIの答えに、自分のサイトが何回出たか見られるようになりました",
     forClient:
       "Google の Search Console で、AIによる概要とAIモードに自分のサイトが出た回数を見られるようになりました（2026年8月31日からすべてのサイト）。書いた記事の効果が、少しずつ見えるようになります。",
+  },
+  {
+    id: "2025-07-22-pew-ai-summary-clicks",
+    date: "2025-07-22",
+    source: "report",
+    sourceName: "調査（Pew Research Center、米国）",
+    url: "https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+    title: "AIの答えが出ると、検索1位でもクリックされにくくなる、という調査",
+    forClient:
+      "米国の調査で、Google にAIによる概要が出た検索では、ふつうの検索結果がクリックされる割合が約半分（15%→8%）になりました。順位が同じでも、読みに来る人は減ることがあります。だからこそ、読みに来てくれた人がその場で「ここに頼みたい」と思えて、すぐ相談できる次の一歩を書いておくことが大切です。",
+    point: "action",
+    soWeAsk: "読んだ人に、次に何をしてほしいか",
   },
 ];
 
