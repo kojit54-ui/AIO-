@@ -1,6 +1,6 @@
 # AIO：このサービスが目指すこと
 
-最終更新：2026-12-13（次の見直し：毎週月曜の定期更新。下の「更新の決まり」）
+最終更新：2026-12-15（次の見直し：毎週月曜の定期更新。下の「更新の決まり」）
 
 AIO（AI検索に紹介されるための工夫）は、このサービスを作るときの土台の考え方です。画面、質問、AIへの指示、点検は、すべてここに合わせます。AI検索の仕組みは日々変わるため、このファイルは常に最新に保ちます（田村さん、2026-10-23）。
 
@@ -48,6 +48,26 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - 2026-11-12：「AIに紹介されているか」で出てこなかった質問を、そのまま記事のテーマにできるようにした（記事を書く画面のいちばん上。src/lib/growth/mentionQuestions.ts の questionsToWrite）
 - 2026-11-12：記事の質問を事例の6つの要素に合わせた。①は「どんなお客様から（業種・規模・困りごと）」、②④は「頼まれる前と比べて」、⑥は新しい問い「なぜほかではなく、あなたの会社に頼んでくれたのか（選ばれた決め手）」（src/mock/data.ts の q8、新しい流れは a8）。答えた決め手は、その場で強みの帳面に足せ、帳面の決め手から選んで答えにも入れられる（src/components/WinHelper.tsx）
 - まだやっていないこと（次の候補）：効果を「目標の質問で、AIの答えに強みと一緒に名前が出るか」で確かめる方法（ラッコの influx-aio で一部は取れる）／ほかの場所（取材・業界の媒体）でも同じ強みが語られるようにする助言
+
+## 検索上位でも選ばれない理由（2026-12-15 田村さんの参考資料「月刊コタムレポート 2026年12月号」から）
+
+出典：株式会社コタムの「MONTHLY Co-Tam REPORT 2026年12月号 検索上位でも売上が減る理由と選ばれる企業の条件」（外部のSEOレポート2026年10月号の前半を、コタム編集部が中小企業向けに再編集したもの。数値は2026年11月に公開ページで確認したと記載）。下の数値は、元の調査のページも2026-12-15にこの作業環境で開いて、主なもの（Itera・Vaer AI）を確かめた。海外の調査は日本にそのまま当てはまるとは限らず、どれも「相関」で、売上が移ったことを証明したものではない。顧客の画面では数字を約束や脅しに使わない。
+
+**要点**
+- 順位は同じでもクリックが減る。米国のGoogle検索の約3分の2（68.01%、2026年1〜4月）はクリックなしで終わる（SparkToro／Similarweb のパネル。2024年の値は別のデータで単純比較できない）。AIによる概要が出た検索では、通常の検索結果のクリックが15%→8%、AIによる概要の中のリンクのクリックは1%（Pew Research Center、米国成人900人の閲覧履歴、2025年3月。観察研究）
+- 見込み客は「AIで候補を絞り、別の場所で買う」。日本では、AI活用経験者の45.7%が知らなかった商品・会社を提案され、提案された人の33.6%が実際に購入。50.3%がAIの答えをきっかけに購入をやめた・別のブランドに変えた（株式会社Itera、2026-09-24、n=300）。きっかけは「評判に関するネガティブな記述」42.4%、「ネガティブなレビュー・口コミの引用」39.1%など（Itera の公開ページで確認）
+- AIは名の知れた大手を挙げやすい。米国・カナダの小売の約50万件のAIの答えで、学習データだけだと大手チェーンが63〜70%・小さな独立店は約1割、ウェブ検索ありでも大手46〜58%。大手と小さな店を並べると90〜94%が大手（Vaer AI、2026-09-29。POS会社 Lightspeed Commerce の依頼の調査で、小売の話。日本の製造業に同じ傾向があるかは未確認）。「近く」「地元」と聞いても変わらず、「独立系（independent）」のように大手が名乗れない言葉だと答えが変わった
+- 地域の会社は「検索1位」だけでは選ばれない。75%が複数の媒体で探し、72%が比べるのは3社以下。見る前に注目するのは所在地・距離44%、星評価38%、口コミ件数37%、掲載情報の充実度34%。最初の結果をクリックしただけは6%（BrightLocal、米国1,227人、2026年）
+- 問題はSEOをしたことではなく、「SEOがなくても選ばれる理由」を育ててこなかったこと。差別化を意識する事業者ほど売上・利益の伸びが高い（中小企業白書・小規模企業白書2025年版、関係を示すもので因果ではない）。売上見通しが「増加」の事業者ほど「高い品質」「希少価値」「地域資源」「事業の背景（ストーリー）への共感」を差別化の要素に挙げる
+- ニッチなキーワードを狙うことと、ニッチで強いことは違う。その分野の実績がないまま記事だけ作っても差別化にならない。自社に問う4つ：①誰の、どんな問題を解決できるか ②競合と何が違うか ③その違いはお金を払う価値があるか ④どんな実績を積めばその分野で選ばれるか
+- 順位・AIへの引用・AIでの推薦・売上は別物。引用されても社名が「おすすめ」として挙がるとは限らない（Semrush の調査で、専門分野に近いテーマで引用74%に対し言及44%。報道・未確認）。「順位は落ちていないのに売上が減る」ときは、順位 → 表示回数 → クリック率 → 問い合わせ率 → 成約率の順にどこで落ちたかを切り分ける
+
+**このサービスでの使い方（2026-12-15）**
+- 今の9つの材料・強みの帳面・「AIに紹介されているか」の考え方と食い違いは無く、裏付けが増えた。材料と質問は変えない
+- 製造業の小さな会社は「大手が名乗れない言葉」で選ばれる。何の専門か・どこで・どんな相談（小ロット・試作・短納期など）に強いかを、根拠と実績の数字で書く（強みの帳面の①〜⑤そのもの）。「何でもやります」「高品質」だけの記事は、AIの答えで大手に負けやすい
+- AIは評判と比べられ方を見て候補から外す（Itera）。記事では、比べる材料（違い・向いていない相談も正直に）と、確かめられる事実を書く。根拠のない言い切りや他社を下げる書き方はしない
+- 効果は「AIに出たか」だけでなく、クリック・問い合わせ・成約で見る（このファイルの「作るときの約束」）。顧客には順位やAIでの露出を約束しない
+- まだやっていないこと（候補）：「順位は落ちていないのに問い合わせが減る」ときの切り分けの案内（Search Console をつないだ顧客の画面）／お客様が実際にAIに聞きそうな質問を毎月同じ形で尋ねて記録する定点観測（「AIに紹介されているか」の延長）
 
 ## 強みの帳面（2026-11-07 田村さん「会社ごとに独自のプロンプト。300万円のサービスに勝るサービスを作りたい」）
 
@@ -183,9 +203,11 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 | 2026-11-29 | 週次の確認。Google が2026年11月24日に、AIによる概要・AIモードの出典の選び方と確かめ方、生成AIの設定（Search Console の設定・Google-Extended・nosnippet など）の公式の説明ページを足したことを追記し、知識表に1件（公式。ページは未読で報道で確認したため、AIへの指示はなし）足した。2026年11月23日のAIの答えのパーソナライズ（国・言語は未確認）、11月のコアアップデートの完了（11-24、前の週の未確認を解消）と12月のコアアップデートの予告（報道）、ChatGPT のリンクの試験（未確認）を追記。Perplexity・Claude は公式の変化なし。9つの材料と質問は変えない。Google の公式ページ・ダッシュボード・TechCrunch・PPC Land はこの作業環境から開けず、検索結果と報道で確認 | 公式：Google Search Central（Attribution and factuality in Search generative AI features、Control how your content is used for generative AI at Google、更新記録）、Google 検索ステータス ダッシュボード。報道：TechCrunch、Search Engine Journal、Search Engine Land、Datafloq（下の参考） |
 | 2026-12-06 | 週次の確認。Google が Search Console の「生成AIの掲載結果」にクリック数とクリック率を足し、似た検索語のグループの表示回数も順に見られるようにした（2026-12-01、公式ブログを読んで確認）ことを追記し、効果の確かめ方と知識表に1件（公式。測り方の話で書き方は変わらないため、AIへの指示はなし）足した。AIモードの利用増の調査会社の推計を報道として追記。ChatGPT・Perplexity・Claude の引用の決まり、AIによる概要・AIモードの引用の決まりは公式の変化なし。12月のコアアップデートは未開始（未確認）。9つの材料と質問は変えない | 公式：https://developers.google.com/search/blog/2026/12/search-generative-ai-insights 、https://support.google.com/webmasters/answer/16984139 ／報道：https://searchengineland.com/google-ai-mode-usage-jumps-ai-overviews-503539 、https://www.thekeyword.co/news/search-console-ai-overviews-clicks |
 | 2026-12-13 | 週次の確認。Google の「AI features and your website」が「AI最適化ガイド」にまとめられた（2026-12-02、公式ページを読んで確認。要点は「SEOのまま、ありふれていない独自の内容を人のために書く」、やらなくてよいことは前と同じ）ことを追記し、知識表の Google の項目をこのガイドに差し替えた（公式で正式に始まったものなので、書き手・点検役への指示も「ありふれた一般論にしない」に更新）。「優先するソース」が「お気に入り」に呼び名変更、まとめサイト・仕入れ先の表示が AIモードにも、12月のスパム アップデート（12-08、約1日）を公式の記録として追記。12月のコアアップデートの開始、AIモードの会社名カード、Search Console API の生成AIデータは未確認。ChatGPT・Perplexity・Claude は公式の変化なし。9つの材料と質問は変えない | 公式：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide 、https://developers.google.com/search/updates 、https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history ／報道：https://grixhub.com/google-ai-optimization-guide-december-2026-updates/ 、https://www.newsbreak.com/news/5061260817128-google-adds-ai-overviews-and-ai-mode-data-to-the-search-console-api |
+| 2026-12-15 | 「検索上位でも選ばれない理由」を追加（ゼロクリック・AIによる概要とクリック・AIで候補を絞る買い方・AIは大手を挙げやすい・差別化とニッチ・指標の切り分け）。知識表に報道・調査として3件（AIへの指示なし）足した。9つの材料と質問は変えない | 田村さんの参考資料（月刊コタムレポート2026年12月号）と、その出典（Pew Research Center、SparkToro、株式会社Itera、Vaer AI、BrightLocal、中小企業白書。Itera と Vaer AI はページを開いて数値を確認） |
 
 ## 参考
 
+- 月刊コタムレポート2026年12月号の出典：Pew Research Center https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/ 、SparkToro https://sparktoro.com/blog/in-2026-less-than-one-third-of-google-searches-still-send-a-click/ 、株式会社Itera https://itera.co.jp/news/shopping-ai-survey 、Vaer AI https://vaer.ai/insights/ai-retailer-bias-study/ 、BrightLocal https://www.brightlocal.com/research/consumer-search-behavior-channels/ ・https://www.brightlocal.com/research/consumer-search-behavior-decisions/ 、2025年版中小企業白書 https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/chusho/b2_1_1.html 、小規模企業白書 https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/shokibo/b2_1_1.html 、Semrush https://www.semrush.com/blog/chatgpt-topical-focus-study/
 - Google の AI最適化ガイド（公式、2026-12-02にまとめ直し）：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide 。更新記録（12月の項目）：https://developers.google.com/search/updates 。12月のスパム アップデート：https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history
 - 12月の動きのまとめ（報道・未確認を含む）：https://grixhub.com/google-ai-optimization-guide-december-2026-updates/ 、https://blog.rudrakasturi.com/google-aggregator-supplier-features-ai-overviews-ai-mode-december-2026/
 - Search Console の生成AIのレポートにクリック数・CTR・検索語のグループ（公式、2026-12-01）：https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
