@@ -9,6 +9,7 @@ export interface MfgHistoryPoint {
 }
 
 export const MFG_HISTORY: MfgHistoryPoint[] = [
+  { date: "2026-12-18", domestic: 14697 },
   { date: "2026-12-17", domestic: 14398 },
   { date: "2026-12-15", domestic: 14177 },
   { date: "2026-12-14", domestic: 13869 },
