@@ -14,6 +14,8 @@ export interface BillingState {
   entitled: boolean;
   view?: BillingView;
   canPortal?: boolean;
+  /** 解約の手続き済み（期間の終わりで止まる） */
+  canceling?: boolean;
 }
 
 /** /api/billing/status を読む。refresh なら Stripe から読み直す */
