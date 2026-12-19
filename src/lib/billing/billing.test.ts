@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { TERMS, TOKUSHOHO } from "@/lib/legal";
 import { billingView, confirmRows, isEntitled, jstDate, jstDateTime, trialSchedule, PRICE_YEN_TAX_INCLUDED, TRIAL_DAYS } from "./plan";
-import { renderTrialReminder } from "./reminder";
+import { isReminderDue, renderTrialReminder } from "./reminder";
 import { signupGate, subscriptionIdOf } from "./server";
 import { formEncode } from "./stripe";
 
@@ -9,10 +9,10 @@ import { formEncode } from "./stripe";
 const NOV9 = Date.UTC(2026, 10, 9, 6, 0);
 
 describe("お試しの日付（日本時間）", () => {
-  it("申し込んだ日を1日目として7日間。8日目の0時に初回の請求", () => {
+  it("申し込んだ日を1日目として7日間。ちょうど7日後（8日目）に初回の請求", () => {
     const s = trialSchedule(NOV9);
     expect(jstDate(s.trialEndMs)).toBe("11月16日（月）");
-    expect(new Date(s.trialEndMs).toISOString()).toBe("2026-11-15T15:00:00.000Z");
+    expect(new Date(s.trialEndMs).toISOString()).toBe("2026-11-16T06:00:00.000Z");
     expect(jstDateTime(s.cancelByMs)).toBe("11月15日（日）23時59分");
     expect(s.billingDay).toBe(16);
   });
@@ -62,6 +62,9 @@ describe("使えるかどうか", () => {
     expect(v.detail).toContain("12月15日（火）まで使えます");
     const t = billingView({ status: "trialing", trialEnd: "2026-11-15T15:00:00Z", cancelAtPeriodEnd: false, currentPeriodEnd: null, trialUsed: true, hasCustomer: true });
     expect(t.detail).toContain("11月16日（月）に初回");
+    // お試し中は、無料で解約できる最後の時刻（初回請求日の前日 23:59）を言う
+    expect(t.detail).toContain("無料で解約できる期限：11月15日（日）23時59分");
+    expect(t.detail).not.toContain("それまでに");
   });
 });
 
@@ -96,5 +99,17 @@ describe("初回の請求の前の日のメール", () => {
     expect(m.text).toContain("11月15日（日）23時59分");
     expect(m.text).toContain("https://aio-erabare.jp/mypage");
     expect(m.html).not.toContain("<script");
+  });
+});
+
+describe("前の日のお知らせを送る日（毎朝9時の定期作業）", () => {
+  const end = trialSchedule(NOV9).trialEndMs; // 11/16 15:00 JST に初回の請求
+  const at9 = (day: number) => Date.UTC(2026, 10, day, 0, 0); // その日の9時（日本時間）
+  it("解約の締め切り（11/15 23:59）の日の朝に送る", () => {
+    expect(isReminderDue(end, at9(15))).toBe(true);
+  });
+  it("その前の日と、請求の日には送らない", () => {
+    expect(isReminderDue(end, at9(14))).toBe(false);
+    expect(isReminderDue(end, at9(16))).toBe(false);
   });
 });

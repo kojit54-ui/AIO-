@@ -11,6 +11,8 @@ export const CONFIRM_PATH = "/signup?step=confirm";
 export const PLAN_NAME = "AIOえらばれ帳 月額プラン";
 
 export const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
+/** 解約したあと使える期間の言い方。「月の終わり」だと月末と読まれる（2026-12-19 採点） */
+export const PAID_UNTIL = "お支払い済みの期間の終わり（次の請求日の前日）";
 export const PRICE_LABEL = `月額${yen(PRICE_YEN_TAX_INCLUDED)}（税込。税抜${yen(PRICE_YEN_TAX_EXCLUDED)}）`;
 
 /** Stripe のサブスクリプションの状態 */
@@ -46,7 +48,7 @@ function jstMidnight(y: number, m: number, d: number) {
 export interface TrialSchedule {
   /** お試しの初日（申し込んだ日） */
   startMs: number;
-  /** お試しが終わる時刻＝8日目の日本時間0時。この時刻に初めての請求をする */
+  /** お試しが終わる時刻＝申し込みのちょうど7日後（8日目）。この時刻に初めての請求をする */
   trialEndMs: number;
   /** 解約の締め切り（お試しの最終日の日本時間23時59分） */
   cancelByMs: number;
@@ -54,14 +56,23 @@ export interface TrialSchedule {
   billingDay: number;
 }
 
+const DAY_MS = 86_400_000;
+
+/** 解約の締め切り＝初めての請求の日の前の日の日本時間23時59分（お客様にはこの時刻までと伝える） */
+export function cancelDeadline(trialEndMs: number): number {
+  const { y, m, d } = jstParts(trialEndMs);
+  return jstMidnight(y, m, d) - 60_000;
+}
+
 /**
- * 申し込んだ日から7日間（申し込んだ日を1日目と数える）がお試し。8日目の日本時間0時に初めての請求をし、以後その日にちに毎月請求する。
+ * 申し込んだ日から7日間（申し込んだ日を1日目と数える）がお試し。8日目に初めての請求をし、以後その日にちに毎月請求する。
  * 例：11月9日に申し込む → 11月15日までお試し → 11月16日に初回 → 毎月16日に請求
+ * Stripe には trial_period_days=7 で渡す（Stripe の画面が「7日間無料」と出し、日付も日本時間とそろう。2026-12-19）。
+ * そのため実際の請求は申し込みのちょうど7日後で、日付は8日目になる。解約の締め切りは7日目の23時59分と伝える
  */
 export function trialSchedule(nowMs: number): TrialSchedule {
-  const { y, m, d } = jstParts(nowMs);
-  const trialEndMs = jstMidnight(y, m, d + TRIAL_DAYS);
-  return { startMs: nowMs, trialEndMs, cancelByMs: trialEndMs - 60_000, billingDay: jstParts(trialEndMs).d };
+  const trialEndMs = nowMs + TRIAL_DAYS * DAY_MS;
+  return { startMs: nowMs, trialEndMs, cancelByMs: cancelDeadline(trialEndMs), billingDay: jstParts(trialEndMs).d };
 }
 
 const WEEK = ["日", "月", "火", "水", "木", "金", "土"];
@@ -91,17 +102,17 @@ export function confirmRows(nowMs: number, withTrial = true): [string, string][]
       ["料金", PRICE_LABEL],
       ["初回の請求", `今日（${jstDate(nowMs)}）に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）`],
       ["毎月の請求", `${billingDayLabel(jstParts(nowMs).d)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を自動で請求`],
-      ["解約", "マイページからいつでも。解約しても、その月の終わりまで使えます"],
+      ["解約", `マイページからいつでも。解約しても、${PAID_UNTIL}まで使えます`],
       ["返金", "とちゅうで解約しても、日割りの返金はありません"],
     ];
   }
   const s = trialSchedule(nowMs);
   return [
-    ["お試し", `今日から${jstDate(s.trialEndMs - 1)}まで（${TRIAL_DAYS}日間）は無料`],
+    ["お試し", `今日から${jstDate(s.cancelByMs)}まで（${TRIAL_DAYS}日間）は無料`],
     ["初回の請求", `${jstDate(s.trialEndMs)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）`],
     ["毎月の請求", `そのあと${billingDayLabel(s.billingDay)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を自動で請求`],
     ["解約の締め切り", `${jstDateTime(s.cancelByMs)}（日本時間）までにマイページで解約すれば、料金はかかりません`],
-    ["返金", "有料になったあと、とちゅうで解約しても日割りの返金はありません。解約しても、その月の終わりまで使えます"],
+    ["返金", `有料になったあと、とちゅうで解約しても日割りの返金はありません。解約しても、${PAID_UNTIL}まで使えます`],
   ];
 }
 
@@ -117,10 +128,17 @@ export function billingView(b: BillingRow): BillingView {
   /** 使える最後の日（終わる時刻の1ミリ秒前の日付） */
   const last = (iso: string | null) => (iso ? jstDate(new Date(iso).getTime() - 1) : "");
   switch (b.status) {
-    case "trialing":
+    case "trialing": {
+      // Stripe の画面は「無料トライアル終了日＝初回請求日」と出す。こちらは無料で解約できる最後の日を言う（2026-12-19 採点で食い違いと見られた）
+      const deadline = b.trialEnd ? jstDateTime(cancelDeadline(new Date(b.trialEnd).getTime())) : "";
       return b.cancelAtPeriodEnd
-        ? { tone: "warn", title: "お試し中（解約の手続き済み）", detail: `${last(b.trialEnd)}まで使えます。料金はかかりません` }
-        : { tone: "ok", title: "お試し中", detail: `${end(b.trialEnd)}に初回の ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を請求します。それまでに解約すれば料金はかかりません` };
+        ? { tone: "warn", title: "お試し中（解約の手続き済み）", detail: `お試しの終わり（${end(b.trialEnd)}）まで使えます。料金はかかりません` }
+        : {
+            tone: "ok",
+            title: "お試し中",
+            detail: `無料で解約できる期限：${deadline}（日本時間）。解約しなければ、${end(b.trialEnd)}に初回の ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を請求します`,
+          };
+    }
     case "active":
       return b.cancelAtPeriodEnd
         ? { tone: "warn", title: "解約の手続き済み", detail: `${last(b.currentPeriodEnd)}まで使えます。そのあとの請求はありません` }

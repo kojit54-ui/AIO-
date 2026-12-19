@@ -1,15 +1,15 @@
 // 初めての請求の前の日のお知らせ（規約 第3条「初めての請求の前の日に、メールでお知らせします」）。
-// 毎朝9時（日本時間）の定期作業から呼ぶ。お試しが24時間以内に終わり、まだ送っていない会社へ1回だけ送る。
+// 毎朝9時（日本時間）の定期作業から呼ぶ。解約の締め切りが24時間以内に来て、まだ送っていない会社へ1回だけ送る。
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { SERVICE_NAME } from "@/lib/brand";
 import { CONTACT_EMAIL } from "@/lib/legal";
 import { type Mail, sendMail } from "@/lib/newsletter/send";
-import { PRICE_YEN_TAX_INCLUDED, jstDate, jstDateTime, yen } from "./plan";
+import { PRICE_YEN_TAX_INCLUDED, cancelDeadline, jstDate, jstDateTime, yen } from "./plan";
 
 export function renderTrialReminder(input: { orgName: string; trialEndMs: number; appUrl: string }): Omit<Mail, "to"> {
   const charge = jstDate(input.trialEndMs);
-  const cancelBy = jstDateTime(input.trialEndMs - 60_000);
+  const cancelBy = jstDateTime(cancelDeadline(input.trialEndMs));
   const lines = [
     `${input.orgName} さま`,
     "",
@@ -30,6 +30,12 @@ export function renderTrialReminder(input: { orgName: string; trialEndMs: number
   return { subject: `【${SERVICE_NAME}】お試しは明日まで。${charge}に初回の請求をします`, text, html };
 }
 
+/** 前の日のお知らせを送る時か。解約の締め切りがこれから24時間以内に来るとき */
+export function isReminderDue(trialEndMs: number, nowMs: number): boolean {
+  const deadline = cancelDeadline(trialEndMs);
+  return deadline > nowMs && deadline <= nowMs + 24 * 3600_000;
+}
+
 export interface ReminderResult {
   due: number;
   sent: number;
@@ -38,7 +44,8 @@ export interface ReminderResult {
 
 export async function runTrialReminders(deps: { admin: SupabaseClient; appUrl: string; dryRun?: boolean; now?: Date; env?: Record<string, string | undefined> }): Promise<ReminderResult> {
   const now = deps.now ?? new Date();
-  const until = new Date(now.getTime() + 24 * 3600_000);
+  // 解約の締め切り（初回の請求の前の日の23時59分）が24時間以内に来る会社へ送る。請求の時刻は締め切りの最大24時間あとなので、48時間先まで読んで絞る
+  const until = new Date(now.getTime() + 48 * 3600_000);
   const { data: rows } = await deps.admin
     .from("org_billing")
     .select("organization_id, trial_end, organizations(name)")
@@ -47,7 +54,7 @@ export async function runTrialReminders(deps: { admin: SupabaseClient; appUrl: s
     .is("trial_reminder_sent_at", null)
     .gt("trial_end", now.toISOString())
     .lte("trial_end", until.toISOString());
-  const due = rows ?? [];
+  const due = (rows ?? []).filter((r) => isReminderDue(new Date(r.trial_end as string).getTime(), now.getTime()));
   const result: ReminderResult = { due: due.length, sent: 0, failed: 0 };
   if (deps.dryRun) return result;
   for (const r of due) {

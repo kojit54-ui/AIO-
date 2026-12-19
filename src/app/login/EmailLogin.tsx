@@ -189,7 +189,7 @@ function MailSent({ email, next }: { email?: string; next: string }) {
 }
 
 /** メールの6桁の番号を入れる（src/lib/auth/loginCode.ts） */
-export function CodeForm({ email, next }: { email: string; next: string }) {
+export function CodeForm({ email, next, submitLabel = "番号でログイン" }: { email: string; next: string; submitLabel?: string }) {
   const [state, action, pending] = useActionState<CodeState, FormData>(verifyLoginCode, {});
   // ログインできたら、ページごと読み直して行き先へ（画面の中だけで移ると、ログイン前の状態が残る）
   useEffect(() => {
@@ -214,7 +214,7 @@ export function CodeForm({ email, next }: { email: string; next: string }) {
       </label>
       {state.error && <p className="text-sm text-danger">{state.error}</p>}
       <button type="submit" className="btn-primary min-h-12 w-full" disabled={busy}>
-        {busy ? "確かめています…" : "番号でログイン"}
+        {busy ? "確かめています…" : submitLabel}
       </button>
     </form>
   );

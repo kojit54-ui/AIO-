@@ -18,5 +18,5 @@ export async function GET(request: NextRequest) {
   // 読むのは本人の権限で（RLS で自分の会社の行だけ）
   const billing = await getOrgBilling(supabase, member.organization_id);
   if (!billing) return NextResponse.json({ plan: "invited", entitled: true });
-  return NextResponse.json({ plan: "stripe", status: billing.status, entitled: isEntitled(billing.status), view: billingView(billing), canPortal: billing.hasCustomer && !!billing.subscriptionId });
+  return NextResponse.json({ plan: "stripe", status: billing.status, entitled: isEntitled(billing.status), view: billingView(billing), canPortal: billing.hasCustomer && !!billing.subscriptionId, canceling: billing.cancelAtPeriodEnd });
 }

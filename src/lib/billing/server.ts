@@ -4,7 +4,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { LEGAL_VERSION } from "@/lib/legal";
 import { SITE_URL } from "@/lib/publicPages";
-import { type BillingRow, type BillingStatus, PLAN_NAME, PRICE_YEN_TAX_INCLUDED, trialSchedule } from "./plan";
+import { type BillingRow, type BillingStatus, PLAN_NAME, PRICE_YEN_TAX_INCLUDED, TRIAL_DAYS } from "./plan";
 import { type StripeCheckoutSession, type StripeEvent, type StripeSubscription, isStripeConfigured, isTestMode, periodEnd, stripe } from "./stripe";
 
 /**
@@ -129,7 +129,7 @@ async function ensurePrice(): Promise<string> {
 
 /**
  * 最終確認のあと、Stripe のカード登録の画面（Checkout）を作る。規約への同意をここで記録する。
- * お試しを使っていない会社は、申し込んだ日から7日間お試し（8日目の日本時間0時に初回の請求）
+ * お試しを使っていない会社は、申し込んだ日から7日間お試し（ちょうど7日後＝8日目に初回の請求）
  */
 export async function startCheckout(
   admin: SupabaseClient,
@@ -168,7 +168,8 @@ export async function startCheckout(
     metadata: { org_id: input.orgId, app: APP_TAG },
     subscription_data: {
       metadata: { org_id: input.orgId, app: APP_TAG },
-      ...(withTrial ? { trial_end: Math.floor(trialSchedule(now.getTime()).trialEndMs / 1000) } : {}),
+      // trial_end（時刻）ではなく日数で渡す。時刻だと Stripe の画面が「6日間無料」と切り捨てて出し、日付も1日ずれて見えた（2026-12-19）
+      ...(withTrial ? { trial_period_days: TRIAL_DAYS } : {}),
     },
     success_url: `${input.origin}/signup/done?session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${input.origin}/signup?step=confirm`,
