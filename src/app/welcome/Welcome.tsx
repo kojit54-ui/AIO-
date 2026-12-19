@@ -685,7 +685,7 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
         <div id="try" ref={tryRef}>
           <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 28 }}>
             <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
-              無料の道具1：記事の書き出し（体験ページへ）
+              無料の道具1：記事の書き出し
             </button>
             <button type="button" className="tab" role="tab" aria-selected={tool === "check"} aria-controls="p-check" onClick={() => setTool("check")}>
               無料の道具2：ホームページの点検

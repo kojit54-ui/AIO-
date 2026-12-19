@@ -376,3 +376,4 @@
 .lp .chk{flex-wrap:nowrap}.lp .chk>span:first-child{flex:1 1 auto}.lp .ticks{flex:none}
 @media(max-width:520px){.lp .ticks i{width:9px;height:9px}.lp .chk{gap:8px;padding:10px 14px}.lp .band{padding-bottom:4px}.lp .k2{font-size:19px}.lp .hero h1.k{margin-top:2px}}
 @media(max-width:520px){.lp .chk>span:first-child{font-size:12px;white-space:nowrap}}
+@media(max-width:520px){.lp .checks li{flex-wrap:wrap;row-gap:2px}.lp .checks li span:first-child{flex:1 1 100%}.lp .checks li span:last-child{margin-left:auto}}
