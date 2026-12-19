@@ -217,6 +217,8 @@
 - 次の作業と担当：
 ```
 
+### 2026-12-19 CC（プロジェクトのスレッド）田村さん「/welcome を広告×LPのように、使ってみたくなるを最優先。文字を減らし図解・アニメで。神田昌典の新PASONAで」「暗い。ベネフィットだよ」→ 3者で合意した見本（/mnt/project-files/lp-2026-12-19/）を本番の /welcome に移した。順は P→A→S→O→N→A、ファーストビューは得の場面（明るい打ち合わせの写真 public/welcome/kv-benefit.webp ＋「相談が届く→きっかけの記事→社長の答え→伝わりやすさの確認」の見本カード、架空・約束しないの注記）。紙面は src/app/welcome/welcome.css（.lp の中だけ）。入口は2つ：登録なしの記事の書き出し（/try?mode=quick）と、登録なしのホームページの点検（新しい /api/site-check、ログイン後の点検と同じ中身、AIなし・記録なし、同じサイトから・見えない欄・1人1時間10回・全体300回、試作環境は見本）。点検結果の下から体験と受付案内へ。3社採点8回（社長役・LPOのプロ・景表法チェック役）で GPT 9.5／Gemini 9.6／Claude 9.5。点検の言い方（「止める設定は見つかりません」「許可していない設定」）と Perplexity の表示名は src/lib/growth/aiReadable.ts も直した（ログイン後の画面も同じ）。次の候補：広告用 /lp/〇〇（noindex、ファーストビュー違い）と GA4 のイベント。
+
 ### 2026-11-09 CC（Claude、プロジェクトのスレッド）カード払いの申し込み（T6-9）
 - ブランチ：claude/project-thread-xb3iqs
 - 変更点：/signup（会社名・お名前・メール→6桁の番号→最終確認と規約の同意→Stripe Checkout）、/signup/done、マイページの「お支払い」（Stripe のカスタマーポータル）、/admin/billing、/api/stripe/webhook（イベントIDで読み直す）、/api/billing/status・portal、請求前日のメール（/api/cron/billing-reminder 毎朝9:05 JST）。DB：supabase/migrations/20261109150000_billing.sql（org_billing と、使えない会社のAIを止めるトリガー）。src/lib/billing/。SDKなし。手順 docs/BILLING_SETUP.md
