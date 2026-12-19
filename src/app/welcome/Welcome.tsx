@@ -27,7 +27,7 @@ import { type AiReadableResult, readableAdvice, requestToWebCompany } from "@/li
 import type { MfgShowcase } from "@/lib/manufacturing";
 
 const CHECKS = AIO_CHECK_LIST.length;
-const PHOTO_ALT = "工場の一角で、社長が溶接した部品を見せながら、訪ねてきた設計者と笑顔で打ち合わせしている（写真はイメージ）";
+const PHOTO_ALT = "町工場の作業台に、藍色の野帳と鉛筆、ノギス、小さな部品、スマートフォン。奥で職人がフライス盤に向かっている（写真はイメージ）";
 
 type Tool = "write" | "check";
 
@@ -118,35 +118,24 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
     <section className="hero" ref={heroRef}>
       <div className="wrap">
         <div>
-          <Image className="photo-m" src="/welcome/kv-benefit.webp" alt={PHOTO_ALT} width={1200} height={896} sizes="(max-width: 900px) 100vw, 600px" priority />
-          <span className="cap-m">写真はイメージです</span>
           <span className="band">製造業の一人親方〜30人の社長へ</span>
-          <p className="aim">
-            目指すのは、こんな相談。<small className="aimnote">架空の活用イメージです。紹介や相談の発生・増加は約束しません</small>
-          </p>
           <h1 className="k">
             <span className="q" style={{ display: "block" }}>
               「この加工、
             </span>
             <span className="nw q">御社に相談できますか？」</span>
           </h1>
-          <span className="k2">
-            <span className="nw">まだ出会っていない発注者に、</span>
-            <span className="nw">
-              <em>その腕が届く</em>ホームページへ。
-            </span>
-          </span>
-          <p className="lead">文章は書かなくて大丈夫。答えるだけで、記事の下書きに。</p>
+          <small className="aimnote">目指す姿のイメージです。紹介や相談の発生・増加は約束しません</small>
+          <p className="k2">
+            <span className="nw">仕事の工夫を答えるだけで、</span>
+            <span className="nw">その腕が届く記事の下書きに。</span>
+          </p>
           <div className="ctas">
             <Link className="btn big" href={TRY_HREF}>
               <span className="nw">1問答えて、</span>
               <span className="nw">記事の書き出しを見る →</span>
             </Link>
-            <div className="rr">
-              <span>登録なし・無料</span>
-              <span>声でも答えられます</span>
-            </div>
-            <a className="ghost" href="#try" onClick={onCheck}>
+            <a className="tlink" href="#try" onClick={onCheck}>
               ホームページを無料点検 ↓
             </a>
             {signedIn && (
@@ -155,13 +144,13 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
               </Link>
             )}
           </div>
+          <p className="rr1">登録なし・無料／声でも答えられます<br />点検は、AIの読み取りを止める設定がないかを確かめます</p>
           <PriceLine className="price pc" />
         </div>
         <div className="vis">
-          <Image className="photo" src="/welcome/kv-benefit.webp" alt={PHOTO_ALT} width={1200} height={896} sizes="(max-width: 900px) 100vw, 600px" priority />
+          <Image className="photo" src="/welcome/kv-notebook.webp" alt={PHOTO_ALT} width={1400} height={781} sizes="(max-width: 900px) 100vw, 640px" priority />
           <span className="cap">写真はイメージです</span>
           <InquiryCard />
-          <PriceLine className="price sp" />
         </div>
       </div>
     </section>
@@ -351,23 +340,23 @@ function Affinity() {
   return (
     <section className="s" id="affinity">
       <Reveal>
-        <Kick letter="A" text="わかります" />
-        <h2>現場に出ながら書くのは、無理があって当然。</h2>
-        <div className="aru">
-          <div className="a1">書くことが浮かばない</div>
-          <div className="a2">時間がない</div>
-          <div className="a3">パソコンで手が止まる</div>
-        </div>
-        <div className="shisay">
-          <Image src="/guide/shiori-point.webp" alt="案内役のしおり" width={172} height={172} />
-          <div className="bub maru"><small className="who">案内役・しおり</small>だから、AIの私が聞きます。答えをもとに、下書きを作ります。</div>
-        </div>
-        <div className="midcta">
-          <Link className="btn big" href={TRY_HREF}>
-            <span className="nw">1問答えて、</span>
-            <span className="nw">記事の書き出しを見る →</span>
-          </Link>
-          <span className="micro">登録なし・無料</span>
+        <div className="agrid">
+          <figure className="aph">
+            <Image src="/welcome/hands-part.webp" alt="職人が、削り出した小さな金属部品を指先で確かめている手元（写真はイメージ）" width={1400} height={781} sizes="(max-width: 860px) 100vw, 560px" />
+          </figure>
+          <div>
+            <Kick letter="A" text="わかります" />
+            <h2>現場に出ながら書くのは、無理があって当然。</h2>
+            <div className="aru">
+              <div className="a1">書くことが浮かばない</div>
+              <div className="a2">時間がない</div>
+              <div className="a3">パソコンで手が止まる</div>
+            </div>
+            <div className="shisay">
+              <Image src="/guide/shiori-ask.webp" alt="案内役のしおり" width={76} height={76} />
+              <div className="bub maru"><small className="who">案内役・しおり</small>だから、AIの私が聞きます。答えをもとに、下書きを作ります。</div>
+            </div>
+          </div>
         </div>
       </Reveal>
     </section>
@@ -850,7 +839,6 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
   return (
     <section className="final">
       <div className="wrap">
-        <Image src="/guide/shiori-point.webp" alt="案内役のしおり" width={300} height={300} />
         <div>
           <Kick letter="A" text="まずは1問" light />
           <br />

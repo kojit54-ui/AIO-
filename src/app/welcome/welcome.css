@@ -473,3 +473,59 @@
 /* 日本語の見出し・短い札は、ことばの途中で折り返さない（対応ブラウザだけ） */
 .lp h1,.lp h2,.lp h3,.lp .one,.lp .aru div,.lp .stat span,.lp .fit li,.lp .step p,.lp .bub{word-break:auto-phrase}
 .lp .faqw{margin-left:auto;margin-right:auto}
+/* ===== 2026-12-19 夜2：垢抜け（余白・罫線・影なし・書体の強弱・文字と写真を交互に） ===== */
+.lp{--r:8px}
+.lp .btn{border-radius:var(--r);box-shadow:none;font-weight:700;letter-spacing:.02em}
+.lp .btn.sm,.lp .lead-row .btn,.lp .final .btn.big{box-shadow:none}
+.lp .btn:hover{transform:none;filter:brightness(1.08)}
+.lp .ghost{border-radius:var(--r);border-width:1px}
+.lp .tab{border-radius:var(--r);border-width:1px}
+.lp .tlink{font-weight:700;color:var(--ai);text-decoration:underline;text-underline-offset:5px;padding:12px 4px}
+.lp .conv,.lp .photo,.lp .inq{box-shadow:none}
+.lp .card,.lp .step,.lp .lk,.lp .aru div,.lp .pcard,.lp details,.lp .chat{box-shadow:none;border-radius:var(--r)}
+.lp .hero{background:var(--paper)}
+.lp .hero .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;padding-top:56px;padding-bottom:72px}
+.lp .hero .band{border-bottom:0;font-size:13px;letter-spacing:.06em;color:var(--mute);padding:0}
+.lp .hero h1.k{font-size:clamp(32px,4.2vw,54px);line-height:1.25;letter-spacing:-.01em;margin-top:14px;color:var(--ai)}
+.lp .hero .aimnote{display:block;margin-top:10px;font-size:12px;color:var(--mute)}
+.lp .hero .k2{display:block;margin:22px 0 0;font-size:clamp(18px,1.7vw,21px);font-weight:700;line-height:1.7;color:var(--sumi)}
+.lp .hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:30px}
+.lp .hero .rr1{margin-top:10px;font-size:13px;color:var(--mute)}
+.lp .hero .price{margin-top:26px;border-top:1px solid var(--line);padding-top:14px;font-size:13px}
+.lp .hero .price.sp{display:none}
+.lp .vis .photo{aspect-ratio:16/11;border-radius:var(--r);border:1px solid var(--line)}
+.lp .vis .conv{width:62%;margin:-110px 0 0 -36px;border-radius:var(--r)}
+.lp .vis .conv .talk,.lp .vis .conv .chips,.lp .vis .conv .chk{display:none}
+.lp .vis .conv .art{padding-bottom:14px}
+.lp .photo-m,.lp .cap-m{display:none!important}
+.lp .vis .photo,.lp .vis .cap{display:block!important}
+@media(max-width:900px){
+.lp .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:28px;padding-bottom:48px}
+.lp .vis .conv{width:auto;margin:-48px 12px 0}
+.lp .hero .price.pc{display:flex}
+}
+/* A：手元の写真と文字を左右に */
+.lp .agrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.lp .aph{margin:0}
+.lp .aph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:62% 50%;border-radius:var(--r);border:1px solid var(--line)}
+.lp #affinity .aru{grid-template-columns:1fr;gap:8px;margin-top:22px}
+.lp #affinity .aru div{flex-direction:row;text-align:left;padding:12px 16px;justify-content:flex-start}
+.lp #affinity .shisay{justify-content:flex-start;margin-top:18px}
+.lp #affinity .shisay img{width:56px;height:auto}
+@media(max-width:860px){.lp .agrid{grid-template-columns:1fr;gap:24px}.lp .aph img{aspect-ratio:16/9}}
+/* 最後の段：朝の工場の写真に藍を重ねる */
+.lp .final{background:linear-gradient(rgba(20,52,84,.86),rgba(20,52,84,.86)),url(/welcome/shop-morning.webp) center/cover}
+.lp .final .wrap{grid-template-columns:1fr;max-width:760px;text-align:left}
+.lp .final .btn.big{background:#fff;color:var(--ai)}
+/* 見出しの強弱：大見出しは太く、本文は細く */
+.lp section.s h2{font-size:clamp(26px,3vw,38px);line-height:1.35;letter-spacing:-.01em}
+.lp section.s{padding:88px 0}
+@media(max-width:760px){.lp section.s{padding:56px 0}}
+.lp .hero .ctas{flex-direction:row;justify-content:flex-start;align-items:center}
+.lp .hero .ctas .btn{width:auto}
+.lp .hero h1.k{font-size:clamp(30px,3.6vw,48px)}
+/* 入口ページ内の共通ボタン（受付フォーム等）も角8px・影なしにそろえる */
+.lp .btn-primary{border-radius:var(--r,8px);box-shadow:none}
+.lp input[type="email"],.lp input[type="text"],.lp input[type="url"]{border-radius:var(--r,8px)}
+/* 見出しと見本カードは文節で折り返す（対応ブラウザのみ） */
+.lp h1,.lp h2,.lp .inq p{word-break:auto-phrase}
