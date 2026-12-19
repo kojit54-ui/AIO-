@@ -18,6 +18,7 @@ const NAV = [
   { href: "/welcome#faq", label: "よくある質問", short: "質問" },
   { href: "/column", label: "AIOの読みもの", short: "読みもの" },
   { href: "/shiori", label: "しおりって？", short: "しおり" },
+  { href: "/about", label: "えらばれ帳について", short: "運営" },
 ];
 
 /** ログイン中なら「続きから」、まだなら「ログイン」 */
@@ -81,7 +82,7 @@ export function SiteFooter() {
           links={[
             { href: "/column", label: "AIOの読みもの" },
             { href: "/welcome#faq", label: "よくある質問" },
-            { href: "/about", label: "運営会社と編集方針" },
+            { href: "/about", label: "えらばれ帳について（考え方・運営）" },
             { href: "/brand", label: "えらばれ帳が大切にしていること" },
           ]}
         />
