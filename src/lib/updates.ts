@@ -16,6 +16,14 @@ export interface AppUpdate {
 
 export const UPDATES: AppUpdate[] = [
   {
+    id: "2026-12-19-inquiry-source",
+    date: "2026-12-19",
+    title: "お問い合わせが「どこで知って来たか」も残せるようになりました",
+    body: "AI（ChatGPTなど）・検索・紹介・展示会などから選ぶだけです。AIで知ったというお問い合わせが何件来て、何件受注したかが、ひと目で分かります。",
+    href: "/#inquiry-log",
+    linkLabel: "ホームで記録する",
+  },
+  {
     id: "2026-12-19-ai-readable",
     date: "2026-12-19",
     title: "AIがあなたのホームページを読めるか、確かめられるようになりました",
