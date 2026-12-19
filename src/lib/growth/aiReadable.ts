@@ -143,7 +143,7 @@ export function readableAdvice(r: AiReadableResult): { tone: "ok" | "warn"; text
   if (blocked.length) out.push({ tone: "warn", text: `${blocked.map((b) => b.label).join("・")}に、ページを読むことを許可していない設定が見つかりました（直しても、読まれることや紹介されることの約束にはなりません）。ホームページを作った会社に、下の文を送ってください。` });
   if (r.noindex) out.push({ tone: "warn", text: "トップページに「検索に出さないで」という印（noindex）が付いています。作り途中の設定が残っているかもしれません。ホームページを作った会社に確かめてもらいましょう。" });
   if (r.nosnippet) out.push({ tone: "warn", text: "トップページに「説明文を出さないで」という印（nosnippet）が付いています。Google のAIによる概要で、リンク先に選ばれなくなります。ホームページを作った会社に確かめてもらいましょう。" });
-  if (!out.length) out.push({ tone: "ok", text: "AIの検索用のロボットは、あなたのサイトを読めます。あとは記事で、AIが紹介したくなる材料を増やしていきましょう。" });
+  if (!out.length) out.push({ tone: "ok", text: "AIの検索用のロボットを止める設定は、見つかりませんでした。あとは記事で、会社の加工内容や対応できる条件を伝えていきましょう。" });
   if (!r.sitemap) out.push({ tone: "warn", text: "サイトの地図（sitemap.xml）が見つかりませんでした。あると、新しい記事を早く見つけてもらえます。WordPressなら最初から入っていることが多いので、作った会社に聞いてみてください。" });
   return out;
 }
