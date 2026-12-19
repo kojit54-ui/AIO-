@@ -34,23 +34,23 @@ export function SiteHeader() {
   const pathname = usePathname();
   const current = (h: string) => !h.includes("#") && (pathname === h || pathname.startsWith(`${h}/`));
   return (
-    <header className="sticky top-0 z-30 border-b border-line/70 bg-canvas/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+    <header className="sticky top-0 z-30 border-b border-[#e4e0d6] bg-white/92 backdrop-blur">
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3 px-4 py-3 sm:px-8">
         <Logo />
-        <nav aria-label="ページの案内" className="hidden items-center gap-5 md:flex">
+        <nav aria-label="ページの案内" className="hidden items-center gap-7 md:flex">
           {NAV.map((n) => (
-            <Link key={n.href} href={n.href} aria-current={current(n.href) ? "page" : undefined} className={`text-sm font-bold underline-offset-4 hover:underline ${current(n.href) ? "text-brand" : "text-ink"}`}>
+            <Link key={n.href} href={n.href} aria-current={current(n.href) ? "page" : undefined} className={`text-[13.5px] font-bold tracking-wide underline-offset-[6px] hover:underline ${current(n.href) ? "text-indigo underline" : "text-sumi/80"}`}>
               {n.label}
             </Link>
           ))}
         </nav>
-        <Link href={href} className="btn-primary min-h-10 whitespace-nowrap px-4 py-1.5 text-sm">
+        <Link href={href} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-brand px-5 text-sm font-bold tracking-wide text-white transition-colors hover:bg-brand-dark">
           {signedIn ? "続きから" : "ログイン"}
         </Link>
       </div>
-      <nav aria-label="ページの案内" className="mx-auto flex max-w-6xl justify-around gap-1 px-3 pb-2 md:hidden">
+      <nav aria-label="ページの案内" className="mx-auto flex max-w-[1200px] justify-around gap-1 px-3 pb-2 md:hidden">
         {NAV.map((n) => (
-          <Link key={n.href} href={n.href} className={`whitespace-nowrap rounded-full px-2.5 py-1 text-sm font-bold ${current(n.href) ? "bg-brand-soft text-brand-dark" : "text-ink"}`}>
+          <Link key={n.href} href={n.href} className={`whitespace-nowrap rounded-full px-2.5 py-1 text-sm font-bold ${current(n.href) ? "bg-[#eef3f9] text-indigo" : "text-sumi/80"}`}>
             {n.short}
           </Link>
         ))}
@@ -61,8 +61,8 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-6 border-t border-line bg-surface/70">
-      <div className="mx-auto grid max-w-6xl gap-6 px-4 py-8 sm:grid-cols-[1.4fr_1fr_1fr] sm:px-6">
+    <footer className="border-t border-[#e4e0d6] bg-white">
+      <div className="mx-auto grid max-w-[1200px] gap-6 px-4 py-12 sm:grid-cols-[1.4fr_1fr_1fr] sm:px-8">
         <div className="space-y-2">
           <Logo />
           <p className="text-sm text-muted">{BRAND_LINE}</p>
