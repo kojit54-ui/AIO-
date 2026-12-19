@@ -20,7 +20,7 @@ export const AI_BOTS: AiBot[] = [
   { token: "OAI-SearchBot", label: "ChatGPT の検索", role: "search" },
   { token: "bingbot", label: "Microsoft Copilot（Bing）", role: "search" },
   { token: "Claude-SearchBot", label: "Claude の検索", role: "search" },
-  { token: "PerplexityBot", label: "Perplexity", role: "search" },
+  { token: "PerplexityBot", label: "Perplexity（AI検索）", role: "search" },
   { token: "GPTBot", label: "ChatGPT の学習用", role: "training" },
   { token: "ClaudeBot", label: "Claude の学習用", role: "training" },
   { token: "Google-Extended", label: "Gemini の学習用", role: "training" },
@@ -140,10 +140,10 @@ export function readableAdvice(r: AiReadableResult): { tone: "ok" | "warn"; text
   }
   const blocked = r.bots.filter((b) => b.role === "search" && !b.allowed);
   if (r.robots === "error") out.push({ tone: "warn", text: "ロボットへの決まり（robots.txt）が読めませんでした。読めないと、AIがサイト全体を読まないことがあります。ホームページを作った会社に見てもらいましょう。" });
-  if (blocked.length) out.push({ tone: "warn", text: `${blocked.map((b) => b.label).join("・")}が、あなたのサイトを読めない設定になっています。このままだと、記事を書いてもAIの答えに出にくくなります。ホームページを作った会社に、下の文を送ってください。` });
+  if (blocked.length) out.push({ tone: "warn", text: `${blocked.map((b) => b.label).join("・")}に、ページを読むことを許可していない設定が見つかりました（直しても、読まれることや紹介されることの約束にはなりません）。ホームページを作った会社に、下の文を送ってください。` });
   if (r.noindex) out.push({ tone: "warn", text: "トップページに「検索に出さないで」という印（noindex）が付いています。作り途中の設定が残っているかもしれません。ホームページを作った会社に確かめてもらいましょう。" });
   if (r.nosnippet) out.push({ tone: "warn", text: "トップページに「説明文を出さないで」という印（nosnippet）が付いています。Google のAIによる概要で、リンク先に選ばれなくなります。ホームページを作った会社に確かめてもらいましょう。" });
-  if (!out.length) out.push({ tone: "ok", text: "AIの検索用のロボットは、あなたのサイトを読めます。あとは記事で、AIが紹介したくなる材料を増やしていきましょう。" });
+  if (!out.length) out.push({ tone: "ok", text: "AIの検索用のロボットを止める設定は、見つかりませんでした。あとは記事で、会社の加工内容や対応できる条件を伝えていきましょう。" });
   if (!r.sitemap) out.push({ tone: "warn", text: "サイトの地図（sitemap.xml）が見つかりませんでした。あると、新しい記事を早く見つけてもらえます。WordPressなら最初から入っていることが多いので、作った会社に聞いてみてください。" });
   return out;
 }
