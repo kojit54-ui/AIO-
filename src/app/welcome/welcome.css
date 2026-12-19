@@ -341,3 +341,100 @@
 .lp .hero-ph::after{background:linear-gradient(90deg,rgba(250,248,243,.97) 0%,rgba(250,248,243,.95) 36%,rgba(250,248,243,.6) 50%,rgba(250,248,243,0) 64%)}
 @media(max-width:900px){.lp .hero-ph::after{background:linear-gradient(180deg,rgba(255,255,255,0) 70%,#fff 100%)}}
 .lp .pimg{position:relative}
+
+/* 2026-12-19 夜4 田村さん「写実的な写真が多くてAIっぽい。図解・インフォグラフィックで、使うとどうなるかがいっぱつで分かるように」
+ * → ファーストビューは写真をやめ、右に「使うと、こうなります」の4場面の図。写真はページ全体で1枚（02の段）だけ */
+.lp .hero2{background:linear-gradient(180deg,#faf8f3 0%,#fff 100%);border-bottom:1px solid var(--line)}
+.lp .hero2-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:56px;align-items:center;padding-top:64px;padding-bottom:72px}
+.lp .hero2 h1{font-size:clamp(36px,4vw,56px);line-height:1.32;margin-top:18px;text-indent:-.5em}
+.lp .hero2 .hero-sub{font-size:clamp(17px,1.4vw,19px);font-weight:500;line-height:1.85;margin-top:20px;color:var(--sumi)}
+.lp .hero2 .ctas{margin-top:32px}
+.lp .flow{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 26px 22px}
+.lp .flow-h{font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--ai)}
+.lp .flow ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:0;position:relative}
+.lp .flow ol::before{content:"";position:absolute;left:21px;top:22px;bottom:40px;width:2px;background:repeating-linear-gradient(var(--line) 0 6px,transparent 6px 10px)}
+.lp .flow li{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:10px 0;opacity:.38;transition:opacity .5s}
+.lp .flow li.on{opacity:1}
+.lp .fi{position:relative;z-index:1;width:44px;height:44px;border-radius:50%;background:#fff;border:1.5px solid var(--ai);display:grid;place-items:center;color:var(--ai);transition:background .4s,color .4s}
+.lp .flow li.on .fi{background:var(--ai);color:#fff}
+.lp .fi.brass{border-color:#c9952a}
+.lp .flow li.on .fi.brass{background:var(--brass);color:var(--sumi)}
+.lp .fi svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.lp .flow b{display:flex;align-items:center;gap:8px;font-size:16px;line-height:1.5;margin-top:2px}
+.lp .fn{font-family:var(--font-barlow),sans-serif;font-weight:600;font-size:13px;color:var(--ai)}
+.lp .ex{margin-top:6px;font-size:13px;line-height:1.6;border-radius:10px}
+.lp .ex.q{display:grid;gap:4px}
+.lp .ex.q .maru{justify-self:start;background:var(--sky);color:var(--deep);border-radius:12px 12px 12px 3px;padding:5px 12px;font-weight:700}
+.lp .ex.q .a{justify-self:start;background:#f3f2ee;border-radius:12px 12px 3px 12px;padding:5px 12px}
+.lp .ex.doc{border:1px solid var(--line);padding:8px 12px;display:grid;gap:5px}
+.lp .ex.doc .dt{font-weight:700;color:var(--sumi)}
+.lp .ex.doc .dl{height:6px;border-radius:3px;background:#e8ecf0}
+.lp .ex.doc .dl.s{width:62%}
+.lp .ex.ai{display:grid;gap:4px}
+.lp .ex.ai .u{justify-self:end;background:#f3f2ee;border-radius:12px 12px 3px 12px;padding:5px 12px}
+.lp .ex.ai .r{justify-self:start;background:var(--ai);color:#fff;border-radius:12px 12px 12px 3px;padding:5px 12px}
+.lp .ex.mail{background:#fdf3d8;padding:8px 12px;font-weight:700}
+.lp .ex.mail span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#e2553f;margin-right:8px;vertical-align:2px}
+.lp .flow-note{display:block;margin-top:6px;font-size:11px;line-height:1.5;color:var(--mute)}
+@media(max-width:960px){
+ .lp .hero2-in{grid-template-columns:1fr;gap:36px;padding-top:28px;padding-bottom:48px}
+ .lp .hero2 h1{font-size:32px;margin-top:8px;text-indent:-.4em}
+ .lp .hero2 .hero-sub{font-size:16px;margin-top:12px}
+ .lp .hero2 .ctas{margin-top:22px;gap:14px 24px}
+ .lp .flow{padding:20px 16px 16px;border-radius:14px}
+}
+@media(prefers-reduced-motion:reduce){.lp .flow li{opacity:1;transition:none}}
+
+/* 01 のAI画面：写真なしの画面の絵 */
+.lp .pimg.screen{background:var(--sky);border-radius:14px;padding:0 0 28px;overflow:hidden;border:1px solid #d9e3ee}
+.lp .scr-bar{display:flex;align-items:center;gap:6px;background:#fff;padding:10px 14px;border-bottom:1px solid #d9e3ee;font-size:12px;color:var(--mute)}
+.lp .scr-bar i{width:8px;height:8px;border-radius:50%;background:#cfd6de}
+.lp .scr-bar span{margin-left:8px}
+.lp .pimg.screen .chat{position:static;padding:28px 24px 0}
+.lp .pimg.screen .chat .u{background:#fff}
+
+/* 03 の1：答える場面の絵 */
+.lp .qa{width:78%;display:grid;gap:10px}
+.lp .qa .qq{justify-self:start;background:#fff;color:var(--deep);border-radius:14px 14px 14px 4px;padding:8px 14px;font-weight:700;font-size:14px}
+.lp .qa .qr{justify-self:end;display:flex;align-items:center;gap:10px;background:var(--ai);border-radius:999px;padding:6px 14px 6px 6px}
+.lp .qa .mic{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--ai);display:grid;place-items:center}
+.lp .qa .mic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.lp .qa .wave{display:flex;gap:3px;align-items:center;height:20px}
+.lp .qa .wave i{width:3px;height:40%;background:#fff;border-radius:2px;animation:lp-wave 1.1s infinite ease-in-out}
+.lp .qa .wave i:nth-child(2n){animation-delay:.2s}.lp .qa .wave i:nth-child(3n){animation-delay:.4s}
+@keyframes lp-wave{50%{height:100%}}
+.lp .qa .qt{justify-self:end;background:#fff;border-radius:14px 14px 4px 14px;padding:8px 14px;font-size:13px}
+@media(prefers-reduced-motion:reduce){.lp .qa .wave i{animation:none;height:70%}}
+
+/* 06 最後の呼びかけ：写真をやめ、藍の面に方眼 */
+.lp .final{background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M32 0H0v32' fill='none' stroke='%23ffffff' stroke-opacity='.06'/%3E%3C/svg%3E")}
+.lp .hero2 h1{text-indent:0;margin-left:0}
+.lp .flow li{opacity:1}
+.lp .flow li .ex{transition:transform .4s}
+.lp .flow li.on .ex{transform:translateX(2px)}
+.lp .mini{display:none}
+@media(max-width:960px){
+ .lp .hero2 h1{text-indent:0}
+ .lp .mini{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;margin:18px 0 0;padding:0;gap:4px;position:relative}
+ .lp .mini::before{content:"";position:absolute;left:12%;right:12%;top:19px;height:2px;background:repeating-linear-gradient(90deg,#c9d4e0 0 6px,transparent 6px 10px)}
+ .lp .mini li{position:relative;display:grid;justify-items:center;gap:6px;font-size:12px;font-weight:700;line-height:1.3;text-align:center;color:var(--sumi)}
+ .lp .mini .fi{width:40px;height:40px;background:var(--ai);color:#fff;border:0}
+ .lp .mini .fi.brass{background:var(--brass);color:var(--sumi)}
+ .lp .mini .fi svg{width:20px;height:20px}
+}
+.lp .hero2 h1{text-indent:-.5em}
+.lp .hero2 h1 .nw{text-indent:0}
+.lp .pgrid{align-items:start}
+.lp .fin-in{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;align-items:center}
+.lp .fin-ill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:28px;display:grid;place-items:center}
+.lp .fin-ill .qa{width:100%}
+.lp .fin-ill .qr{background:var(--push)}
+.lp .fin-ill .qd{margin-top:8px;background:#fff;color:var(--sumi);border-radius:12px;padding:12px 14px;font-weight:700;font-size:14px;line-height:1.6}
+.lp .fin-ill .qd span{display:block;font-size:11px;color:var(--mute);font-weight:500}
+@media(max-width:900px){.lp .fin-in{grid-template-columns:1fr;gap:36px}.lp .fin-ill{display:none}}
+.lp .ex.doc{width:100%}
+.lp .mini-note{display:none}
+@media(max-width:960px){
+ .lp .mini small{display:block;font-size:10px;font-weight:500;color:var(--mute)}
+ .lp .mini-note{display:block;margin-top:10px;font-size:11px;line-height:1.5;color:var(--mute)}
+}
