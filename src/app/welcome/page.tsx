@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Barlow_Semi_Condensed, Zen_Kaku_Gothic_New } from "next/font/google";
 import { INDEX_ROBOTS } from "@/lib/publicPages";
 import { SERVICE_NAME } from "@/lib/brand";
-import { newestColumns } from "@/lib/column";
 import { mfgShowcase } from "@/lib/manufacturing";
 import { Welcome } from "./Welcome";
 
@@ -29,7 +28,7 @@ function asOfLabel(): string {
 export default function WelcomePage() {
   return (
     <div className={`${kaku.variable} ${barlow.variable}`}>
-      <Welcome makers={mfgShowcase()} columns={newestColumns().slice(0, 3)} asOf={asOfLabel()} />
+      <Welcome makers={mfgShowcase()} asOf={asOfLabel()} />
     </div>
   );
 }
