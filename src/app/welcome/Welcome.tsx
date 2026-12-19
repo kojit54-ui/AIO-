@@ -29,7 +29,6 @@ import { type AiReadableResult, readableAdvice, requestToWebCompany } from "@/li
 import type { MfgShowcase } from "@/lib/manufacturing";
 
 const CHECKS = AIO_CHECK_LIST.length;
-const PHOTO_ALT = "明るい町工場の窓辺のテーブルで、作業着の社長が削った部品を手に笑いながら話し、聞き手がうなずいている（写真はイメージ）";
 
 type Tool = "write" | "check";
 
@@ -113,17 +112,15 @@ function usePrefersStill(): boolean {
   return still;
 }
 
-/* ---------------- ファーストビュー（得の場面から。写真を全面に） ---------------- */
+/* ---------------- ファーストビュー（使うとどうなるかを、1枚の図で） ---------------- */
+// 2026-12-19 夜4 田村さん「写実的な写真をつかいすぎてAIっぽい。図解やインフォグラフィックで、使うとどうなる？がいっぱつでわかるように」
+// → 写真をやめ、右に「答える → 記事になる → 見つけてもらう → 相談が届く」の流れを、具体的な見本つきで並べる
 
 function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<HTMLElement | null>; onCheck: () => void; signedIn: boolean; href: string }) {
   return (
     <>
-      <section className="hero" ref={heroRef}>
-        <div className="hero-ph">
-          <Image src="/welcome/kv-window.webp" alt={PHOTO_ALT} fill sizes="100vw" priority />
-          <p className="hero-cap">写真はイメージです</p>
-        </div>
-        <div className="wrap hero-in">
+      <section className="hero2" ref={heroRef}>
+        <div className="wrap hero2-in">
           <div className="hero-tx">
             <p className="hero-for">製造業の一人親方〜30人の社長へ</p>
             <h1>
@@ -133,9 +130,17 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
               <span className="nw">できますか？」</span>
             </h1>
             <p className="hero-sub">
-              <span className="nw">仕事の工夫を答えるだけで、</span>
-              <span className="nw">その腕が届く記事の下書きに。</span>
+              <span className="nw">仕事の工夫を答えるだけ。</span>
+              <span className="nw">AIが、その腕が届く</span>
+              <span className="nw">記事の下書きにします。</span>
             </p>
+            <ol className="mini" aria-hidden>
+              <li><span className="fi"><IconMic /></span>答える</li>
+              <li><span className="fi"><IconDoc /></span>AIが下書き</li>
+              <li><span className="fi"><IconSite /></span>御社が確かめて掲載</li>
+              <li><span className="fi brass"><IconMail /></span>相談が届く<small>（目指す姿）</small></li>
+            </ol>
+            <p className="mini-note">「相談が届く」は目指す姿のイメージです。紹介や相談の増加は約束しません</p>
             <div className="ctas">
               <Link className="btn big" href={TRY_HREF}>
                 <span className="nw">1問答えて、</span>
@@ -153,7 +158,7 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
             </div>
             <p className="hero-meta">登録なし・無料／声でも答えられます</p>
           </div>
-          <Toast />
+          <HeroFlow />
         </div>
       </section>
       <PriceLine className="pricebar" />
@@ -161,34 +166,94 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
   );
 }
 
-/** 相談が届いた知らせ（目指す姿のイメージ）。きっかけの記事の題名もいっしょに見せる */
-function Toast() {
+/** 使うとどうなるか：4つの場面を順に光らせる。4つ目は目指す姿のイメージ（約束しない） */
+function HeroFlow() {
   const still = usePrefersStill();
-  const [on, setOn] = useState(true);
+  const [k, setK] = useState(3);
   useEffect(() => {
     if (still) return;
-    const t0 = setTimeout(() => setOn(false), 0);
-    const t1 = setTimeout(() => setOn(true), 900);
+    const t0 = setTimeout(() => setK(0), 0);
+    const id = setInterval(() => setK((v) => (v + 1) % 5), 1600);
     return () => {
       clearTimeout(t0);
-      clearTimeout(t1);
+      clearInterval(id);
     };
   }, [still]);
+  const on = (i: number) => (k >= i || k === 4 ? "on" : "");
   return (
-    <div className={`toast ${on ? "on" : ""}`} aria-label="ホームページから相談が届く場面のイメージ">
-      <p className="t-tag">目指す姿のイメージ（架空の例）</p>
-      <p className="t-h">
-        <i aria-hidden />
-        ホームページから相談が届きました
-      </p>
-      <p className="t-b">
-        薄い板の溶接で、ゆがみを抑える工夫の記事を読みました。20個の試作、ご相談できますか？
-      </p>
-      <p className="t-src">
-        <span>きっかけの記事</span>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫
-      </p>
-      <p className="t-note">目指す姿のイメージです。架空の会社の例で、紹介や相談の発生・増加は約束しません</p>
-    </div>
+    <figure className="flow" aria-label="使うとどうなるか。1 社長が質問に答える。2 AIが記事の下書きにし、御社が確かめて載せる。3 板厚や受けられる数が、探す人やAIに伝わる形で記事に載る。4 発注する人から相談が届く（目指す姿のイメージ）">
+      <p className="flow-h">使うと、こうなります</p>
+      <ol>
+        <li className={on(0)}>
+          <span className="fi" aria-hidden><IconMic /></span>
+          <div>
+            <b><span className="fn">1</span>答える</b>
+            <div className="ex q">
+              <span className="maru">薄い板の溶接、どう工夫していますか？</span>
+              <span className="a">1mmのステンレスは、治具で押さえて少しずつ。試作は1個から20個まで。</span>
+            </div>
+          </div>
+        </li>
+        <li className={on(1)}>
+          <span className="fi" aria-hidden><IconDoc /></span>
+          <div>
+            <b><span className="fn">2</span>記事になる</b>
+            <div className="ex doc">
+              <span className="dt">厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</span>
+              <span className="dl" /><span className="dl s" />
+            </div>
+            <small className="flow-note">AIが下書きし、御社が確かめて自社のホームページに掲載</small>
+          </div>
+        </li>
+        <li className={on(2)}>
+          <span className="fi" aria-hidden><IconSearch /></span>
+          <div>
+            <b><span className="fn">3</span>探す人に伝わる形で載る</b>
+            <div className="ex ai">
+              <span className="u">薄い板の溶接、20個で頼める会社は？</span>
+              <span className="r">記事に「板厚1mm・試作は1〜20個」と書いてあるので、探す人やAIに伝わる材料になります</span>
+            </div>
+            <small className="flow-note">検索やAIでの表示・紹介は保証しません</small>
+          </div>
+        </li>
+        <li className={on(3)}>
+          <span className="fi brass" aria-hidden><IconMail /></span>
+          <div>
+            <b><span className="fn">4</span>相談が届く</b>
+            <div className="ex mail">
+              <span>記事を読みました。20個の試作、ご相談できますか？</span>
+            </div>
+            <small className="flow-note">目指す姿のイメージ（架空の例）。紹介や相談の数は約束しません</small>
+          </div>
+        </li>
+      </ol>
+    </figure>
+  );
+}
+
+function IconMic() {
+  return (
+    <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" /></svg>
+  );
+}
+function IconDoc() {
+  return (
+    <svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z" /><path d="M14 3v4h4M9 11h6M9 14.5h6M9 18h4" /></svg>
+  );
+}
+function IconSearch() {
+  return (
+    <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" /><path d="M15 15l5.5 5.5M8 10.5h5" /></svg>
+  );
+}
+function IconSite() {
+  return (
+    <svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2" /><path d="M3 8.5h18M8 13l2.5 2.5L16 11" /></svg>
+  );
+}
+function IconMail() {
+  return (
+    <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" /><path d="M3.5 7l8.5 6.5L20.5 7" /></svg>
   );
 }
 
@@ -222,8 +287,8 @@ function Problem() {
         <p className="one">発注する人は、AIにも相談する時代。AIに見つけてもらう工夫が「AIO（エーアイオー）」です。</p>
         <div className="pgrid">
           <figure className="pph">
-            <div className="pimg">
-            <Image src="/welcome/buyer-office.webp" alt="発注先を探す設計担当者が、図面を手に明るい事務所の机で笑顔を見せている（写真はイメージ）" width={1400} height={940} sizes="(max-width: 900px) 100vw, 600px" />
+            <div className="pimg screen">
+            <div className="scr-bar" aria-hidden><i /><i /><i /><span>AIに相談</span></div>
             <div className="chat" aria-label="AIに相談している画面のイメージ">
               <div className="u">薄いステンレスの溶接、20個で頼める会社は？</div>
               <div className="ai">
@@ -234,7 +299,7 @@ function Problem() {
               </div>
             </div>
             </div>
-            <figcaption>写真・画面はイメージです。<span className="nw">AIからの紹介は約束できません。</span></figcaption>
+            <figcaption>画面はイメージです。<span className="nw">AIからの紹介は約束できません。</span></figcaption>
           </figure>
           <div className="eq" aria-label="設備の一覧に、仕事の工夫を書き添えると、相談しやすくなる">
             <div className="card bad">
@@ -274,7 +339,7 @@ function Affinity() {
   return (
     <section className="s split" id="affinity">
       <figure className="sph">
-        <Image src="/welcome/hands-block.webp" alt="職人が、削り出したアルミの部品を手に取り、角の仕上がりを指で確かめている（写真はイメージ）" fill sizes="(max-width: 900px) 100vw, 50vw" />
+        <Image src="/welcome/kv-window.webp" alt="明るい町工場の窓辺で、作業着の社長が削った部品を手に笑いながら話している（写真はイメージ）" fill sizes="(max-width: 900px) 100vw, 50vw" />
       </figure>
       <Reveal className="stx">
         <Eyebrow n="02" text="わかります" />
@@ -336,8 +401,15 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
           <p className="one">AIが下書き。確認と掲載は御社で。</p>
           <div className="steps">
             <div className="step">
-              <div className="ill ph">
-                <Image src="/welcome/talk-lathe.webp" alt="旋盤の横で、社長が仕事の工夫を話し、聞き手が聞いている（写真はイメージ）" fill sizes="(max-width: 860px) 100vw, 380px" />
+              <div className="ill" aria-hidden>
+                <div className="qa">
+                  <p className="qq maru">何個から受けていますか？</p>
+                  <p className="qr">
+                    <span className="mic"><IconMic /></span>
+                    <span className="wave"><i /><i /><i /><i /><i /><i /><i /></span>
+                  </p>
+                  <p className="qt">1個から。試作なら図面なしでも…</p>
+                </div>
               </div>
               <span className="no">1</span>
               <span className="role">社長・担当者</span>
@@ -783,10 +855,8 @@ function faqJsonLd() {
 function FinalCall({ onCheck }: { onCheck: () => void }) {
   return (
     <section className="final">
-      <div className="final-ph">
-        <Image src="/welcome/talk-desk.webp" alt="" fill sizes="100vw" />
-      </div>
-      <div className="wrap">
+      <div className="wrap fin-in">
+        <div>
         <Eyebrow n="06" text="まずは1問" light />
         <p className="say maru">うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。</p>
         <h2>
@@ -805,6 +875,18 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
           </a>
         </div>
         <p className="fin-meta">登録なし・無料。メールアドレスも電話番号もいりません。</p>
+        </div>
+        <div className="fin-ill" aria-hidden>
+          <div className="qa">
+            <p className="qq maru">最近、いちばん工夫した仕事は？</p>
+            <p className="qr">
+              <span className="mic"><IconMic /></span>
+              <span className="wave"><i /><i /><i /><i /><i /><i /><i /></span>
+            </p>
+            <p className="qt">薄い板の溶接で、ゆがみを…</p>
+            <p className="qd"><span>記事の書き出し（見本）</span>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</p>
+          </div>
+        </div>
       </div>
     </section>
   );
