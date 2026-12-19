@@ -121,3 +121,25 @@ export function usableQuestion(q: unknown, names: string[]): q is string {
   const len = Array.from(s).length;
   return len >= 8 && len <= 60 && /[？?]$/.test(s) && !names.some((n) => n.length >= 2 && s.includes(n));
 }
+
+/**
+ * これまでのチェックで、AIが何度も参考にしたサイト（2026-12-19、海外の計測サービスの「引用元の分析」から取り入れ）。
+ * 自分の会社のサイトとサンプルは除く。同じ質問の中で同じサイトが何回出ても1回と数える。2回以上のものだけ、多い順に5つまで
+ */
+export function frequentSources(mentions: { question: string; sources: { url: string; title: string }[]; isSample: boolean; createdAt: string }[], ownUrls: (string | null | undefined)[], limit = 5): { domain: string; name: string; url: string; count: number }[] {
+  const own = new Set(ownUrls.map((u) => siteDomain(u ?? "")).filter((d): d is string => !!d));
+  const tally = new Map<string, { domain: string; name: string; url: string; count: number }>();
+  for (const m of mentions) {
+    if (m.isSample) continue;
+    const seen = new Set<string>();
+    for (const s of m.sources) {
+      const domain = siteDomain(s.url);
+      if (!domain || own.has(domain) || seen.has(domain)) continue;
+      seen.add(domain);
+      const cur = tally.get(domain);
+      if (cur) cur.count += 1;
+      else tally.set(domain, { domain, name: siteName(s) ?? domain, url: `https://${new URL(s.url).hostname}/`, count: 1 });
+    }
+  }
+  return [...tally.values()].filter((x) => x.count >= 2).sort((a, b) => b.count - a.count || a.domain.localeCompare(b.domain)).slice(0, limit);
+}

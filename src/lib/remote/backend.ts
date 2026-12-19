@@ -5,6 +5,7 @@
 // 生成だけはAIのキーを持つサーバー（/api/articles/[id]/generations）を通す。
 // 件数が少ない前提（3〜5社）で、変更のたびに見える範囲をまとめて読み直す。
 
+import type { AiReadableResult } from "@/lib/growth/aiReadable";
 import { normalizePersonName } from "@/lib/personName";
 import { CONFIRM_PATH } from "@/lib/billing/plan";
 import { createBrowserClient } from "@supabase/ssr";
@@ -563,6 +564,14 @@ export class RemoteBackend {
     runMentionCheck: async (orgId) => {
       this.requireUser();
       await this.post(`/api/organizations/${encodeURIComponent(orgId)}/mention-check`, {}, "AIに聞けませんでした。少し待ってからもう一度お試しください");
+    },
+
+    checkAiReadable: async (orgId, siteUrl) => {
+      this.requireUser();
+      const res = await fetch(`/api/organizations/${encodeURIComponent(orgId)}/site-check`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ siteUrl }) }).catch(() => null);
+      const json = ((await res?.json().catch(() => ({}))) ?? {}) as { result?: AiReadableResult; code?: string; message?: string };
+      if (!res?.ok || !json.result) throw new ApiError((json.code ?? "provider_error") as "provider_error", json.message ?? "調べられませんでした。少し待ってからもう一度お試しください");
+      return json.result;
     },
 
     searchConsoleAccount: async () => {
