@@ -42,6 +42,7 @@ import { sampleQuestionExamples } from "@/lib/growth/questionExamples";
 import { splitByHeadings } from "@/lib/growth/aiImport";
 import { mentionQuestions } from "@/lib/growth/mentionQuestions";
 import { SAMPLE_SC_EMAIL, sampleSnapshot } from "@/lib/growth/searchConsoleSample";
+import { type AiReadableResult, normalizeSiteUrl, sampleReadable } from "@/lib/growth/aiReadable";
 import { localHearing } from "@/lib/growth/localKnowledge";
 import { pickKnowledge } from "@/lib/growth/knowledge";
 import { companyKnowledge } from "@/lib/growth/localKnowledge";
@@ -643,6 +644,16 @@ function createApi(
       if (!qs.length) throw new ApiError("save_failed", "先に「会社のことを教える」で、売りたいものと地域に答えてください");
       const rows: AioMention[] = qs.map((q) => ({ id: uid("am"), organizationId: orgId, question: q, mentioned: false, excerpt: "サンプル（AIは未接続）：検索できるAIのキーが入ると、ここに答えが入ります。", sources: [], isSample: true, createdAt: now() }));
       commit({ ...db, aioMentions: [...(db.aioMentions ?? []), ...rows] });
+    },
+
+    /** AIがホームページを読めるかの点検（サンプル：サイトは開かない） */
+    async checkAiReadable(orgId: string, siteUrl: string): Promise<AiReadableResult> {
+      const user = requireUser();
+      requireOrg(user, orgId);
+      await delay(900);
+      const url = normalizeSiteUrl(siteUrl);
+      if (!url) throw new ApiError("save_failed", "ホームページのURLを確かめてください（例：https://www.example.co.jp）");
+      return sampleReadable(url);
     },
 
     /** お客様が Search Console に足す、コタムのアドレス。準備がまだなら null */

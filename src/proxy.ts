@@ -20,7 +20,14 @@ export async function proxy(request: NextRequest) {
       },
     },
   });
-  await supabase.auth.getUser();
+  const { data } = await supabase.auth.getUser();
+  // ログインしていない人のトップ（/）は、サーバーで入口のページへ送る（2026-12-19）。
+  // これまでは画面の中で送っていたので、検索やAIのロボットには「検索に出さないで」の付いたトップが見えていた
+  if (!data.user && request.nextUrl.pathname === "/" && !request.nextUrl.search) {
+    const to = request.nextUrl.clone();
+    to.pathname = "/welcome";
+    return NextResponse.redirect(to, 307);
+  }
   return response;
 }
 

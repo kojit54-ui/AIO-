@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { ShioriTalk } from "@/components/talk";
 import { WaitingScreen } from "@/components/WaitingScreen";
+import { AiReadableCheck } from "@/components/AiReadableCheck";
 import { Notice } from "@/components/ui";
 import { MONTHLY_MENTION_CHECKS, excerptForDisplay, siteName } from "@/lib/growth/mentionQuestions";
 import { articleSummaries } from "@/lib/selectors";
@@ -124,6 +125,7 @@ export function MonthlyGrowth({ db, orgId, month }: { db: MockDb; orgId: string;
           </ul>
         )}
       </div>
+      <AiReadableCheck db={db} orgId={orgId} />
       <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-canvas px-3 py-2 text-sm">
         <span className="font-bold">📬 毎月1日に、このまとめをメールでもお届けします</span>
         <label className="inline-flex cursor-pointer items-center gap-2">
