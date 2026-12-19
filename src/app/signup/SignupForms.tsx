@@ -55,7 +55,7 @@ export function SignupStart({ testMode, closed, codeEnabled }: { testMode: boole
             </p>
           </div>
           {codeEnabled ? (
-            <CodeForm email={state.email} next={CONFIRM_PATH} />
+            <CodeForm email={state.email} next={CONFIRM_PATH} submitLabel="番号を確かめて、次へ" />
           ) : (
             <p className="font-bold">メールの中の「ログインする」を押すと、続きの画面が開きます。</p>
           )}
@@ -170,7 +170,7 @@ export function ConfirmStep({
         {error && <p className="text-sm font-bold text-danger">{error}</p>}
         <CheckoutButton disabled={!agree} withTrial={withTrial} />
         <p className="text-xs leading-relaxed text-muted">
-          カードの登録は、決済会社 Stripe の画面で行います。カード番号は、このサービスには届きません。{" "}
+          カードの登録は、決済会社 Stripe の画面で行います。カード番号は、このサービスには届きません。Stripe の画面では、お店の名前が「AIO ERABARECHO」と出ます。{" "}
           <Link href="/tokushoho" target="_blank" className="underline">
             特定商取引法にもとづく表記
           </Link>

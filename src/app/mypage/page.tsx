@@ -17,7 +17,7 @@ import { useShioriTone } from "@/components/useShioriTone";
 import { useStore } from "@/mock/store";
 import { UPDATES, updateDateLabel } from "@/lib/updates";
 import { PortalButton, useBilling } from "@/components/BillingGate";
-import { CONFIRM_PATH, PRICE_LABEL } from "@/lib/billing/plan";
+import { CONFIRM_PATH, PAID_UNTIL, PRICE_LABEL } from "@/lib/billing/plan";
 
 export default function MyPage() {
   const { db, user, api, logout } = useStore();
@@ -483,7 +483,10 @@ function BillingCard() {
           {v.detail}
         </Notice>
       )}
-      <p className="text-sm text-muted">{PRICE_LABEL}。カードの変更・解約・領収書は、決済会社 Stripe の画面で行います。解約しても、いまの月の終わりまで使えます（日割りの返金はありません）。</p>
+      <p className="text-sm text-muted">{PRICE_LABEL}。カードの変更・解約・領収書は、決済会社 Stripe の画面で行います。解約しても、{PAID_UNTIL}まで使えます（日割りの返金はありません）。</p>
+      {billing.canPortal && (
+        <p className="text-sm text-muted">次の画面（Stripe）では、「アクティブなプラン」の行（AIOえらばれ帳）を押すと、解約に進めます。終わったら、左上の「AIO ERABARECHO」を押すとここに戻ります。</p>
+      )}
       <div className="flex flex-wrap gap-2">
         {billing.canPortal && <PortalButton />}
         {restart && (

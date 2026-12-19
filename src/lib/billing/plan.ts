@@ -11,6 +11,8 @@ export const CONFIRM_PATH = "/signup?step=confirm";
 export const PLAN_NAME = "AIOえらばれ帳 月額プラン";
 
 export const yen = (n: number) => `${n.toLocaleString("ja-JP")}円`;
+/** 解約したあと使える期間の言い方。「月の終わり」だと月末と読まれる（2026-12-19 採点） */
+export const PAID_UNTIL = "お支払い済みの期間の終わり（次の請求日の前日）";
 export const PRICE_LABEL = `月額${yen(PRICE_YEN_TAX_INCLUDED)}（税込。税抜${yen(PRICE_YEN_TAX_EXCLUDED)}）`;
 
 /** Stripe のサブスクリプションの状態 */
@@ -100,7 +102,7 @@ export function confirmRows(nowMs: number, withTrial = true): [string, string][]
       ["料金", PRICE_LABEL],
       ["初回の請求", `今日（${jstDate(nowMs)}）に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）`],
       ["毎月の請求", `${billingDayLabel(jstParts(nowMs).d)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を自動で請求`],
-      ["解約", "マイページからいつでも。解約しても、その月の終わりまで使えます"],
+      ["解約", `マイページからいつでも。解約しても、${PAID_UNTIL}まで使えます`],
       ["返金", "とちゅうで解約しても、日割りの返金はありません"],
     ];
   }
@@ -110,7 +112,7 @@ export function confirmRows(nowMs: number, withTrial = true): [string, string][]
     ["初回の請求", `${jstDate(s.trialEndMs)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）`],
     ["毎月の請求", `そのあと${billingDayLabel(s.billingDay)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を自動で請求`],
     ["解約の締め切り", `${jstDateTime(s.cancelByMs)}（日本時間）までにマイページで解約すれば、料金はかかりません`],
-    ["返金", "有料になったあと、とちゅうで解約しても日割りの返金はありません。解約しても、その月の終わりまで使えます"],
+    ["返金", `有料になったあと、とちゅうで解約しても日割りの返金はありません。解約しても、${PAID_UNTIL}まで使えます`],
   ];
 }
 
@@ -126,10 +128,17 @@ export function billingView(b: BillingRow): BillingView {
   /** 使える最後の日（終わる時刻の1ミリ秒前の日付） */
   const last = (iso: string | null) => (iso ? jstDate(new Date(iso).getTime() - 1) : "");
   switch (b.status) {
-    case "trialing":
+    case "trialing": {
+      // Stripe の画面は「無料トライアル終了日＝初回請求日」と出す。こちらは無料で解約できる最後の日を言う（2026-12-19 採点で食い違いと見られた）
+      const deadline = b.trialEnd ? jstDateTime(cancelDeadline(new Date(b.trialEnd).getTime())) : "";
       return b.cancelAtPeriodEnd
-        ? { tone: "warn", title: "お試し中（解約の手続き済み）", detail: `${last(b.trialEnd)}まで使えます。料金はかかりません` }
-        : { tone: "ok", title: "お試し中", detail: `${end(b.trialEnd)}に初回の ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を請求します。それまでに解約すれば料金はかかりません` };
+        ? { tone: "warn", title: "お試し中（解約の手続き済み）", detail: `お試しの終わり（${end(b.trialEnd)}）まで使えます。料金はかかりません` }
+        : {
+            tone: "ok",
+            title: "お試し中",
+            detail: `無料で解約できる期限：${deadline}（日本時間）。解約しなければ、${end(b.trialEnd)}に初回の ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を請求します`,
+          };
+    }
     case "active":
       return b.cancelAtPeriodEnd
         ? { tone: "warn", title: "解約の手続き済み", detail: `${last(b.currentPeriodEnd)}まで使えます。そのあとの請求はありません` }

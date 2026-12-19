@@ -62,6 +62,9 @@ describe("使えるかどうか", () => {
     expect(v.detail).toContain("12月15日（火）まで使えます");
     const t = billingView({ status: "trialing", trialEnd: "2026-11-15T15:00:00Z", cancelAtPeriodEnd: false, currentPeriodEnd: null, trialUsed: true, hasCustomer: true });
     expect(t.detail).toContain("11月16日（月）に初回");
+    // お試し中は、無料で解約できる最後の時刻（初回請求日の前日 23:59）を言う
+    expect(t.detail).toContain("無料で解約できる期限：11月15日（日）23時59分");
+    expect(t.detail).not.toContain("それまでに");
   });
 });
 
