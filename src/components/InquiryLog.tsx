@@ -8,7 +8,7 @@ import { useEffect, useState } from "react";
 import { Confetti } from "@/components/fun";
 import { Notice } from "@/components/ui";
 import { addInquiry, deleteInquiry, loadInquiries, updateInquiry, type InquiryStore } from "@/lib/inquiries/browser";
-import { CHANNEL_LABEL, MAX_NOTE, OUTCOME_LABEL, byArticle, inMonth, parseYen, summarize, todayJst, yen, type Inquiry, type InquiryChannel, type InquiryOutcome } from "@/lib/inquiries/summary";
+import { CHANNEL_LABEL, MAX_NOTE, OUTCOME_LABEL, SOURCES, SOURCE_LABEL, byArticle, bySource, inMonth, parseYen, summarize, todayJst, yen, type Inquiry, type InquiryChannel, type InquiryOutcome, type InquirySource } from "@/lib/inquiries/summary";
 
 export interface InquiryArticle {
   id: string;
@@ -46,6 +46,7 @@ export function InquiryLog({ orgId, month, articles, onCount }: { orgId: string;
   const all = summarize(list);
   const titleOf = (id: string | null) => (id ? (articles.find((a) => a.id === id)?.title ?? "（消した記事）") : "見た記事は分からない");
   const top = byArticle(list).slice(0, 3);
+  const sources = bySource(list);
   const shown = showAll ? list : list.slice(0, 5);
 
   const save = (next: Inquiry[]) => {
@@ -64,7 +65,7 @@ export function InquiryLog({ orgId, month, articles, onCount }: { orgId: string;
       </div>
 
       <div className="grid grid-cols-3 gap-2 text-center">
-        <Stat label="今月の問い合わせ" value={`${m.count}件`} />
+        <Stat label="今月の件数" value={`${m.count}件`} />
         <Stat label="そのうち受注" value={`${m.won}件`} />
         <Stat label="受注金額" value={m.wonYen ? yen(m.wonYen) : "—"} small />
       </div>
@@ -72,6 +73,19 @@ export function InquiryLog({ orgId, month, articles, onCount }: { orgId: string;
         <p className="text-sm text-muted">
           これまでの合計：問い合わせ {all.count}件・受注 {all.won}件{all.wonYen ? `・${yen(all.wonYen)}` : ""}
         </p>
+      )}
+      {sources.length > 0 && (
+        <div className="rounded-2xl bg-canvas px-3 py-2 text-sm" data-testid="inquiry-sources">
+          <p className="text-xs font-black text-brand-dark">どこで知って連絡をくれたか（これまで）</p>
+          <ul className="mt-1 flex flex-wrap gap-1.5">
+            {sources.map((x, i) => (
+              <li key={x.source} className={`animate-pop rounded-full px-3 py-0.5 font-bold ${x.source === "ai" ? "bg-sun text-ink" : "bg-surface"}`} style={{ animationDelay: `${i * 0.05}s` }}>
+                {SOURCE_LABEL[x.source]} {x.count}件{x.won ? `（受注${x.won}）` : ""}
+              </li>
+            ))}
+          </ul>
+          {all.fromAi > 0 && <p className="mt-1 text-xs text-muted">AIで知ったというお問い合わせが来ています。</p>}
+        </div>
       )}
       {top.length > 0 && (
         <div className="rounded-2xl bg-canvas px-3 py-2 text-sm">
@@ -168,6 +182,9 @@ function Stat({ label, value, small }: { label: string; value: string; small?: b
 }
 
 const CHANNELS: InquiryChannel[] = ["phone", "form", "mail", "other"];
+type SourceChoice = InquirySource | "none";
+const SOURCE_CHOICES: SourceChoice[] = [...SOURCES, "none"];
+const sourceLabel = (v: SourceChoice) => (v === "none" ? "聞いていない" : SOURCE_LABEL[v]);
 const OUTCOMES: InquiryOutcome[] = ["talking", "won", "lost"];
 
 function Chips<T extends string>({ value, options, label, onChange }: { value: T; options: T[]; label: (v: T) => string; onChange: (v: T) => void }) {
@@ -186,6 +203,7 @@ function InquiryForm({ articles, onSave, onCancel }: { articles: InquiryArticle[
   const [receivedOn, setReceivedOn] = useState(todayJst());
   const [articleId, setArticleId] = useState<string>("");
   const [channel, setChannel] = useState<InquiryChannel>("phone");
+  const [source, setSource] = useState<SourceChoice>("none");
   const [outcome, setOutcome] = useState<InquiryOutcome>("talking");
   const [amount, setAmount] = useState("");
   const [note, setNote] = useState("");
@@ -199,11 +217,16 @@ function InquiryForm({ articles, onSave, onCancel }: { articles: InquiryArticle[
         e.preventDefault();
         if (badAmount) return;
         setBusy(true);
-        await onSave({ receivedOn, articleId: articleId || null, channel, outcome, amountYen: outcome === "won" ? amountYen : null, note: note.trim().slice(0, MAX_NOTE) });
+        await onSave({ receivedOn, articleId: articleId || null, channel, foundVia: source === "none" ? null : source, outcome, amountYen: outcome === "won" ? amountYen : null, note: note.trim().slice(0, MAX_NOTE) });
         setBusy(false);
       }}
     >
       <p className="font-black">おめでとうございます！分かる所だけで大丈夫です。</p>
+      <div>
+        <span className="field-label">どこで知って連絡をくれましたか（聞けたら）</span>
+        <Chips value={source} options={SOURCE_CHOICES} label={sourceLabel} onChange={setSource} />
+        <p className="mt-1 text-xs text-muted">電話なら「何でお知りになりましたか？」と聞いてみてください。AIに紹介されて来たかが分かり、記事の効果を確かめられます。</p>
+      </div>
       <label className="block">
         <span className="field-label">どの記事を見て連絡が来ましたか</span>
         <select className="field" value={articleId} onChange={(e) => setArticleId(e.target.value)}>
@@ -255,7 +278,7 @@ function InquiryForm({ articles, onSave, onCancel }: { articles: InquiryArticle[
   );
 }
 
-function InquiryRow({ item, title, onChange, onDelete }: { item: Inquiry; title: string; onChange: (p: Partial<Pick<Inquiry, "outcome" | "amountYen">>) => Promise<void>; onDelete: () => Promise<void> }) {
+function InquiryRow({ item, title, onChange, onDelete }: { item: Inquiry; title: string; onChange: (p: Partial<Pick<Inquiry, "outcome" | "amountYen" | "foundVia">>) => Promise<void>; onDelete: () => Promise<void> }) {
   const [edit, setEdit] = useState(false);
   const [amount, setAmount] = useState(item.amountYen ? String(item.amountYen) : "");
   const [confirmDel, setConfirmDel] = useState(false);
@@ -265,16 +288,21 @@ function InquiryRow({ item, title, onChange, onDelete }: { item: Inquiry; title:
       <div className="flex flex-wrap items-center gap-x-2">
         <span className="font-bold tabular-nums">{item.receivedOn.slice(5).replace("-", "/")}</span>
         <span>{CHANNEL_LABEL[item.channel]}</span>
+        {item.foundVia && <span className={`rounded-full px-2 text-xs font-bold ${item.foundVia === "ai" ? "bg-sun" : "bg-canvas"}`}>{SOURCE_LABEL[item.foundVia]}で知った</span>}
         <span className="rounded-full bg-sun-soft px-2 text-xs font-black">{OUTCOME_LABEL[item.outcome]}</span>
         {item.outcome === "won" && item.amountYen ? <span className="font-black">{yen(item.amountYen)}</span> : null}
         <button type="button" className="ml-auto text-xs font-bold text-brand-dark underline" onClick={() => setEdit(!edit)}>
-          {edit ? "とじる" : "様子を変える"}
+          {edit ? "とじる" : "直す"}
         </button>
       </div>
       <p className="truncate text-xs text-muted">{title}{item.note ? `・${item.note}` : ""}</p>
       {edit && (
         <div className="mt-2 space-y-2">
           <Chips value={item.outcome} options={OUTCOMES} label={(v) => OUTCOME_LABEL[v]} onChange={(v) => void onChange({ outcome: v })} />
+          <div>
+            <p className="text-xs font-bold text-muted">どこで知ったか</p>
+            <Chips value={item.foundVia ?? "none"} options={SOURCE_CHOICES} label={sourceLabel} onChange={(v) => void onChange({ foundVia: v === "none" ? null : v })} />
+          </div>
           {item.outcome === "won" && (
             <div className="flex gap-2">
               <input className="field flex-1" inputMode="numeric" value={amount} onChange={(e) => setAmount(e.target.value)} placeholder="受注金額（例：5万）" aria-label="受注金額" />

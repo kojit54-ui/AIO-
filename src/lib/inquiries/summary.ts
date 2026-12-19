@@ -4,6 +4,8 @@
 
 export type InquiryChannel = "phone" | "form" | "mail" | "other";
 export type InquiryOutcome = "talking" | "won" | "lost";
+/** 相手がどこで知ったか（2026-12-19 田村さん「足す」。AIOの効果を数字で確かめるため）。聞いていなければ null */
+export type InquirySource = "ai" | "search" | "referral" | "event" | "existing" | "other";
 
 export interface Inquiry {
   id: string;
@@ -12,6 +14,8 @@ export interface Inquiry {
   /** 見た記事。分からなければ null */
   articleId: string | null;
   channel: InquiryChannel;
+  /** どこで知ったか。聞いていなければ null */
+  foundVia: InquirySource | null;
   outcome: InquiryOutcome;
   /** 受注金額（円）。分からなければ null */
   amountYen: number | null;
@@ -19,6 +23,8 @@ export interface Inquiry {
 }
 
 export const CHANNEL_LABEL: Record<InquiryChannel, string> = { phone: "電話", form: "フォーム", mail: "メール", other: "そのほか" };
+export const SOURCE_LABEL: Record<InquirySource, string> = { ai: "AI（ChatGPTなど）", search: "検索", referral: "紹介・口コミ", event: "展示会・チラシ", existing: "前からのお客様", other: "そのほか" };
+export const SOURCES: InquirySource[] = ["ai", "search", "referral", "event", "existing", "other"];
 export const OUTCOME_LABEL: Record<InquiryOutcome, string> = { talking: "話し中・見積もり中", won: "受注した", lost: "見送り" };
 export const MAX_NOTE = 200;
 
@@ -27,6 +33,8 @@ export interface InquirySummary {
   won: number;
   wonYen: number;
   talking: number;
+  /** AI（ChatGPTなど）で知ったという問い合わせ */
+  fromAi: number;
 }
 
 export function summarize(list: Inquiry[]): InquirySummary {
@@ -35,6 +43,7 @@ export function summarize(list: Inquiry[]): InquirySummary {
     won: list.filter((i) => i.outcome === "won").length,
     wonYen: list.reduce((n, i) => n + (i.outcome === "won" && i.amountYen ? i.amountYen : 0), 0),
     talking: list.filter((i) => i.outcome === "talking").length,
+    fromAi: list.filter((i) => i.foundVia === "ai").length,
   };
 }
 
@@ -52,6 +61,16 @@ export function byArticle(list: Inquiry[]): { articleId: string; count: number; 
     m.set(i.articleId, e);
   }
   return [...m.values()].sort((a, b) => b.count - a.count || b.won - a.won);
+}
+
+/** どこで知ったかの内訳（多い順）。聞いていないものは unknown に数える */
+export function bySource(list: Inquiry[]): { source: InquirySource; count: number; won: number }[] {
+  return SOURCES.map((source) => {
+    const hit = list.filter((i) => i.foundVia === source);
+    return { source, count: hit.length, won: hit.filter((i) => i.outcome === "won").length };
+  })
+    .filter((x) => x.count > 0)
+    .sort((a, b) => b.count - a.count || SOURCES.indexOf(a.source) - SOURCES.indexOf(b.source));
 }
 
 /** 金額の入力（「5万」「50,000」「５００００」など）を円の数に。読めなければ null */
