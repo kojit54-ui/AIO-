@@ -86,7 +86,7 @@ export default function AboutPage() {
           <p className="mt-4 max-w-[30em] leading-[1.9]">腕はいいのに、まだ出会っていない人には見えていない。その仕事の工夫を、社長の話から記事にして、自社のホームページに書きためるサービスです。</p>
         </div>
         <figure className="m-0">
-          <Image src="/welcome/kv-notebook.webp" alt="町工場の作業台に、藍色の野帳と鉛筆、ノギス、小さな部品、スマートフォンが置かれている（写真はイメージ）" width={1400} height={781} className="h-auto w-full rounded-md border border-sumi/15" sizes="(max-width: 768px) 100vw, 560px" priority />
+          <Image src="/welcome/kv-window.webp" alt="明るい町工場の窓辺のテーブルで、作業着の社長が削った部品を手に笑いながら話し、聞き手がうなずいている（写真はイメージ）" width={2000} height={1342} className="h-auto w-full rounded-md border border-sumi/15" sizes="(max-width: 768px) 100vw, 560px" priority />
           <figcaption className="mt-2 text-right text-xs text-muted">写真はイメージです</figcaption>
         </figure>
       </section>
@@ -175,7 +175,7 @@ export default function AboutPage() {
       </section>
 
       <figure className="m-0">
-        <Image src="/welcome/hands-part.webp" alt="職人が、削り出した小さな金属部品を指先で確かめている手元（写真はイメージ）" width={1400} height={781} className="block h-[220px] w-full object-cover object-[62%_50%] sm:h-[340px]" sizes="100vw" />
+        <Image src="/welcome/hands-block.webp" alt="職人が、削り出したアルミの部品を手に取り、角の仕上がりを指で確かめている（写真はイメージ）" width={1400} height={940} className="block h-[220px] w-full object-cover object-[62%_50%] sm:h-[340px]" sizes="100vw" />
       </figure>
 
       {/* 4. AIと人の役割 */}
