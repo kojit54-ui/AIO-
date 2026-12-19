@@ -18,8 +18,6 @@ import { serviceJsonLd } from "@/lib/about";
 import { SiteFooter, SiteHeader, useStartLink } from "@/components/site";
 import { useInView } from "@/components/landing";
 import { FAQ } from "@/lib/faq";
-import type { Column } from "@/lib/column";
-import { BRAND_LINE } from "@/lib/brandBook";
 import { SIGNUP_HREF, TRY_HREF, isSignupOpen } from "@/lib/signup";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { AIO_CHECK_LIST } from "@/lib/aioCheck";
@@ -33,7 +31,7 @@ const PHOTO_ALT = "工場の一角で、社長が溶接した部品を見せな�
 
 type Tool = "write" | "check";
 
-export function Welcome({ makers, columns, asOf }: { makers: MfgShowcase; columns: Column[]; asOf: string }) {
+export function Welcome({ makers, asOf }: { makers: MfgShowcase; asOf: string }) {
   const { signedIn, href } = useStartLink();
   const [tool, setTool] = useState<Tool>("write");
   const [dockHidden, setDockHidden] = useState(true);
@@ -72,7 +70,6 @@ export function Welcome({ makers, columns, asOf }: { makers: MfgShowcase; column
         </main>
         <div ref={endRef}>
           <FinalCall onCheck={openCheck} />
-          <ColumnList columns={columns} />
         </div>
         <div className={`dock ${dockHidden ? "hide" : ""}`}>
           <Link className="btn" href={TRY_HREF}>
@@ -123,9 +120,9 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
         <div>
           <Image className="photo-m" src="/welcome/kv-benefit.webp" alt={PHOTO_ALT} width={1200} height={896} sizes="(max-width: 900px) 100vw, 600px" priority />
           <span className="cap-m">写真はイメージです</span>
-          <span className="band">製造業の一人親方〜30人の社長へ。得意な仕事で、新しい取引先と出会うために</span>
+          <span className="band">製造業の一人親方〜30人の社長へ</span>
           <p className="aim">
-            目指すのは、こんな相談。<small className="aimnote">架空の活用イメージです。紹介や相談の数は約束しません</small>
+            目指すのは、こんな相談。<small className="aimnote">架空の活用イメージです。紹介や相談の発生・増加は約束しません</small>
           </p>
           <h1 className="k">
             <span className="q" style={{ display: "block" }}>
@@ -139,22 +136,19 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
               <em>その腕が届く</em>ホームページへ。
             </span>
           </span>
-          <p className="lead">文章は書かなくて大丈夫。仕事の質問に声か文字で答えると、AIが記事の下書きにします。確かめて、ご自身でホームページに貼ります。</p>
+          <p className="lead">文章は書かなくて大丈夫。答えるだけで、記事の下書きに。</p>
           <div className="ctas">
             <Link className="btn big" href={TRY_HREF}>
               <span className="nw">1問答えて、</span>
-              <span className="nw">自社の記事の書き出しを見る →</span>
+              <span className="nw">記事の書き出しを見る →</span>
             </Link>
             <div className="rr">
               <span>登録なし・無料</span>
-              <span>メールアドレスも電話番号もいりません</span>
-              <span>スマホに話すだけでも答えられます</span>
-              <span>体験で入れた内容は保存しません</span>
+              <span>声でも答えられます</span>
             </div>
             <a className="ghost" href="#try" onClick={onCheck}>
-              ホームページの設定を無料点検 ↓
+              ホームページを無料点検 ↓
             </a>
-            <span className="micro">AIの読み取りを止める設定がないかを、数秒で調べます</span>
             {signedIn && (
               <Link className="micro" href={href} style={{ textDecoration: "underline" }}>
                 ログイン中です。続きから →
@@ -167,6 +161,7 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
           <Image className="photo" src="/welcome/kv-benefit.webp" alt={PHOTO_ALT} width={1200} height={896} sizes="(max-width: 900px) 100vw, 600px" priority />
           <span className="cap">写真はイメージです</span>
           <InquiryCard />
+          <PriceLine className="price sp" />
         </div>
       </div>
     </section>
@@ -282,7 +277,6 @@ function InquiryCard() {
           {ticks}/{CHECKS}
         </span>
       </div>
-      <p className="cnote">目指す出会いのイメージです。AIでの紹介や相談の数を約束するものではありません。</p>
     </div>
   );
 }
@@ -292,78 +286,60 @@ function PriceLine({ className }: { className: string }) {
   return (
     <div className={className}>
       <span>
-        <b>月額50,000円</b>（税抜・税込55,000円）・記事は{ARTICLES_PER_MONTH_LABEL}
+        <b>月額55,000円</b>（税込・税抜50,000円）・記事は{ARTICLES_PER_MONTH_LABEL}
       </span>
-      <span>{isSignupOpen() ? "7日間の無料お試しから始められます" : "有料版は新規受付の準備中。上の体験と点検は、いまも無料で使えます"}</span>
+      <span>{isSignupOpen() ? "7日間の無料お試しから始められます" : "有料版は受付準備中（体験・点検は無料）"}</span>
     </div>
   );
 }
 
 /* ---------------- P：いま起きていること ---------------- */
 
-const INDUSTRIES = [
-  { n: "板金・溶接", l: ["厚さ1mmのステンレス、ゆがみを抑える治具", "1個から50個まで", "図面がなくても、現物から相談"] },
-  { n: "切削加工", l: ["アルミの薄い部品を、びびらせずに削る工夫", "試作1個から量産300個まで", "±0.01mmを、どう測って確かめるか"] },
-  { n: "樹脂成形", l: ["金型の前に、3Dプリンタで形を確かめる", "100個からの小ロット成形", "材料を変えたいときの相談のしかた"] },
-];
-
 function Problem() {
-  const [ind, setInd] = useState(0);
   return (
     <section className="s white" id="problem">
       <Reveal>
         <Kick letter="P" text="いま起きていること" />
-        <h2>
-          腕はいいのに、ホームページは「設備一覧」だけ。
-          <br />
-          そのあいだに、発注先の探し方が変わり始めています。
-        </h2>
-        <p className="sub">「うちの強みは、言葉にしにくい」。でも、検索だけでなくAIに頼み先を相談する人も出てきました。AIも、記事を読む人も、ホームページに「書いてあること」を手がかりにします。AIに見つけてもらい、選ばれるための取り組みを「AIO（エーアイオー）」といいます。</p>
-        <div className="chat" aria-label="AIに相談している画面のイメージ">
-          <small>AIに相談している画面（イメージ）</small>
-          <div className="u">薄いステンレスの溶接を、20個くらいで頼める会社はある？</div>
-          <div className="ai">
-            <span className="ic">AI</span>
-            <p>
-              ホームページで、<mark>厚さ1mmのステンレスを溶接したときの工夫</mark>や、<mark>何個から受けているか</mark>を紹介している会社として、〇〇製作所があります。
-            </p>
-          </div>
-          <small>紹介するかはAIが、頼むかは読んだ人が決めます。紹介されることは約束できません。</small>
-        </div>
-        <div className="tabs" role="tablist" aria-label="業種を選ぶ">
-          {INDUSTRIES.map((d, i) => (
-            <button key={d.n} type="button" className="tab" role="tab" aria-selected={ind === i} onClick={() => setInd(i)}>
-              {d.n}
-            </button>
-          ))}
-        </div>
-        <div className="vs">
-          <div className="card bad">
-            <h3>設備や条件（ホームページによくある内容）</h3>
-            <div className="tags">
-              <span>高精度</span>
-              <span>短納期</span>
-              <span>多品種・小ロット</span>
-              <span>最新設備</span>
+        <h2>腕はいいのに、ホームページは「設備一覧」だけ。</h2>
+        <p className="one">発注先は、AIにも相談される時代。AIに見つけてもらう工夫が「AIO」です。</p>
+        <div className="pgrid">
+          <div className="chat" aria-label="AIに相談している画面のイメージ">
+            <div className="u">薄いステンレスの溶接、20個で頼める会社は？</div>
+            <div className="ai">
+              <span className="ic">AI</span>
+              <p>
+                <mark>1mmの溶接の工夫</mark>と<mark>何個から受けるか</mark>が書いてある、〇〇製作所があります。
+              </p>
             </div>
-            <div className="voice">設備や対応できる条件がわかる</div>
+            <small>画面はイメージです。紹介は約束できません。AIOは「エーアイオー」と読みます。</small>
           </div>
-          <div className="mid" aria-hidden>
-            <svg viewBox="0 0 40 40">
-              <path d="M20 8v24M8 20h24" fill="none" stroke="#1e4f7c" strokeWidth="4" strokeLinecap="round" />
-            </svg>
-          </div>
-          <div className="card good">
-            <h3>仕事の工夫も書き添えた記事（見本）</h3>
-            <ul>
-              {INDUSTRIES[ind].l.map((x) => (
-                <li key={x}>{x}</li>
-              ))}
-            </ul>
-            <div className="voice">加工の工夫や、相談できる内容もわかる</div>
+          <div className="eq" aria-label="設備の一覧に、仕事の工夫を書き添えると、相談しやすくなる">
+            <div className="card bad">
+              <h3>いまのホームページ</h3>
+              <div className="tags">
+                <span>高精度</span>
+                <span>短納期</span>
+                <span>最新設備</span>
+              </div>
+            </div>
+            <span className="op" aria-hidden>
+              ＋
+            </span>
+            <div className="card good">
+              <h3>仕事の工夫の記事</h3>
+              <ul>
+                <li>1mmのゆがみを抑える治具</li>
+                <li>1個から50個まで</li>
+                <li>図面なしでも相談可</li>
+              </ul>
+            </div>
+            <span className="op" aria-hidden>
+              ＝
+            </span>
+            <div className="result">「ここなら相談できそう」</div>
+            <small className="eqnote">イメージです。相談を約束するものではありません。</small>
           </div>
         </div>
-        <p className="note" style={{ marginTop: 10 }}>伝える情報の例です。どちらかの優劣を示すものではなく、設備の紹介も大切です。</p>
       </Reveal>
     </section>
   );
@@ -376,36 +352,20 @@ function Affinity() {
     <section className="s" id="affinity">
       <Reveal>
         <Kick letter="A" text="わかります" />
-        <h2>
-          とはいえ、現場に出ながら記事を書くのは、
-          <br />
-          無理があって当然です。
-        </h2>
+        <h2>現場に出ながら書くのは、無理があって当然。</h2>
         <div className="aru">
-          <div className="a1">
-            何を書けばいいか、わからない<small>当たり前にしている工夫ほど、言葉にしにくい</small>
-          </div>
-          <div className="a2">
-            書く時間が、とれない<small>昼は現場、夜は見積もり</small>
-          </div>
-          <div className="a3">
-            パソコンの前で、手が止まる<small>開いたまま、何年もそのまま</small>
-          </div>
+          <div className="a1">書くことが浮かばない</div>
+          <div className="a2">時間がない</div>
+          <div className="a3">パソコンで手が止まる</div>
         </div>
         <div className="shisay">
           <Image src="/guide/shiori-point.webp" alt="案内役のしおり" width={172} height={172} />
-          <div className="bub maru">だから、私が聞きます。答えてくれるだけで大丈夫です。</div>
+          <div className="bub maru"><small className="who">案内役・しおり</small>だから、AIの私が聞きます。答えをもとに、下書きを作ります。</div>
         </div>
-        <p className="sub">
-          聞くのは、画面の中のAIの案内役です。聞き方のもとは、運営会社が2011年から中小企業のホームページづくりで重ねてきた聞き取りの型です。{" "}
-          <Link href="/about" style={{ textDecoration: "underline" }}>
-            運営会社について
-          </Link>
-        </p>
         <div className="midcta">
           <Link className="btn big" href={TRY_HREF}>
             <span className="nw">1問答えて、</span>
-            <span className="nw">自社の記事の書き出しを見る →</span>
+            <span className="nw">記事の書き出しを見る →</span>
           </Link>
           <span className="micro">登録なし・無料</span>
         </div>
@@ -416,7 +376,6 @@ function Affinity() {
 
 /* ---------------- S：解決のしかた ---------------- */
 
-const TAGS = "切削,板金,溶接,樹脂成形,金型,プレス,鋳造,鍛造,表面処理,研磨,熱処理,治具,試作,小ロット,図面なし,短納期,精密測定,組立,塗装,めっき,ばね,ねじ,ゴム成形,3Dプリンタ".split(",");
 
 function CountUp({ to, suffix, run }: { to: number; suffix: string; run: boolean }) {
   const still = usePrefersStill();
@@ -442,17 +401,15 @@ function CountUp({ to, suffix, run }: { to: number; suffix: string; run: boolean
 }
 
 function Solution({ total, industries, asOf, onCheck }: { total: number; industries: number; asOf: string; onCheck: () => void }) {
-  const [cmpRef, cmpIn] = useInView<HTMLDivElement>(0.2);
   const [statRef, statIn] = useInView<HTMLDivElement>(0.3);
   return (
     <section className="s white" id="how">
       <Reveal>
         <Kick letter="S" text="解決のしかた" />
         <h2>
-          だから「書く」のをやめました。
-          <br />
-          答える。確かめる。自社サイトへ。
+書かない。答えるだけ。
         </h2>
+        <p className="one">AIが下書き。確認と掲載は御社で。</p>
         <div className="steps">
           <div className="step">
             <div className="ill" aria-hidden>
@@ -464,7 +421,7 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             </div>
             <span className="role">社長・担当者</span>
             <h3>質問に答える</h3>
-            <p>文字でも声でも、写真1枚からでも。なぜ聞くのかを添えて1問ずつ。</p>
+            <p>声でも、文字でも。</p>
           </div>
           <div className="step">
             <div className="ill" aria-hidden>
@@ -475,8 +432,8 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
               </div>
             </div>
             <span className="role ai">AI</span>
-            <h3>記事にまとめる</h3>
-            <p>答えから下書きし、AIや発注を考える人に伝わりやすいよう、{CHECKS}項目で記事を確かめます。足りない所は聞き返します。</p>
+            <h3>下書きにまとめる</h3>
+            <p>AIが{CHECKS}項目で伝わりやすさを確認。事実は御社で確認。</p>
           </div>
           <div className="step">
             <div className="ill" aria-hidden>
@@ -496,53 +453,7 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             </div>
             <span className="role">社長・担当者</span>
             <h3>確かめて、載せる</h3>
-            <p>読んで直したら、文章を写して自社のホームページに貼ります。貼り方は画面で1つずつ案内します（ブログやお知らせの更新と同じ手順です）。</p>
-          </div>
-        </div>
-
-        <div className="sub2" id="diff">
-          <h3>聞くところから、毎月の記事まで一続き。</h3>
-          <p className="sub">えらばれ帳は、AIでの出方を確かめることに加えて、社長の仕事の話を聞き、毎月の記事にするところまでを一続きで扱います。</p>
-          <div className={`cmp ${cmpIn ? "in" : ""}`} ref={cmpRef}>
-            <div className="cols">
-              <span />
-              <span className="hd">仕事の話を聞く</span>
-              <span className="hd">記事にする</span>
-              <span className="hd">AIOの視点で点検</span>
-              <span className="hd">出方を確かめ、強みをためる</span>
-            </div>
-            <div className="cols r1" style={{ marginTop: 10 }}>
-              <span className="nm">計測を中心に行う場合（工程の例）</span>
-              <span className="cell" data-l="仕事の話を聞く">
-                記事づくりは別に用意
-              </span>
-              <span className="cell" data-l="記事にする">
-                自社で用意
-              </span>
-              <span className="cell" data-l="点検">
-                改善の手がかり
-              </span>
-              <span className="cell strong" data-l="出方">
-                多くのAIを広くはかる
-              </span>
-            </div>
-            <div className="cols r2">
-              <span className="nm">AIOえらばれ帳</span>
-              <span className="cell">
-                案内役が一問一答<span>製造業データベースが質問を支える</span>
-              </span>
-              <span className="cell">
-                答えから下書き<span>その会社だけの経験・数字</span>
-              </span>
-              <span className="cell">
-                {CHECKS}項目の確認<span>伝わりやすさと直すヒント</span>
-              </span>
-              <span className="cell">
-                月{MONTHLY_MENTION_CHECKS}回の確認<span>強みの帳面にたまる</span>
-              </span>
-              <i className="pipe" />
-            </div>
-            <p className="honest">対策の中心となる工程のちがいを示す図です。個別のサービスの優劣を示すものではありません。多くのAIでの出方を毎日はかる専門のツールではありません。</p>
+            <p>内容を確かめ、御社でホームページに掲載。載せ方は手順で案内します。</p>
           </div>
         </div>
 
@@ -550,12 +461,12 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
           <h3>製造業の「何を聞くか」が、そろっている。</h3>
           <div className="stats" ref={statRef}>
             <div className="stat">
-              <CountUp to={total} suffix="件" run={statIn} />
-              <span>質問づくりのもとになる、AIOえらばれ帳独自の製造業データベース（項目数）</span>
+              <CountUp to={total} suffix="項目" run={statIn} />
+              <span>AIOえらばれ帳独自の製造業データベース</span>
             </div>
             <div className="stat">
               <CountUp to={industries} suffix="業種" run={statIn} />
-              <span>の悩み・発注する人の疑問と決め手</span>
+              <span>に合わせた質問</span>
             </div>
             <div className="stat">
               <b>毎週</b>
@@ -563,62 +474,27 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             </div>
             <div className="stat">
               <b>2011年</b>
-              <span>から重ねてきた聞き取りの型</span>
+              <span>から運営会社が重ねてきた聞き取りの型</span>
             </div>
           </div>
-          <p className="note">件数は{asOf}時点。製造業の悩み・発注する人の疑問と決め手・事例などを、AIOえらばれ帳が業種ごとに仕分けて質問づくりに使っているものです。</p>
-          <div className="marq" aria-hidden>
-            <div>
-              {[...TAGS, ...TAGS].map((t, i) => (
-                <span key={i}>{t}</span>
-              ))}
-            </div>
-          </div>
+          <p className="note">{asOf}時点の項目数（悩み・発注する人の疑問・事例など。自社で集めて仕分けたもの）</p>
           <div className="chain">
             <div className="lk">
-              <small>データベースの例</small>
-              <p>発注する人は「精度はどのくらい？」を図面を送る前に知りたい</p>
-            </div>
-            <Arrow />
-            <div className="lk">
               <small>案内役の質問</small>
-              <p className="maru">ふだん、どのくらいの精度で測っていますか？</p>
+              <p className="maru">「ふだん、何でどう測っていますか？」</p>
             </div>
             <Arrow />
             <div className="lk">
               <small>記事の一文（見本）</small>
-              <p>ふだんは±0.02mmを目安に、三次元測定機で確かめています。</p>
+              <p>「±0.02mmを目安に、三次元測定機で確認」</p>
             </div>
-          </div>
-          <div className="badges">
-            <span>数字は社長の答えから</span>
-            <span>公開前に社長が確かめる</span>
-            <span>できない条件も書く</span>
-            <span>専門の言葉にひとこと説明</span>
-            <span>「すごい」より、何ができるか</span>
           </div>
         </div>
 
-        <div className="sub2" id="book">
-          <h3>続けるほど、会社の強みが次の記事へ。</h3>
-          <div className="cyc">
-            <CycleSvg />
-            <div>
-              <p style={{ fontSize: 18, fontWeight: 700 }}>確かめた答えは「強みの帳面」にたまり、次の質問と記事に毎回使われます。</p>
-              <p className="sub">月を重ねるほど、「この仕事なら、ここ」を伝える言葉と数字が、記事にそろっていきます。</p>
-              <div style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 18, flexWrap: "wrap" }}>
-                {["shiori", "gen", "koyuki"].map((n) => (
-                  <Image key={n} src={`/guide/${n}-face.webp`} alt="" width={44} height={44} style={{ borderRadius: "50%" }} />
-                ))}
-                <span style={{ fontWeight: 700, fontSize: 14 }}>案内役は3タイプから。手が止まると、声をかけます</span>
-              </div>
-            </div>
-          </div>
-        </div>
         <div className="midcta">
           <Link className="btn big" href={TRY_HREF}>
             <span className="nw">1問答えて、</span>
-            <span className="nw">自社の記事の書き出しを見る →</span>
+            <span className="nw">記事の書き出しを見る →</span>
           </Link>
           <a className="micro" href="#try" onClick={onCheck} style={{ textDecoration: "underline", fontWeight: 700 }}>
             ホームページの無料点検はこちら ↓
@@ -637,37 +513,6 @@ function Arrow() {
   );
 }
 
-function CycleSvg() {
-  const pill = (x: number, y: number, w: number, label: string) => (
-    <g key={label}>
-      <rect x={x} y={y} width={w} height={56} rx={28} fill="#fff" stroke="#1e4f7c" strokeWidth={2} />
-      <text x={x + w / 2} y={y + 35} fontSize={17} fill="#1f2a33">
-        {label}
-      </text>
-    </g>
-  );
-  return (
-    <svg viewBox="0 0 440 440" role="img" aria-label="答える、記事になる、確かめる、載せる、強みの帳面にたまる、の循環">
-      <circle cx={220} cy={220} r={170} fill="none" stroke="#1e4f7c" strokeWidth={3} strokeDasharray="6 8" />
-      <circle className="orb" r={9} fill="#e9b53b" />
-      <g fontFamily="var(--font-kaku), sans-serif" fontWeight={900} textAnchor="middle">
-        {pill(160, 22, 120, "答える")}
-        {pill(330, 192, 104, "記事に")}
-        {pill(152, 362, 136, "確かめる")}
-        {pill(6, 192, 104, "載せる")}
-        <rect x={135} y={170} width={170} height={100} rx={10} fill="#1e4f7c" />
-        <rect x={150} y={170} width={6} height={100} fill="#173e62" />
-        <rect x={278} y={250} width={10} height={34} fill="#e9b53b" />
-        <text x={228} y={214} fontSize={19} fill="#f7f4ec">
-          強みの帳面
-        </text>
-        <text x={228} y={242} fontSize={12.5} fontWeight={500} fill="#f7f4ec">
-          得意・決め手・数字
-        </text>
-      </g>
-    </svg>
-  );
-}
 
 /* ---------------- O：ご提案（料金と、無料の道具2つ） ---------------- */
 
@@ -678,17 +523,16 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
       <Reveal>
         <Kick letter="O" text="ご提案" />
         <h2>
-          月額50,000円（税抜・税込55,000円）で、毎月の記事づくりを。
-          <br />
-          いまは2つの道具を、登録なし・無料で。
+まずは、登録なし・無料で試せます。
         </h2>
         <div id="try" ref={tryRef}>
-          <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 28 }}>
+          <p className="pick">どちらか選んで試せます</p>
+          <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 8 }}>
             <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
-              無料の道具1：記事の書き出し
+              記事の書き出し
             </button>
             <button type="button" className="tab" role="tab" aria-selected={tool === "check"} aria-controls="p-check" onClick={() => setTool("check")}>
-              無料の道具2：ホームページの点検
+              ホームページ点検
             </button>
           </div>
           <div className="panel" id="p-write" role="tabpanel" hidden={tool !== "write"}>
@@ -701,20 +545,25 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
         <div className="pr" style={{ marginTop: 48 }}>
           <div className="pcard">
             <div className="yen">
-              50,000<small>円／月（税抜）</small>
+              55,000<small>円／月（税込）</small>
             </div>
-            <p style={{ fontWeight: 700 }}>税込55,000円。記事は{ARTICLES_PER_MONTH_LABEL}、この月額の中で作れます（月10本までは、本数による追加料金なし）</p>
+            <p className="taxin">税抜50,000円</p>
+            <ul className="pts">
+              <li>記事は{ARTICLES_PER_MONTH_LABEL}。答えた分だけ下書き</li>
+              <li>本数で月額は変わりません</li>
+              <li>内容の確認と掲載は御社で</li>
+            </ul>
             <ul className="inc">
-              <li>記事づくりと、伝わりやすさの確認（{CHECKS}項目）</li>
-              <li>強みの帳面</li>
-              <li>ホームページの点検</li>
+              <li>記事づくりと{CHECKS}項目の確認</li>
+              <li>答えた強みの記録</li>
+              <li>ホームページ点検</li>
               <li>
-                AIでの出方の確認（月{MONTHLY_MENTION_CHECKS}回）<small style={{ display: "block", fontWeight: 500 }}>月{MONTHLY_MENTION_CHECKS}回、決めた質問でAIに自社が紹介されるかを確かめ、画面でお知らせ</small>
+                AIでの紹介状況の確認（決めた質問で月{MONTHLY_MENTION_CHECKS}回）
               </li>
               <li>載せ方の案内</li>
               <li>毎月のお知らせ</li>
             </ul>
-            <p className="note">対面の聞き取り、ホームページの技術的な直し、自動での掲載、外のサイトへの掲載づくりは含みません。</p>
+            <p className="note">対面の聞き取り、ホームページの技術的な直し、自動での掲載、外部サイトへの投稿や、ほかのサイトからリンクを貼ってもらう施策は含みません。</p>
             <p className="note">
               <Link href="/tokushoho" style={{ textDecoration: "underline" }}>
                 特定商取引法にもとづく表記
@@ -732,17 +581,19 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
               </>
             ) : (
               <>
-                <h3>新規受付は、準備中です</h3>
-                <p>新規のお申し込みは準備中です。始まるときに、メールでお知らせします。この登録で有料の契約は始まりません。</p>
+                <h3>有料版は、受付準備中</h3>
+                <p>新規のお申し込みは準備中です。</p>
                 <div id="notify" className="wl" style={{ marginTop: 16 }}>
                   <WaitlistForm source="price" dark />
                 </div>
               </>
             )}
             <div className="terms">
-              <span>{open ? "有料版のはじめに" : "受付開始後の有料版"}：7日間の無料お試し（カード登録が必要）。いまの無料体験・点検には、カード登録はいりません</span>
-              <span>お試しが終わった日に初回の月額（税込55,000円）を請求し、毎月自動で更新します</span>
-              <span>解約：マイページからいつでも。お試しの終わりまでに解約すれば0円</span>
+              <span>いまの無料体験・点検・案内の登録：カード不要、料金はかかりません</span>
+              <b style={{ marginTop: 6 }}>{open ? "申し込む場合の条件" : "受付開始後に申し込む場合の条件"}</b>
+              <span><b>無料期間：</b>初めての方は、申込日を含め7日間無料（カード登録が必要）。7日目までの解約は0円</span>
+              <span><b>課金と更新：</b>8日目から月額税込55,000円で毎月自動更新（前日にメールでお知らせ）</span>
+              <span><b>解約：</b>マイページからいつでも。更新日の前までに解約すれば次の請求はなく、期間の終わりまで使えます（日割りの返金はありません）</span>
             </div>
           </div>
         </div>
@@ -751,27 +602,27 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
   );
 }
 
-/** 無料の道具1：記事の書き出し。本物は /try?mode=quick（AIが書く）。ここではできあがりの見本を見せて送り出す */
+/** 記事の書き出しを試す。本物は /try?mode=quick（AIが書く）。ここではできあがりの見本を見せて送り出す */
 function WriteTool() {
   return (
     <>
       <div className="tool1">
-        <h3 style={{ fontSize: 22 }}>1分で、自社の記事の書き出しを。</h3>
+        <h3 style={{ fontSize: 22 }}>1分で、自社の記事の書き出し。</h3>
         <ol>
-          <li>会社名・地域・仕事の種類を入れる</li>
-          <li>案内役の質問に1つ答える（声でも）</li>
-          <li>AIが、記事の書き出しをその場で書く</li>
+          <li>会社のことを3つ入れる</li>
+          <li>質問に1つ答える（声でも）</li>
+          <li>AIがその場で書く</li>
         </ol>
         <Link className="btn big" href={TRY_HREF}>
           1問答えて、書き出しを見る →
         </Link>
-        <p className="note">登録なし・無料。メールアドレスも電話番号もいりません。入れた内容は保存しません。</p>
+        <p className="note">登録なし・無料。答えた文章は保存しません（文字数と回数だけ数えます）。</p>
       </div>
       <div className="out">
         <div className="ex">
           <small>できあがりの見本（架空の会社）</small>
           <h3>図面がない部品も、現物から1個だけ作り直せます</h3>
-          <p>愛知県で板金・溶接を手がける山田製作所では、「図面がない古い部品を、現物を測って1個だけ作り直した」という仕事を受けました。図面が残っていない部品でも、現物を測って寸法を起こせば、1個から作り直せます。</p>
+          <p>愛知県の山田製作所では、図面が残っていない古い部品を、現物を測って1個だけ作り直しました。</p>
         </div>
       </div>
     </>
@@ -792,7 +643,7 @@ function CheckTool() {
   const searchBots = result?.bots.filter((b) => b.role === "search") ?? [];
   const rows = result
     ? [
-        ...searchBots.map((b) => ({ k: b.label, v: b.allowed ? "止める設定は見つかりません" : "止める設定あり", ok: b.allowed })),
+        ...searchBots.map((b) => ({ k: b.label, v: b.allowed ? "断る指定は見つかりません" : "読み取りを断る指定あり", ok: b.allowed })),
         { k: "検索から隠す設定（noindex）", v: result.noindex ? "付いています" : "なし", ok: !result.noindex },
         { k: "ページの一覧（sitemap.xml・AIや検索の目次）", v: result.sitemap ? "あります" : "見つかりません", ok: result.sitemap },
       ]
@@ -832,15 +683,15 @@ function CheckTool() {
     <>
       <form onSubmit={check} noValidate>
         <div className="fld">
-          <label htmlFor="c-url">ホームページのURL</label>
-          <p className="note" style={{ margin: "0 0 6px" }}>会社名で検索して出てきたアドレスを、そのまま貼り付けても大丈夫です。</p>
+          <label htmlFor="c-url">ホームページのアドレス（URL）</label>
+          <p className="note" style={{ margin: "0 0 6px" }}>例：example.co.jp（https:// はなくても大丈夫）</p>
           <input id="c-url" type="url" inputMode="url" autoComplete="url" placeholder="例）https://www.yamada-seisakusho.co.jp" value={url} onChange={(e) => setUrl(e.target.value)} />
         </div>
         <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden value={website} onChange={(e) => setWebsite(e.target.value)} style={{ position: "absolute", left: -9999, width: 1, height: 1, opacity: 0 }} />
         <button className="btn" type="submit" disabled={busy}>
           {busy ? "調べています…" : "点検する →"}
         </button>
-        <p className="note">AIの検索用ロボットを止めていないか、検索に出さない設定がないか、サイトの地図があるかを数秒で調べます。AIは使わず、入れたURLも結果も保存しません。AIに読まれたか・紹介されるかを調べるものではありません。</p>
+        <p className="note">AI検索などの読み取りを止める設定がないか、その一部を数秒で確認します。点検にAIは使わず、入力したURLは保存しません。</p>
         {error && (
           <p className="err" role="alert">
             {error}
@@ -850,7 +701,7 @@ function CheckTool() {
       <div className="out" aria-live="polite">
         {!result ? (
           <div className="ph">
-            <Image src="/guide/shiori-point.webp" alt="" width={140} height={140} style={{ width: 70, height: "auto" }} />
+            <Image src="/guide/shiori-point.webp" alt="" width={140} height={140} style={{ width: 40, height: "auto" }} />
             <span>{busy ? "しおりが、ホームページを見ています…" : "URLを入れると、ここに結果が出ます"}</span>
           </div>
         ) : (
@@ -858,16 +709,38 @@ function CheckTool() {
             <small style={{ color: "var(--mute)" }}>点検の結果（{new URL(result.url).hostname}）</small>
             {result.isSample && <p className="sample">見本（試作の環境なので、実際のサイトは開いていません）</p>}
             {result.pageOk && (
-              <ul className="checks">
-                {rows.map((r, i) => (
-                  <li key={r.k} className={`${i < shown ? "on" : ""} ${r.ok ? "" : "bad-row"}`}>
-                    <span>{r.k}</span>
-                    <span className={r.ok ? "ok" : "warn"}>{r.v}</span>
-                  </li>
-                ))}
-              </ul>
+              <>
+                <p className="sum">
+                  確認した{rows.length}項目のうち、読み取りを断る指定などは<b>{rows.filter((r) => !r.ok).length}件</b>
+                </p>
+                <ul className="checks">
+                  {rows
+                    .filter((r) => !r.ok)
+                    .map((r, i) => (
+                      <li key={r.k} className={`${i < shown ? "on" : ""} bad-row`}>
+                        <span>{r.k}</span>
+                        <span className="warn">{r.v}</span>
+                      </li>
+                    ))}
+                </ul>
+                {rows.some((r) => r.ok) && (
+                  <details className="okrows">
+                    <summary>断る指定などが見つからなかった項目（{rows.filter((r) => r.ok).length}件）</summary>
+                    <ul className="checks">
+                      {rows
+                        .filter((r) => r.ok)
+                        .map((r) => (
+                          <li key={r.k} className="on">
+                            <span>{r.k}</span>
+                            <span className="ok">{r.v}</span>
+                          </li>
+                        ))}
+                    </ul>
+                  </details>
+                )}
+              </>
             )}
-            <p className="note">設定の確かめ結果です。実際にAIに読まれたか・紹介されるかを約束するものではありません。</p>
+            <p className="note">設定の一部を確かめた結果です。直しても、読み取りや紹介を保証するものではありません。</p>
             <div className="adv">
               {readableAdvice(result).map((a) => (
                 <p key={a.text} className={a.tone}>
@@ -878,7 +751,7 @@ function CheckTool() {
             {request && (
               <details className="reqbox" open={false}>
                 <summary>ホームページを作った会社に送る文を見る</summary>
-                <p className="note">英語の部分は、意味がわからなくて大丈夫です。そのまま写して、メールで送れます。</p>
+                <p className="note">英語の意味はわからなくて大丈夫。そのまま送れます。</p>
                 <pre className="req">{request}</pre>
                 <button type="button" className="ghost" style={{ marginTop: 8, fontSize: 14 }} onClick={() => navigator.clipboard.writeText(request).then(() => setCopied(true), () => setCopied(false))}>
                   {copied ? "写しました" : "この文を写す"}
@@ -886,21 +759,21 @@ function CheckTool() {
               </details>
             )}
             <div className="lead-box">
-              <p>設定を確かめたら、次は会社の加工内容や対応できる条件を、記事にしていくことが大切です。まずは1問、記事の書き出しを試してみませんか？</p>
               <div className="wl">
                 {isSignupOpen() ? (
                   <Link className="btn" href={SIGNUP_HREF}>
                     7日間の無料お試しを始める
                   </Link>
                 ) : (
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
+                  <>
+                    <p className="nx">仕事の工夫を伝える記事も、試せます。</p>
                     <Link className="btn" href={TRY_HREF}>
-                      次は、御社の記事の書き出しを試す →
+                      記事の書き出しを試す →
                     </Link>
-                    <a className="ghost" href="#notify">
-                      受付開始の案内を受け取る ↓
+                    <a className="micro" href="#notify" style={{ display: "block", marginTop: 10, textDecoration: "underline" }}>
+                      有料版の受付開始メールを受け取る ↓
                     </a>
-                  </div>
+                  </>
                 )}
               </div>
             </div>
@@ -918,67 +791,47 @@ function Narrow() {
     <section className="s white" id="fit">
       <Reveal>
         <Kick letter="N" text="向いている会社" />
-        <h2>自社の本当の仕事を、正しく伝えたい社長のために。</h2>
+        <h2>こんな社長に向いています。</h2>
         <div className="fit">
           <div>
             <h3>向いています</h3>
             <ul>
-              <li>製造業の一人親方〜30人の会社</li>
-              <li>文章は苦手でも、仕事の話ならできる</li>
-              <li>できあがった記事を、自分の目で確かめられる</li>
-              <li>受けたい仕事を、はっきりさせていきたい</li>
+              <li>製造業の一人親方〜30人</li>
+              <li>文章は苦手、仕事の話ならできる</li>
+              <li>記事を自分の目で確かめられる</li>
             </ul>
           </div>
           <div className="no">
             <h3>向いていません</h3>
             <ul>
-              <li>確かめずに、記事を自動で載せたい</li>
-              <li>AIに紹介されることや、問い合わせの数を約束してほしい</li>
-              <li>経験していない実績を、書いてほしい</li>
+              <li>確かめずに自動で載せたい</li>
+              <li>紹介や問い合わせの数の約束がほしい</li>
             </ul>
           </div>
         </div>
         <div id="faq" style={{ marginTop: 56 }} className="faqw">
           <h3 style={{ fontSize: 24 }}>よくある質問</h3>
-          {FAQ.map((f) => (
+          {FAQ.slice(0, 4).map((f) => (
             <details key={f.q}>
               <summary>{f.q}</summary>
               <p>{f.a}</p>
             </details>
           ))}
+          {FAQ.length > 4 && (
+            <details className="more">
+              <summary>ほかの質問を見る（{FAQ.length - 4}件）</summary>
+              {FAQ.slice(4).map((f) => (
+                <details key={f.q}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </details>
+          )}
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd() }} />
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd()).replace(/</g, "\\u003c") }} />
         </div>
       </Reveal>
-    </section>
-  );
-}
-
-/** AIOの読みもの（最後の呼びかけのあと、下の案内の前） */
-function ColumnList({ columns }: { columns: Column[] }) {
-  if (!columns.length) return null;
-  return (
-    <section className="s">
-      <div className="wrap">
-          <div className="colw">
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12 }}>
-              <h3 style={{ fontSize: 20 }}>AIOの読みもの</h3>
-              <Link href="/column" style={{ fontSize: 14, fontWeight: 700, color: "var(--ai)", textDecoration: "underline" }}>
-                すべて見る
-              </Link>
-            </div>
-            <ul>
-              {columns.map((c) => (
-                <li key={c.slug}>
-                  <Link href={`/column/${c.slug}`}>
-                    <b>{c.title}</b>
-                    <span>{c.lead}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-      </div>
     </section>
   );
 }
@@ -1012,14 +865,13 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 22 }}>
             <Link className="btn big" href={TRY_HREF}>
               <span className="nw">1問答えて、</span>
-              <span className="nw">自社の記事の書き出しを見る →</span>
+              <span className="nw">記事の書き出しを見る →</span>
             </Link>
             <a className="ghost" href="#try" onClick={onCheck}>
               ホームページを無料で点検 ↑
             </a>
           </div>
           <p style={{ marginTop: 14, fontSize: 14, opacity: 0.85 }}>登録なし・無料。メールアドレスも電話番号もいりません。</p>
-          <p style={{ marginTop: 22, fontWeight: 700 }}>{BRAND_LINE}</p>
         </div>
       </div>
     </section>

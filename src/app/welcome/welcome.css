@@ -377,3 +377,99 @@
 @media(max-width:520px){.lp .ticks i{width:9px;height:9px}.lp .chk{gap:8px;padding:10px 14px}.lp .band{padding-bottom:4px}.lp .k2{font-size:19px}.lp .hero h1.k{margin-top:2px}}
 @media(max-width:520px){.lp .chk>span:first-child{font-size:12px;white-space:nowrap}}
 @media(max-width:520px){.lp .checks li{flex-wrap:wrap;row-gap:2px}.lp .checks li span:first-child{flex:1 1 100%}.lp .checks li span:last-child{margin-left:auto}}
+/* 2026-12-19 夜：文字をさらに減らした版（各段は見出し1行＋一言＋図） */
+.lp .one{margin-top:10px;font-size:clamp(17px,2vw,21px);font-weight:700;color:var(--ai)}
+.lp .pgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;margin-top:28px}
+.lp .pgrid .chat{margin-top:0}
+.lp .eq{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.2fr);gap:10px;align-items:center}
+.lp .eq .card{padding:16px}
+.lp .eq .card h3{font-size:14px}
+.lp .eq .bad .tags{margin:10px 0 0}
+.lp .eq .good ul{margin:10px 0 0;gap:6px}
+.lp .eq .good li{font-size:15px}
+.lp .eq .op{font-size:30px;font-weight:900;color:var(--ai);text-align:center}
+.lp .eq .result{grid-column:1/-1;justify-self:center;background:var(--brass);color:var(--sumi);font-weight:900;font-size:clamp(18px,2.2vw,24px);border-radius:999px;padding:10px 26px}
+.lp .eq .op:nth-of-type(2){grid-column:1/-1}
+.lp .aru div{font-size:17px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.lp .aru div::before{margin:0}
+.lp .shisay{justify-content:center}
+.lp #affinity .midcta{justify-content:center}
+.lp .s h2{max-width:none}
+@media(max-width:860px){.lp .pgrid{grid-template-columns:1fr}}
+@media(max-width:760px){.lp .aru div{flex-direction:row;text-align:left;display:flex}.lp .aru div::before{width:40px;height:40px;flex:none}}
+.lp section.s{padding:64px 0}
+/* スマホ：「いまのHP＋工夫の記事＝相談できそう」を縦に積む */
+@media(max-width:600px){
+.lp .eq{grid-template-columns:1fr;gap:6px}
+.lp .eq .op{font-size:24px;line-height:1}
+.lp .eq .op:nth-of-type(2){grid-column:auto}
+.lp .eq .bad .tags{display:flex;flex-wrap:wrap;gap:6px}
+}
+.lp #how > div > .one,.lp #how .one{margin:6px 0 0}
+.lp .faqw details.more{background:transparent;border:0;box-shadow:none;padding:0}
+.lp .faqw details.more>summary{color:var(--ai);font-weight:700;text-decoration:underline;padding:12px 4px}
+.lp .faqw details.more>summary::after{content:none}
+@media(max-width:600px){.lp .chk .ticks{display:none}.lp .chk{justify-content:space-between}}
+@media(max-width:520px){.lp .photo-m{aspect-ratio:3/1}}
+.lp .colw li span{display:none}
+.lp .price.sp{display:none}
+@media(max-width:900px){.lp .price.pc{display:none}.lp .price.sp{display:flex;margin-top:14px}}
+@media(max-width:700px){.lp .final img{width:72px}.lp .final{padding:48px 0}}
+.lp .wait .terms span{color:rgba(255,255,255,.92)}
+.lp .bub .who{display:block;font-size:11px;color:var(--mute);font-weight:700;margin-bottom:2px}
+.lp .out .ph{min-height:0;height:auto;padding:14px;display:flex;align-items:center;justify-content:center;gap:10px}
+/* スマホ：手順は小さな絵＋文字の横並び */
+@media(max-width:860px){
+.lp .steps{gap:12px;margin-top:22px}
+.lp .step{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:14px;padding:14px;align-items:center}
+.lp .step .ill{grid-row:1/4;width:72px;height:72px;margin:0;overflow:hidden}
+.lp .step .ill>*{transform:scale(.42)}
+.lp .step .role{justify-self:start}
+.lp .step h3{font-size:18px;margin:4px 0 2px}
+}
+/* スマホ：Aの3つは横に並べる小さな札 */
+@media(max-width:760px){
+.lp .aru{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lp .aru div{display:flex;flex-direction:column;align-items:center;text-align:center;padding:12px 6px;font-size:13px;gap:6px}
+.lp .aru div::before{width:36px;height:36px;margin:0}
+.lp .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.lp .tab{padding:8px 6px;font-size:14px}
+.lp .lk{padding:10px 14px}
+.lp .chain svg{margin:0 auto;width:22px}
+}
+.lp .out:has(.ph){min-height:0;padding:6px}
+.lp .out .sum{font-weight:700;margin:8px 0 4px}
+.lp .out .sum b{color:#b45309}
+.lp .out details.okrows{background:#fff;margin-top:8px}
+.lp .out details.okrows summary{font-size:14px}
+.lp .out details.okrows .checks{padding:0 12px 12px}
+@media(max-width:760px){.lp .pcard .inc{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lp .pcard .inc li{font-size:13px;padding:8px 10px;margin:0}}
+/* スマホ：冒頭の見本カードを短く、最後の段は人物を右上に小さく */
+@media(max-width:600px){
+.lp .conv .chips,.lp .conv .chk{display:none}
+.lp .conv .talk .q img{width:40px;height:auto}
+.lp .final .wrap{position:relative;display:block}
+.lp .final img{position:absolute;right:20px;top:-20px;width:64px}
+.lp .final .say{margin-right:76px}
+.lp .wait .terms{font-size:14px}
+}
+.lp .pcard .taxin{font-size:20px;font-weight:900;color:var(--ai);margin:2px 0 6px}
+.lp .fit ul{list-style:none;padding-left:0}
+.lp .fit ul li::before{content:"✓";color:var(--ai);font-weight:900;margin-right:8px}
+.lp .fit .no ul li::before{content:"―";color:var(--mute)}
+@media(max-width:900px){.lp .price.pc{display:flex;font-size:13px;margin-top:14px;padding-top:10px}.lp .price.sp{display:none}}
+.lp .pcard .pts{list-style:none;padding:0;margin:4px 0 10px;display:grid;gap:4px;font-weight:700;font-size:15px}
+.lp .pcard .pts li::before{content:"・";color:var(--ai)}
+@media(max-width:760px){.lp{padding-bottom:0}}
+@media(max-width:860px){.lp .pgrid .chat{display:none}}
+.lp .pcard .taxin{font-size:26px}
+.lp .pick{margin:24px 0 0;font-size:14px;font-weight:700;color:var(--mute)}
+.lp .pcard .taxin{font-size:15px;color:var(--mute);font-weight:700}
+@media(max-width:600px){.lp .conv .talk{display:none}}
+.lp .chain{grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr)}
+@media(max-width:860px){.lp .chain{grid-template-columns:1fr}}
+.lp .nx{font-weight:700;margin:0 0 8px}
+.lp .eq .eqnote{grid-column:1/-1;justify-self:center;font-size:12px;color:var(--mute)}
+/* 日本語の見出し・短い札は、ことばの途中で折り返さない（対応ブラウザだけ） */
+.lp h1,.lp h2,.lp h3,.lp .one,.lp .aru div,.lp .stat span,.lp .fit li,.lp .step p,.lp .bub{word-break:auto-phrase}
+.lp .faqw{margin-left:auto;margin-right:auto}

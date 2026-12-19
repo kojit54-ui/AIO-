@@ -90,6 +90,7 @@ export function AiReadableCheck({ db, orgId }: { db: MockDb; orgId: string }) {
             {readableAdvice(result).map((a) => (
               <Notice key={a.text} tone={a.tone} title={a.text} />
             ))}
+            <p className="text-xs text-muted">設定の一部を確かめた結果です。直しても、読み取りや紹介を保証するものではありません。</p>
             {result.pageOk && (
               <ul className="grid gap-1 text-sm sm:grid-cols-2">
                 {searchBots.map((b, i) => (
