@@ -147,6 +147,10 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
                 <span className="nw">記事の書き出しを見る</span>
                 <i className="arw" aria-hidden>→</i>
               </Link>
+              <p className="sp-say">
+              <Image src="/guide/shiori-joy.webp" alt="" width={140} height={140} />
+              <span className="maru">私が聞くので、答えるだけで大丈夫です</span>
+              </p>
               <a className="tlink" href="#try" onClick={onCheck}>
                 ホームページを無料点検
               </a>
@@ -156,7 +160,11 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
                 </Link>
               )}
             </div>
-            <p className="hero-meta">登録なし・無料／声でも答えられます</p>
+            <ul className="chips" aria-label="安心のポイント">
+              <li>登録なし・無料</li>
+              <li>声で答えてOK</li>
+              <li>パソコンが苦手でも</li>
+            </ul>
           </div>
           <HeroFlow />
         </div>
@@ -182,7 +190,13 @@ function HeroFlow() {
   const on = (i: number) => (k >= i || k === 4 ? "on" : "");
   return (
     <figure className="flow" aria-label="使うとどうなるか。1 社長が質問に答える。2 AIが記事の下書きにし、御社が確かめて載せる。3 板厚や受けられる数が、探す人やAIに伝わる形で記事に載る。4 発注する人から相談が届く（目指す姿のイメージ）">
-      <p className="flow-h">使うと、こうなります</p>
+      <div className="flow-top">
+        <Image src="/guide/shiori-joy.webp" alt="案内役のしおり" width={140} height={140} />
+        <div>
+          <p className="flow-h">使うと、こうなります</p>
+          <p className="flow-say maru">私が聞くので、答えるだけで大丈夫です</p>
+        </div>
+      </div>
       <ol>
         <li className={on(0)}>
           <span className="fi" aria-hidden><IconMic /></span>
@@ -317,7 +331,7 @@ function Problem() {
               <h3>仕事の工夫の記事</h3>
               <ul>
                 <li>1mmのゆがみを抑える治具</li>
-                <li>1個から50個まで</li>
+                <li>試作は1個から20個まで</li>
                 <li>図面なしでも相談可</li>
               </ul>
             </div>
@@ -339,7 +353,7 @@ function Affinity() {
   return (
     <section className="s split" id="affinity">
       <figure className="sph">
-        <Image src="/welcome/kv-window.webp" alt="明るい町工場の窓辺で、作業着の社長が削った部品を手に笑いながら話している（写真はイメージ）" fill sizes="(max-width: 900px) 100vw, 50vw" />
+        <Image src="/welcome/kv-office.webp" alt="町工場の事務所の打ち合わせ机で、作業着の社長が削った部品を手に笑いながら話し、聞き手も笑っている。ガラスの向こうに工作機械（写真はイメージ）" fill sizes="(max-width: 900px) 100vw, 50vw" />
       </figure>
       <Reveal className="stx">
         <Eyebrow n="02" text="わかります" />
@@ -466,7 +480,7 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
           <div className="stats" ref={statRef}>
             <div className="stat">
               <CountUp to={total} suffix="項目" run={statIn} />
-              <span>AIOえらばれ帳独自の製造業データベース</span>
+              <span><span className="nw">AIOえらばれ帳独自の</span><span className="nw">製造業データベース</span></span>
             </div>
             <div className="stat">
               <CountUp to={industries} suffix="業種" run={statIn} />
@@ -858,7 +872,10 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
       <div className="wrap fin-in">
         <div>
         <Eyebrow n="06" text="まずは1問" light />
-        <p className="say maru">うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。</p>
+        <div className="fin-say">
+          <Image src="/guide/shiori-cheer.webp" alt="案内役のしおり" width={140} height={140} />
+          <p className="say maru">うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。</p>
+        </div>
         <h2>
           <span className="nw">あなたの仕事なら、</span>
           <br />
