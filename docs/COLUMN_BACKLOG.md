@@ -82,7 +82,7 @@
 - [x] AIO対策は自分でできる？ 社長が自分でできることと、人に頼むこと（2026-12-19 aio-diy。題名は「AIO対策は自分でできる？｜社長が自分でできることと、人に頼むこと」。Googleは ai-optimization-guide、OpenAIは platform.openai.com/docs/bots で確かめた。質問「aio対策は自分で簡単にできますか?」35）
 - [x] AIO対策は小さな製造業にも必要？ 急いだほうがいいときと、あとでいいとき（2026-12-20 aio-needed。題名は「AIO対策は小さな製造業にも必要？｜急いだほうがいいときと、あとでいいとき」。Googleは ai-optimization-guide で確かめた。質問「aio対策は必要ですか?」35）
 - [x] AIO対策の会社やサービスを選ぶとき、何を確かめる？ 契約の前に聞きたいこと（2026-12-20 aio-choose。題名は「AIO対策はどこに頼めばいい？｜会社やサービスを選ぶとき、契約の前に確かめること」。llmo の「契約の前に聞く4つ」・aio-cost と重ならないよう、打ち合わせで見ること・根拠の確かめ方・気をつけたい説明・解約後に自社に残るものにした。Googleは「SEO 業者の利用を検討する」（AEO・GEOの助言も公式ガイドに沿うか確かめる、と書いてある）とスパムポリシーで確かめた。質問「aio対策でどこがいいですか?」100）
-- [ ] GoogleのAIによる概要（AI Overviews）に出るには？ 公式の案内で分かっていること（「google ai overview対策としてどのようなことをすればよいですか?」。sources に Google の公式ページを入れ、ほかのAIに広げない）
+- [x] GoogleのAIによる概要（AI Overviews）に出るには？ 公式の案内で分かっていること（2026-12-20 ai-overviews。題名は「GoogleのAIによる概要（AI Overviews）に出るには？｜公式の案内で分かっていること」。Googleは ai-optimization-guide・gen-ai-attribution-factuality・Search Consoleヘルプ「検索の生成 AI 設定」（2026-08-31から全サイト、既定は含める）で確かめた。質問「google ai overview対策としてどのようなことをすればよいですか?」）
 - [ ] AIO・GEO・AEO・LLMO、呼び名のちがいは？ 名前より中身で確かめる（「aeo対策とaio対策の違い」28・「geo対策とaio対策の違い」13。llmo の記事へ see でつなぐ）
 - [ ] AIO対策は、いつごろから変化が見える？ 見る順番と、変わらないこともある理由（「aio対策 いつから?」。問い合わせ増の約束はしない）
 - [ ] AIO対策のチェックリスト｜自社のホームページで、今日確かめられること（「aio対策のチェックリストはありますか?」。check-your-site・homepage-contents と重ならない項目にする）
