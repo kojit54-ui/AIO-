@@ -514,3 +514,22 @@
  .lp .hero2 .ctas{gap:12px 24px}
 }
 @media(max-width:760px){.lp .stats .stat:first-child{grid-column:1/-1}}
+
+/* 2026-12-20 田村さん「『ここなら相談できそう』がボタンのように見える」「この段もしおりが伴走役として一緒にやっている感を」
+ * → 結果は発注する人の「心の声」の吹き出しに（押せる形・厚み・塗りつぶしの帯をやめる）。カードの間にしおりの一言 */
+.lp .eq-shi{display:flex;align-items:flex-end;gap:10px;margin:2px 0}
+.lp .eq-shi img{width:56px;height:auto;flex:none}
+.lp .eq-shi p{background:var(--egg);border-radius:16px 16px 16px 4px;padding:8px 14px;font-weight:700;font-size:14px;line-height:1.6;color:var(--deep)}
+.lp .eq-shi small{display:block;font-size:11px;font-weight:500;color:var(--mute)}
+.lp .think{justify-self:center;display:flex;align-items:center;gap:12px;margin-top:4px}
+.lp .think .who{flex:none;width:44px;height:44px;border-radius:50%;background:#f2f1ed;color:var(--mute);display:grid;place-items:center}
+.lp .think .who svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.lp .think p{position:relative;background:#fff;border:2px dashed #c9d4e0;border-radius:22px;padding:8px 20px 10px}
+.lp .think p::before{content:"";position:absolute;left:-9px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#fff;border:2px dashed #c9d4e0}
+.lp .think small{display:block;font-size:11px;color:var(--mute)}
+.lp .think .maru{font-weight:700;font-size:18px;color:var(--deep)}
+.lp .chat mark{box-shadow:none;background:rgba(233,181,59,.35);border-radius:3px;padding:0 2px}
+.lp .bad .tags{gap:6px 16px}
+.lp .bad .tags span{border:0;border-radius:0;padding:0;font-size:15px}
+.lp .bad .tags span::before{content:"・"}
+.lp .eq-shi p{text-wrap:pretty}
