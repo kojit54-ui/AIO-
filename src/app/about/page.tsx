@@ -86,7 +86,7 @@ export default function AboutPage() {
           <p className="mt-4 max-w-[30em] leading-[1.9]">腕はいいのに、まだ出会っていない人には見えていない。その仕事の工夫を、社長の話から記事にして、自社のホームページに書きためるサービスです。</p>
         </div>
         <figure className="m-0">
-          <Image src="/welcome/kv-window.webp" alt="明るい町工場の窓辺のテーブルで、作業着の社長が削った部品を手に笑いながら話し、聞き手がうなずいている（写真はイメージ）" width={2000} height={1342} className="h-auto w-full rounded-md border border-sumi/15" sizes="(max-width: 768px) 100vw, 560px" priority />
+          <Image src="/welcome/kv-office.webp" alt="町工場の事務所の打ち合わせ机で、作業着の社長が削った部品を手に笑いながら話し、聞き手も笑っている（写真はイメージ）" width={2000} height={1342} className="h-auto w-full rounded-md border border-sumi/15" sizes="(max-width: 768px) 100vw, 560px" priority />
           <figcaption className="mt-2 text-right text-xs text-muted">写真はイメージです</figcaption>
         </figure>
       </section>
