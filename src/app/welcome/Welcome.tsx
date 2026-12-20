@@ -265,6 +265,11 @@ function IconSite() {
     <svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2" /><path d="M3 8.5h18M8 13l2.5 2.5L16 11" /></svg>
   );
 }
+function IconPerson() {
+  return (
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" /></svg>
+  );
+}
 function IconMail() {
   return (
     <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" /><path d="M3.5 7l8.5 6.5L20.5 7" /></svg>
@@ -298,7 +303,7 @@ function Problem() {
           <span className="nw">ホームページは</span>
           <span className="nw">「設備一覧」だけ。</span>
         </h2>
-        <p className="one">発注する人は、AIにも相談する時代。AIに見つけてもらう工夫が「AIO（エーアイオー）」です。</p>
+        <p className="one">発注する人は、AIにも相談する時代。AIに見つけてもらう工夫が<span className="nw">「AIO（エーアイオー）」</span>です。</p>
         <div className="pgrid">
           <figure className="pph">
             <div className="pimg screen">
@@ -327,6 +332,13 @@ function Problem() {
             <span className="op" aria-hidden>
               ＋
             </span>
+            <div className="eq-shi">
+              <Image src="/guide/shiori-point.webp" alt="案内役のしおり" width={140} height={140} />
+              <p className="maru">
+                <small>案内役・しおり</small>
+                足す工夫は、私がいっしょに聞き出します。答えるだけで大丈夫。
+              </p>
+            </div>
             <div className="card good">
               <h3>仕事の工夫の記事</h3>
               <ul>
@@ -338,7 +350,13 @@ function Problem() {
             <span className="op" aria-hidden>
               ＝
             </span>
-            <div className="result">「ここなら相談できそう」</div>
+            <div className="think">
+              <span className="who" aria-hidden><IconPerson /></span>
+              <p>
+                <small>発注する人の心の声</small>
+                <span className="maru">「ここなら相談できそう」</span>
+              </p>
+            </div>
             <small className="eqnote">イメージです。相談を約束するものではありません。</small>
           </div>
         </div>
