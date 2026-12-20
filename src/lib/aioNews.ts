@@ -29,10 +29,22 @@ export interface AioNewsItem {
 }
 
 /** 知識表を最後に見直した日。docs/AIO.md の「最終更新」と同じ日にする（テストで確かめる） */
-export const AIO_NEWS_UPDATED = "2026-12-15";
+export const AIO_NEWS_UPDATED = "2026-12-20";
 
 /** 新しい順に並べる */
 export const AIO_NEWS: AioNewsItem[] = [
+  {
+    id: "2026-12-18-google-december-core-update",
+    date: "2026-12-18",
+    source: "official",
+    sourceName: "Google 検索ステータス ダッシュボード",
+    url: "https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X",
+    title: "Googleの12月の大きな見直しが終わりました",
+    forClient:
+      "Google の検索の順位の大きな見直し（12月のコアアップデート）が、12月18日に終わりました。長く込み入った質問への答えを良くするのが狙いです。お客様は「この材料で、この数量だと、どこに頼めばいい？」のように、くわしく相談するようになっています。そうした実際の相談に、自社の言葉で答えている記事が大切です。順位が動いたときは、終わってから1週間ほど待って数字を比べましょう。1月にも次の見直しが予告されています。",
+    point: "qa",
+    soWeAsk: "お客様から実際によく聞かれる、くわしい相談",
+  },
   {
     id: "2026-12-02-google-ai-optimization-guide",
     date: "2026-12-02",
