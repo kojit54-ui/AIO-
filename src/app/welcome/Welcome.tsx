@@ -117,44 +117,64 @@ function usePrefersStill(): boolean {
 // → 写真をやめ、右に「答える → 記事になる → 見つけてもらう → 相談が届く」の流れを、具体的な見本つきで並べる
 
 function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<HTMLElement | null>; onCheck: () => void; signedIn: boolean; href: string }) {
+  // 2026-12-20 田村さん「ファーストビューにインパクトがほしい。こんなふうになったら最高じゃないですか？くらいのメッセージ性を」
+  // → 最初の画面は「目指す毎日」の一場面（社長が現場にいるあいだに、相談が届く）。使い方の図はすぐ下の段へ。成果は約束しないと必ず添える
   return (
     <>
-      <section className="hero2" ref={heroRef}>
-        <div className="wrap hero2-in">
+      <section className="hero3" ref={heroRef}>
+        <div className="wrap hero3-in">
           <div className="hero-tx">
-            <p className="tag-say">製造業の一人親方〜30人の社長へ</p>
+            <div className="worry">
+              <p className="tag-say">製造業の社長、こんなお悩み<span className="nw">ありませんか？</span></p>
+              <ul>
+                {HERO_WORRIES.map((w) => (
+                  <li key={w} className="maru">「{w}」</li>
+                ))}
+              </ul>
+            </div>
             <h1>
-              <span className="nw">「この加工、</span>
+              <span className="nw">ホームページから、</span>
               <br />
-              <span className="nw"><em className="hl">御社に相談</em></span>
-              <span className="nw">できますか？」</span>
+              <span className="nw"><em className="hl">しっかり問い合わせ</em></span>
+              <span className="nw">が入ったら、</span>
+              <br />
+              <span className="nw">最高ですよね。</span>
             </h1>
+            <div className="fu-mini" aria-label="目指す毎日のイメージ：現場にいるあいだに相談が届く（架空の例）">
+              <p className="fm-mail">
+                <span className="ic" aria-hidden><IconMail /></span>
+                <span>
+                  <small>現場で作業中に・ホームページから相談</small>
+                  記事を読みました。20個の試作、相談できますか？
+                </span>
+              </p>
+              <p className="fm-say">
+                <Image src="/guide/shiori-cheer.webp" alt="" width={239} height={400} />
+                <span className="maru">こうなったら、最高じゃないですか？</span>
+              </p>
+              <small className="fm-note">目指す姿のイメージ（架空の例）。紹介や相談の数は約束しません。</small>
+            </div>
             <p className="hero-sub">
-              <span className="nw">仕事の工夫を答えるだけ。</span>
-              <span className="nw">AIが、発注する人の</span>
-              <span className="nw">判断材料になる</span>
-              <span className="nw">記事の下書きにします。</span>
+              <span className="nw">記事の下書きづくりで社長がやるのは、</span>
+              <span className="nw">案内役しおりの質問に答えて、</span>
+              <span className="nw">確かめるだけ。</span>
             </p>
-            <ol className="mini" aria-hidden>
-              <li><span className="fi"><IconMic /></span>答える</li>
-              <li><span className="fi"><IconDoc /></span>AIが下書き</li>
-              <li><span className="fi"><IconSite /></span>御社が確かめて掲載</li>
-              <li><span className="fi brass"><IconMail /></span>相談が届く<small>（目指す姿）</small></li>
-            </ol>
-            <p className="mini-note">「相談が届く」は目指す姿のイメージです。紹介や相談の増加は約束しません</p>
+            <p className="hero-note">掲載は御社で。載せ方は手順でご案内します。</p>
+            <ul className="chips" aria-label="安心のポイント">
+              <li>登録なし・無料</li>
+              <li>声で答えてOK</li>
+              <li>パソコンが苦手でも</li>
+            </ul>
             <div className="ctas">
               <Link className="btn big" href={TRY_HREF}>
                 <span className="nw">1問答えて、</span>
                 <span className="nw">記事の書き出しを見る</span>
                 <i className="arw" aria-hidden>→</i>
               </Link>
+              <p className="try-note">無料体験では、自社の記事の書き出しを試せます</p>
               <p className="sp-price">{isSignupOpen() ? "7日間の無料お試しあり。月額55,000円（税込）" : "体験は無料。有料版は月額55,000円（税込）・受付準備中"}</p>
-              <p className="sp-say">
-              <Image src="/guide/shiori-joy.webp" alt="" width={140} height={140} />
-              <span className="maru">私が聞くので、答えるだけで大丈夫です</span>
-              </p>
               <a className="tlink" href="#try" onClick={onCheck}>
-                AIの読み取り設定を無料点検
+                ホームページの情報を、AIが読み取れる状態か無料点検
               </a>
               {signedIn && (
                 <Link className="tlink" href={href}>
@@ -162,18 +182,78 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
                 </Link>
               )}
             </div>
-            <ul className="chips" aria-label="安心のポイント">
-              <li>登録なし・無料</li>
-              <li>声で答えてOK</li>
-              <li>パソコンが苦手でも</li>
-            </ul>
           </div>
-          <HeroFlow />
+          <FutureScene />
         </div>
       </section>
       <PriceLine className="pricebar" />
-      <Ticker words={["書かなくていい。答えるだけ。", "声で答えてOK", "登録なしで試せる", "製造業の「何を聞くか」がそろっている", "確かめて載せるのは御社"]} />
+      <Ticker words={["書かなくていい。答えて、確かめるだけ。", "声で答えてOK", "登録なしで試せる", "製造業の「何を聞くか」がそろっている", "確かめて載せるのは御社"]} />
+      <section className="s howto" id="flow">
+        <div className="wrap">
+          <h2 className="howto-h">
+            <span className="nw">そのために、</span>
+            <span className="nw">やることはこれだけ。</span>
+          </h2>
+          <HeroFlow />
+        </div>
+      </section>
     </>
+  );
+}
+
+// 2026-12-20 田村さん「ホームページからしっかり問い合わせが入ったら最高ですよね。最近売上が減ってきた、価格転嫁しづらくて利益が減ってきた…など悩みをいくつか。PASONAで。読ませる文字は大きく」
+const HERO_WORRIES = ["最近、売上が減ってきた", "価格転嫁しづらく、利益が減ってきた", "新しい取引先は、紹介頼み"];
+
+const FUTURE_MAILS = [
+  { t: "10:12", m: "記事を読みました。20個の試作、相談できますか？" },
+  { t: "13:40", m: "図面がない部品も、見てもらえますか？" },
+  { t: "16:05", m: "治具の工夫の記事、社内で回しました。一度お話を。" },
+];
+
+/** 目指す毎日の一場面：現場にいるあいだに、スマホに相談が届く（架空の例。約束しない） */
+function FutureScene() {
+  const still = usePrefersStill();
+  const [n, setN] = useState(FUTURE_MAILS.length);
+  useEffect(() => {
+    if (still) return;
+    const t0 = setTimeout(() => setN(0), 0);
+    const ts = FUTURE_MAILS.map((_, i) => setTimeout(() => setN(i + 1), 700 + i * 900));
+    return () => {
+      clearTimeout(t0);
+      ts.forEach(clearTimeout);
+    };
+  }, [still]);
+  return (
+    <figure className="future" aria-label="目指す毎日のイメージ：社長が現場にいるあいだに、ホームページの記事を読んだ発注する人から相談が届く（架空の例）">
+      <p className="fu-place" aria-hidden>
+        <span className="dot" />
+        ある日の、社長のスマホ（現場で作業中）
+      </p>
+      <div className="phone" aria-hidden>
+        <div className="ph-top">
+          <b>新しい相談</b>
+          <span>ホームページから</span>
+        </div>
+        <ul>
+          {FUTURE_MAILS.map((f, i) => (
+            <li key={f.t} className={i < n ? "on" : ""}>
+              <span className="ic"><IconMail /></span>
+              <span className="m">{f.m}</span>
+              <time>{f.t}</time>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <p className="fu-say maru">
+        こうなったら、
+        <br />
+        最高じゃないですか？
+      </p>
+      <div className="fu-shi">
+        <Image className="cut" src="/guide/shiori-cheer.webp" alt="案内役のしおり" width={239} height={400} priority />
+      </div>
+      <figcaption>目指す姿のイメージです（架空の例）。<span className="nw">紹介や相談の数は約束しません。</span></figcaption>
+    </figure>
   );
 }
 
@@ -191,18 +271,13 @@ function HeroFlow() {
     };
   }, [still]);
   const on = (i: number) => (k >= i || k === 4 ? "on" : "");
-  // スマホは見出しの下に4つのアイコンがあるので、詳しい例は開いたときだけ（採点 r46：同じ流れが2回続く）
-  const [open, setOpen] = useState(false);
   return (
-    <figure className={`flow ${open ? "open" : ""}`} aria-label="使うとどうなるか。1 社長が質問に答える。2 AIが記事の下書きにし、御社が確かめて載せる。3 板厚や受けられる数が、探す人やAIに伝わる形で記事に載る。4 発注する人から相談が届く（目指す姿のイメージ）">
+    <figure className="flow open" aria-label="使うとどうなるか。1 社長が質問に答える。2 AIが記事の下書きにし、御社が確かめて載せる。3 板厚や受けられる数が、探す人やAIに伝わる形で記事に載る。4 発注する人から相談が届く（目指す姿のイメージ）">
       <div className="flow-top">
         <Image className="cut" src="/guide/shiori-joy.webp" alt="案内役のしおり" width={173} height={400} priority />
         <div>
-          <p className="flow-h">使うと、こうなります</p>
-          <p className="flow-say maru">私が聞くので、答えるだけで大丈夫です</p>
-          <button type="button" className="flow-open" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
-            {open ? "例をとじる" : "溶接の例で、流れを見る"}
-          </button>
+          <p className="flow-h">溶接の例で見ると</p>
+          <p className="flow-say maru">私が聞くので、答えて確かめるだけで大丈夫です</p>
         </div>
       </div>
       <ol>
@@ -224,7 +299,7 @@ function HeroFlow() {
               <span className="dt">厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</span>
               <span className="dl" /><span className="dl s" />
             </div>
-            <small className="flow-note">AIが下書きし、御社が確かめて自社のホームページに掲載</small>
+            <small className="flow-note">AIが下書きし、御社が確かめて自社のホームページに掲載（載せ方は手順でご案内）</small>
           </div>
         </li>
         <li className={on(2)}>
@@ -266,11 +341,6 @@ function IconDoc() {
 function IconSearch() {
   return (
     <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" /><path d="M15 15l5.5 5.5M8 10.5h5" /></svg>
-  );
-}
-function IconSite() {
-  return (
-    <svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2" /><path d="M3 8.5h18M8 13l2.5 2.5L16 11" /></svg>
   );
 }
 function IconPerson() {
@@ -326,7 +396,7 @@ const VOICES = [
   "何を書けばいいか、わからない",
   "うちの仕事は普通。書くことがない",
   "AIO？ 正直よくわからない",
-  "問い合わせは、ほぼ紹介だけ",
+  "若い担当者がいない。頼める人もいない",
 ];
 
 function Problem() {
@@ -352,7 +422,7 @@ function Problem() {
             <Image className="cut" src="/guide/shiori-think.webp" alt="案内役のしおり" width={186} height={400} />
             <p className="maru">
               <small>案内役・しおり</small>
-              どれも、よく聞くお話です。
+              ひとつでも当てはまったら、私が聞き役になります。
             </p>
           </div>
         </div>
