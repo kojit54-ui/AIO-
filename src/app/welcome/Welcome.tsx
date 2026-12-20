@@ -122,16 +122,17 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
       <section className="hero2" ref={heroRef}>
         <div className="wrap hero2-in">
           <div className="hero-tx">
-            <p className="hero-for">製造業の一人親方〜30人の社長へ</p>
+            <p className="tag-say">製造業の一人親方〜30人の社長へ</p>
             <h1>
               <span className="nw">「この加工、</span>
               <br />
-              <span className="nw">御社に相談</span>
+              <span className="nw"><em className="hl">御社に相談</em></span>
               <span className="nw">できますか？」</span>
             </h1>
             <p className="hero-sub">
               <span className="nw">仕事の工夫を答えるだけ。</span>
-              <span className="nw">AIが、その腕が届く</span>
+              <span className="nw">AIが、発注する人の</span>
+              <span className="nw">判断材料になる</span>
               <span className="nw">記事の下書きにします。</span>
             </p>
             <ol className="mini" aria-hidden>
@@ -147,12 +148,13 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
                 <span className="nw">記事の書き出しを見る</span>
                 <i className="arw" aria-hidden>→</i>
               </Link>
+              <p className="sp-price">{isSignupOpen() ? "7日間の無料お試しあり。月額55,000円（税込）" : "体験は無料。有料版は月額55,000円（税込）・受付準備中"}</p>
               <p className="sp-say">
               <Image src="/guide/shiori-joy.webp" alt="" width={140} height={140} />
               <span className="maru">私が聞くので、答えるだけで大丈夫です</span>
               </p>
               <a className="tlink" href="#try" onClick={onCheck}>
-                ホームページを無料点検
+                AIの読み取り設定を無料点検
               </a>
               {signedIn && (
                 <Link className="tlink" href={href}>
@@ -170,6 +172,7 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
         </div>
       </section>
       <PriceLine className="pricebar" />
+      <Ticker words={["書かなくていい。答えるだけ。", "声で答えてOK", "登録なしで試せる", "製造業の「何を聞くか」がそろっている", "確かめて載せるのは御社"]} />
     </>
   );
 }
@@ -188,13 +191,18 @@ function HeroFlow() {
     };
   }, [still]);
   const on = (i: number) => (k >= i || k === 4 ? "on" : "");
+  // スマホは見出しの下に4つのアイコンがあるので、詳しい例は開いたときだけ（採点 r46：同じ流れが2回続く）
+  const [open, setOpen] = useState(false);
   return (
-    <figure className="flow" aria-label="使うとどうなるか。1 社長が質問に答える。2 AIが記事の下書きにし、御社が確かめて載せる。3 板厚や受けられる数が、探す人やAIに伝わる形で記事に載る。4 発注する人から相談が届く（目指す姿のイメージ）">
+    <figure className={`flow ${open ? "open" : ""}`} aria-label="使うとどうなるか。1 社長が質問に答える。2 AIが記事の下書きにし、御社が確かめて載せる。3 板厚や受けられる数が、探す人やAIに伝わる形で記事に載る。4 発注する人から相談が届く（目指す姿のイメージ）">
       <div className="flow-top">
-        <Image src="/guide/shiori-joy.webp" alt="案内役のしおり" width={140} height={140} />
+        <Image className="cut" src="/guide/shiori-joy.webp" alt="案内役のしおり" width={173} height={400} priority />
         <div>
           <p className="flow-h">使うと、こうなります</p>
           <p className="flow-say maru">私が聞くので、答えるだけで大丈夫です</p>
+          <button type="button" className="flow-open" aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+            {open ? "例をとじる" : "溶接の例で、流れを見る"}
+          </button>
         </div>
       </div>
       <ol>
@@ -233,7 +241,7 @@ function HeroFlow() {
         <li className={on(3)}>
           <span className="fi brass" aria-hidden><IconMail /></span>
           <div>
-            <b><span className="fn">4</span>相談が届く</b>
+            <b><span className="fn">4</span>相談が届く<small className="aim">目指す姿</small></b>
             <div className="ex mail">
               <span>記事を読みました。20個の試作、ご相談できますか？</span>
             </div>
@@ -292,6 +300,34 @@ function PriceLine({ className }: { className: string }) {
 }
 
 /* ---------------- P：いま起きていること ---------------- */
+// 2026-12-20 田村さん「ababai.co.jp/business のメリハリ。ターゲットをすごく理解している感じ。写真は出せないけど、しおりで同じように見せられる」
+// → 社長の本音を吹き出しで並べ（ターゲット理解）、言い切りの一文を枠で囲み、しおりの立ち絵が枠からはみ出す（写真の人の代わり）
+
+/** 流れる帯（ababai の「YES!」の帯）。動きを止める設定では止まる */
+function Ticker({ words, tone = "" }: { words: string[]; tone?: string }) {
+  const line = words.map((w) => (
+    <span key={w}>
+      {w}
+      <i aria-hidden>／</i>
+    </span>
+  ));
+  return (
+    <div className={`ticker ${tone}`} aria-label={words.join("。")}>
+      <div className="tk-in" aria-hidden>
+        <p>{line}</p>
+        <p>{line}</p>
+      </div>
+    </div>
+  );
+}
+
+const VOICES = [
+  "ブログは、3回で止まった",
+  "何を書けばいいか、わからない",
+  "うちの仕事は普通。書くことがない",
+  "AIO？ 正直よくわからない",
+  "問い合わせは、ほぼ紹介だけ",
+];
 
 function Problem() {
   return (
@@ -301,9 +337,25 @@ function Problem() {
         <h2>
           <span className="nw">腕はいいのに、</span>
           <span className="nw">ホームページは</span>
-          <span className="nw">「設備一覧」だけ。</span>
+          <span className="nw">「<em className="hl">設備一覧</em>」だけ。</span>
         </h2>
-        <p className="one">発注する人は、AIにも相談する時代。AIに見つけてもらう工夫が<span className="nw">「AIO（エーアイオー）」</span>です。</p>
+        <div className="voices">
+          <p className="vh">こんな声、ありませんか？</p>
+          <ul>
+            {VOICES.map((v) => (
+              <li key={v} className="maru">
+                「{v}」
+              </li>
+            ))}
+          </ul>
+          <div className="v-shi">
+            <Image className="cut" src="/guide/shiori-think.webp" alt="案内役のしおり" width={186} height={400} />
+            <p className="maru">
+              <small>案内役・しおり</small>
+              どれも、よく聞くお話です。
+            </p>
+          </div>
+        </div>
         <div className="pgrid">
           <figure className="pph">
             <div className="pimg screen">
@@ -318,47 +370,28 @@ function Problem() {
               </div>
             </div>
             </div>
-            <figcaption>画面はイメージです。<span className="nw">AIからの紹介は約束できません。</span></figcaption>
+            <figcaption>画面は目指す姿のイメージです。<span className="nw">AIからの紹介は約束できません。</span></figcaption>
           </figure>
-          <div className="eq" aria-label="設備の一覧に、仕事の工夫を書き添えると、相談しやすくなる">
-            <div className="card bad">
-              <h3>いまのホームページ</h3>
-              <div className="tags">
-                <span>高精度</span>
-                <span>短納期</span>
-                <span>最新設備</span>
-              </div>
-            </div>
-            <span className="op" aria-hidden>
-              ＋
-            </span>
-            <div className="eq-shi">
-              <Image src="/guide/shiori-point.webp" alt="案内役のしおり" width={140} height={140} />
-              <p className="maru">
-                <small>案内役・しおり</small>
-                足す工夫は、私がいっしょに聞き出します。答えるだけで大丈夫。
-              </p>
-            </div>
-            <div className="card good">
-              <h3>仕事の工夫の記事</h3>
-              <ul>
-                <li>1mmのゆがみを抑える治具</li>
-                <li>試作は1個から20個まで</li>
-                <li>図面なしでも相談可</li>
-              </ul>
-            </div>
-            <span className="op" aria-hidden>
-              ＝
-            </span>
-            <div className="think">
-              <span className="who" aria-hidden><IconPerson /></span>
-              <p>
-                <small>発注する人の心の声</small>
-                <span className="maru">「ここなら相談できそう」</span>
-              </p>
-            </div>
-            <small className="eqnote">イメージです。相談を約束するものではありません。</small>
+          <div className="ptx">
+            <p className="big maru">
+              <span className="nw">発注する人は、</span>
+              <span className="nw">AIにも相談する時代。</span>
+            </p>
+            <p className="one">
+              AIに見つけてもらい、人に選んでもらう工夫が<span className="nw">「AIO（エーアイオー）」</span>です。
+            </p>
           </div>
+        </div>
+        <div className="frame">
+          <p>
+            <span className="nw">ホームページは、</span>
+            <span className="nw">設備のカタログではありません。</span>
+            <br />
+            <span className="nw">発注する人が</span>
+            <span className="nw"><b className="fill">「ここに頼めるか」</b></span>
+            <span className="nw">を判断する場所です。</span>
+          </p>
+          <Image className="cut" src="/guide/shiori-point.webp" alt="" width={230} height={400} />
         </div>
       </Reveal>
     </section>
@@ -369,6 +402,7 @@ function Problem() {
 
 function Affinity() {
   return (
+    <>
     <section className="s split" id="affinity">
       <figure className="sph">
         <Image src="/welcome/kv-office.webp" alt="町工場の事務所の打ち合わせ机で、作業着の社長が削った部品を手に笑いながら話し、聞き手も笑っている。ガラスの向こうに工作機械（写真はイメージ）" fill sizes="(max-width: 900px) 100vw, 50vw" />
@@ -391,6 +425,56 @@ function Affinity() {
             <small className="who">案内役・しおり</small>だから、AIの私が聞きます。答えをもとに、下書きを作ります。
           </div>
         </div>
+      </Reveal>
+    </section>
+    <Ordinary />
+    </>
+  );
+}
+
+const ORDINARY = [
+  { boss: "特別なことは、何もしてないよ", shiori: "その「いつもの段取り」こそ、発注する人が知りたいことです" },
+  { boss: "1個から受けるのは、普通でしょ", shiori: "「1個から」は、探している人には大事な条件です" },
+  { boss: "測るのは、毎回やってるだけ", shiori: "何で、どこまで測るか。それが安心の材料になります" },
+];
+
+/** 「ふつう」が頼む理由になる、を社長としおりのやりとりで見せる（ababai の黄色い図の帯） */
+function Ordinary() {
+  return (
+    <section className="ordinary" id="ordinary">
+      <Reveal>
+        <h2>
+          <span className="nw">その「<em className="hl2">ふつう</em>」が、</span>
+          <span className="nw">頼む理由になります。</span>
+        </h2>
+        <ol className="talks">
+          {ORDINARY.map((t) => (
+            <li key={t.boss}>
+              <p className="boss">
+                <span className="who" aria-hidden><IconPerson /></span>
+                <span className="b maru">
+                  <small>社長</small>「{t.boss}」
+                </span>
+              </p>
+              <p className="shi">
+                <span className="b maru">
+                  <small>しおり</small>
+                  {t.shiori}
+                </span>
+                <Image src="/guide/shiori-idea.webp" alt="" width={209} height={400} />
+              </p>
+            </li>
+          ))}
+        </ol>
+        <div className="aha">
+          <span className="who" aria-hidden><IconPerson /></span>
+          <p className="maru">
+            <small>社長</small>
+            <b>「……それなら、話せるな」</b>
+          </p>
+          <Image className="cut" src="/guide/shiori-welldone.webp" alt="うなずく案内役のしおり" width={173} height={400} />
+        </div>
+        <p className="note">やりとりはイメージです。</p>
       </Reveal>
     </section>
   );
@@ -429,72 +513,84 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
       <section className="s white" id="how">
         <Reveal>
           <Eyebrow n="03" text="解決のしかた" />
-          <h2>書かない。答えるだけ。</h2>
-          <p className="one">AIが下書き。確認と掲載は御社で。</p>
-          <div className="steps">
-            <div className="step">
-              <div className="ill" aria-hidden>
-                <div className="qa">
-                  <p className="qq maru">何個から受けていますか？</p>
-                  <p className="qr">
-                    <span className="mic"><IconMic /></span>
-                    <span className="wave"><i /><i /><i /><i /><i /><i /><i /></span>
-                  </p>
-                  <p className="qt">1個から。試作なら図面なしでも…</p>
-                </div>
-              </div>
-              <span className="no">1</span>
-              <span className="role">社長・担当者</span>
-              <h3>質問に答える</h3>
-              <p>声でも、文字でも。</p>
-            </div>
-            <div className="step">
-              <div className="ill" aria-hidden>
-                <div className="doc">
-                  <b />
-                  <i />
-                  <i />
-                  <i className="s" />
-                  <div className="grid13">
-                    {Array.from({ length: CHECKS }, (_, i) => (
-                      <i key={i} style={{ animationDelay: `${i * 0.15}s` }} />
-                    ))}
-                  </div>
-                </div>
-              </div>
-              <span className="no">2</span>
-              <span className="role ai">AI</span>
-              <h3>下書きにまとめる</h3>
-              <p>AIが{CHECKS}項目で伝わりやすさを確認。事実は御社で確認。</p>
-            </div>
-            <div className="step">
-              <div className="ill" aria-hidden>
-                <div className="site">
-                  <div className="tb">
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                  <div className="bd">
-                    <i className="new" />
-                    <i />
-                    <i style={{ width: "70%" }} />
-                    <i />
-                  </div>
-                </div>
-              </div>
-              <span className="no">3</span>
-              <span className="role">社長・担当者</span>
-              <h3>確かめて、載せる</h3>
-              <p>内容を確かめ、御社でホームページに掲載。載せ方は手順で案内します。</p>
-            </div>
-          </div>
+          <h2>
+            <span className="nw">書かない。</span>
+            <span className="nw"><em className="hl">答えるだけ。</em></span>
+          </h2>
+          <p className="one">記事の下書きづくりで社長がやるのは、答えることと、最後に確かめること。掲載は御社で、やり方は手順でご案内します。</p>
         </Reveal>
+        <div className="points">
+          <Point no="01" img="/guide/shiori-ask.webp" w={193} title={<>文章は書かない。<br /><em>しおりの質問に、答えるだけ。</em></>}
+            ill={
+              <div className="qa">
+                <p className="qq maru">何個から受けていますか？</p>
+                <p className="qr">
+                  <span className="mic"><IconMic /></span>
+                  <span className="wave"><i /><i /><i /><i /><i /><i /><i /></span>
+                </p>
+                <p className="qt">1個から。試作なら図面なしでも…</p>
+              </div>
+            }>
+            <p>1問ずつ、「なぜ聞くのか」を添えて聞きます。声でも、文字でも答えられます。</p>
+            <p className="who-does"><span className="rd"><span className="role">社長・担当者</span>答える</span></p>
+          </Point>
+          <Point no="02" img="/guide/shiori-point.webp" w={230} flip title={<>設備の一覧に、<br /><em>「仕事の工夫」を足す。</em></>}
+            ill={
+              <div className="eq" aria-label="設備の一覧に、仕事の工夫を書き添えると、相談しやすくなる">
+                <div className="card bad">
+                  <h3>いまのホームページ</h3>
+                  <div className="tags">
+                    <span>高精度</span>
+                    <span>短納期</span>
+                    <span>最新設備</span>
+                  </div>
+                </div>
+                <span className="op" aria-hidden>＋</span>
+                <div className="card good">
+                  <h3>仕事の工夫の記事</h3>
+                  <ul>
+                    <li>1mmのゆがみを抑える治具</li>
+                    <li>試作は1個から20個まで</li>
+                    <li>図面なしでも相談可</li>
+                  </ul>
+                </div>
+                <span className="op" aria-hidden>＝</span>
+                <div className="think">
+                  <span className="who" aria-hidden><IconPerson /></span>
+                  <p>
+                    <small>発注する人の心の声</small>
+                    <span className="maru">「ここなら相談できそう」</span>
+                  </p>
+                </div>
+                <small className="eqnote">目指す姿のイメージです。相談を約束するものではありません。</small>
+              </div>
+            }>
+            <p>業種に合った質問を、AIOえらばれ帳独自の製造業データベースから選んで聞き出します。</p>
+            <p className="who-does"><span className="rd"><span className="role">しおり</span>聞き出す</span></p>
+          </Point>
+          <Point no="03" img="/guide/shiori-welldone.webp" w={173} title={<>AIが下書き。<br /><em>確かめて載せるのは御社。</em></>}
+            ill={
+              <div className="doc">
+                <b />
+                <i />
+                <i />
+                <i className="s" />
+                <div className="grid13">
+                  {Array.from({ length: CHECKS }, (_, i) => (
+                    <i key={i} style={{ animationDelay: `${i * 0.15}s` }} />
+                  ))}
+                </div>
+              </div>
+            }>
+            <p>AIが{CHECKS}項目で伝わりやすさを確かめ、いまの点数と直すヒントを出します。事実は御社で確認し、ホームページに掲載。載せ方は手順で案内します。</p>
+            <p className="who-does"><span className="rd"><span className="role ai">AI</span>下書き・確認</span><span className="rd"><span className="role">社長・担当者</span>確かめて掲載</span></p>
+          </Point>
+        </div>
       </section>
 
       <section className="s dark" id="proof">
         <Reveal>
-          <h2 className="pr-h">製造業の「何を聞くか」が、そろっている。</h2>
+          <h2 className="pr-h"><span className="nw">製造業の</span><span className="nw">「何を聞くか」が、</span><span className="nw">そろっている。</span></h2>
           <div className="stats" ref={statRef}>
             <div className="stat">
               <CountUp to={total} suffix="項目" run={statIn} />
@@ -526,7 +622,7 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             </div>
           </div>
           <div className="midcta">
-            <Link className="btn big light" href={TRY_HREF}>
+            <Link className="btn big onai" href={TRY_HREF}>
               <span className="nw">1問答えて、</span>
               <span className="nw">記事の書き出しを見る</span>
               <i className="arw" aria-hidden>→</i>
@@ -538,6 +634,28 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
         </Reveal>
       </section>
     </>
+  );
+}
+
+/** POINT 01〜03（ababai の POINT の段）：左に図＋しおりの立ち絵、右に二色の見出し。交互に左右を入れ替える */
+function Point({ no, img, w, title, ill, flip = false, children }: { no: string; img: string; w: number; title: React.ReactNode; ill: React.ReactNode; flip?: boolean; children: React.ReactNode }) {
+  const [ref, seen] = useInView<HTMLDivElement>(0.15);
+  return (
+    <div ref={ref} className={`point reveal ${seen ? "in" : ""} ${flip ? "flip" : ""}`}>
+      <div className="wrap pt-in">
+        <div className="pt-ill">
+          <div className="ill">{ill}</div>
+          <Image className="cut" src={img} alt="" width={w} height={400} />
+        </div>
+        <div className="pt-tx">
+          <p className="pt-no">
+            POINT<b>{no}</b>
+          </p>
+          <h3>{title}</h3>
+          {children}
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -562,7 +680,7 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
 まずは、登録なし・無料で試せます。
         </h2>
         <div id="try" ref={tryRef}>
-          <p className="pick">どちらか選んで試せます</p>
+          <p className="pick">まずは記事を試す。いまのホームページが気になる方は点検を。</p>
           <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 8 }}>
             <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
               記事の書き出し
@@ -886,12 +1004,14 @@ function faqJsonLd() {
 
 function FinalCall({ onCheck }: { onCheck: () => void }) {
   return (
+    <>
+    <Ticker tone="dark" words={["うまく話せなくても大丈夫", "最近の工夫を、ひとつだけ", "登録なし・無料", "メールアドレスも電話番号もいりません"]} />
     <section className="final">
       <div className="wrap fin-in">
         <div>
-        <Eyebrow n="06" text="まずは1問" light />
+        <Eyebrow n="06" text="まずは1問" />
         <div className="fin-say">
-          <Image src="/guide/shiori-cheer.webp" alt="案内役のしおり" width={140} height={140} />
+          <Image src="/guide/shiori-cheer.webp" alt="案内役のしおり" width={239} height={400} />
           <p className="say maru">うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。</p>
         </div>
         <h2>
@@ -900,7 +1020,7 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
           <span className="nw">どんな記事になるか。</span>
         </h2>
         <div className="ctas">
-          <Link className="btn big light" href={TRY_HREF}>
+          <Link className="btn big" href={TRY_HREF}>
             <span className="nw">1問答えて、</span>
             <span className="nw">記事の書き出しを見る</span>
             <i className="arw" aria-hidden>→</i>
@@ -924,5 +1044,6 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
         </div>
       </div>
     </section>
+    </>
   );
 }
