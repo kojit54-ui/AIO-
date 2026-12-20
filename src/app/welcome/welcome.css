@@ -533,3 +533,220 @@
 .lp .bad .tags span{border:0;border-radius:0;padding:0;font-size:15px}
 .lp .bad .tags span::before{content:"・"}
 .lp .eq-shi p{text-wrap:pretty}
+
+/* 2026-12-20 田村さん「ababai.co.jp/business のメリハリ。ターゲットをすごく理解している感じ。写真は出せないけど、しおりで同じように見せて」
+ * → 学んだ型：①色の面を大きく切り替える（白→黄の帯→白→藍）②流れる帯 ③言い切りを枠で囲む ④人の立ち絵が枠からはみ出す
+ *   ⑤お客様の本音を吹き出しで並べる ⑥POINT 01〜03 で図と文を左右交互 ⑦大事な言葉に蛍光ペン。
+ *   人の写真の代わりはしおりの立ち絵（表情を段ごとに変える）。押せない物はボタンの形にしない（青は押す所だけ） */
+.lp{--hl:#ffe17a;--yellow:#ffdc5c}
+.lp em{font-style:normal}
+.lp .hl,.lp .hl2{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 .06em}
+.lp .ordinary .hl2{background:linear-gradient(transparent 58%,#fff 58%,#fff 92%,transparent 92%)}
+
+/* 吹き出しの札（ababai の「〇〇NO.1！」の札の形。中身は対象だけ） */
+.lp .tag-say{position:relative;display:inline-block;background:var(--deep);color:#fff;font-weight:700;font-size:14px;letter-spacing:.06em;border-radius:8px;padding:6px 16px;margin-bottom:6px}
+.lp .tag-say::after{content:"";position:absolute;left:22px;bottom:-8px;border:8px solid transparent;border-bottom:0;border-top-color:var(--deep)}
+
+/* しおりの立ち絵が、カードの上にはみ出す */
+.lp .flow{overflow:visible}
+.lp .flow-top{align-items:flex-end}
+.lp .flow-top .cut{width:auto;height:120px;margin:-64px 0 -22px -6px;object-fit:contain;object-position:top}
+
+/* 流れる帯 */
+.lp .ticker{background:var(--yellow);color:var(--deep);overflow:hidden;white-space:nowrap;border-block:2px solid var(--deep)}
+.lp .ticker.dark{background:var(--deep);color:var(--hl);border-color:var(--deep)}
+.lp .tk-in{display:flex;width:max-content;animation:lp-tk 38s linear infinite}
+.lp .tk-in p{display:flex;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:17px;letter-spacing:.06em;padding:9px 0}
+.lp .tk-in span{padding-right:22px}
+.lp .tk-in i{font-style:normal;padding-left:22px;opacity:.5}
+@keyframes lp-tk{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.lp .tk-in{animation:none}}
+
+/* 01 社長の本音：吹き出しを並べ、しおりがうなずく */
+.lp .voices{position:relative;margin-top:44px;border-radius:28px;padding:36px 40px 40px;background:var(--sky2) radial-gradient(#cddcef 1.2px,transparent 1.3px) 0 0/16px 16px}
+.lp .vh{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.1em;color:var(--mute)}
+.lp .voices ul{list-style:none;margin:16px 0 0;padding:0 220px 0 0;display:flex;flex-wrap:wrap;gap:14px 16px}
+.lp .voices li{position:relative;background:#fff;border-radius:18px;padding:10px 18px;font-weight:700;font-size:clamp(15px,1.4vw,18px);color:var(--sumi);line-height:1.5}
+.lp .voices li::after{content:"";position:absolute;left:20px;bottom:-7px;border:8px solid transparent;border-bottom:0;border-top-color:#fff}
+.lp .voices li:nth-child(2n){transform:rotate(1.2deg)}
+.lp .voices li:nth-child(2n+1){transform:rotate(-1deg)}
+.lp .v-shi{position:absolute;right:28px;bottom:0;display:flex;align-items:flex-end;gap:8px}
+.lp .v-shi .cut{width:auto;height:200px}
+.lp .v-shi p{position:absolute;right:120px;top:-8px;width:170px;background:var(--egg);border-radius:16px 16px 4px 16px;padding:8px 12px;font-weight:700;font-size:14px;line-height:1.55;color:var(--deep)}
+.lp .v-shi small{display:block;font-size:11px;font-weight:500;color:var(--mute)}
+.lp .ptx .big{font-weight:900;font-size:clamp(24px,2.6vw,34px);line-height:1.45;color:var(--deep)}
+.lp .ptx .one{margin-top:16px}
+.lp .pgrid{align-items:center}
+
+/* 言い切りの一文を枠で囲み、しおりが枠からはみ出す */
+.lp .frame{position:relative;margin-top:72px;border:3px solid var(--deep);border-radius:28px;background:#fff;padding:34px 230px 34px 44px}
+.lp .frame p{font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:clamp(19px,2vw,26px);line-height:1.7;color:var(--deep)}
+.lp .frame .fill{background:var(--hl);border-radius:6px;padding:0 6px;font-weight:900}
+.lp .frame .cut{position:absolute;right:36px;bottom:0;width:auto;height:230px}
+
+/* 「ふつう」が頼む理由：黄色の帯で、社長としおりのやりとり */
+.lp .ordinary{background:var(--yellow);padding:104px 0 96px}
+.lp .ordinary h2{font-size:clamp(28px,3.3vw,44px);color:var(--deep);text-align:center}
+.lp .talks{list-style:none;margin:48px auto 0;padding:0;max-width:960px;display:grid;gap:22px}
+.lp .talks li{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+.lp .talks .boss,.lp .talks .shi{display:flex;align-items:center;gap:10px}
+.lp .talks .shi{justify-content:flex-end}
+.lp .talks .b{position:relative;background:#fff;border-radius:18px;padding:12px 18px;font-weight:700;font-size:16px;line-height:1.6;color:var(--sumi)}
+.lp .talks .shi .b{background:var(--deep);color:#fff}
+.lp .talks small{display:block;font-size:11px;font-weight:500;opacity:.7}
+.lp .talks .who{flex:none;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--mute);display:grid;place-items:center}
+.lp .talks .who svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.lp .talks .shi img{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 4%;background:#fff;border:2px solid #fff}
+.lp .aha{display:flex;align-items:flex-end;justify-content:center;gap:4px;margin-top:40px}
+.lp .aha .cut{width:auto;height:170px}
+.lp .aha p{margin-bottom:56px;background:#fff;border-radius:22px 22px 22px 4px;padding:12px 22px;color:var(--deep)}
+.lp .aha small{display:block;font-size:11px;color:var(--mute)}
+.lp .aha b{font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:clamp(20px,2.2vw,26px)}
+.lp .aha + .note{text-align:center;font-size:12px;color:#5a4a12;margin-top:8px}
+
+/* POINT 01〜03：図＋しおりと、二色の見出し。左右を交互に、面の色も交互に */
+.lp section#how{padding-bottom:40px}
+.lp .points{margin-top:48px}
+.lp .point{padding:56px 0}
+.lp .point:nth-child(2){background:var(--sky2)}
+.lp .pt-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.lp .point.flip .pt-ill{order:2}
+.lp .pt-ill{position:relative;padding:0 0 0 90px}
+.lp .point.flip .pt-ill{padding:0 90px 0 0}
+.lp .pt-ill .ill{aspect-ratio:auto;min-height:300px;margin:0;padding:32px 28px;background:#fff;border:2px solid var(--line)}
+.lp .point:nth-child(2) .pt-ill .ill{border-color:#d3e2f3}
+.lp .pt-ill .cut{position:absolute;left:-6px;bottom:-56px;width:auto;height:240px;z-index:1}
+.lp .point.flip .pt-ill .cut{left:auto;right:-6px}
+.lp .pt-ill .qa{width:88%}
+.lp .pt-ill .eq{width:100%}
+.lp .pt-ill .doc{width:72%}
+.lp .pt-tx{border-left:4px solid var(--deep);padding-left:28px}
+.lp .pt-no{font-family:var(--font-barlow),sans-serif;font-weight:600;font-size:15px;letter-spacing:.14em;color:var(--ai);display:flex;align-items:baseline;gap:8px}
+.lp .pt-no b{font-size:56px;line-height:1;color:var(--brass);letter-spacing:0}
+.lp .pt-tx h3{margin-top:10px;font-size:clamp(23px,2.4vw,32px);line-height:1.5;color:var(--deep);font-weight:900}
+.lp .pt-tx h3 em{background:linear-gradient(transparent 60%,var(--hl) 60%,var(--hl) 94%,transparent 94%)}
+.lp .pt-tx p{margin-top:18px;font-size:16.5px;color:var(--sumi)}
+.lp .pt-tx .who-does{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-weight:700;font-size:14px;color:var(--mute)}
+.lp .pt-tx .who-does .role{margin-right:2px}
+.lp .pt-tx .who-does .role + .role,.lp .pt-tx .who-does .role ~ .role{margin-left:10px}
+
+/* 06 最後：黄色の面に、しおりの立ち絵 */
+.lp .final{background:var(--yellow);color:var(--deep);padding:112px 0}
+.lp .final h2{color:var(--deep)}
+.lp .final .tlink{color:var(--deep)}
+.lp .final .fin-meta{color:#5a4a12}
+.lp .fin-say{align-items:flex-end;gap:6px}
+.lp .fin-say img{width:auto;height:150px}
+.lp .fin-say .say{margin-bottom:40px;border-radius:18px 18px 18px 4px}
+.lp .fin-ill{background:#fff;border:2px solid var(--deep)}
+.lp .fin-ill .qq{background:var(--sky2)}
+.lp .fin-ill .qt{background:var(--sky2)}
+.lp .fin-ill .qd{background:var(--egg)}
+
+@media(max-width:900px){
+ .lp .voices{padding:24px 18px 0}
+ .lp .voices ul{padding:0;gap:12px 10px}
+ .lp .voices li{font-size:14.5px;padding:8px 14px}
+ .lp .v-shi{position:relative;right:auto;justify-content:flex-end;margin-top:8px}
+ .lp .v-shi .cut{height:150px}
+ .lp .v-shi p{position:static;width:auto;margin-bottom:60px}
+ .lp .frame{margin-top:56px;padding:24px 20px 150px}
+ .lp .frame .cut{right:50%;transform:translateX(50%);height:150px}
+ .lp .ordinary{padding:72px 0}
+ .lp .talks li{grid-template-columns:1fr;gap:8px}
+ .lp .talks .shi{padding-left:28px}
+ .lp .talks .b{font-size:14.5px}
+ .lp .aha .cut{height:130px}
+ .lp .aha p{margin-bottom:40px}
+ .lp .point{padding:40px 0 48px}
+ .lp .pt-in{grid-template-columns:1fr;gap:28px}
+ .lp .point.flip .pt-ill{order:0}
+ .lp .pt-ill,.lp .point.flip .pt-ill{padding:0 0 0 64px}
+ .lp .point.flip .pt-ill .cut{left:-10px;right:auto}
+ .lp .pt-ill .cut{height:170px;left:-10px;bottom:-36px}
+ .lp .pt-ill .ill{min-height:220px;padding:22px 16px}
+ .lp .pt-ill .qa,.lp .pt-ill .doc{width:100%}
+ .lp .pt-tx{padding-left:18px}
+ .lp .pt-no b{font-size:44px}
+ .lp .final{padding:80px 0}
+ .lp .fin-say img{height:110px}
+ .lp .fin-say .say{margin-bottom:28px}
+ .lp .flow-top .cut{height:96px;margin-top:-50px}
+}
+.lp .final .eb{background:#fff}
+.lp .pt-ill .ill{background:var(--sky2);border:0}
+.lp .point:nth-child(2) .pt-ill .ill{background:#fff}
+.lp section.split{background:var(--sky2)}
+.lp .ordinary .hl2{background:linear-gradient(transparent 70%,#fff 70%,#fff 90%,transparent 90%)}
+/* 採点 r43 の直し：押せない図に明るい青を使わない／スマホで立ち絵が注記に重ならない／社長の一言は社長の絵で */
+.lp .flow li:nth-child(1) .fi{border-color:var(--ai);color:var(--ai)}
+.lp .flow li:nth-child(1).on .fi{background:var(--ai);color:#fff}
+.lp .mini li:nth-child(1) .fi{background:var(--ai)}
+.lp .fin-ill .qr,.lp .pt-ill .qa .qr{background:var(--ai)}
+.lp .btn.onai{box-shadow:0 5px 0 #0f2a44;border:2px solid #fff}
+.lp .s .one,.lp .pt-tx p{color:#3d4851}
+.lp .aha{align-items:center;gap:12px}
+.lp .aha .who{flex:none;width:64px;height:64px;border-radius:50%;background:#fff;color:var(--mute);display:grid;place-items:center}
+.lp .aha .who svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.lp .aha p{margin-bottom:0;border-radius:22px 22px 22px 4px}
+.lp .aha .cut{align-self:flex-end;height:150px}
+@media(max-width:900px){
+ .lp .pt-ill,.lp .point.flip .pt-ill{display:flex;flex-direction:column-reverse;padding:0}
+ .lp .pt-ill .cut,.lp .point.flip .pt-ill .cut{position:relative;left:auto;right:auto;bottom:auto;align-self:flex-end;height:120px;margin:0 12px -6px 0}
+ .lp .frame .cut{right:-10px;transform:none;height:150px}
+ .lp .frame{padding-bottom:130px}
+ .lp .aha{gap:8px}
+ .lp .aha .who{width:48px;height:48px}
+ .lp .aha .cut{height:110px}
+}
+@media(max-width:760px){.lp .stats .stat:last-child{grid-column:1/-1}}
+/* 採点 r44 の直し */
+.lp .who-does .rd{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.lp .pt-tx .who-does .role ~ .role{margin-left:0}
+.lp .pt-tx .who-does{gap:8px 18px}
+.lp .flow b .aim{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:#7a5a10;background:var(--egg);border-radius:6px;padding:1px 8px;vertical-align:middle}
+.lp .flow-note{color:#3d4851}
+.lp .tab{color:var(--push)}
+.lp .tab[aria-selected=true],.lp .tab[aria-selected=true]:hover{background:var(--push);color:#fff}
+@media(max-width:900px){.lp .points{margin-top:0}.lp section#how{padding-bottom:16px}}
+/* 採点 r45 の直し */
+.lp .pts li{padding-left:1.4em;text-indent:-1.4em}
+@media(max-width:900px){
+ .lp .pt-ill .cut{-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent);margin-bottom:-18px}
+ .lp .flow-top .flow-say{display:none}
+ .lp .mini-note,.lp .flow-note,.lp .eqnote,.lp .pph figcaption{font-size:12.5px}
+ .lp .mini small{font-size:11px}
+}
+.lp .flow-open{display:none}
+@media(max-width:960px){
+ .lp .flow-open{display:inline-flex;align-items:center;gap:6px;margin-top:4px;border:0;background:none;padding:6px 0;font:inherit;font-weight:700;font-size:15px;color:var(--push);text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px}
+ .lp .flow-open::after{content:"↓";text-decoration:none}
+ .lp .flow.open .flow-open::after{content:"↑"}
+ .lp .flow:not(.open) ol{display:none}
+ .lp .flow:not(.open){padding-bottom:12px}
+}
+/* 採点 r47 の直し：押せない図は青い塗りの丸や帯を避ける／タブは選択中を藍、押す青は実行ボタンだけ */
+.lp .good li::before{background-color:#2fa36b}
+.lp .pt-ill .qa .qr,.lp .fin-ill .qr{background:#fff;border:2px dashed #b9c8da}
+.lp .pt-ill .qa .mic,.lp .fin-ill .mic{background:#e3ecf6;color:var(--ai)}
+.lp .pt-ill .qa .wave i,.lp .fin-ill .wave i{background:var(--ai)}
+.lp .tab{color:var(--push);border:1px solid #c9d7ee;margin:2px}
+.lp .tab[aria-selected=true],.lp .tab[aria-selected=true]:hover{background:var(--deep);color:#fff;border-color:var(--deep)}
+.lp .think p::before{display:none}
+.lp .sp-price{display:none}
+@media(max-width:960px){.lp .sp-price{display:block;width:100%;margin:-4px 0 0;font-size:13px;font-weight:700;color:var(--deep)}}
+@media(max-width:900px){.lp .pt-ill .cut{-webkit-mask-image:none;mask-image:none;margin-bottom:-2px;z-index:1}}
+/* 採点 r48 の直し：注記を読める濃さと大きさに／スマホのPOINTを短く */
+.lp .note{font-size:14px;color:#3d4851}
+.lp .dark .note{color:#dbe5ee;font-size:14px}
+.lp .flow-note,.lp .mini-note,.lp .eqnote,.lp .pph figcaption{font-size:13px;color:#3d4851}
+.lp .aha + .note{font-size:13px}
+.lp .tlink .nw{display:inline}
+@media(max-width:960px){.lp .tlink .nw{display:inline-block}}
+@media(max-width:900px){
+ .lp .pt-ill .ill{min-height:0;padding:18px 14px}
+ .lp .pt-ill .cut,.lp .point.flip .pt-ill .cut{height:100px}
+ .lp .point{padding:28px 0 36px}
+ .lp .pt-tx p{margin-top:12px}
+ .lp .pt-in{gap:20px}
+}
