@@ -928,3 +928,11 @@
 - 次の作業と担当：タムさんがリポジトリを作成 → CC が T0-2、T1-1 から着手
 
 ### 2026-12-22 CC（定期作業）製造業の知識表・週2回の収集。ブランチ claude/mfg-research-20261222。新しい角度6つ（断る仕事の書き方・外注先の評価表・問い合わせからFAQ・多様な雇用の発信・地元貢献の発信・海外の事例ページとRFQ）で423件を足し、国内15,207件・海外1,821件。推測の出典で数字を含む34件を外した。lint・型検査・テスト（638件）通過。候補の角度を使い切ったので、次の候補を6つ足した
+
+### 2026-12-23 CC（Claude、プロジェクトのスレッド「資料請求とメルマガを始める」）
+- ブランチ：claude/project-thread-egorji
+- 変更点：資料請求のページ /shiryo（フォーム・送信後にその場でPDF）、資料 /shiryo/document → public/shiryo/aio-erabare-guide.pdf（scripts/shiryo/make-pdf.mjs）、/api/leads（受付・資料のメール・運営への知らせ）、/api/leads/unsubscribe、/api/cron/lead-mail（ヒント3通と月2回のえらばれ便り、src/lib/leads/）、管理画面 /admin/leads、表 lead_requests と pg_cron（20261223090000_lead_requests.sql）、役割別テストの役 scripts/role-test/roles/shiryo.md
+- 確認結果：単体テスト・型検査・lint・ビルド通過。375px・1280pxで表示と送信後の画面を確認。3社採点（資料請求するお客様役）GPT 9.4→9.4→9.5、Gemini 7.8→9.5→9.7
+- 未完了：本番DBに 20261223090000_lead_requests.sql を流す（田村さんの返事が要る）。流したあと本番で1件請求してメールの届き方を確かめ、テスト行を消す
+- 次：入口ページのスレッドが /shiryo?from=welcome-… でリンクを足す（このPRのマージ待ち）
+

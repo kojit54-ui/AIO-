@@ -353,3 +353,10 @@ interface GenerationRun {
 
 - `org_contacts.next_contact_on`：次に連絡する日（任意、ふだん1週間後）。担当のトップでは、この日が来た会社を一番上に出す（src/lib/admin/callOrder.ts）
 - `org_contact_info`：会社ごとの担当者名（40字）・電話番号（30字）。読む・書くのはサーバー（/api/admin/contact-info・/api/admin/call-list）だけ。お客様の画面からは見えない
+
+## 資料請求（supabase/migrations/20261223090000_lead_requests.sql）
+
+- lead_requests：資料請求をくれた人。メールは小文字で1行（もう一度請求されたら会社名などを新しくし、request_count を足す）。company・name 必須、industry・employees（'1'|'2-9'|'10-29'|'30+'）・interest は任意。source は来たボタン（/shiryo?from=…、英数字と - _）
+- mail_opt_in：ヒントとえらばれ便りを受け取ることに同意したか。unsubscribed_at：止めた日時。step：送ったヒントの数（0〜3）。last_mailed_at・last_digest_on：同じ日に2通送らないため
+- 読み書きはサーバー（service role）だけ。anon・authenticated には権限なし。pg_cron の site-lead-mail（毎日 01:00 UTC）が /api/cron/lead-mail を呼ぶ
+
