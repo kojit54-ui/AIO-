@@ -10,6 +10,10 @@ export interface Mail {
   subject: string;
   text: string;
   html: string;
+  /** 返信の宛先（資料請求のメールは問い合わせ窓口へ） */
+  replyTo?: string;
+  /** List-Unsubscribe など */
+  headers?: Record<string, string>;
 }
 
 export function smtpConfig(env: Record<string, string | undefined> = process.env) {
@@ -25,7 +29,7 @@ export async function sendMail(mail: Mail, env: Record<string, string | undefine
   const c = smtpConfig(env);
   if (!c) return false;
   const transport = nodemailer.createTransport({ host: c.host, port: c.port, secure: c.port === 465, auth: { user: c.user, pass: c.pass } });
-  await transport.sendMail({ from: `しおり（${SERVICE_NAME}） <${c.from}>`, to: mail.to, subject: mail.subject, text: mail.text, html: mail.html });
+  await transport.sendMail({ from: `しおり（${SERVICE_NAME}） <${c.from}>`, to: mail.to, subject: mail.subject, text: mail.text, html: mail.html, replyTo: mail.replyTo, headers: mail.headers });
   return true;
 }
 

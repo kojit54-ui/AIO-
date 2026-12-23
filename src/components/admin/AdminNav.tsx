@@ -12,6 +12,7 @@ export const ADMIN_LINKS = [
   { href: "/admin/usage", label: "利用金額と利用頻度" },
   { href: "/admin/trial", label: "30秒でためす" },
   { href: "/admin/knowledge", label: "製造業の知識表" },
+  { href: "/admin/leads", label: "資料請求" },
   { href: "/admin/waitlist", label: "新規受付の案内" },
   { href: "/admin/billing", label: "お支払い" },
 ] as const;
