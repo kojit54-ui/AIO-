@@ -70,7 +70,7 @@ export function SiteHeader({ shiryoFrom }: { shiryoFrom?: string } = {}) {
           )}
         </div>
       </div>
-      <nav aria-label="ページの案内" className="mx-auto flex max-w-[1200px] justify-around gap-1 px-2 pb-2 md:hidden">
+      <nav aria-label="ページの案内" className={`mx-auto max-w-[1200px] justify-around gap-1 px-2 pb-2 md:hidden ${shiryoFrom ? "hidden" : "flex"}`}>
         {NAV.map((n) => (
           <Link key={n.href} href={n.href} className={`whitespace-nowrap rounded-full py-1 font-bold ${shiryoFrom ? "px-1.5 text-[13.5px]" : "px-2.5 text-sm"} ${current(n.href) ? "bg-[#eef3f9] text-indigo" : "text-sumi/80"}`}>
             {n.short}

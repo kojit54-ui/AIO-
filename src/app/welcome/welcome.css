@@ -936,3 +936,114 @@
  .lp .dock .btn2.sm small{font-size:11px}
  .lp .final{padding-bottom:96px}
 }
+
+/* ================= 2026-12-23 文字は5段だけ（3者合意・docs/DECISIONS.md） =================
+   XL 最初の画面の見出しだけ ／ L 段の見出し・料金 ／ M 見出し下の一言・カード見出し・ボタン ／ S 本文 ／ XS 図の注記
+   ここより下では、この5つ以外の大きさを作らない */
+.lp{--xl:50px;--l:36px;--m:21px;--s:17px;--xs:14px;font-size:var(--s)}
+@media(max-width:760px){.lp{--xl:32px;--l:26px;--m:18px;--s:16px;--xs:13px}}
+.lp h1{font-size:var(--xl)!important;font-weight:900;line-height:1.32;letter-spacing:.02em}
+.lp h2{font-size:var(--l)!important;font-weight:900;line-height:1.38}
+.lp h3,.lp .lead,.lp .h5-lead,.lp .pr-h,.lp .try-h,.lp .st-h,.lp .wait h3{font-size:var(--m)!important;font-weight:700;line-height:1.55}
+.lp .btn,.lp .btn.big{font-size:var(--m)}
+.lp .btn2{font-size:var(--s)}
+.lp .btn2 small,.lp .note,.lp figcaption,.lp .eqnote,.lp .fm-note,.lp .terms,.lp small{font-size:var(--xs)}
+.lp p,.lp li,.lp summary,.lp details p,.lp label{font-size:var(--s)}
+.lp .eb{font-size:var(--xs)}
+.lp .hl{background:none;padding:0}
+.lp .lead{margin-top:14px;color:var(--ai);max-width:40em}
+
+/* 最初の画面 */
+.lp .h5 .h5-tag{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:0 0 18px;font-size:var(--s);font-weight:700;color:var(--ai)}
+.lp .h5 .h5-tag b{display:inline-block;padding:2px 12px;border-radius:999px;background:var(--deep);color:#fff;font-size:var(--s)}
+.lp .h5 .hero-tx{max-width:600px}
+.lp .h5 h1{margin:0;color:var(--deep)}
+.lp .h5 .h5-lead{margin:20px 0 0;color:var(--sumi)}
+.lp .h5 .ctas{margin-top:28px}
+.lp .h5 .h5-under{flex-basis:100%;margin:4px 0 0;font-size:var(--s);font-weight:700;color:var(--ai)}
+.lp .h5 .btn2{min-height:64px}
+.lp .future.f1{align-self:center}
+.lp .future.f1 .phone ul li{opacity:1;transform:none}
+.lp .future.f1 .phone .m{font-size:var(--s)}
+.lp .future.f1 figcaption{font-size:var(--xs);color:#2f3a44}
+@media(min-width:961px){.lp .h5 .hero3-in{align-items:center}}
+@media(max-width:960px){.lp .future.f1{margin-top:28px}}
+
+/* 02 のやりとり1組 */
+.lp .talk1{display:grid;gap:12px;margin-top:22px}
+.lp .talk1 .boss,.lp .talk1 .shi{display:flex;align-items:flex-end;gap:10px;margin:0}
+.lp .talk1 .shi{justify-content:flex-end}
+.lp .talk1 .b{display:block;max-width:24em;padding:12px 16px;border-radius:16px;background:#fff;border:2px solid #d9e3ee;font-size:var(--s);line-height:1.6}
+.lp .talk1 .shi .b{background:var(--deep);border-color:var(--deep);color:#fff}
+.lp .talk1 .b small{display:block;font-size:var(--xs);opacity:.8}
+.lp .talk1 .shi img{width:56px;height:auto}
+.lp .talk1 .who{display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:50%;background:#eef3f9;color:var(--ai)}
+.lp .talk1 .who svg{width:22px;height:22px}
+
+/* 03 の3つ */
+.lp .steps-s{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.lp .steps-s>li{position:relative;display:grid;align-content:start;gap:10px;padding:26px 22px 22px;border:2px solid #d9e3ee;border-radius:20px;background:#fff}
+.lp .steps-s .sn{position:absolute;top:-16px;left:20px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--deep);color:#fff;font-weight:900;font-size:var(--s)}
+.lp .steps-s h3{margin:0;color:var(--deep)}
+.lp .steps-s .qa,.lp .steps-s .doc,.lp .steps-s .draft{min-height:104px}
+.lp .steps-s .draft{display:grid;align-content:center;gap:4px;padding:14px 16px;border-radius:14px;background:#fff6dc;font-weight:700;font-size:var(--s);line-height:1.6}
+.lp .steps-s .draft small{font-weight:400}
+.lp .steps-s .doc{position:relative;max-width:none}
+.lp .steps-s>li>p:not(.who-does){margin:0}
+@media(max-width:860px){.lp .steps-s{grid-template-columns:1fr;gap:28px}}
+
+/* 04 */
+.lp #price .try-h{margin:48px 0 4px}
+.lp .pcard .yen{font-size:48px}
+@media(max-width:760px){.lp .pcard .yen{font-size:40px}}
+.lp .pcard .yen small{font-size:var(--s)}
+.lp{--xl:48px}
+@media(max-width:760px){.lp{--xl:32px}}
+.lp .h5 .hero-tx{max-width:660px}
+@media(max-width:960px){.lp .hero3.h5 .future.f1{display:block}.lp .h5 .hero-tx{max-width:none}}
+@media(min-width:961px){.lp .h5 .hero3-in{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+.lp .h5 .btn.big{padding:16px 30px;white-space:nowrap;flex-wrap:nowrap}
+.lp .h5 .btn.big .nw{display:inline}
+@media(min-width:961px){.lp .hero3.h5 .btn2{min-width:190px;padding:8px 16px}.lp .btn2 small{white-space:nowrap}}
+@media(max-width:520px){.lp .h5 .btn.big{white-space:normal;flex-wrap:wrap;padding:14px 18px}}
+.lp .ph-top b{font-size:var(--s)}
+.lp .ph-top span,.lp .phone time{font-size:var(--xs)}
+@media(min-width:961px){.lp .h5 .hero3-in{grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:36px}.lp .hero3.h5 .btn2{min-width:168px}}
+/* 01 の図：PCは横一列 */
+.lp #problem .eq{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:14px;margin-top:32px;max-width:none}
+.lp #problem .eq .eqnote{grid-column:1/-1}
+.lp #problem .eq .card,.lp #problem .eq .think{height:100%;margin:0}
+.lp #problem .eq .op{font-size:var(--l);font-weight:900;color:var(--ai)}
+@media(max-width:860px){.lp #problem .eq{grid-template-columns:1fr;gap:8px}.lp #problem .eq .op{text-align:center;font-size:var(--m)}}
+/* 採点1回目の指摘 */
+.lp .pts li,.lp .fit li,.lp .inc li{font-weight:400}
+.lp .stats .stat b{font-size:var(--l)!important;font-weight:900}
+.lp .stats .stat>span{font-size:var(--s);color:#e8eef5}
+.lp #proof .note{color:#dfe7ef}
+.lp .pcard .yen{font-size:var(--l)}
+@media(max-width:760px){.lp .pcard .yen{font-size:var(--l)}}
+.lp .terms,.lp .terms span{font-size:var(--s);line-height:1.75;color:#fff}
+.lp .terms{gap:10px}
+.lp .eq .bad .tags span{color:#3f4a54}
+.lp .h5 .h5-tag{color:var(--deep)}
+.lp .steps-s .mic{background:var(--deep)}
+@media(max-width:960px){
+ .lp .h5 .hero3-in{gap:14px;padding-bottom:36px}
+ .lp .hero3.h5 .future.f1{margin-top:4px}
+ .lp .h5 .ctas{margin-top:20px}
+ .lp .split{display:flex;flex-direction:column}
+ .lp .split .sph{order:2}
+ .lp .split .stx{order:1}
+}
+@media(max-width:960px){.lp .future.f1 .phone{margin-top:8px}}
+@media(min-width:961px){.lp .future.f1 .phone{margin-top:0}}
+/* 採点2回目 */
+.lp .h5 .h5-under{color:var(--deep)}
+.lp .pcard .inc li,.lp .pcard .note,.lp .pcard .note.excl{font-size:var(--s)}
+.lp .steps3 li:first-child::after{display:none}
+@media(min-width:761px){.lp .steps3 ol{grid-template-columns:1fr 1fr 1.05fr;column-gap:14px}.lp .steps3 li:nth-child(2){margin-right:14px}.lp .steps3 li:nth-child(2)::after{right:-27px}}
+@media(max-width:760px){.lp .steps3 li:first-child{margin-bottom:-8px}}
+.lp .terms b{margin-top:10px}
+.lp .steps3 li::after{display:none!important}
+.lp .steps3 li.later{margin-left:14px}
+@media(max-width:760px){.lp .steps3 li.later{margin-left:0;margin-top:14px}}
