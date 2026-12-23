@@ -59,7 +59,7 @@ export function Welcome({ makers, asOf }: { makers: MfgShowcase; asOf: string })
 
   return (
     <>
-      <SiteHeader />
+      <SiteHeader shiryoFrom="welcome-header" />
       <div className="lp">
         <main>
           <Hero heroRef={heroRef} onCheck={openCheck} signedIn={signedIn} href={href} />
@@ -73,13 +73,35 @@ export function Welcome({ makers, asOf }: { makers: MfgShowcase; asOf: string })
           <FinalCall onCheck={openCheck} />
         </div>
         <div className={`dock ${dockHidden ? "hide" : ""}`}>
+          <Link className="btn2 sm" href={shiryoHref("dock")}>
+            資料（無料）<small>メールでお届け</small>
+          </Link>
           <Link className="btn" href={TRY_HREF}>
-            1問答えて、記事の書き出しを見る
+            <span className="nw">1問答えて、</span>
+            <span className="nw">記事の書き出しを見る</span>
           </Link>
         </div>
       </div>
       <SiteFooter />
     </>
+  );
+}
+
+/** 資料請求（/shiryo）へ。どこから来たかを数えるため from を付ける。2026-12-23 田村さん「資料請求もあってよい」 */
+function shiryoHref(place: string) {
+  return `/shiryo?from=welcome-${place}`;
+}
+
+/** 2つ目のボタン：資料をもらう（白地に青い枠。押せる物なので青） */
+function ShiryoBtn({ place, light = false }: { place: string; light?: boolean }) {
+  return (
+    <Link className={`btn2 ${light ? "light" : ""}`} href={shiryoHref(place)}>
+      <span className="b2-main">
+        <span className="nw">資料をもらう</span>
+        <span className="nw">（無料）</span>
+      </span>
+      <small>メールでお届け</small>
+    </Link>
   );
 }
 
@@ -161,17 +183,20 @@ function Hero({ heroRef, onCheck, signedIn, href }: { heroRef: React.RefObject<H
             </p>
             <p className="hero-note">掲載は御社で。載せ方は手順でご案内します。</p>
             <ul className="chips" aria-label="安心のポイント">
-              <li>登録なし・無料</li>
+              <li>体験は登録なし・無料</li>
               <li>声で答えてOK</li>
               <li>パソコンが苦手でも</li>
             </ul>
             <div className="ctas">
-              <Link className="btn big" href={TRY_HREF}>
-                <span className="nw">1問答えて、</span>
-                <span className="nw">記事の書き出しを見る</span>
-                <i className="arw" aria-hidden>→</i>
-              </Link>
-              <p className="try-note">無料体験では、自社の記事の書き出しを試せます</p>
+              <div className="pair">
+                <Link className="btn big" href={TRY_HREF}>
+                  <span className="nw">1問答えて、</span>
+                  <span className="nw">記事の書き出しを見る</span>
+                  <i className="arw" aria-hidden>→</i>
+                </Link>
+                <ShiryoBtn place="hero" />
+              </div>
+              <p className="try-note">無料体験（登録なし）では、自社の記事の書き出しを試せます。じっくり検討したい方は資料を。</p>
               <p className="sp-price">{isSignupOpen() ? "7日間の無料お試しあり。月額55,000円（税込）" : "体験は無料。有料版は月額55,000円（税込）・受付準備中"}</p>
               <a className="tlink" href="#try" onClick={onCheck}>
                 ホームページの情報を、AIが読み取れる状態か無料点検
@@ -692,11 +717,14 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             </div>
           </div>
           <div className="midcta">
-            <Link className="btn big onai" href={TRY_HREF}>
-              <span className="nw">1問答えて、</span>
-              <span className="nw">記事の書き出しを見る</span>
-              <i className="arw" aria-hidden>→</i>
-            </Link>
+            <div className="pair">
+              <Link className="btn big onai" href={TRY_HREF}>
+                <span className="nw">1問答えて、</span>
+                <span className="nw">記事の書き出しを見る</span>
+                <i className="arw" aria-hidden>→</i>
+              </Link>
+              <ShiryoBtn place="features" light />
+            </div>
             <a className="tlink" href="#try" onClick={onCheck}>
               ホームページの無料点検はこちら
             </a>
@@ -766,6 +794,29 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
             <CheckTool />
           </div>
         </div>
+        <div className="steps3" aria-label="お申し込みまでの流れ">
+          <h3 className="st-h">お申し込みまでの流れ</h3>
+          <p className="st-sub">いまできるのは、STEP 1と2。どちらからでも、片方だけでも大丈夫です。</p>
+          <ol>
+            <li>
+              <span className="st-n">STEP 1・いま</span>
+              <b>無料で試す</b>
+              <span>1問答えて、記事の書き出しを見る。登録なし・メール不要</span>
+              <Link className="st-go" href={TRY_HREF}>記事の書き出しを試す</Link>
+            </li>
+            <li>
+              <span className="st-n">STEP 2・いま（希望する方だけ）</span>
+              <b>資料で確かめる</b>
+              <span>進め方や料金を、資料でゆっくり。メールでお届けします</span>
+              <Link className="st-go" href={shiryoHref("steps")}>資料をもらう</Link>
+            </li>
+            <li className="later">
+              <span className="st-n">STEP 3・{open ? "いま" : "受付開始後"}</span>
+              <b>有料版を申し込む</b>
+              <span>{open ? "カードを登録して、有料版の7日間無料お試しから" : "カードを登録して、有料版の7日間無料お試しから。いまは受付準備中です"}</span>
+            </li>
+          </ol>
+        </div>
         <div className="pr">
           <div className="pcard">
             <div className="yen">
@@ -812,6 +863,11 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
                 </div>
               </>
             )}
+            <div className="w-shiryo">
+              <span>受付開始のお知らせとは別に、先に中身を確かめたい方は資料を。</span>
+              <ShiryoBtn place="price" light />
+              <Link className="tlink" href={TRY_HREF}>まずは記事の書き出しを試す（登録なし）</Link>
+            </div>
             <div className="terms">
               <span>いまの無料体験・点検・案内の登録：カード不要、<span className="nw">料金はかかりません</span></span>
               <b style={{ marginTop: 6 }}>{open ? "申し込む場合の条件" : "受付開始後に申し込む場合の条件"}</b>
@@ -1075,7 +1131,7 @@ function faqJsonLd() {
 function FinalCall({ onCheck }: { onCheck: () => void }) {
   return (
     <>
-    <Ticker tone="dark" words={["うまく話せなくても大丈夫", "最近の工夫を、ひとつだけ", "登録なし・無料", "メールアドレスも電話番号もいりません"]} />
+    <Ticker tone="dark" words={["うまく話せなくても大丈夫", "最近の工夫を、ひとつだけ", "記事の体験は登録なし・無料", "記事の体験は、メール・電話番号も不要"]} />
     <section className="final">
       <div className="wrap fin-in">
         <div>
@@ -1090,16 +1146,19 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
           <span className="nw">どんな記事になるか。</span>
         </h2>
         <div className="ctas">
-          <Link className="btn big" href={TRY_HREF}>
-            <span className="nw">1問答えて、</span>
-            <span className="nw">記事の書き出しを見る</span>
-            <i className="arw" aria-hidden>→</i>
-          </Link>
+          <div className="pair">
+            <Link className="btn big" href={TRY_HREF}>
+              <span className="nw">1問答えて、</span>
+              <span className="nw">記事の書き出しを見る</span>
+              <i className="arw" aria-hidden>→</i>
+            </Link>
+            <ShiryoBtn place="final" />
+          </div>
           <a className="tlink up" href="#try" onClick={onCheck}>
             ホームページを無料で点検
           </a>
         </div>
-        <p className="fin-meta">登録なし・無料。メールアドレスも電話番号もいりません。</p>
+        <p className="fin-meta">記事の体験は、登録なし・無料。メールアドレスも電話番号もいりません。</p>
         </div>
         <div className="fin-ill" aria-hidden>
           <div className="qa">
