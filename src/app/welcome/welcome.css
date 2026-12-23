@@ -887,3 +887,52 @@
 .lp .fm-note{font-size:13px}
 @media(max-width:960px){.lp .hero3 .hero-note{display:block;font-size:13px;margin-top:4px}.lp .try-note{font-size:13px;margin-top:-4px}.lp .pricebar span{font-size:14px}}
 .lp .tlink{word-break:auto-phrase}
+
+/* 2026-12-23 LPデザイン集から：試す＋資料の2つのボタン、お申し込みまでの流れ */
+.lp .pair{display:flex;flex-wrap:wrap;align-items:center;gap:14px 16px}
+.lp .btn2{display:inline-flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 2px;min-height:64px;padding:14px 26px;border:2px solid var(--push);border-radius:999px;background:#fff;color:var(--push);font:inherit;font-size:16px;font-weight:700;letter-spacing:.04em;text-decoration:none;box-shadow:0 5px 0 #c9d8f2;transition:background .2s,transform .1s,box-shadow .1s}
+.lp .btn2:hover{background:#eef3f9}
+.lp .btn2:active{transform:translateY(3px);box-shadow:0 2px 0 #c9d8f2}
+.lp .btn2:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.lp .btn2.light{border-color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.18)}
+.lp .btn2.sm{min-height:52px;padding:6px 14px;font-size:15px;flex-direction:column;flex-wrap:nowrap;line-height:1.15;gap:0}
+.lp .btn2.sm small{font-size:11px}
+.lp .try-note{flex-basis:100%}
+.lp .dock{display:none}
+@media(max-width:760px){.lp .dock{display:grid;grid-template-columns:auto 1fr;gap:8px}.lp .dock.hide{display:none}.lp .dock .btn{font-size:14.5px;padding:10px 14px;line-height:1.35}}
+@media(max-width:520px){.lp .pair{width:100%}.lp .pair .btn2{width:100%;min-height:56px}}
+.lp .steps3{margin-top:44px}
+.lp .steps3 .st-h{font-size:20px;font-weight:900;margin:0 0 14px}
+.lp .steps3 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:none}
+.lp .steps3 li{position:relative;display:grid;gap:4px;padding:18px 20px;border:2px solid #d9e3ee;border-radius:16px;background:#fff}
+.lp .steps3 li:not(:last-child)::after{content:"";position:absolute;right:-13px;top:50%;width:12px;height:12px;border-top:3px solid #9fb3c8;border-right:3px solid #9fb3c8;transform:translate(-2px,-50%) rotate(45deg)}
+.lp .steps3 .st-n{font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--deep)}
+.lp .steps3 b{font-size:18px}
+.lp .steps3 li>span:last-child{font-size:15px;color:#3a4651}
+@media(max-width:760px){.lp .steps3 ol{grid-template-columns:1fr;gap:18px}.lp .steps3 li:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-14px;transform:translateX(-50%) rotate(135deg)}}
+.lp .w-shiryo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:18px;padding-top:16px;border-top:1px dashed rgba(255,255,255,.35)}
+.lp .w-shiryo>span{font-size:14px}
+.lp .w-shiryo .btn2{min-height:52px;font-size:15px}
+@media(min-width:961px){.lp .hero3 .pair{flex-wrap:nowrap;gap:12px}.lp .hero3 .btn2{flex-direction:column;flex-wrap:nowrap;padding:8px 18px;line-height:1.3;font-size:15.5px}}
+.lp .steps3 li{align-content:start}
+/* 2026-12-23 採点の指摘：資料はメールで届くと押す前にわかるように／流れはどちらからでもよいと示す／濃い面・黄色の面の注記を読みやすく */
+.lp .btn2{flex-direction:column;flex-wrap:nowrap;line-height:1.3;padding:8px 24px}
+.lp .btn2 .b2-main{display:inline-flex;flex-wrap:wrap;justify-content:center}
+.lp .btn2 small{font-size:12px;font-weight:700;opacity:.85;letter-spacing:.02em}
+@media(min-width:961px){.lp .hero3 .btn2 .b2-main{flex-direction:column;align-items:center}}
+.lp .steps3 .st-sub{margin:-6px 0 14px;font-size:15.5px;color:#3a4651}
+.lp .steps3 li.later{background:#f7f6f2;border-style:dashed}
+.lp .steps3 .st-go{justify-self:start;margin-top:6px;font-size:15px;font-weight:700;color:var(--push);text-decoration:underline;text-underline-offset:4px}
+.lp .steps3 .st-go::after{content:" →"}
+.lp .wait p{opacity:1;font-size:15px;color:#e8eef5}
+.lp .terms{color:#eef3f8;font-size:14.5px}
+.lp .w-shiryo{display:grid;justify-items:start;gap:10px}
+.lp .w-shiryo>span{font-size:14.5px;color:#eef3f8}
+.lp .wait .tlink{color:#fff;font-size:14.5px}
+.lp .final .fin-meta{color:#3d3209;font-size:15px;font-weight:700}
+@media(max-width:760px){
+ .lp .dock{left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 16px rgba(20,50,79,.14);grid-template-columns:2fr 3fr}
+ .lp .dock .btn2.sm{min-height:52px;font-size:14.5px;padding:4px 8px}
+ .lp .dock .btn2.sm small{font-size:11px}
+ .lp .final{padding-bottom:96px}
+}

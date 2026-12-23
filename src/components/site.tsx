@@ -29,14 +29,17 @@ export function useStartLink() {
   return { signedIn, href };
 }
 
-export function SiteHeader() {
+/** shiryoFrom を渡したページ（入口ページ）だけ、上の帯に「資料をもらう」を出す。数えるため from を付けて /shiryo へ */
+export function SiteHeader({ shiryoFrom }: { shiryoFrom?: string } = {}) {
   const { signedIn, href } = useStartLink();
   const pathname = usePathname();
   const current = (h: string) => !h.includes("#") && (pathname === h || pathname.startsWith(`${h}/`));
   return (
-    <header className="sticky top-0 z-30 border-b border-[#e4e0d6] bg-white/92 backdrop-blur">
+    <header className={`${shiryoFrom ? "relative md:sticky" : "sticky"} top-0 z-30 border-b border-[#e4e0d6] bg-white/92 backdrop-blur`}>
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3 px-4 py-3 sm:px-8">
-        <Logo />
+        <div className={shiryoFrom ? "[&_img]:h-8 sm:[&_img]:h-10" : undefined}>
+          <Logo />
+        </div>
         <nav aria-label="ページの案内" className="hidden items-center gap-7 md:flex">
           {NAV.map((n) => (
             <Link key={n.href} href={n.href} aria-current={current(n.href) ? "page" : undefined} className={`text-[13.5px] font-bold tracking-wide underline-offset-[6px] hover:underline ${current(n.href) ? "text-indigo underline" : "text-sumi/80"}`}>
@@ -44,16 +47,40 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <Link href={href} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-brand px-5 text-sm font-bold tracking-wide text-white transition-colors hover:bg-brand-dark">
-          {signedIn ? "続きから" : "ログイン"}
-        </Link>
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          {shiryoFrom && (
+            <Link href={`/shiryo?from=${shiryoFrom}`} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border-2 border-[#2f6fdb] bg-white px-2.5 text-[13px] sm:px-4 sm:text-sm font-bold tracking-wide text-[#2f6fdb] transition-colors hover:bg-[#eef3f9]">
+              <span className="sm:hidden">資料（無料）</span>
+              <span className="hidden sm:inline">資料をもらう（無料）</span>
+            </Link>
+          )}
+          {shiryoFrom ? (
+            <>
+              <Link href={TRY_HREF} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-[#2f6fdb] px-3 text-[13px] font-bold tracking-wide text-white transition-colors hover:bg-[#2258b8] sm:px-5 sm:text-sm">
+                無料で試す
+              </Link>
+              <Link href={href} className="hidden whitespace-nowrap px-1 text-[13px] font-bold text-sumi/80 underline underline-offset-4 md:inline">
+                {signedIn ? "続きから" : "ログイン"}
+              </Link>
+            </>
+          ) : (
+            <Link href={href} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-brand px-5 text-sm font-bold tracking-wide text-white transition-colors hover:bg-brand-dark">
+              {signedIn ? "続きから" : "ログイン"}
+            </Link>
+          )}
+        </div>
       </div>
-      <nav aria-label="ページの案内" className="mx-auto flex max-w-[1200px] justify-around gap-1 px-3 pb-2 md:hidden">
+      <nav aria-label="ページの案内" className="mx-auto flex max-w-[1200px] justify-around gap-1 px-2 pb-2 md:hidden">
         {NAV.map((n) => (
-          <Link key={n.href} href={n.href} className={`whitespace-nowrap rounded-full px-2.5 py-1 text-sm font-bold ${current(n.href) ? "bg-[#eef3f9] text-indigo" : "text-sumi/80"}`}>
+          <Link key={n.href} href={n.href} className={`whitespace-nowrap rounded-full py-1 font-bold ${shiryoFrom ? "px-1.5 text-[13.5px]" : "px-2.5 text-sm"} ${current(n.href) ? "bg-[#eef3f9] text-indigo" : "text-sumi/80"}`}>
             {n.short}
           </Link>
         ))}
+        {shiryoFrom && (
+          <Link href={href} className="whitespace-nowrap rounded-full px-1.5 py-1 text-[13.5px] font-bold text-sumi/80 underline underline-offset-4">
+            {signedIn ? "続きから" : "ログイン"}
+          </Link>
+        )}
       </nav>
     </header>
   );
