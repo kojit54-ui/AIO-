@@ -147,7 +147,7 @@ function Hero({ heroRef, signedIn, href }: { heroRef: React.RefObject<HTMLElemen
         <div className="hero-tx">
           <p className="h5-tag">
             <b>製造業の社長へ</b>
-            <span className="nw">売上減・価格転嫁・紹介頼みで、お悩みなら</span>
+            <span className="mk"><span className="nw">売上減・価格転嫁・紹介頼みで、</span><span className="nw">お悩みなら</span></span>
           </p>
           <h1>
             <span className="nw">ホームページから、</span>
@@ -157,19 +157,26 @@ function Hero({ heroRef, signedIn, href }: { heroRef: React.RefObject<HTMLElemen
             <span className="nw">入ったら、最高ですよね。</span>
           </h1>
           <p className="h5-lead">
-            <span className="nw">案内役しおりに、声で答えるだけ。</span>
+            <span className="nw">AIの案内役しおりに、</span>
+            <span className="nw">声か文字で答えるだけ。</span>
             <span className="nw">技術記事の下書きができます。</span>
           </p>
           <div className="ctas">
-            <div className="pair">
-              <Link className="btn big" href={TRY_HREF}>
-                <span className="nw">1問答えて、</span>
-                <span className="nw">記事の書き出しを見る</span>
-                <i className="arw" aria-hidden>→</i>
-              </Link>
-              <ShiryoBtn place="hero" />
+            <div className="pair capd">
+              <div className="cta-c">
+                <span className="cap">登録なし・無料</span>
+                <Link className="btn big" href={TRY_HREF}>
+                  <span className="nw">1問答えて、</span>
+                  <span className="nw">記事の書き出しを見る</span>
+                  <i className="arw" aria-hidden>→</i>
+                </Link>
+              </div>
+              <div className="cta-c">
+                <span className="cap">進め方と料金を1冊に</span>
+                <ShiryoBtn place="hero" />
+              </div>
             </div>
-            <p className="h5-under">登録なし・無料。声で答えてもOK。</p>
+            <p className="h5-under">声で答えても、文字で打っても大丈夫です。</p>
             {signedIn && (
               <Link className="tlink" href={href}>
                 ログイン中です。続きから
@@ -184,24 +191,22 @@ function Hero({ heroRef, signedIn, href }: { heroRef: React.RefObject<HTMLElemen
 }
 
 // 2026-12-20 田村さん「ホームページからしっかり問い合わせが入ったら最高ですよね。最近売上が減ってきた、価格転嫁しづらくて利益が減ってきた…など悩みをいくつか。PASONAで。読ませる文字は大きく」
-const FUTURE_MAIL = "記事を読みました。20個の試作、相談できますか？";
+const FUTURE_MAIL = "薄い板の溶接、試作20個でも相談できますか？";
 
 /** 目指す毎日の一場面：現場にいるあいだに、スマホに相談が届く（架空の例。約束しない） */
 function FutureScene() {
   return (
     <figure className="future f1" aria-label="目指す姿のイメージ：社長が現場にいるあいだに、ホームページの記事を読んだ発注する人から相談が届く（架空の例）">
-      <div className="phone" aria-hidden>
-        <div className="ph-top">
-          <b>新しい相談</b>
-          <span>ホームページから</span>
-        </div>
-        <ul>
-          <li className="on">
+      <div className="mailw" aria-hidden>
+        <div className="mw-bar"><i /><i /><i /><span>受信トレイ（架空の例）</span></div>
+        <div className="mw-in">
+          <p className="mw-from">
             <span className="ic"><IconMail /></span>
-            <span className="m">{FUTURE_MAIL}</span>
-            <time>10:12</time>
-          </li>
-        </ul>
+            <span><b>ホームページのお問い合わせ</b><small>新しい相談・10:12</small></span>
+          </p>
+          <p className="mw-sub">{FUTURE_MAIL}</p>
+          <p className="mw-body">御社の記事を読んで、ご相談です。</p>
+        </div>
       </div>
       <div className="fu-shi">
         <Image className="cut" src="/guide/shiori-cheer.webp" alt="案内役のしおり" width={239} height={400} priority />
@@ -211,14 +216,42 @@ function FutureScene() {
   );
 }
 
+function IconDb() {
+  return (
+    <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8" /><path d="M4.5 5.5v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V5.5M4.5 12v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V12" /></svg>
+  );
+}
+function IconFactory() {
+  return (
+    <svg viewBox="0 0 24 24"><path d="M3 20.5V10l5 3V10l5 3V6.5h3v-3h3v17H3zM7 17h2M11.5 17h2M16 17h1.5" /></svg>
+  );
+}
+function IconRefresh() {
+  return (
+    <svg viewBox="0 0 24 24"><path d="M19.5 8.5A8 8 0 0 0 5 7M4.5 15.5A8 8 0 0 0 19 17M19.5 3.5v5h-5M4.5 20.5v-5h5" /></svg>
+  );
+}
+function IconEar() {
+  return (
+    <svg viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6M10 9.5a2 2 0 0 1 4 0" /></svg>
+  );
+}
+function IconQ() {
+  return <span className="qi" aria-hidden>Q</span>;
+}
+
+/** 実物の資料の表紙（1冊）。資料の案内のそばに置く */
+function Cover() {
+  return (
+    <figure className="cover" aria-hidden>
+      <Image src="/shiryo/cover.jpg" alt="" width={1123} height={794} sizes="260px" />
+    </figure>
+  );
+}
+
 function IconMic() {
   return (
     <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" /></svg>
-  );
-}
-function IconPerson() {
-  return (
-    <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8" /><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" /></svg>
   );
 }
 function IconMail() {
@@ -232,44 +265,52 @@ function Problem() {
   return (
     <section className="s white" id="problem">
       <Reveal>
-        <Eyebrow n="01" text="いま起きていること" />
+        <Eyebrow n="01" text="製造業のホームページで、よくあること" />
         <h2>
           <span className="nw">腕はいいのに、</span>
           <span className="nw">ホームページは</span>
-          <span className="nw">設備一覧だけ。</span>
+          <span className="nw"><em className="mk">設備一覧だけ。</em></span>
         </h2>
         <p className="lead">
           <span className="nw">設備の名前だけでは、</span>
           <span className="nw">頼める仕事が伝わりません。</span>
         </p>
-        <div className="eq" aria-label="設備の一覧に、仕事の工夫を書き添えると、相談しやすくなる">
-          <div className="card bad">
-            <h3>いまのホームページ</h3>
-            <div className="tags">
-              <span>高精度</span>
-              <span>短納期</span>
-              <span>最新設備</span>
+        <div className="ba" aria-label="設備の一覧だけのホームページに、仕事の工夫の記事を書き足すと、発注する人が相談しやすくなる">
+          <div className="bcard before">
+            <div className="bw-bar"><i /><i /><i /><span>example.co.jp/設備一覧</span></div>
+            <div className="bw-in">
+              <span className="btag"><i>BEFORE</i><b>いまのホームページ</b></span>
+              <dl>
+                <div><dt>マシニングセンタ</dt><dd>3台</dd></div>
+                <div><dt>レーザー溶接機</dt><dd>1台</dd></div>
+                <div><dt>プレスブレーキ</dt><dd>2台</dd></div>
+              </dl>
+              <p className="voice">発注する人「で、何を頼めるの？」</p>
             </div>
           </div>
-          <span className="op" aria-hidden>＋</span>
-          <div className="card good">
-            <h3>仕事の工夫の記事</h3>
-            <ul>
-              <li>1mmのゆがみを抑える治具</li>
-              <li>試作は1個から20個まで</li>
-              <li>図面なしでも相談可</li>
-            </ul>
+          <div className="bmid" aria-hidden>
+            <span>仕事の工夫を<br />書き足す</span>
+            <svg viewBox="0 0 48 24"><path d="M2 12h40M32 3l10 9-10 9" /></svg>
           </div>
-          <span className="op" aria-hidden>＝</span>
-          <div className="think">
-            <span className="who" aria-hidden><IconPerson /></span>
-            <p>
-              <small>発注する人の心の声</small>
-              <span className="maru">「ここなら相談できそう」</span>
-            </p>
+          <div className="bcard after">
+            <div className="bw-bar"><i /><i /><i /><span>example.co.jp/記事</span></div>
+            <div className="bw-in">
+              <span className="btag"><i>AFTER</i><b>記事を書き足したホームページ</b><small>架空の例</small></span>
+              <h3>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</h3>
+              <ul>
+                <li>ゆがみを抑える自社の治具</li>
+                <li>試作は1個から20個まで</li>
+                <li>図面なしでも相談可</li>
+              </ul>
+              <p className="voice ok"><small>発注する人の心の声</small>「ここなら相談できそう」</p>
+            </div>
           </div>
-          <small className="eqnote">目指す姿のイメージ（架空の例）です。相談を約束するものではありません。</small>
         </div>
+        <p className="ba-band">
+          <span className="nw">設備一覧は、そのまま。</span>
+          <span className="nw"><em className="mk">仕事の工夫を書き足す</em>だけです。</span>
+        </p>
+        <small className="eqnote">目指す姿のイメージ（架空の例）です。相談を約束するものではありません。</small>
       </Reveal>
     </section>
   );
@@ -282,29 +323,30 @@ function Affinity() {
     <section className="s split" id="affinity">
       <figure className="sph">
         <Image src="/welcome/kv-office.webp" alt="町工場の事務所の打ち合わせ机で、作業着の社長が削った部品を手に笑いながら話し、聞き手も笑っている。ガラスの向こうに工作機械（写真はイメージ）" fill sizes="(max-width: 900px) 100vw, 50vw" />
+        <figcaption className="sph-cap">写真は利用場面のイメージです。実際の聞き手は、AIの案内役しおりです。</figcaption>
       </figure>
       <Reveal className="stx">
-        <Eyebrow n="02" text="わかります" />
+        <Eyebrow n="02" text="忙しい社長へ" />
         <h2>
           <span className="nw">現場に出ながら、</span>
-          <span className="nw">記事は書けません。</span>
+          <span className="nw"><em className="mk">記事は書けません。</em></span>
         </h2>
         <p className="lead">だから、しおりが聞きます。書かなくて大丈夫です。</p>
-        <div className="talk1">
-          <p className="boss">
-            <span className="who" aria-hidden><IconPerson /></span>
-            <span className="b maru">
-              <small>社長</small>「特別なことは、何もしてないよ」
-            </span>
-          </p>
-          <p className="shi">
-            <span className="b maru">
-              <small>しおり</small>その「いつもの段取り」こそ、発注する人が知りたいことです
-            </span>
+        <div className="chatw">
+          <div className="cw-bar">
             <Image src="/guide/shiori-idea.webp" alt="" width={209} height={400} />
-          </p>
-          <p className="note">やりとりはイメージです。</p>
+            <b>AIの案内役しおりとの会話</b>
+            <span>見本</span>
+          </div>
+          <div className="cw-in">
+            <p className="shi"><span className="b maru">最近、いちばん工夫した仕事は何ですか？</span></p>
+            <p className="boss"><span className="b maru">特別なことは、何もしてないよ。薄い板の溶接くらいかな</span></p>
+            <p className="shi"><span className="b maru">薄い板は、ゆがみませんか？ 何か工夫を？</span></p>
+            <p className="boss"><span className="b maru">自社の治具で押さえてから溶接してる</span></p>
+            <p className="shi"><span className="b maru">それです。発注する人が知りたいのは、その段取りです</span></p>
+          </div>
         </div>
+        <p className="note">やりとりはイメージです。</p>
       </Reveal>
     </section>
   );
@@ -342,50 +384,56 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
     <>
       <section className="s white" id="how">
         <Reveal>
-          <Eyebrow n="03" text="解決のしかた" />
+          <Eyebrow n="03" text="やることは、3つだけ" />
           <h2>
             <span className="nw">声で答えて、</span>
-            <span className="nw">技術記事の下書きに。</span>
+            <span className="nw">技術記事の<em className="mk">下書き</em>に。</span>
           </h2>
           <p className="lead">
-            <span className="nw">AI検索にも、人にも伝わる形に。</span>
+            <span className="nw">仕事の工夫を、AI検索も読み取れる記事に。</span>
             <span className="nw">確かめて載せるのは御社です。</span>
           </p>
-          <ol className="steps-s">
+          <ol className="steps-s v2">
             <li>
-              <span className="sn">1</span>
-              <h3>答える</h3>
-              <div className="qa">
+              <span className="sn">STEP<b>1</b></span>
+              <h3>声で答える</h3>
+              <div className="scr" aria-hidden>
                 <p className="qq maru">何個から受けていますか？</p>
                 <p className="qr">
                   <span className="mic"><IconMic /></span>
                   <span className="wave"><i /><i /><i /><i /><i /><i /><i /></span>
                 </p>
+                <p className="qt">1個から。20個くらいまでなら…</p>
               </div>
               <p>しおりが1問ずつ聞きます。声でも文字でも。</p>
-              <p className="who-does"><span className="rd"><span className="role">社長・担当者</span>答える</span></p>
+              <p className="who-does"><span className="role">社長・担当者</span>答える</p>
             </li>
             <li>
-              <span className="sn">2</span>
+              <span className="sn">STEP<b>2</b></span>
               <h3>下書きになる</h3>
-              <div className="draft">
-                <small>記事の書き出し（見本）</small>
-                厚さ1mmのステンレスで、溶接のゆがみを抑える工夫
+              <div className="scr doc2" aria-hidden>
+                <small>記事の下書き（見本）</small>
+                <b>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</b>
+                <span className="dt">厚さ1mmの板は熱で変形しやすいため、自社の治具で押さえてから溶接します。</span>
               </div>
-              <p>AIが下書きし、{CHECKS}項目で伝わりやすさを確かめます。</p>
-              <p className="who-does"><span className="rd"><span className="role ai">AI</span>下書き・確認</span></p>
+              <span className="chk out">AIの点検：{CHECKS}項目</span>
+              <p>AIが下書きし、数字の書き方など{CHECKS}項目を点検します。</p>
+              <p className="who-does ai"><span className="role">AI</span>下書き・表現の点検</p>
             </li>
             <li>
-              <span className="sn">3</span>
+              <span className="sn">STEP<b>3</b></span>
               <h3>確かめて載せる</h3>
-              <div className="doc">
-                <b />
-                <i />
-                <i />
-                <i className="s" />
+              <div className="scr pub" aria-hidden>
+                <p><span className="bx on" />数字と事実を確かめた</p>
+                <div className="cms">
+                  <small>投稿画面（見本）</small>
+                  <span className="f">① タイトル：厚さ1mmのステンレスで…</span>
+                  <span className="f">② 本文：下書きを貼りつける</span>
+                  <span className="pubb">③ 公開</span>
+                </div>
               </div>
               <p>事実を御社で確かめ、ホームページへ。載せ方は手順でご案内します。</p>
-              <p className="who-does"><span className="rd"><span className="role">社長・担当者</span>確かめて掲載</span></p>
+              <p className="who-does"><span className="role">社長・担当者</span>確かめて掲載</p>
             </li>
           </ol>
         </Reveal>
@@ -396,30 +444,35 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
           <h3 className="pr-h"><span className="nw">製造業の</span><span className="nw">「何を聞くか」が、</span><span className="nw">そろっています。</span></h3>
           <div className="stats" ref={statRef}>
             <div className="stat">
+              <span className="si" aria-hidden><IconDb /></span>
               <CountUp to={total} suffix="項目" run={statIn} />
               <span><span className="nw">AIOえらばれ帳独自の</span><span className="nw">製造業データベース</span></span>
             </div>
             <div className="stat">
+              <span className="si" aria-hidden><IconFactory /></span>
               <CountUp to={industries} suffix="業種" run={statIn} />
               <span>に合わせた質問</span>
             </div>
             <div className="stat">
+              <span className="si" aria-hidden><IconRefresh /></span>
               <b>毎週</b>
               <span>新しい事例を足して更新</span>
             </div>
             <div className="stat">
+              <span className="si" aria-hidden><IconEar /></span>
               <b>2011年</b>
               <span>から運営会社が続ける聞き取り</span>
             </div>
           </div>
           <p className="note">{asOf}時点の項目数（悩み・発注する人の疑問・事例など。自社で集めて仕分けたもの）</p>
-          <div className="midcta">
-            <div className="pair">
-              <Link className="btn big onai" href={TRY_HREF}>
-                <span className="nw">1問答えて、</span>
-                <span className="nw">記事の書き出しを見る</span>
-                <i className="arw" aria-hidden>→</i>
-              </Link>
+          <div className="midcta withbook">
+            <Link className="btn big onai" href={TRY_HREF}>
+              <span className="nw">1問答えて、</span>
+              <span className="nw">記事の書き出しを見る</span>
+              <i className="arw" aria-hidden>→</i>
+            </Link>
+            <div className="bookgrp">
+              <Cover />
               <ShiryoBtn place="features" light />
             </div>
             <a className="tlink" href="#try" onClick={onCheck}>
@@ -437,58 +490,77 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
   return (
     <section className="s" id="price">
       <Reveal>
-        <Eyebrow n="04" text="ご提案と料金" />
-        <h2>料金と、任せること・御社で行うこと</h2>
+        <Eyebrow n="04" text="料金と、始め方" />
+        <h2>
+          <span className="nw">料金と、</span>
+          <span className="nw"><em className="mk">任せること</em>、</span>
+          <span className="nw">御社で行うこと</span>
+        </h2>
         <p className="lead">
           <span className="nw">月額55,000円（税込）。</span>
           <span className="nw">記事は{ARTICLES_PER_MONTH_LABEL}。</span>
           <span className="nw">{open ? "7日間の無料お試しから始められます。" : "有料版は受付準備中です。"}</span>
         </p>
-        <div className="steps3" aria-label="お申し込みまでの流れ">
-          <h3 className="st-h">お申し込みまでの流れ</h3>
-          <p className="st-sub">いまできる2つは、どちらからでも、片方だけでも大丈夫です。</p>
-          <ol>
-            <li>
-              <span className="st-n">いま、できること</span>
-              <b>無料で試す</b>
-              <span>1問答えて、記事の書き出しを見る。登録なし・メール不要</span>
-              <Link className="st-go" href={TRY_HREF}>記事の書き出しを試す</Link>
-            </li>
-            <li>
-              <span className="st-n">いま、できること（希望する方だけ）</span>
-              <b>資料で確かめる</b>
-              <span>進め方や料金を、資料でゆっくり。メールでお届けします</span>
-              <Link className="st-go" href={shiryoHref("steps")}>資料をもらう</Link>
-            </li>
-            <li className="later">
-              <span className="st-n">{open ? "そのあと" : "ここからは受付開始後"}</span>
-              <b>有料版を申し込む</b>
-              <span>{open ? "カードを登録して、有料版の7日間無料お試しから" : "カードを登録して、有料版の7日間無料お試しから。いまは受付準備中です"}</span>
-            </li>
-          </ol>
+        <a className="tlink jump" href="#price-table">月額55,000円の内容を先に見る</a>
+        <div id="try" className="toolp" ref={tryRef}>
+          <h3 className="try-h"><span className="tp-tag">いまできること</span>無料で試せる道具</h3>
+          <p className="pick">まずは記事を試す。いまのホームページが気になる方は点検を。</p>
+          <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 8 }}>
+            <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
+              記事の書き出し
+            </button>
+            <button type="button" className="tab" role="tab" aria-selected={tool === "check"} aria-controls="p-check" onClick={() => setTool("check")}>
+              ホームページ点検
+            </button>
+          </div>
+          <div className="panel" id="p-write" role="tabpanel" hidden={tool !== "write"}>
+            <WriteTool />
+          </div>
+          <div className="panel" id="p-check" role="tabpanel" hidden={tool !== "check"}>
+            <CheckTool />
+          </div>
         </div>
+        <h3 className="pr-sub">有料版の内容</h3>
         <div className="pr">
-          <div className="pcard">
-            <div className="yen">
-              55,000<small>円／月（税込）</small>
-            </div>
-            <p className="taxin">税抜50,000円</p>
-            <ul className="pts">
-              <li>記事は{ARTICLES_PER_MONTH_LABEL}。答えた分だけ下書き</li>
-              <li>本数で月額は変わりません</li>
-              <li>内容の確認と掲載は御社で</li>
-            </ul>
-            <ul className="inc">
-              <li>記事づくりと{CHECKS}項目の確認</li>
-              <li>答えた強みの記録</li>
-              <li>ホームページ点検</li>
-              <li>
-                AIでの紹介状況の確認（決めた質問をAIに<span className="nw">月{MONTHLY_MENTION_CHECKS}回</span>聞き、答えに御社が出るか）
-              </li>
-              <li>載せ方の案内</li>
-              <li>毎月のお知らせ</li>
-            </ul>
-            <p className="note excl"><b>含まれないこと：</b>対面の聞き取り、ホームページの技術的な直し、自動での掲載、外部サイトへの投稿や、ほかのサイトからリンクを貼ってもらう施策は含みません。</p>
+          <div className="pcard ptab" id="price-table">
+            <table>
+              <tbody>
+                <tr>
+                  <th scope="row">月額</th>
+                  <td>
+                    <span className="yen">55,000<small>円／月（税込）</small></span>
+                    <span className="taxin">税抜50,000円。本数で月額は変わりません</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">記事</th>
+                  <td>{ARTICLES_PER_MONTH_LABEL}。答えた分だけ下書き</td>
+                </tr>
+                <tr>
+                  <th scope="row">含まれること</th>
+                  <td>
+                    <ul className="inc">
+                      <li>記事の下書きと、表現など{CHECKS}項目の点検</li>
+                      <li>答えた強みの記録（記事に使った工夫や数字を残します）</li>
+                      <li>ホームページ点検</li>
+                      <li>
+                        AIでの紹介状況の確認（決めた質問をAIに<span className="nw">月{MONTHLY_MENTION_CHECKS}回</span>聞き、答えに御社が出るか）
+                      </li>
+                      <li>載せ方の案内</li>
+                      <li>毎月のお知らせ（AI検索の動きと、次に書くとよいこと）</li>
+                    </ul>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">御社で行うこと</th>
+                  <td>質問に答えること、事実の確認と掲載</td>
+                </tr>
+                <tr>
+                  <th scope="row">含まれないこと</th>
+                  <td>対面の聞き取り、ホームページの技術的な直し、自動での掲載、外部サイトへの投稿や、ほかのサイトからリンクを貼ってもらう施策</td>
+                </tr>
+              </tbody>
+            </table>
             <p className="note">
               <Link href="/tokushoho" style={{ textDecoration: "underline" }}>
                 特定商取引法にもとづく表記
@@ -509,40 +581,21 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
                 <h3>有料版は、受付準備中</h3>
                 <p>新規のお申し込みは準備中です。</p>
                 <div id="notify" className="wl" style={{ marginTop: 16 }}>
-                  <WaitlistForm source="price" dark />
+                  <WaitlistForm source="price" />
                 </div>
               </>
             )}
             <div className="w-shiryo">
               <span>受付開始のお知らせとは別に、先に中身を確かめたい方は資料を。</span>
-              <ShiryoBtn place="price" light />
-              <Link className="tlink" href={TRY_HREF}>まずは記事の書き出しを試す（登録なし）</Link>
+              <ShiryoBtn place="price" />
             </div>
             <div className="terms">
               <span>いまの無料体験・点検・案内の登録：カード不要、<span className="nw">料金はかかりません</span></span>
-              <b style={{ marginTop: 6 }}>{open ? "申し込む場合の条件" : "受付開始後に申し込む場合の条件"}</b>
+              <b style={{ marginTop: 6 }}>{open ? "申し込む場合の条件" : "有料版の受付開始後：申し込むときの条件"}</b>
               <span><b>無料期間：</b>初めての方は、申込日を含め7日間無料（カード登録が必要）。7日目までの解約は0円</span>
               <span><b>課金と更新：</b>8日目から月額税込55,000円で毎月自動更新（前日にメールでお知らせ）</span>
               <span><b>解約：</b>マイページからいつでも。更新日の前までに解約すれば次の請求はなく、期間の終わりまで使えます<span className="nw">（日割りの返金はありません）</span></span>
             </div>
-          </div>
-        </div>
-        <div id="try" ref={tryRef}>
-          <h3 className="try-h">いま、無料で試せること</h3>
-          <p className="pick">まずは記事を試す。いまのホームページが気になる方は点検を。</p>
-          <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 8 }}>
-            <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
-              記事の書き出し
-            </button>
-            <button type="button" className="tab" role="tab" aria-selected={tool === "check"} aria-controls="p-check" onClick={() => setTool("check")}>
-              ホームページ点検
-            </button>
-          </div>
-          <div className="panel" id="p-write" role="tabpanel" hidden={tool !== "write"}>
-            <WriteTool />
-          </div>
-          <div className="panel" id="p-check" role="tabpanel" hidden={tool !== "check"}>
-            <CheckTool />
           </div>
         </div>
       </Reveal>
@@ -563,15 +616,15 @@ function WriteTool() {
         </ol>
         <Link className="btn big" href={TRY_HREF}>
           <span className="nw">1問答えて、</span>
-          <span className="nw">記事の書き出しを見る →</span>
+          <span className="nw">記事の書き出しを見る&nbsp;→</span>
         </Link>
         <p className="note">登録なし・無料。答えた文章は保存しません（文字数と回数だけ数えます）。</p>
       </div>
       <div className="out">
         <div className="ex">
           <small>できあがりの見本（架空の会社）</small>
-          <h3>図面がない部品も、現物から1個だけ作り直せます</h3>
-          <p>愛知県の山田製作所では、図面が残っていない古い部品を、現物を測って1個だけ作り直しました。</p>
+          <h3>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</h3>
+          <p>架空の金属加工会社の例です。薄い板を自社の治具で押さえてから溶接し、試作は1個から20個まで受けています。</p>
         </div>
       </div>
     </>
@@ -717,11 +770,10 @@ function CheckTool() {
                   <>
                     <p className="nx">仕事の工夫を伝える記事も、試せます。</p>
                     <Link className="btn" href={TRY_HREF}>
-                      <span className="nw">1問答えて、</span>
-                      <span className="nw">記事の書き出しを見る →</span>
+                      <span className="nw">記事の書き出しを試す&nbsp;→</span>
                     </Link>
                     <a className="micro" href="#notify" style={{ display: "block", marginTop: 10, textDecoration: "underline" }}>
-                      有料版の受付開始メールを受け取る ↓
+                      有料版の受付開始メールを受け取る&nbsp;↓
                     </a>
                   </>
                 )}
@@ -740,8 +792,11 @@ function Narrow() {
   return (
     <section className="s white" id="fit">
       <Reveal>
-        <Eyebrow n="05" text="向いている会社" />
-        <h2>一人親方〜30人の製造業へ</h2>
+        <Eyebrow n="05" text="向いている会社・よくある質問" />
+        <h2>
+          <span className="nw"><em className="mk">一人親方〜30人</em>の</span>
+          <span className="nw">製造業へ</span>
+        </h2>
         <p className="lead">話すことと、最後に確かめることができれば大丈夫です。</p>
         <div className="fit">
           <div>
@@ -764,7 +819,7 @@ function Narrow() {
           <h3>よくある質問</h3>
           {FAQ.slice(0, 4).map((f) => (
             <details key={f.q}>
-              <summary>{f.q}</summary>
+              <summary><IconQ />{f.q}</summary>
               <p>{f.a}</p>
             </details>
           ))}
@@ -773,7 +828,7 @@ function Narrow() {
               <summary>ほかの質問を見る（{FAQ.length - 4}件）</summary>
               {FAQ.slice(4).map((f) => (
                 <details key={f.q}>
-                  <summary>{f.q}</summary>
+                  <summary><IconQ />{f.q}</summary>
                   <p>{f.a}</p>
                 </details>
               ))}
@@ -801,7 +856,7 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
   return (
     <>
     <section className="final">
-      <div className="wrap fin-in">
+      <div className="wrap fin-in v2">
         <div>
         <Eyebrow n="06" text="まずは1問" />
         <div className="fin-say">
@@ -812,31 +867,31 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
           <span className="nw">まず1問、</span>
           <span className="nw">声で試してみませんか。</span>
         </h2>
-        <div className="ctas">
-          <div className="pair">
+        <div className="fin-cards">
+          <div className="fcard try">
+            <span className="cap">登録なし・無料・声でもOK</span>
+            <h3>1問だけ、試す</h3>
+            <p>答えると、その場で記事の書き出しの見本が出ます。</p>
             <Link className="btn big" href={TRY_HREF}>
               <span className="nw">1問答えて、</span>
               <span className="nw">記事の書き出しを見る</span>
               <i className="arw" aria-hidden>→</i>
             </Link>
+          </div>
+          <div className="fcard book">
+            <span className="cap">メールでお届け</span>
+            <h3>資料で、ゆっくり確かめる</h3>
+            <div className="fb-row">
+              <Cover />
+              <p>進め方・料金・御社で行うことを1冊に。</p>
+            </div>
             <ShiryoBtn place="final" />
           </div>
-          <a className="tlink up" href="#try" onClick={onCheck}>
-            ホームページを無料で点検
-          </a>
         </div>
+        <a className="tlink up" href="#try" onClick={onCheck}>
+          ホームページを無料で点検
+        </a>
         <p className="fin-meta">記事の体験は、登録なし・無料。メールアドレスも電話番号もいりません。</p>
-        </div>
-        <div className="fin-ill" aria-hidden>
-          <div className="qa">
-            <p className="qq maru">最近、いちばん工夫した仕事は？</p>
-            <p className="qr">
-              <span className="mic"><IconMic /></span>
-              <span className="wave"><i /><i /><i /><i /><i /><i /><i /></span>
-            </p>
-            <p className="qt">薄い板の溶接で、ゆがみを…</p>
-            <p className="qd"><span>記事の書き出し（見本）</span>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</p>
-          </div>
         </div>
       </div>
     </section>
