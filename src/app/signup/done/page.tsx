@@ -8,6 +8,7 @@ import { getOrgBilling, syncCheckoutSession } from "@/lib/billing/server";
 import { createAdminSupabase } from "@/lib/supabase/admin";
 import { isSupabaseConfigured } from "@/lib/supabase/env";
 import { createServerSupabase } from "@/lib/supabase/server";
+import { TrackStart } from "./TrackStart";
 
 export const metadata: Metadata = { title: "お申し込みありがとうございます", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -40,6 +41,7 @@ export default async function SignupDonePage({ searchParams }: { searchParams: P
         </Notice>
         {ok ? (
           <>
+            <TrackStart status={billing.status} />
             <p className="text-sm leading-relaxed text-muted">
               お支払いの状態、カードの変更、解約は、いつでも
               <b className="text-ink">マイページの「お支払い」</b>からできます。確認のメールは Stripe から届きます。

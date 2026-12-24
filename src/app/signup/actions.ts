@@ -83,7 +83,7 @@ export async function goToCheckout(form: FormData): Promise<void> {
   let url: string;
   try {
     const { data: org } = await admin.from("organizations").select("name").eq("id", orgId).single();
-    ({ url } = await startCheckout(admin, { orgId, orgName: org?.name ?? orgName, userId: auth.user.id, email: auth.user.email, origin: await siteOrigin() }));
+    ({ url } = await startCheckout(admin, { orgId, orgName: org?.name ?? orgName, userId: auth.user.id, email: auth.user.email, origin: await siteOrigin(), launchOffer: form.get("launchOffer") === "on" }));
   } catch {
     redirect(`${CONFIRM_PATH}&error=stripe`);
   }

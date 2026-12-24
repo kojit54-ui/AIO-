@@ -72,6 +72,8 @@ export interface StripeSubscription {
   trial_end: number | null;
   cancel_at_period_end: boolean;
   canceled_at: number | null;
+  /** 申し込んだ時刻（特典の終わりを数える起点） */
+  start_date?: number;
   metadata: Record<string, string>;
   /** 2025-03-31 以降の版では、期間の終わりは明細の行にある */
   items: { data: { current_period_end?: number }[] };

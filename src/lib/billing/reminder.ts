@@ -5,16 +5,17 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { SERVICE_NAME } from "@/lib/brand";
 import { CONTACT_EMAIL } from "@/lib/legal";
 import { type Mail, sendMail } from "@/lib/newsletter/send";
-import { PRICE_YEN_TAX_INCLUDED, cancelDeadline, jstDate, jstDateTime, yen } from "./plan";
+import { cancelDeadline, chargeAt, jstDate, jstDateTime, yen } from "./plan";
 
-export function renderTrialReminder(input: { orgName: string; trialEndMs: number; appUrl: string }): Omit<Mail, "to"> {
+export function renderTrialReminder(input: { orgName: string; trialEndMs: number; appUrl: string; launchOfferUntil?: string | null }): Omit<Mail, "to"> {
+  const amount = chargeAt(new Date(input.trialEndMs).toISOString(), input.launchOfferUntil);
   const charge = jstDate(input.trialEndMs);
   const cancelBy = jstDateTime(cancelDeadline(input.trialEndMs));
   const lines = [
     `${input.orgName} さま`,
     "",
     `いつも${SERVICE_NAME}をお使いいただき、ありがとうございます。案内役のしおりです。`,
-    `7日間のお試しは、明日で終わります。${charge}に、初めての月額 ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を、ご登録のカードに請求します。`,
+    `7日間のお試しは、明日で終わります。${charge}に、初めての月額 ${yen(amount)}（税込${input.launchOfferUntil ? "。はじめの3社の特典で半額" : ""}）を、ご登録のカードに請求します。`,
     "",
     "このまま続ける場合は、何もしなくて大丈夫です。",
     `やめる場合は、${cancelBy}（日本時間）までに、マイページの「お支払い」から解約してください。料金はかかりません。`,
@@ -48,7 +49,7 @@ export async function runTrialReminders(deps: { admin: SupabaseClient; appUrl: s
   const until = new Date(now.getTime() + 48 * 3600_000);
   const { data: rows } = await deps.admin
     .from("org_billing")
-    .select("organization_id, trial_end, organizations(name)")
+    .select("*, organizations(name)")
     .eq("status", "trialing")
     .eq("cancel_at_period_end", false)
     .is("trial_reminder_sent_at", null)
@@ -59,7 +60,7 @@ export async function runTrialReminders(deps: { admin: SupabaseClient; appUrl: s
   if (deps.dryRun) return result;
   for (const r of due) {
     const orgName = (r.organizations as unknown as { name: string } | null)?.name ?? "お客様";
-    const mail = renderTrialReminder({ orgName, trialEndMs: new Date(r.trial_end as string).getTime(), appUrl: deps.appUrl });
+    const mail = renderTrialReminder({ orgName, trialEndMs: new Date(r.trial_end as string).getTime(), appUrl: deps.appUrl, launchOfferUntil: (r as { launch_offer_until?: string | null }).launch_offer_until ?? null });
     const { data: members } = await deps.admin.from("memberships").select("user_id").eq("organization_id", r.organization_id).eq("role", "client_member").is("revoked_at", null);
     let ok = false;
     for (const m of members ?? []) {

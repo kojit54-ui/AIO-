@@ -5,6 +5,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { LEGAL_VERSION } from "@/lib/legal";
 import { SITE_URL } from "@/lib/publicPages";
 import { type BillingRow, type BillingStatus, PLAN_NAME, PRICE_YEN_TAX_INCLUDED, TRIAL_DAYS } from "./plan";
+import { launchOfferUntil } from "./launchOffer";
+import { ensureLaunchCoupon } from "./launchOfferServer";
 import { type StripeCheckoutSession, type StripeEvent, type StripeSubscription, isStripeConfigured, isTestMode, periodEnd, stripe } from "./stripe";
 
 /**
@@ -46,6 +48,7 @@ export async function getOrgBilling(db: SupabaseClient, orgId: string): Promise<
     hasCustomer: !!data.stripe_customer_id,
     customerId: data.stripe_customer_id,
     subscriptionId: data.stripe_subscription_id,
+    launchOfferUntil: data.launch_offer_until ?? null,
   };
 }
 
@@ -71,7 +74,10 @@ export async function syncSubscription(admin: SupabaseClient, sub: StripeSubscri
     updated_at: new Date().toISOString(),
     ...(sub.trial_end ? { trial_used: true } : {}),
   };
-  const { error } = await admin.from("org_billing").upsert(row, { onConflict: "organization_id" });
+  // はじめの3社の特典（申し込みから3か月）。列がまだ無いDBでも、状態の写しは止めない
+  const offer = sub.metadata?.launch_offer === "1" && sub.start_date ? { launch_offer_until: launchOfferUntil(sub.start_date) } : null;
+  let { error } = await admin.from("org_billing").upsert(offer ? { ...row, ...offer } : row, { onConflict: "organization_id" });
+  if (error && offer) ({ error } = await admin.from("org_billing").upsert(row, { onConflict: "organization_id" }));
   if (error) throw new Error("org_billing の更新に失敗しました");
   return orgId;
 }
@@ -133,8 +139,8 @@ async function ensurePrice(): Promise<string> {
  */
 export async function startCheckout(
   admin: SupabaseClient,
-  input: { orgId: string; orgName: string; userId: string; email: string; origin: string; nowMs?: number },
-): Promise<{ url: string; withTrial: boolean }> {
+  input: { orgId: string; orgName: string; userId: string; email: string; origin: string; nowMs?: number; launchOffer?: boolean },
+): Promise<{ url: string; withTrial: boolean; launchOffer: boolean }> {
   const billing = await getOrgBilling(admin, input.orgId);
   if (!billing) throw new Error("not_signup_org");
   const withTrial = !billing.trialUsed;
@@ -157,6 +163,9 @@ export async function startCheckout(
   // Webhook の届け先が無ければ登録する（本番のアドレスのときだけ。管理画面を開かなくても連動するように）
   if (input.origin === SITE_URL) await ensureWebhookEndpoint(input.origin).catch(() => undefined);
   const price = await ensurePrice();
+  // はじめの3社の特典：お試しから始める会社が、事例の協力に同意したときだけ。席が埋まっていれば付けない
+  const coupon = input.launchOffer && withTrial ? await ensureLaunchCoupon().catch(() => null) : null;
+  const meta = { org_id: input.orgId, app: APP_TAG, ...(coupon ? { launch_offer: "1" } : {}) };
   const session = await stripe<StripeCheckoutSession>("POST", "/checkout/sessions", {
     mode: "subscription",
     customer: customerId,
@@ -165,9 +174,10 @@ export async function startCheckout(
     payment_method_types: ["card"],
     payment_method_collection: "always",
     locale: "ja",
-    metadata: { org_id: input.orgId, app: APP_TAG },
+    metadata: meta,
+    ...(coupon ? { discounts: [{ coupon }] } : {}),
     subscription_data: {
-      metadata: { org_id: input.orgId, app: APP_TAG },
+      metadata: meta,
       // trial_end（時刻）ではなく日数で渡す。時刻だと Stripe の画面が「6日間無料」と切り捨てて出し、日付も1日ずれて見えた（2026-12-19）
       ...(withTrial ? { trial_period_days: TRIAL_DAYS } : {}),
     },
@@ -175,7 +185,7 @@ export async function startCheckout(
     cancel_url: `${input.origin}/signup?step=confirm`,
   });
   if (!session.url) throw new Error("checkout_failed");
-  return { url: session.url, withTrial };
+  return { url: session.url, withTrial, launchOffer: !!coupon };
 }
 
 /** カードの登録から戻ってきたとき。Webhook を待たずに状態を写す */
