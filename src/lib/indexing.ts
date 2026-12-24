@@ -27,11 +27,25 @@ export function freshColumns(now: Date = new Date(), days = 2): Column[] {
   return newestColumns(now).filter((c) => within(c.published) || within(c.updated));
 }
 
-/** 知らせるURL。新しい・直した記事と、それが載る一覧・入口 */
+/**
+ * 読みもの以外で、作った・直した公開ページ（日本時間の日付）。ここに足すと、その日から days 日のあいだ知らせる。
+ * 2026-12-24 田村さん「AIOで検索にヒットするまで」。ChatGPT の検索は Bing を使うため、IndexNow で早く知らせる
+ */
+export const PAGE_UPDATES: { path: string; date: string }[] = [
+  { path: "/aio-taisaku", date: "2026-12-24" },
+  { path: "/welcome", date: "2026-12-24" },
+];
+
+/** 知らせるURL。新しい・直した記事と、それが載る一覧・入口、直した公開ページ */
 export function freshUrls(now: Date = new Date(), days = 2): string[] {
+  const today = Date.parse(todayJst(now));
+  const pages = PAGE_UPDATES.filter((p) => {
+    const diff = (today - Date.parse(p.date)) / 86_400_000;
+    return diff >= 0 && diff < days;
+  }).map((p) => `${SITE_URL}${p.path}`);
   const cols = freshColumns(now, days);
-  if (!cols.length) return [];
-  return [...cols.map((c) => `${SITE_URL}/column/${c.slug}`), `${SITE_URL}/column`, `${SITE_URL}/welcome`];
+  const urls = cols.length ? [...cols.map((c) => `${SITE_URL}/column/${c.slug}`), `${SITE_URL}/column`, `${SITE_URL}/welcome`] : [];
+  return [...new Set([...urls, ...pages])];
 }
 
 export type StepResult = { ok: boolean; status?: number; note?: string };

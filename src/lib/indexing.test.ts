@@ -35,6 +35,10 @@ describe("検索エンジンへの知らせ", () => {
     expect(urls).toContain("https://aio-erabare.jp/column");
     expect(freshUrls(at("2030-01-01T00:00:00Z"))).toEqual([]);
   });
+  it("作った・直した公開ページ（PAGE_UPDATES）も、その日から知らせる", () => {
+    expect(freshUrls(at("2026-12-25T08:00:00+09:00"))).toContain("https://aio-erabare.jp/aio-taisaku");
+    expect(freshUrls(at("2026-12-23T08:00:00+09:00"))).not.toContain("https://aio-erabare.jp/aio-taisaku");
+  });
   it("IndexNow の鍵ファイルが public にあり、中身が鍵と同じ", () => {
     expect(readFileSync(`public/${INDEXNOW_KEY}.txt`, "utf8").trim()).toBe(INDEXNOW_KEY);
   });
