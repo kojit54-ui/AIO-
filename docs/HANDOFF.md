@@ -965,3 +965,6 @@
 
 ### 2026-12-24 CC（定期作業 11:13）読みもの「AIに引用されるための書き方はある？」（ai-quote）
 - ブランチ：claude/column-daily-20261224-1113。冒頭の写真1枚（真上から作業台が画面いっぱい、白紙とアルミ金具。一発合格）。GPT・Gemini で4回校閲：最終 GPT 9.5/9.4・Gemini 9.6/9.5「はい」（残りの言い回しも反映）。Googleの ai-optimization-guide・gen-ai-attribution-factuality・creating-helpful-content を原文で確かめ、「答えを先に・条件を添える」は当サイトの提案として分けた。lint・型・テスト・build、375px/1280px で横はみ出しなし。
+
+### 2026-12-24 CC（定期作業 17:13）読みもの「梱包と納品の方法は、ホームページに書いたほうがいい？」（packing-delivery）
+- ブランチ：claude/column-daily-20261224-1713。冒頭の写真1枚（真上から作業台が画面いっぱい、仕切りのある無地の箱に袋入りのアルミ部品9個。一発合格）。GPT・Gemini で3回校閲：最終 GPT 9.5/9.4・Gemini 9.5/9.5「はい」（残りの言い回しも反映）。候補の一番上（BtoBの問い合わせ）は hp-inquiry などと重なるので後回しにし、理由を COLUMN_BACKLOG.md に残した。
