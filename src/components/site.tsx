@@ -99,6 +99,7 @@ export function SiteFooter() {
           title="サービス"
           links={[
             { href: "/welcome", label: "サービスのご紹介" },
+            { href: "/aio-taisaku", label: "製造業向けのAIO対策" },
             { href: TRY_HREF, label: "登録せずに試す" },
             { href: "/shiori", label: "案内役「しおり」の自己紹介" },
             { href: "/login", label: "ログイン" },
