@@ -6,6 +6,7 @@ import { ARTICLES_PER_MONTH_LABEL } from "@/lib/articleQuota";
 import { SERVICE_NAME, SERVICE_OPERATOR } from "@/lib/brand";
 import { CONTACT_EMAIL } from "@/lib/legal";
 import { SITE_URL } from "@/lib/publicPages";
+import { isSignupOpen } from "@/lib/signup";
 
 export const COMPANY = {
   name: SERVICE_OPERATOR,
@@ -23,7 +24,10 @@ export const COMPANY = {
 export const PRICE_JPY = 50000;
 export const PRICE_LABEL = `月額50,000円（税抜。税込55,000円）、記事は${ARTICLES_PER_MONTH_LABEL}`;
 // 既存のお客様の扱い（招待・料金）は、サイトのどこにも出さない（2026-11-08 田村さん「絶対に出さないで」）
-export const SALES_STATUS = "新規のお申し込みは準備中です。";
+export const SALES_STATUS_CLOSED = "新規のお申し込みは準備中です。";
+export const SALES_STATUS_OPEN = "はじめての方は、7日間の無料お試しから申し込めます。";
+/** 受付の状態。Vercel の NEXT_PUBLIC_SIGNUP_OPEN=on で受付中の文に替わる（src/lib/signup.ts） */
+export const SALES_STATUS = isSignupOpen() ? SALES_STATUS_OPEN : SALES_STATUS_CLOSED;
 
 /** 読みもの（/column）の編集方針。記事の書き方の約束 */
 export const EDITORIAL_POLICY: { h: string; text: string }[] = [
@@ -49,7 +53,7 @@ export function organizationJsonLd() {
   };
 }
 
-/** サービスと料金（入口ページ）。受付前であることも説明に入れる */
+/** サービスと料金（入口ページ）。受付の状態も説明に入れる */
 export function serviceJsonLd() {
   return {
     "@context": "https://schema.org",

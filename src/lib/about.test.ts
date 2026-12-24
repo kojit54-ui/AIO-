@@ -1,6 +1,6 @@
 import fs from "node:fs";
-import { describe, expect, it } from "vitest";
-import { COMPANY, EDITORIAL_POLICY, PRICE_JPY, PRICE_LABEL, SALES_STATUS, serviceJsonLd } from "@/lib/about";
+import { describe, expect, it, vi } from "vitest";
+import { COMPANY, EDITORIAL_POLICY, PRICE_JPY, PRICE_LABEL, SALES_STATUS, SALES_STATUS_CLOSED, serviceJsonLd } from "@/lib/about";
 import { FAQ } from "@/lib/faq";
 import { TOKUSHOHO } from "@/lib/legal";
 import sitemap from "@/app/sitemap";
@@ -19,11 +19,28 @@ describe("運営会社と編集方針・構造化データ", () => {
     expect(PRICE_LABEL).toContain("月額50,000円（税抜。税込55,000円）");
     expect(PRICE_JPY).toBe(50000);
     expect(FAQ.map((f) => f.a).join("")).toContain("新規のお申し込みは準備中");
-    expect(fs.readFileSync("src/app/welcome/Welcome.tsx", "utf8")).toContain(SALES_STATUS);
+    expect(fs.readFileSync("src/app/welcome/Welcome.tsx", "utf8")).toContain(SALES_STATUS_CLOSED);
+    expect(SALES_STATUS).toBe(SALES_STATUS_CLOSED);
     const s = serviceJsonLd();
     expect(s.offers.price).toBe(PRICE_JPY);
     expect(s.offers.priceSpecification.valueAddedTaxIncluded).toBe(false);
     expect(s.description).toContain(SALES_STATUS);
+  });
+
+  it("受付を開けると（NEXT_PUBLIC_SIGNUP_OPEN=on）、準備中の文が消えて申し込める文になる", async () => {
+    vi.stubEnv("NEXT_PUBLIC_SIGNUP_OPEN", "on");
+    vi.resetModules();
+    try {
+      const about = await import("@/lib/about");
+      const { FAQ: faq } = await import("@/lib/faq");
+      expect(about.SALES_STATUS).toBe(about.SALES_STATUS_OPEN);
+      expect(about.serviceJsonLd().description).toContain("7日間の無料お試し");
+      expect(faq.map((f) => f.a).join("")).not.toContain("準備中");
+      expect(faq.map((f) => f.a).join("")).toContain("7日間無料");
+    } finally {
+      vi.unstubAllEnvs();
+      vi.resetModules();
+    }
   });
 
   it("編集方針は、紹介を約束しないことと、架空の例の明記を含む", () => {
