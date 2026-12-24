@@ -961,3 +961,6 @@
 
 ### 2026-12-24 CC（定期作業 5:13）読みもの「AIに「おすすめの加工会社は？」と聞くと、どこを見て答えている？」（ai-recommend）
 - ブランチ：claude/column-daily-20261224-0513。冒頭の写真1枚（作業台が板のように浮く1枚目を作り直し、2回目で合格）。GPT・Gemini で4回校閲：最終 GPT 9.2／9.1・Gemini 9.4／9.3（残りの指摘＝検索の言い換えは「ことがある」、記録表の使ったAIは不明でよい、設定は「制作会社に確認」と明記、Googlebot も挙げる、などは直して公開）。lint・型・テスト・build・375/1280px 確認
+
+### 2026-12-24 CC（定期作業 11:13）読みもの「AIに引用されるための書き方はある？」（ai-quote）
+- ブランチ：claude/column-daily-20261224-1113。冒頭の写真1枚（真上から作業台が画面いっぱい、白紙とアルミ金具。一発合格）。GPT・Gemini で4回校閲：最終 GPT 9.5/9.4・Gemini 9.6/9.5「はい」（残りの言い回しも反映）。Googleの ai-optimization-guide・gen-ai-attribution-factuality・creating-helpful-content を原文で確かめ、「答えを先に・条件を添える」は当サイトの提案として分けた。lint・型・テスト・build、375px/1280px で横はみ出しなし。
