@@ -60,7 +60,7 @@ export function serviceJsonLd() {
     "@type": "Service",
     name: SERVICE_NAME,
     url: `${SITE_URL}/welcome`,
-    serviceType: "ホームページの記事づくりの支援（AIO）",
+    serviceType: "製造業向けのAIO対策（AI検索対策）・ホームページの記事づくりの支援",
     description: `小さな製造業の会社が、案内役の質問に答えて、自社の仕事を伝える記事を作るためのサービスです。${PRICE_LABEL}。${SALES_STATUS}`,
     areaServed: { "@type": "Country", name: "JP" },
     audience: { "@type": "BusinessAudience", audienceType: "ひとり親方から30人くらいまでの、ものづくりの会社" },
