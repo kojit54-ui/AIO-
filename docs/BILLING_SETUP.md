@@ -30,9 +30,9 @@ Stripe の画面での設定は要らない。料金（lookup_key `aio_erabare_m
 
 ## 本番の受付を始める手順
 
-1. Stripe の審査が終わり、一時停止が解けたことを確かめる（ダッシュボードの「要対応」が0件・決済が有効）
+1. Stripe の審査が終わり、一時停止が解けたことを確かめる（ダッシュボードの「要対応」が0件・決済が有効）。2026-12-24 に API で確認ずみ：charges_enabled・payouts_enabled とも true、要対応なし
 2. 田村さんが Stripe の本番の秘密鍵を Vercel の STRIPE_SECRET_KEY に貼る（鍵はチャット・Git に出さない）
-3. SIGNUP_OPEN と NEXT_PUBLIC_SIGNUP_OPEN を `on` にして本番を出し直す
+3. SIGNUP_OPEN と NEXT_PUBLIC_SIGNUP_OPEN を `on` にして本番を出し直す。NEXT_PUBLIC_SIGNUP_OPEN で、入口ページ・試すページ・よくある質問・/about と構造化データ・読みもの2本の「準備中」の文が受付中の文に替わる（src/lib/about.ts の SALES_STATUS ほか）
 4. 最初の申し込みで本番の料金・ポータル・Webhook の届け先が作られる。Stripe の画面で Webhook が届いていることを確かめる
 5. 支払い失敗のあとの再試行回数・回数が尽きたときの扱い（解約／未払いのまま）と、Stripe Climate（売上の1%寄付、いまオン）を決める
 

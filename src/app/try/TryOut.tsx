@@ -12,6 +12,7 @@ import { trackEvent } from "@/lib/analytics";
 import { AIO_QUIZ } from "@/lib/tips";
 import { saveTryCarry } from "@/lib/tryoutCarry";
 import { WaitlistForm } from "@/components/WaitlistForm";
+import { SIGNUP_HREF, isSignupOpen } from "@/lib/signup";
 import { VoiceInput } from "@/components/VoiceInput";
 import { FutureAnswer } from "./FutureAnswer";
 import {
@@ -707,10 +708,21 @@ function Done({ outcome, story, future, onAgain, onKeep }: { outcome: Outcome; s
           )}
         </div>
         <div className="mx-auto mt-4 max-w-md text-left">
-          <p className="mb-2 text-sm text-white/85">新規のお申し込みは準備中です。招待された方は、上の「続きを書く」からログインできます。</p>
-          <div className="rounded-2xl bg-white p-3 text-sumi">
-            <WaitlistForm source="try" />
-          </div>
+          {isSignupOpen() ? (
+            <div className="text-center">
+              <p className="mb-2 text-sm text-white/85">続きは、7日間の無料お試しで書けます。7日目までに解約すれば料金はかかりません。</p>
+              <Link href={SIGNUP_HREF} className="inline-block rounded-full bg-white px-5 py-2 font-black text-brand-dark">
+                申し込む（7日間無料）
+              </Link>
+            </div>
+          ) : (
+            <>
+              <p className="mb-2 text-sm text-white/85">新規のお申し込みは準備中です。招待された方は、上の「続きを書く」からログインできます。</p>
+              <div className="rounded-2xl bg-white p-3 text-sumi">
+                <WaitlistForm source="try" />
+              </div>
+            </>
+          )}
         </div>
       </div>
       <p className="text-center">

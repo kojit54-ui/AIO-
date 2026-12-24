@@ -586,11 +586,11 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
               </>
             )}
             <div className="w-shiryo">
-              <span>受付開始のお知らせとは別に、先に中身を確かめたい方は資料を。</span>
+              <span>{open ? "申し込む前に、中身を確かめたい方は資料を。" : "受付開始のお知らせとは別に、先に中身を確かめたい方は資料を。"}</span>
               <ShiryoBtn place="price" />
             </div>
             <div className="terms">
-              <span>いまの無料体験・点検・案内の登録：カード不要、<span className="nw">料金はかかりません</span></span>
+              <span>{open ? "記事の体験・ホームページの点検" : "いまの無料体験・点検・案内の登録"}：カード不要、<span className="nw">料金はかかりません</span></span>
               <b style={{ marginTop: 6 }}>{open ? "申し込む場合の条件" : "有料版の受付開始後：申し込むときの条件"}</b>
               <span><b>無料期間：</b>初めての方は、申込日を含め7日間無料（カード登録が必要）。7日目までの解約は0円</span>
               <span><b>課金と更新：</b>8日目から月額税込55,000円で毎月自動更新（前日にメールでお知らせ）</span>

@@ -10,6 +10,7 @@
 
 import { AIO_CHECK_LIST } from "@/lib/aioCheck";
 import { ARTICLES_PER_MONTH_LABEL } from "@/lib/articleQuota";
+import { isSignupOpen } from "@/lib/signup";
 
 /** 聞き書きの例（台本の形）。架空の会社であることを必ず出す */
 export interface Interview {
@@ -8323,10 +8324,10 @@ export const COLUMNS: Column[] = [
       },
       {
         h: "いま、申し込めますか？",
-        answer: "いまは新規のお申し込みの準備中です。",
+        answer: isSignupOpen() ? "申し込めます。はじめての方は7日間無料でためせます。" : "いまは新規のお申し込みの準備中です。",
         figure: {
           kind: "check",
-          title: "受付開始後のお試しの条件",
+          title: isSignupOpen() ? "お試しの条件" : "受付開始後のお試しの条件",
           items: [
             {
               label: "はじめての方は7日間無料",
@@ -9179,10 +9180,12 @@ export const COLUMNS: Column[] = [
       },
       {
         h: "AIOえらばれ帳のお試しは、どうなっていますか？",
-        answer: "いまは新規のお申し込みの準備中です。受付開始後、はじめての方は7日間無料でお試しいただけます。申し込みにはクレジットカードの登録が必要です。",
+        answer: isSignupOpen()
+          ? "はじめての方は7日間無料でお試しいただけます。申し込みにはクレジットカードの登録が必要です。"
+          : "いまは新規のお申し込みの準備中です。受付開始後、はじめての方は7日間無料でお試しいただけます。申し込みにはクレジットカードの登録が必要です。",
         figure: {
           kind: "table",
-          title: "受付開始後のお試しと料金・契約",
+          title: isSignupOpen() ? "お試しと料金・契約" : "受付開始後のお試しと料金・契約",
           head: ["項目", "内容"],
           rows: [
             ["初回の請求", "お試し終了日に初回の請求をします。その前日に、メールでお知らせします"],
