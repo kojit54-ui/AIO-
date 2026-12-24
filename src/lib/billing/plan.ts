@@ -25,6 +25,8 @@ export interface BillingRow {
   cancelAtPeriodEnd: boolean;
   trialUsed: boolean;
   hasCustomer: boolean;
+  /** はじめの3社の特典が終わる時刻（特典なしは null）。src/lib/billing/launchOffer.ts */
+  launchOfferUntil?: string | null;
 }
 
 /** 使える状態か。お試し中・契約中・支払いの再試行中は使える（DBの app.org_entitled と同じ） */
@@ -96,7 +98,19 @@ export function billingDayLabel(day: number): string {
 }
 
 /** 申し込みの最終確認でボタンの近くに出す項目（DECISIONS 2026-11-07 の必須事項） */
-export function confirmRows(nowMs: number, withTrial = true): [string, string][] {
+export function confirmRows(nowMs: number, withTrial = true, launchOffer = false): [string, string][] {
+  // はじめの3社の特典は、お試しから始める会社だけ（src/lib/billing/launchOffer.ts）。割引は申し込みから3か月＝請求3回分
+  if (!launchOffer || !withTrial) return confirmRowsBase(nowMs, withTrial);
+  const half = yen(Math.round(PRICE_YEN_TAX_INCLUDED / 2));
+  const s = trialSchedule(nowMs);
+  return confirmRowsBase(nowMs, true).map(([k, v]): [string, string] => {
+    if (k === "初回の請求") return [k, `${jstDate(s.trialEndMs)}に ${half}（税込。特典で半額）`];
+    if (k === "毎月の請求") return [k, `そのあと${billingDayLabel(s.billingDay)}に自動で請求。2回目・3回目は ${half}、4回目から ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）`];
+    return [k, v];
+  });
+}
+
+function confirmRowsBase(nowMs: number, withTrial: boolean): [string, string][] {
   if (!withTrial) {
     return [
       ["料金", PRICE_LABEL],
@@ -114,6 +128,12 @@ export function confirmRows(nowMs: number, withTrial = true): [string, string][]
     ["解約の締め切り", `${jstDateTime(s.cancelByMs)}（日本時間）までにマイページで解約すれば、料金はかかりません`],
     ["返金", `有料になったあと、とちゅうで解約しても日割りの返金はありません。解約しても、${PAID_UNTIL}まで使えます`],
   ];
+}
+
+/** その日に請求する月額（税込）。はじめの3社の特典のあいだは半額（launchOffer.ts と同じ数え方） */
+export function chargeAt(atIso: string | null, offerUntil: string | null | undefined): number {
+  if (!atIso || !offerUntil) return PRICE_YEN_TAX_INCLUDED;
+  return new Date(atIso).getTime() < new Date(offerUntil).getTime() ? Math.round(PRICE_YEN_TAX_INCLUDED / 2) : PRICE_YEN_TAX_INCLUDED;
 }
 
 export interface BillingView {
@@ -136,13 +156,13 @@ export function billingView(b: BillingRow): BillingView {
         : {
             tone: "ok",
             title: "お試し中",
-            detail: `無料で解約できる期限：${deadline}（日本時間）。解約しなければ、${end(b.trialEnd)}に初回の ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）を請求します`,
+            detail: `無料で解約できる期限：${deadline}（日本時間）。解約しなければ、${end(b.trialEnd)}に初回の ${yen(chargeAt(b.trialEnd, b.launchOfferUntil))}（税込）を請求します`,
           };
     }
     case "active":
       return b.cancelAtPeriodEnd
         ? { tone: "warn", title: "解約の手続き済み", detail: `${last(b.currentPeriodEnd)}まで使えます。そのあとの請求はありません` }
-        : { tone: "ok", title: "ご利用中", detail: `次の請求は${end(b.currentPeriodEnd)}に ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）です` };
+        : { tone: "ok", title: "ご利用中", detail: `次の請求は${end(b.currentPeriodEnd)}に ${yen(chargeAt(b.currentPeriodEnd, b.launchOfferUntil))}（税込）です` };
     case "past_due":
       return { tone: "warn", title: "カードでのお支払いができていません", detail: "カードを確かめるか、ほかのカードに変えてください。しばらくは、このまま使えます" };
     case "incomplete":

@@ -12,10 +12,16 @@ export function gaMeasurementId(raw: string | undefined = process.env.NEXT_PUBLI
   return id && /^G-[A-Z0-9]{4,20}$/.test(id) ? id : null;
 }
 
-/** 数えてよいページか。ログインしなくても見られるページだけ */
+/**
+ * 申し込みの画面（2026-12-24 田村さん「まずは1度購入されること」）。どこで止まったかを数えるために加える。
+ * アドレスに鍵や番号は入らない（Stripe から戻る session_id は cleanPageLocation が捨てる）。
+ */
+const SIGNUP_PATHS = ["/signup", "/signup/done"] as const;
+
+/** 数えてよいページか。ログインしなくても見られるページと、申し込みの画面だけ */
 export function isTrackedPath(pathname: string | null): boolean {
   if (!pathname) return false;
-  return isMarketingPath(pathname) || isLegalPath(pathname);
+  return isMarketingPath(pathname) || isLegalPath(pathname) || (SIGNUP_PATHS as readonly string[]).includes(pathname);
 }
 
 /** Google に送るアドレス。? 以降は utm_ だけ残し、# は捨てる */
@@ -34,7 +40,13 @@ export type AnalyticsEvent =
   /** 入口などの受付フォームでメールアドレスを送れた（GA4で「キーイベント」にする） */
   | "generate_lead"
   /** 「30秒でためす」でたたき台が出た */
-  | "try_result";
+  | "try_result"
+  /** 申し込み1歩目：会社名・お名前・メールを送り、番号のメールを出せた */
+  | "signup_code_sent"
+  /** 申し込み2歩目：条件に同意して、カード登録（Stripe）へ進んだ */
+  | "begin_checkout"
+  /** カード登録が終わり、お試し（または有料）が始まった（GA4で「キーイベント」にする） */
+  | "trial_start";
 
 declare global {
   interface Window {
