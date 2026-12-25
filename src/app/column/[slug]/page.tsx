@@ -280,6 +280,14 @@ export default async function ColumnPage({ params }: Props) {
                   </Link>
                 </p>
               )}
+              {s.page && (
+                <p className="leading-loose">
+                  {s.page.lead}
+                  <Link href={s.page.href} className="font-bold text-indigo underline underline-offset-4">
+                    {s.page.label}
+                  </Link>
+                </p>
+              )}
               {s.interview && <InterviewBox iv={s.interview} />}
               {s.chat && <ColumnChat turns={s.chat} />}
               {s.talk && (
