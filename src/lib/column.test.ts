@@ -85,6 +85,11 @@ describe("読みものの写真", () => {
     for (const c of COLUMNS) for (const s of c.sections) if (s.see) expect(slugs.has(s.see.slug), `${c.slug} → ${s.see.slug}`).toBe(true);
   });
 
+  it("読みもの以外のページへの案内は、サイトマップにある公開ページを指す", () => {
+    const urls = new Set(sitemap().map((e) => new URL(e.url).pathname));
+    for (const c of COLUMNS) for (const s of c.sections) if (s.page) expect(urls.has(s.page.href), `${c.slug} → ${s.page.href}`).toBe(true);
+  });
+
   it("しおりに聞いてみた は、質問と答えがある", () => {
     for (const c of COLUMNS) for (const s of c.sections) for (const t of s.chat ?? []) {
       expect(t.q.length).toBeGreaterThan(0);
