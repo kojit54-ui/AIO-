@@ -5,8 +5,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { LEGAL_VERSION } from "@/lib/legal";
 import { SITE_URL } from "@/lib/publicPages";
 import { type BillingRow, type BillingStatus, PLAN_NAME, PRICE_YEN_TAX_INCLUDED, TRIAL_DAYS } from "./plan";
-import { launchOfferUntil } from "./launchOffer";
-import { ensureLaunchCoupon } from "./launchOfferServer";
+import { earlyUntil } from "./launchOffer";
+import { ensureEarlyCoupon } from "./launchOfferServer";
 import { type StripeCheckoutSession, type StripeEvent, type StripeSubscription, isStripeConfigured, isTestMode, periodEnd, stripe } from "./stripe";
 
 /**
@@ -49,6 +49,7 @@ export async function getOrgBilling(db: SupabaseClient, orgId: string): Promise<
     customerId: data.stripe_customer_id,
     subscriptionId: data.stripe_subscription_id,
     launchOfferUntil: data.launch_offer_until ?? null,
+    earlyPriceYen: data.early_price_yen ?? null,
   };
 }
 
@@ -74,8 +75,9 @@ export async function syncSubscription(admin: SupabaseClient, sub: StripeSubscri
     updated_at: new Date().toISOString(),
     ...(sub.trial_end ? { trial_used: true } : {}),
   };
-  // はじめの3社の特典（申し込みから3か月）。列がまだ無いDBでも、状態の写しは止めない
-  const offer = sub.metadata?.launch_offer === "1" && sub.start_date ? { launch_offer_until: launchOfferUntil(sub.start_date) } : null;
+  // 先着の段階価格（metadata.early_price に税込の月額）。列がまだ無いDBでも、状態の写しは止めない
+  const early = Number(sub.metadata?.early_price) || 0;
+  const offer = early > 0 ? { early_price_yen: early, launch_offer_until: sub.start_date ? earlyUntil(sub.start_date) : null } : null;
   let { error } = await admin.from("org_billing").upsert(offer ? { ...row, ...offer } : row, { onConflict: "organization_id" });
   if (error && offer) ({ error } = await admin.from("org_billing").upsert(row, { onConflict: "organization_id" }));
   if (error) throw new Error("org_billing の更新に失敗しました");
@@ -139,7 +141,7 @@ async function ensurePrice(): Promise<string> {
  */
 export async function startCheckout(
   admin: SupabaseClient,
-  input: { orgId: string; orgName: string; userId: string; email: string; origin: string; nowMs?: number; launchOffer?: boolean },
+  input: { orgId: string; orgName: string; userId: string; email: string; origin: string; nowMs?: number },
 ): Promise<{ url: string; withTrial: boolean; launchOffer: boolean }> {
   const billing = await getOrgBilling(admin, input.orgId);
   if (!billing) throw new Error("not_signup_org");
@@ -163,9 +165,10 @@ export async function startCheckout(
   // Webhook の届け先が無ければ登録する（本番のアドレスのときだけ。管理画面を開かなくても連動するように）
   if (input.origin === SITE_URL) await ensureWebhookEndpoint(input.origin).catch(() => undefined);
   const price = await ensurePrice();
-  // はじめの3社の特典：お試しから始める会社が、事例の協力に同意したときだけ。席が埋まっていれば付けない
-  const coupon = input.launchOffer && withTrial ? await ensureLaunchCoupon().catch(() => null) : null;
-  const meta = { org_id: input.orgId, app: APP_TAG, ...(coupon ? { launch_offer: "1" } : {}) };
+  // 先着の段階価格：お試しから始める会社に自動で付ける。いまの段の席が埋まっていれば次の段、全部埋まれば通常の値段
+  const early = withTrial ? await ensureEarlyCoupon().catch(() => null) : null;
+  const coupon = early?.couponId ?? null;
+  const meta = { org_id: input.orgId, app: APP_TAG, ...(early ? { early_tier: String(early.tier.index + 1), early_price: String(early.tier.priceIncl) } : {}) };
   const session = await stripe<StripeCheckoutSession>("POST", "/checkout/sessions", {
     mode: "subscription",
     customer: customerId,

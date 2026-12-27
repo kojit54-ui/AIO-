@@ -5,6 +5,7 @@
 
 import { ARTICLES_PER_MONTH_LABEL } from "@/lib/articleQuota";
 import { SERVICE_NAME, SERVICE_OPERATOR } from "@/lib/brand";
+import { EARLY_LADDER } from "./billing/launchOffer";
 
 /** 田村さんの確認が済むまで true */
 export const LEGAL_DRAFT = false;
@@ -255,7 +256,7 @@ export const TOKUSHOHO: LegalDoc = {
         "電話番号：03-4570-5405",
         `メールアドレス：${CONTACT_EMAIL}`,
         `販売価格：月額50,000円（税抜。税込55,000円）。記事は${ARTICLES_PER_MONTH_LABEL}作れます`,
-        "特典：はじめの3社は、最初の3か月を月額27,500円（税込）とします。事例として紹介することへの協力が条件で、申し込みの最終確認で選んだ場合に限ります。席が埋まりしだい終了します",
+        `先着の段階価格：${EARLY_LADDER}。7日間のお試しから申し込んだ順に、申し込んだ時点の段の月額を、解約するまでそのまま適用します（申し込みの最終確認に金額を表示します）`,
         "商品代金以外に必要な料金：インターネットの通信料はお客様のご負担です",
         "お試し期間：7日間。申し込みのときにカードを登録し、期間中に解約すれば料金はかかりません。8日目から有料になり、前日にメールでお知らせします",
         "支払い方法・時期：クレジットカード（Stripe）。お試しが終わった日に初回を請求し、その後は毎月の同じ日に自動で更新・請求します（その日がない月は月の最後の日）",
