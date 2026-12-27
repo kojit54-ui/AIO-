@@ -24,6 +24,10 @@
 - 作業ブランチを切る（例：`git switch -c feat/blog-api`）。main に直接コミットしない
 - Claude Code と同時に作業する場合は別の worktree か clone を使い、同じ作業フォルダで同時に動かさない
 
+## 画像の頼み方
+
+サービスが画像を作る時のAIへの頼み方は src/lib/ai/imageGuide.json にまとめてある（田村さんのスキル「shizen-na-gazou」「design-no-hikidashi」から取り入れた決まり。管理画面 /admin/image-rules で見られる）。画像の指示文を変える時は、ここを直す。
+
 ## コマンド
 
 ```

@@ -1001,3 +1001,9 @@
 - 「はじめの3社・3か月半額」を先着の段階価格（2万→3万→4万円税抜、解約までずっと）に置き換え。申し込み最終確認・入口ページ・/aio-taisaku（FAQも）・特商法・マイページ・請求前日メール。理由は docs/DECISIONS.md。
 - 本番DBに supabase/migrations/20261227100000_early_price.sql（early_price_yen 列）が必要。無くても申し込み・課金は動くが、マイページとメールの金額が通常の値段で出る。
 - 古いクーポン aio-launch-first3-half3 は未使用のまま Stripe に残る（使われていない）。
+
+## 2026-12-27 CC：画像の頼み方に田村さんのスキルを取り入れる
+
+- スキル「shizen-na-gazou」「design-no-hikidashi」の、画像の頼み方に効く所を src/lib/ai/imageGuide.json にまとめ、記事の画像の提案役・画像づくり・読みものの写真で共通に使う。管理画面に「画像の決まり」（/admin/image-rules）を足した。理由は docs/DECISIONS.md。
+- CLAUDE.md に、作業の前にこの2つのスキルを読む決まりを書いた。AGENTS.md にも imageGuide.json の場所を書いた。
+- 本物のAIでの描きくらべはまだしていない（次に画像を作る時に、前の指示との差を見る）。

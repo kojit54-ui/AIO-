@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from "vitest";
 import { getAiSetup } from "./config";
 import { buildImagePrompt, IMAGE_RULES, MAX_IMAGE_MOOD } from "./images";
-import { MAX_IMAGE_SUGGESTIONS, parseBodyResult, parseImageIdeas, parseReviewResult, ParseError } from "./prompt";
+import { IMAGE_SYSTEM_PROMPT, MAX_IMAGE_SUGGESTIONS, parseBodyResult, parseImageIdeas, parseReviewResult, ParseError } from "./prompt";
 import { AiProviderError } from "./provider";
 import { createAnthropicProvider } from "./providers/anthropic";
 import { createGoogleImageProvider } from "./providers/google";
@@ -187,6 +187,25 @@ describe("画像", () => {
     // 雰囲気のメモが空なら、イラスト風で作る
     expect(buildImagePrompt({ imagePrompt: "x" }, "site", "  ")).toContain("illustration");
     expect(buildImagePrompt({ imagePrompt: "x" }, "site", "あ".repeat(MAX_IMAGE_MOOD + 50))).toContain("あ".repeat(MAX_IMAGE_MOOD) + '"');
+  });
+
+  // スキル「shizen-na-gazou」から取り入れた決まり（src/lib/ai/imageGuide.json）が、作る時の頼み方に必ず入る
+  it("AIっぽく見えない決まりを、写真・イラスト・提案役の指示に付ける", () => {
+    const photo = buildImagePrompt({ imagePrompt: "x" }, "photo");
+    expect(photo).toContain("coworker took from the side with a smartphone");
+    expect(photo).toContain("pores");
+    expect(photo).toContain("No sunset");
+    const illust = buildImagePrompt({ imagePrompt: "x" }, "illustration");
+    expect(illust).toContain("two to four muted colors");
+    expect(illust).toContain("No gloss, glow, blush, sparkles");
+    for (const p of [photo, illust, buildImagePrompt({ imagePrompt: "x" }, "site", "白と緑")]) {
+      expect(p).toContain("Aspect ratio 16:9.");
+      expect(p).toContain("robots, blue glowing light");
+    }
+    expect(IMAGE_SYSTEM_PROMPT).toContain("飾りの言葉を書かず");
+    expect(IMAGE_SYSTEM_PROMPT).toContain("ロボット・青い光・盾・電球");
+    // 頼み方に「高品質」「美しい」のような飾りの言葉を足さない
+    expect(`${photo}\n${illust}`).not.toMatch(/high quality|beautiful|stunning|professional|cinematic|magazine/i);
   });
 
   it("Google は 16:9 で画像を1枚作り、返ってこなければ断られた扱いにする", async () => {
