@@ -178,9 +178,12 @@ function Hero({ heroRef, signedIn, href }: { heroRef: React.RefObject<HTMLElemen
             <span className="nw">入ったら、最高ですよね。</span>
           </h1>
           <p className="h5-lead">
-            <span className="nw">AIの案内役しおりに、</span>
-            <span className="nw">声か文字で答えるだけ。</span>
+            <span className="nw">仕事の話に、声か文字で答えるだけ。</span>
+            <span className="nw">ホームページに載せる</span>
             <span className="nw">技術記事の下書きができます。</span>
+          </p>
+          <p className="h5-aio">
+            <b>AIO</b>とは、AI検索でも御社を見つけてもらうための対策です。
           </p>
           <div className="ctas">
             <div className="pbpair">
@@ -231,26 +234,6 @@ function FutureScene() {
   );
 }
 
-function IconDb() {
-  return (
-    <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8" /><path d="M4.5 5.5v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V5.5M4.5 12v6.5c0 1.6 3.4 2.8 7.5 2.8s7.5-1.2 7.5-2.8V12" /></svg>
-  );
-}
-function IconFactory() {
-  return (
-    <svg viewBox="0 0 24 24"><path d="M3 20.5V10l5 3V10l5 3V6.5h3v-3h3v17H3zM7 17h2M11.5 17h2M16 17h1.5" /></svg>
-  );
-}
-function IconRefresh() {
-  return (
-    <svg viewBox="0 0 24 24"><path d="M19.5 8.5A8 8 0 0 0 5 7M4.5 15.5A8 8 0 0 0 19 17M19.5 3.5v5h-5M4.5 20.5v-5h5" /></svg>
-  );
-}
-function IconEar() {
-  return (
-    <svg viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6M10 9.5a2 2 0 0 1 4 0" /></svg>
-  );
-}
 function IconQ() {
   return <span className="qi" aria-hidden>Q</span>;
 }
@@ -323,7 +306,7 @@ function Problem() {
         </div>
         <p className="ba-band">
           <span className="nw">設備一覧は、そのまま。</span>
-          <span className="nw"><em className="mk">仕事の工夫を書き足す</em>だけです。</span>
+          <span className="nw">仕事の工夫を書き足すだけです。</span>
         </p>
         <small className="eqnote">目指す姿のイメージ（架空の例）です。相談を約束するものではありません。</small>
       </Reveal>
@@ -344,7 +327,7 @@ function Affinity() {
         <Eyebrow n="02" text="忙しい社長へ" />
         <h2>
           <span className="nw">現場に出ながら、</span>
-          <span className="nw"><em className="mk">記事は書けません。</em></span>
+          <span className="nw">記事は書けません。</span>
         </h2>
         <p className="lead">だから、しおりが聞きます。書かなくて大丈夫です。</p>
         <div className="chatw">
@@ -402,10 +385,10 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
           <Eyebrow n="03" text="やることは、3つだけ" />
           <h2>
             <span className="nw">声で答えて、</span>
-            <span className="nw">技術記事の<em className="mk">下書き</em>に。</span>
+            <span className="nw">技術記事の下書きに。</span>
           </h2>
           <p className="lead">
-            <span className="nw">仕事の工夫を、発注先を探す人にもAI検索にも伝わる記事に。</span>
+            <span className="nw">仕事の工夫を、</span><span className="nw">検索やAIで発注先を探す人に</span><span className="nw">伝わる記事に。</span>
             <span className="nw">確かめて載せるのは御社です。</span>
           </p>
           <ol className="steps-s v2">
@@ -448,7 +431,7 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
                   <span className="pubb">③ 公開</span>
                 </div>
               </div>
-              <p>事実を御社で確かめて載せます。自分で載せる時は、下書きをコピーして更新画面へ。担当の方に頼む時は、下書きを渡すだけです。</p>
+              <p>事実を御社で確かめて載せます。更新を頼んでいる担当の方や制作会社に、下書きを渡すだけでも大丈夫です。</p>
             </li>
           </ol>
         </Reveal>
@@ -459,22 +442,18 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
           <h3 className="pr-h"><span className="nw">製造業の</span><span className="nw">「何を聞くか」が、</span><span className="nw">そろっています。</span></h3>
           <div className="stats" ref={statRef}>
             <div className="stat">
-              <span className="si" aria-hidden><IconDb /></span>
               <CountUp to={total} suffix="項目" run={statIn} />
               <span><span className="nw">AIOえらばれ帳独自の</span><span className="nw">製造業データベース</span></span>
             </div>
             <div className="stat">
-              <span className="si" aria-hidden><IconFactory /></span>
               <CountUp to={industries} suffix="業種" run={statIn} />
               <span>に合わせた質問</span>
             </div>
             <div className="stat">
-              <span className="si" aria-hidden><IconRefresh /></span>
               <b>毎週</b>
               <span>新しい事例を足して更新</span>
             </div>
             <div className="stat">
-              <span className="si" aria-hidden><IconEar /></span>
               <b>2011<small className="u">年</small></b>
               <span>から運営会社が続ける聞き取り</span>
             </div>
@@ -507,33 +486,21 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
         <Eyebrow n="04" text="料金と、始め方" />
         <h2>
           <span className="nw">料金と、</span>
-          <span className="nw"><em className="mk">任せること</em>、</span>
+          <span className="nw">任せること、</span>
           <span className="nw">御社で行うこと</span>
         </h2>
         <p className="lead">
           <span className="nw">月額55,000円（税込）。</span>
+          {open && launchOfferShown() && (
+            <span className="nw">いまは先着{EARLY_SEATS_PER_TIER}社まで月額{EARLY_TIERS[0].priceIncl.toLocaleString("ja-JP")}円（税込）。</span>
+          )}
           <span className="nw">記事は{ARTICLES_PER_MONTH_LABEL}。</span>
           <span className="nw">{open ? "7日間の無料お試しから始められます。" : "有料版は受付準備中です。"}</span>
         </p>
-        <a className="tlink jump" href="#price-table">月額55,000円の内容を先に見る</a>
-        <div id="try" className="toolp" ref={tryRef}>
-          <h3 className="try-h"><span className="tp-tag">いまできること</span>無料で試せる道具</h3>
-          <p className="pick">まずは記事を試す。いまのホームページが気になる方は点検を。</p>
-          <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 8 }}>
-            <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
-              記事の書き出し
-            </button>
-            <button type="button" className="tab" role="tab" aria-selected={tool === "check"} aria-controls="p-check" onClick={() => setTool("check")}>
-              ホームページ点検
-            </button>
-          </div>
-          <div className="panel" id="p-write" role="tabpanel" hidden={tool !== "write"}>
-            <WriteTool />
-          </div>
-          <div className="panel" id="p-check" role="tabpanel" hidden={tool !== "check"}>
-            <CheckTool />
-          </div>
-        </div>
+        <ul className="free2">
+          <li><b>記事の書き出しの体験</b>登録なし・カード不要</li>
+          {open && <li><b>有料版の7日間お試し</b>カードの登録が必要。8日目から月額</li>}
+        </ul>
         <h3 className="pr-sub">有料版の内容</h3>
         <div className="pr">
           <div className="pcard ptab" id="price-table">
@@ -585,20 +552,21 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
             {open ? (
               <>
                 <h3>7日間、無料でためせます</h3>
-                <p>申し込みのときにカードを登録します。お試しのあいだに解約すれば、料金はかかりません。</p>
                 {launchOfferShown() && (
                   <div className="launch">
                     <b className="launch-tag">先着{EARLY_TOTAL_SEATS}社の段階価格</b>
                     <p className="launch-h">
-                      先着{EARLY_SEATS_PER_TIER}社は<span className="nw">月額{EARLY_TIERS[0].priceEx / 10_000}万円（税抜）</span>
+                      先着{EARLY_SEATS_PER_TIER}社は<span className="nw">月額{EARLY_TIERS[0].priceIncl.toLocaleString("ja-JP")}円（税込）</span>
                     </p>
                     <p className="launch-s">
-                      {EARLY_TIERS.slice(1).map((t) => `${t.from}社目から${t.priceEx / 10_000}万円`).join("、")}。申し込んだ時点の値段が、解約するまでずっと続きます。
+                      税抜{EARLY_TIERS[0].priceEx / 10_000}万円。{EARLY_TIERS.slice(1).map((t) => `${t.from}社目から税込${t.priceIncl.toLocaleString("ja-JP")}円`).join("、")}。申し込んだ時点の値段が、解約するまでずっと続きます。
                     </p>
                   </div>
                 )}
-                <Link href={SIGNUP_HREF} className="btn big" style={{ marginTop: 16, width: "100%" }}>
-                  申し込む（7日間無料）
+                <p className="w-flow">カードを登録 → 7日間無料 → 8日目から月額。解約はマイページからいつでも。</p>
+                <Link href={SIGNUP_HREF} className="pb main lg w-apply">
+                  <span className="pb-t">申し込む（7日間無料）</span>
+                  <i className="pb-a" aria-hidden>→</i>
                 </Link>
               </>
             ) : (
@@ -618,9 +586,27 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
               <span>{open ? "記事の体験・ホームページの点検" : "いまの無料体験・点検・案内の登録"}：カード不要、<span className="nw">料金はかかりません</span></span>
               <b style={{ marginTop: 6 }}>{open ? "申し込む場合の条件" : "有料版の受付開始後：申し込むときの条件"}</b>
               <span><b>無料期間：</b>初めての方は、申込日を含め7日間無料（カード登録が必要）。7日目までの解約は0円</span>
-              <span><b>課金と更新：</b>8日目から月額税込55,000円で毎月自動更新（前日にメールでお知らせ）</span>
+              <span><b>課金と更新：</b>8日目から、申し込んだ時点の月額で毎月自動更新（通常は税込55,000円{open && launchOfferShown() ? "。先着の値段で申し込んだ方は、その値段のまま" : ""}。前日にメールでお知らせ）</span>
               <span><b>解約：</b>マイページからいつでも。更新日の前までに解約すれば次の請求はなく、期間の終わりまで使えます<span className="nw">（日割りの返金はありません）</span></span>
             </div>
+          </div>
+        </div>
+        <div id="try" className="toolp" ref={tryRef}>
+          <h3 className="try-h"><span className="tp-tag">いまできること</span>無料で試せる道具</h3>
+          <p className="pick">まずは記事を試す。いまのホームページが気になる方は点検を。</p>
+          <div className="tabs" role="tablist" aria-label="無料の道具" style={{ marginTop: 8 }}>
+            <button type="button" className="tab" role="tab" aria-selected={tool === "write"} aria-controls="p-write" onClick={() => setTool("write")}>
+              記事の書き出し
+            </button>
+            <button type="button" className="tab" role="tab" aria-selected={tool === "check"} aria-controls="p-check" onClick={() => setTool("check")}>
+              ホームページ点検
+            </button>
+          </div>
+          <div className="panel" id="p-write" role="tabpanel" hidden={tool !== "write"}>
+            <WriteTool />
+          </div>
+          <div className="panel" id="p-check" role="tabpanel" hidden={tool !== "check"}>
+            <CheckTool />
           </div>
         </div>
       </Reveal>
@@ -816,7 +802,7 @@ function Narrow() {
       <Reveal>
         <Eyebrow n="05" text="向いている会社・よくある質問" />
         <h2>
-          <span className="nw"><em className="mk">一人親方〜30人</em>の</span>
+          <span className="nw">一人親方〜30人の</span>
           <span className="nw">製造業へ</span>
         </h2>
         <p className="lead">話すことと、最後に確かめることができれば大丈夫です。</p>
