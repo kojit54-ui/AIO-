@@ -247,7 +247,6 @@ function Hero({
         <div className="c6-top">
           <p className="c6-tag">
             <b>製造業の社長へ</b>
-            <span>文章が苦手でも大丈夫です</span>
           </p>
           <h1>
             <span className="nw">ホームページから、</span>
@@ -257,14 +256,8 @@ function Hero({
             <span className="nw">最高ですよね。</span>
           </h1>
           <p className="c6-lead">
-            <span className="c6-l1">
-              <span className="nw">書かなくていい。</span>
-              <span className="nw">しおりの質問に、</span>
-              <span className="nw">いつもの言葉で答えるだけ。</span>
-              <br />
-            </span>
-            <span className="nw">ホームページに載せる</span>
-            <span className="nw">技術記事の下書きができます。</span>
+            <span className="nw">書かなくていい。</span>
+            <span className="nw">答えるだけで、技術記事の下書きに。</span>
           </p>
         </div>
         <div className="c6-talk">
@@ -302,9 +295,6 @@ function Hero({
           />
         </div>
         <div className="c6-more">
-          <p className="c6-aio">
-            <b>AIO</b>とは、AI検索でも御社を見つけてもらうための対策です。
-          </p>
           <CtaCap cap={CAP_BOOK}>
             <ShiryoBtn place="hero" />
           </CtaCap>
@@ -350,9 +340,7 @@ function AskTurn() {
           <span className="c6-sp-only">あなたの番です（{CAP_TRY}）</span>
         </small>
         <span className="c6-hint">
-          <span className="c6-pc-only">
-            迷ったら：困った加工／喜ばれた仕事
-          </span>
+          <span className="c6-pc-only">迷ったら：困った加工／喜ばれた仕事</span>
           <span className="c6-sp-only">迷ったら：困った加工・喜ばれた仕事</span>
         </span>
         <textarea
@@ -390,10 +378,7 @@ function AskTurn() {
           →
         </i>
       </button>
-      <ul className="c6-note">
-        <li>次に社名・地域・仕事を入れると、その場で書き出しができます。</li>
-        <li>登録・カード・メールアドレスは不要。答えは保存しません。</li>
-      </ul>
+      <p className="c6-note">登録・カード不要。答えは保存しません。</p>
     </form>
   );
 }
@@ -484,6 +469,69 @@ function Cover() {
   );
 }
 
+function IconAsk() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <path d="M4 5h16v10H9l-4 4v-4H4z" />
+      <path d="M10 9.2a2 2 0 1 1 2.6 1.9c-.4.1-.6.5-.6.9v.4M12 13.6v.1" />
+    </svg>
+  );
+}
+function IconWhy() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M12 11v5M12 7.6v.1" />
+    </svg>
+  );
+}
+function IconDoc() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <path d="M6 3h8l4 4v14H6z" />
+      <path d="M14 3v4h4M9 12h6M9 15.5h6" />
+    </svg>
+  );
+}
+function IconCheck() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <rect x="4" y="4" width="16" height="16" rx="3" />
+      <path d="M8 12.2l2.8 2.8L16.5 9" />
+    </svg>
+  );
+}
+function IconBrowser() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3 9h18M6 7h.1M8.5 7h.1" />
+    </svg>
+  );
+}
+function IconSearch() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <circle cx="10.5" cy="10.5" r="6" />
+      <path d="M15 15l5 5" />
+    </svg>
+  );
+}
+function IconEye() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" />
+      <circle cx="12" cy="12" r="2.8" />
+    </svg>
+  );
+}
+function IconUp() {
+  return (
+    <svg viewBox="0 0 24 24">
+      <path d="M12 16V5M7.5 9.5L12 5l4.5 4.5M5 19h14" />
+    </svg>
+  );
+}
 function IconMic() {
   return (
     <svg viewBox="0 0 24 24">
@@ -621,26 +669,37 @@ function Affinity() {
           <span className="nw">記事は書けません。</span>
         </h2>
         <p className="lead">だから、しおりが聞きます。書かなくて大丈夫です。</p>
-        <p className="aff-note">
-          人が訪ねて行くのではありません。スマホやパソコンで、空いた時間にしおり（AI）の質問に答えます。
-        </p>
-        {/* 2026-12-27 作り直し：会話の見本は最初の画面に移したので、ここは「しおりの聞き方」を3つ（採点で「最初の画面と丸かぶり」） */}
-        <ul className="aff-pts">
+        {/* 2026-12-28 田村さん「スクロールしてもまた文字。図解・挿絵が要る」→ 聞き方3つを絵と一言に */}
+        <ul className="fig3" aria-label="しおりの聞き方">
           <li>
-            <b>答えがふわっとしていたら、短く聞き返します。</b>
-            <span>
-              「薄い板の溶接くらい」なら「ゆがみませんか？」のように。
+            <span className="fi">
+              <IconAsk />
             </span>
+            <b>
+              あいまいなら、
+              <br />
+              聞き返す
+            </b>
           </li>
           <li>
-            <b>なぜ聞くのか、理由を添えて聞きます。</b>
-            <span>
-              発注する人やAIが、何を知りたがっているかを先に伝えます。
+            <span className="fi">
+              <IconWhy />
             </span>
+            <b>
+              なぜ聞くかを
+              <br />
+              先に伝える
+            </b>
           </li>
           <li>
-            <b>声でも文字でも、箇条書きでも大丈夫。</b>
-            <span>きれいな文章にするのは、こちらの仕事です。</span>
+            <span className="fi">
+              <IconMic />
+            </span>
+            <b>
+              声でも
+              <br />
+              箇条書きでも
+            </b>
           </li>
         </ul>
       </Reveal>
@@ -703,9 +762,6 @@ function Solution({
             <span className="nw">技術記事の下書きに。</span>
           </h2>
           <p className="lead">
-            <span className="nw">仕事の工夫を、</span>
-            <span className="nw">検索やAIで発注先を探す人に</span>
-            <span className="nw">伝わる記事に。</span>
             <span className="nw">確かめて載せるのは御社です。</span>
           </p>
           <ol className="steps-s v2">
@@ -735,7 +791,6 @@ function Solution({
                 </p>
                 <p className="qt">1個から。20個くらいまでなら…</p>
               </div>
-              <p>しおりが1問ずつ聞きます。声でも文字でも。</p>
             </li>
             <li>
               <span className="sn">
@@ -753,7 +808,6 @@ function Solution({
                 </span>
               </div>
               <span className="chk out">AIの点検：{CHECKS}項目</span>
-              <p>AIが下書きし、数字の書き方など{CHECKS}項目を点検します。</p>
             </li>
             <li>
               <span className="sn">
@@ -764,23 +818,37 @@ function Solution({
               </span>
               <h3>確かめて載せる</h3>
               {/* 2026-12-27 採点（社長役）「載せる作業が自分にできるか」がいちばんの止まる所 → メールで渡す道を先に、自分で載せる画面は後に（新しい有料の代行は約束しない） */}
-              <p className="st-help">
-                <b>載せ方が分からなくても大丈夫。</b>
-                下書きは、ホームページを作った会社や更新の担当の方に、そのままメールで送れます。掲載の作業と費用は、その会社との取り決めによります（月額に掲載の作業は入りません）。
-              </p>
-              <div className="scr pub" aria-hidden>
+              <div className="st-flow" aria-label="載せ方">
+                <ol>
+                  <li>
+                    <span className="fi">
+                      <IconEye />
+                    </span>
+                    確かめる
+                  </li>
+                  <li>
+                    <span className="fi">
+                      <IconDoc />
+                    </span>
+                    コピー
+                  </li>
+                  <li>
+                    <span className="fi">
+                      <IconUp />
+                    </span>
+                    貼って公開
+                  </li>
+                </ol>
                 <p>
-                  <span className="bx on" />
-                  数字と事実を確かめた
+                  <span className="fi">
+                    <IconMail />
+                  </span>
+                  <span>
+                    自分で載せない時は、制作会社へメールで送れます
+                    <small>（掲載の作業と費用は、その会社との取り決め）</small>
+                  </span>
                 </p>
-                <div className="cms">
-                  <small>投稿画面（見本）</small>
-                  <span className="f">① タイトル：厚さ1mmのステンレスで…</span>
-                  <span className="f">② 本文：下書きを貼りつける</span>
-                  <span className="pubb">③ 公開</span>
-                </div>
               </div>
-              <p>事実を御社で確かめて載せます。</p>
             </li>
           </ol>
         </Reveal>
@@ -883,6 +951,73 @@ function Offer({
             </li>
           )}
         </ul>
+        {/* 2026-12-28 文字の表の前に、分担を絵で（任せること／御社で行うこと） */}
+        <div className="duty" aria-label="任せることと、御社で行うこと">
+          <div className="duty-c ai">
+            <h3>任せること</h3>
+            <ul>
+              <li>
+                <span className="fi">
+                  <IconAsk />
+                </span>
+                質問して聞き返す
+              </li>
+              <li>
+                <span className="fi">
+                  <IconDoc />
+                </span>
+                記事の下書き
+              </li>
+              <li>
+                <span className="fi">
+                  <IconCheck />
+                </span>
+                {CHECKS}項目の点検
+              </li>
+              <li>
+                <span className="fi">
+                  <IconBrowser />
+                </span>
+                ホームページ点検
+              </li>
+              <li>
+                <span className="fi">
+                  <IconSearch />
+                </span>
+                AIでの紹介を月{MONTHLY_MENTION_CHECKS}回確認
+              </li>
+              <li>
+                <span className="fi">
+                  <IconMail />
+                </span>
+                毎月のお知らせ
+              </li>
+            </ul>
+          </div>
+          <div className="duty-c you">
+            <h3>御社で行うこと</h3>
+            <ul>
+              <li>
+                <span className="fi">
+                  <IconMic />
+                </span>
+                質問に答える
+              </li>
+              <li>
+                <span className="fi">
+                  <IconEye />
+                </span>
+                事実を確かめる
+              </li>
+              <li>
+                <span className="fi">
+                  <IconUp />
+                </span>
+                ホームページに載せる
+              </li>
+            </ul>
+          </div>
+        </div>
         <h3 className="pr-sub">有料版の内容</h3>
         <div className="pr">
           <div className="pcard ptab" id="price-table">
@@ -902,27 +1037,6 @@ function Offer({
                 <tr>
                   <th scope="row">記事</th>
                   <td>{ARTICLES_PER_MONTH_LABEL}。答えた分だけ下書き</td>
-                </tr>
-                <tr>
-                  <th scope="row">含まれること</th>
-                  <td>
-                    <ul className="inc">
-                      <li>記事の下書きと、表現など{CHECKS}項目の点検</li>
-                      <li>
-                        答えた強みの記録（記事に使った工夫や数字を残します）
-                      </li>
-                      <li>ホームページ点検</li>
-                      <li>
-                        AIでの紹介状況の確認（決めた質問をAIに
-                        <span className="nw">月{MONTHLY_MENTION_CHECKS}回</span>
-                        聞き、答えに御社が出るか）
-                      </li>
-                      <li>載せ方の案内</li>
-                      <li>
-                        毎月のお知らせ（AI検索の動きと、次に書くとよいこと）
-                      </li>
-                    </ul>
-                  </td>
                 </tr>
                 <tr>
                   <th scope="row">御社で行うこと</th>

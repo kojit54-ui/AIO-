@@ -1865,3 +1865,90 @@
 .lp .mk::before,.lp .mk::after{display:none!important}
 .lp .steps-s .st-help{border:0!important}
 .lp .by,.lp .by *,.lp .by small{color:var(--deep)!important}
+
+/* =====================================================================
+   2026-12-28 田村さん「最初の画面は行間・余白が詰めすぎ。スクロールしてもまた文字。図解・挿絵を」
+   最初の画面は 見出し→一言→会話と入力 の3つだけにし、間を広く。下の段は文字の列を絵と一言に。
+   ===================================================================== */
+.lp .c6{padding:64px 0 96px!important}
+.lp .c6-tag{margin-bottom:24px!important}
+.lp .c6 h1{line-height:1.38!important;letter-spacing:.01em}
+.lp .c6-lead{margin:24px 0 0!important;line-height:1.8!important}
+.lp .c6-talk{margin-top:64px!important}
+.lp .c6-bubs{gap:20px!important;display:flex;flex-direction:column}
+.lp .c6-b{line-height:1.75!important;padding:16px 20px!important}
+.lp .c6-bubs .c6-b small{display:none!important}
+.lp .c6-hint,.lp .c6-turn em{display:none!important}
+.lp .c6-ask{display:flex;flex-direction:column;gap:16px!important;padding:32px!important}
+.lp .c6-in-b textarea{min-height:112px}
+.lp .c6-note{margin:0!important;text-align:center!important;font-size:13px!important;color:var(--sub)}
+.lp .c6-more{margin-top:48px!important}
+.lp .c6-cap{margin-top:4px!important}
+@media(max-width:760px){
+ .lp .c6{padding:40px 0 64px!important}
+ .lp .c6-tag{margin-bottom:16px!important}
+ .lp .c6-lead{margin-top:16px!important}
+ .lp .c6-talk{margin-top:32px!important}
+ .lp .c6-bubs{gap:12px!important}
+ .lp .c6-b{padding:12px 14px 12px 52px!important}
+ .lp .c6-ask{padding:20px!important;gap:12px!important;margin-top:24px!important}
+ .lp .c6-in-b textarea{min-height:80px}
+}
+/* 絵と一言（02 の聞き方3つ・04 の分担） */
+.lp .fi{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--ln);color:var(--ai)}
+.lp .fi svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.lp .fig3{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.lp .fig3 li{display:flex;flex-direction:column;align-items:center;gap:16px;margin:0}
+.lp .fig3 .fi{width:88px;height:88px}
+.lp .fig3 .fi svg{width:40px;height:40px}
+.lp .fig3 b{font-size:var(--s);line-height:1.6;color:var(--deep)}
+@media(max-width:760px){
+ .lp .fig3{grid-template-columns:1fr;gap:16px;text-align:left}
+ .lp .fig3 li{flex-direction:row;gap:16px}
+ .lp .fig3 .fi{width:64px;height:64px}
+ .lp .fig3 .fi svg{width:30px;height:30px}
+}
+.lp .duty{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin:40px 0 48px}
+.lp .duty-c{background:#fff;border:1px solid var(--ln);border-radius:16px;padding:32px}
+.lp .duty-c h3{margin:0 0 24px;font-size:var(--m);color:var(--deep)}
+.lp .duty-c ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 16px}
+.lp .duty-c.you ul{grid-template-columns:1fr}
+.lp .duty-c li{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:0;font-size:var(--s);font-weight:700;color:var(--sumi);line-height:1.5}
+.lp .duty-c.you li{flex-direction:row;align-items:center;gap:16px}
+.lp .duty-c.you .fi{background:var(--bg2)}
+@media(max-width:860px){
+ .lp .duty{grid-template-columns:1fr;gap:16px}
+ .lp .duty-c{padding:24px}
+ .lp .duty-c ul{grid-template-columns:1fr 1fr;gap:20px 12px}
+ .lp .duty-c li{font-size:15px}
+}
+.lp .c6{padding:40px 0 96px!important}
+.lp .c6-tag{margin-bottom:20px!important}
+.lp .c6-lead{margin:20px auto 0!important;text-align:center}
+.lp .c6-talk{margin-top:40px!important}
+.lp .c6-turn{flex-wrap:nowrap!important;margin:0!important}
+.lp .c6-ask{padding:28px!important}
+@media(max-width:760px){.lp .c6{padding:32px 0 64px!important}.lp .c6-talk{margin-top:28px!important}.lp .c6-ask{padding:20px!important}}
+.lp .c6-ask .c6-b.c6-turn,.lp .c6-ask .c6-b.c6-in-b{padding:0!important}
+/* STEP3：載せ方を矢印の図に（採点E1） */
+.lp .st-flow{margin-top:12px;padding:16px;border-radius:8px;background:var(--bg2)}
+.lp .st-flow ol{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;gap:4px}
+.lp .st-flow li{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;margin:0;font-size:14px;font-weight:700;color:var(--deep);position:relative;text-align:center}
+.lp .st-flow li+li::before{content:"";position:absolute;left:-14%;top:22px;width:22%;height:1px;background:#9aa8b6}
+.lp .st-flow li+li::after{content:"";position:absolute;left:4%;top:19px;width:6px;height:6px;border-top:1px solid #9aa8b6;border-right:1px solid #9aa8b6;transform:rotate(45deg)}
+.lp .st-flow .fi{width:44px;height:44px}
+.lp .st-flow .fi svg{width:22px;height:22px}
+.lp .st-flow p{display:flex;align-items:center;gap:12px;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--ln);font-size:14px;font-weight:700;color:var(--deep);line-height:1.5}
+.lp .st-flow p small{display:block;font-weight:500;font-size:13px;color:var(--sub)}
+@media(max-width:760px){
+ .lp .c6{padding:24px 0 56px!important}
+ .lp .c6-tag{margin-bottom:12px!important}
+ .lp .c6-lead{margin-top:12px!important}
+ .lp .c6-talk{margin-top:20px!important}
+ .lp .c6-bubs{gap:10px!important}
+ .lp .c6-b{padding:10px 14px 10px 50px!important;line-height:1.65!important}
+ .lp .c6-cap{display:none}
+ .lp .c6-ask{margin-top:16px!important;padding:16px!important;gap:10px!important}
+ .lp .c6-in-b textarea{min-height:96px!important}
+}
+.lp .c6-turn{justify-content:flex-start!important}
