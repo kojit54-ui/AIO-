@@ -41,6 +41,8 @@ export type AnalyticsEvent =
   | "generate_lead"
   /** 「30秒でためす」でたたき台が出た */
   | "try_result"
+  /** 入口ページの最初の画面の質問カードで「書き出しを見る」を押した（filled=1 は4つとも入っていた） */
+  | "hero_ask"
   /** 申し込み1歩目：会社名・お名前・メールを送り、番号のメールを出せた */
   | "signup_code_sent"
   /** 申し込み2歩目：条件に同意して、カード登録（Stripe）へ進んだ */

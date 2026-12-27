@@ -44,3 +44,36 @@ export function clearTryCarry() {
     // 消せなくても7日で使えなくなる
   }
 }
+
+// 2026-12-27 入口ページの作り直し（案A「その場で1問」）：最初の画面の質問カードで答えた内容を、/try へ引き継ぐ。
+// アドレス（URL）に載せると、アクセスの記録や解析に社名や答えが残るので、このタブの中（sessionStorage）だけで渡す。
+// 読んだらすぐ消す。サーバーには送らない（書き出しを作るときに /api/try へ送るのは、本人が押した時だけ）。
+const HERO_KEY = "tryout:hero";
+const HERO_MAX_MS = 10 * 60_000;
+
+export type HeroAnswer = Omit<TryCarry, "at">;
+
+export function saveHeroAnswer(v: HeroAnswer, now = Date.now()): boolean {
+  try {
+    window.sessionStorage.setItem(HERO_KEY, JSON.stringify({ ...v, at: now }));
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** 引き継ぎを1回だけ読む。読んだら消す。古い物（10分より前）と、何も入っていない物は使わない（会社の3つは空でもよい。/try で聞く） */
+export function takeHeroAnswer(now = Date.now()): HeroAnswer | null {
+  try {
+    const raw = window.sessionStorage.getItem(HERO_KEY);
+    if (!raw) return null;
+    window.sessionStorage.removeItem(HERO_KEY);
+    const v = JSON.parse(raw) as Partial<TryCarry>;
+    if (typeof v.at !== "number" || now - v.at > HERO_MAX_MS || v.at > now + 60_000) return null;
+    const s = (x: unknown, max: number) => (typeof x === "string" ? x.trim().slice(0, max) : "");
+    const out = { company: s(v.company, 60), region: s(v.region, 60), job: s(v.job, 60), story: s(v.story, 400) };
+    return out.company || out.region || out.job || out.story ? out : null;
+  } catch {
+    return null;
+  }
+}

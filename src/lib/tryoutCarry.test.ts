@@ -1,11 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
-import { clearTryCarry, loadTryCarry, saveTryCarry } from "./tryoutCarry";
+import { clearTryCarry, loadTryCarry, saveHeroAnswer, saveTryCarry, takeHeroAnswer } from "./tryoutCarry";
 
 const store = new Map<string, string>();
 beforeEach(() => {
   store.clear();
   (globalThis as { window?: unknown }).window = {
     localStorage: { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k) },
+    sessionStorage: { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k) },
   };
 });
 afterEach(() => {
@@ -32,5 +33,26 @@ describe("30秒でためすの内容の引き継ぎ", () => {
     delete (globalThis as { window?: unknown }).window;
     expect(saveTryCarry({ company: "A", region: "B", job: "C", story: "D" })).toBe(false);
     expect(loadTryCarry()).toBeNull();
+  });
+});
+
+describe("入口ページの質問カードから /try への引き継ぎ（2026-12-27）", () => {
+  const v = { company: "山本製作所", region: "東大阪市", job: "板金・溶接", story: "薄い板を治具で押さえて溶接した" };
+  it("1回だけ読めて、読んだら消える", () => {
+    expect(saveHeroAnswer(v, 1000)).toBe(true);
+    expect(takeHeroAnswer(2000)).toEqual(v);
+    expect(takeHeroAnswer(3000)).toBeNull();
+  });
+  it("10分より前の物と、何も入っていない物は使わない。答えだけでも引き継ぐ", () => {
+    saveHeroAnswer(v, 0);
+    expect(takeHeroAnswer(11 * 60_000)).toBeNull();
+    saveHeroAnswer({ company: " ", region: "", job: "", story: "" }, 0);
+    expect(takeHeroAnswer(1000)).toBeNull();
+    saveHeroAnswer({ company: "", region: "", job: "", story: v.story }, 0);
+    expect(takeHeroAnswer(1000)?.story).toBe(v.story);
+  });
+  it("長すぎる値は切る", () => {
+    saveHeroAnswer({ ...v, story: "あ".repeat(900) }, 0);
+    expect(takeHeroAnswer(1)?.story.length).toBe(400);
   });
 });

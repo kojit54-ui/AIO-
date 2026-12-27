@@ -10,7 +10,7 @@ import { Logo } from "@/components/landing";
 import { ShioriTalk } from "@/components/talk";
 import { trackEvent } from "@/lib/analytics";
 import { AIO_QUIZ } from "@/lib/tips";
-import { saveTryCarry } from "@/lib/tryoutCarry";
+import { saveTryCarry, takeHeroAnswer } from "@/lib/tryoutCarry";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { SIGNUP_HREF, isSignupOpen } from "@/lib/signup";
 import { VoiceInput } from "@/components/VoiceInput";
@@ -101,16 +101,16 @@ export function TryOut({ quick = false }: { quick?: boolean }) {
   const [animDone, setAnimDone] = useState(false);
 
   // 書き出しを作る。AIを使えないときは見本で続ける
-  const make = async () => {
+  const make = async (v = { company, region, job, story }) => {
     setOutcome(null);
     setAnimDone(false);
     setPhase("making");
-    const fallback = (reason: string): Outcome => ({ mode: "sample", reason, result: { ...sampleOpening({ company, region, job, answer: story }), cheer: "" } });
+    const fallback = (reason: string): Outcome => ({ mode: "sample", reason, result: { ...sampleOpening({ company: v.company, region: v.region, job: v.job, answer: v.story }), cheer: "" } });
     try {
       const res = await fetch("/api/try", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ company, region, job, story, answers, startedAt, website }),
+        body: JSON.stringify({ company: v.company, region: v.region, job: v.job, story: v.story, answers, startedAt, website }),
       });
       const data = (await res.json().catch(() => null)) as { mode?: string; reason?: string; result?: TrialResultView; message?: string } | null;
       if (res.ok && data?.mode === "ai" && data.result) {
@@ -141,6 +141,28 @@ export function TryOut({ quick = false }: { quick?: boolean }) {
     setBump((b) => b + 1);
   };
   const stage = stages.findIndex((s) => s.phases.includes(phase));
+
+  // 2026-12-27 入口ページの質問カードで答えた人は、もう一度入れなくてよいように引き継ぐ（同じタブの中だけ・1回だけ）。
+  // 答えまで記事にできる形なら、そのまま書き出しを作る。答えが足りなければ、答えの画面から。
+  useEffect(() => {
+    if (!quick) return;
+    const t = setTimeout(() => {
+      const h = takeHeroAnswer();
+      if (!h) return;
+      setCompany(h.company);
+      setRegion(h.region);
+      setJob(h.job);
+      setStory(h.story);
+      if (!(h.company && h.region && h.job)) setPhase("company");
+      else if (h.story && !storyProblem(h.story)) {
+        addPoints(80);
+        void make(h);
+      } else setPhase("write");
+    }, 0);
+    return () => clearTimeout(t);
+    // 開いたときに1回だけ
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   // 画面が変わったら上に戻す（スマホで続きが見えるように）
   useEffect(() => {
@@ -187,7 +209,7 @@ export function TryOut({ quick = false }: { quick?: boolean }) {
 
           {phase === "company" && (
             <section className="card space-y-4">
-              <ShioriTalk mood="ask" lines={[quick ? "会社のことを3つ。そのあと、仕事の話を1問聞きます。答えから、記事の書き出しをつくります。" : "まず、あなたの会社のことを3つだけ教えてください。記事の書き出しに使います。", "入れた内容は保存しません。安心してくださいね。"]} />
+              <ShioriTalk mood="ask" lines={[quick && story.trim() ? "お答え、ありがとうございます！最後に、会社のことを3つだけ。記事の書き出しに使います。" : quick ? "会社のことを3つ。そのあと、仕事の話を1問聞きます。答えから、記事の書き出しをつくります。" : "まず、あなたの会社のことを3つだけ教えてください。記事の書き出しに使います。", "入れた内容は保存しません。安心してくださいね。"]} />
               <Field label="会社の名前" value={company} onChange={setCompany} placeholder="例）山田製作所" />
               <Field label="会社のある地域" value={region} onChange={setRegion} placeholder="例）岐阜県関市" />
               <Field label="どんな仕事？" value={job} onChange={setJob} placeholder="例）金属の部品加工" />
@@ -197,7 +219,9 @@ export function TryOut({ quick = false }: { quick?: boolean }) {
                 disabled={!company.trim() || !region.trim() || !job.trim()}
                 onClick={() => {
                   addPoints(30);
-                  setPhase(quick ? "write" : "check");
+                  // 入口ページで答えだけ先に入れてきた人は、もう一度押さなくてよいように、そのまま書き出しへ
+                  if (quick && story.trim() && !storyProblem(story)) void make();
+                  else setPhase(quick ? "write" : "check");
                 }}
               >
                 {quick ? "次へ" : "診断スタート！"} <span className="inline-block animate-nudge">→</span>

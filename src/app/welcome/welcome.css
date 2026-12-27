@@ -1540,3 +1540,201 @@
 .lp #price .free2 b{min-width:12em;color:var(--deep)}
 .lp #price .free2 + .pr-sub{margin-top:32px}
 .lp .wait .w-flow{margin-top:8px}
+
+/* ===== 2026-12-27 作り直し（案A「その場で1問」）：最初の画面に質問カード、すぐ下に「答えると、こうなります」 =====
+   参考：入力欄を最初の画面に置くサービスLP（考え方と数字だけ。見出し48px・入力欄を右・カード1枚）、
+   頼む前の心配に先に答える町工場のサイト（「図面なしでも」のような答えを最初に）。
+   色は 地＝白〜空色、文字＝墨、主役＝押す青（ボタンだけ）、注意＝たまご色の吹き出し。 */
+/* 質問カード */
+/* 答えると、こうなります */
+.lp .a6-peek{padding:72px 0 80px;background:#fff}
+.lp .a6-peek h2{margin:0;font-size:var(--l);color:var(--deep);text-align:center}
+.lp .a6-peek-lead{margin:10px 0 0;text-align:center;font-size:var(--m);font-weight:700;color:var(--ai)}
+.lp .a6-flow{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;position:relative}
+.lp .a6-flow li{position:relative;display:flex;flex-direction:column;gap:12px}
+.lp .a6-flow li+li::before{content:"";position:absolute;left:-30px;top:58%;width:20px;height:20px;border-top:3px solid var(--deep);border-right:3px solid var(--deep);transform:translateY(-50%) rotate(45deg)}
+.lp .a6-n{align-self:flex-start;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:var(--xs);color:var(--deep);background:var(--sky);padding:3px 12px;border-radius:999px}
+.lp .a6-say,.lp .a6-doc,.lp .a6-mail{flex:1;border-radius:16px;padding:18px 20px}
+.lp .a6-say{display:flex;align-items:flex-start;gap:12px;background:var(--egg)}
+.lp .a6-say img{flex:none;width:48px;height:48px;border-radius:50%;background:#fff}
+.lp .a6-say p{margin:0;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:700;font-size:var(--s);line-height:1.7;color:var(--sumi)}
+.lp .a6-doc{background:#fff;border:1.5px solid #d6dee8}
+.lp .a6-doc p{margin:0;font-size:var(--xs);line-height:1.75;color:#3d4851}
+.lp .a6-doc .a6-doc-h{margin-bottom:8px;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:var(--s);line-height:1.5;color:var(--deep)}
+.lp .a6-mail{background:var(--sky)}
+.lp .a6-mail-from{display:flex;align-items:center;gap:10px;margin:0}
+.lp .a6-mail-from .ic{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff}
+.lp .a6-mail-from svg{width:20px;height:20px;fill:none;stroke:var(--deep);stroke-width:1.8}
+.lp .a6-mail-from b{display:block;font-size:var(--xs);color:var(--deep);line-height:1.4}
+.lp .a6-mail-from small{display:block;font-size:12px;color:#3d4851}
+.lp .a6-mail-sub{margin:12px 0 0;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:var(--s);line-height:1.55;color:var(--deep)}
+.lp .a6-peek-note{margin:24px 0 0;text-align:center;font-size:var(--xs);color:#3d4851}
+@media(max-width:900px){
+ .lp .a6-peek{padding:52px 0 56px}
+ .lp .a6-flow{grid-template-columns:1fr;gap:34px;margin-top:28px}
+ .lp .a6-flow li+li::before{left:50%;top:-24px;width:14px;height:14px;transform:translateX(-50%) rotate(135deg)}
+}
+@media(max-width:600px){
+}
+/* 採点1回目のあと：質問を先に・会社のことは後ろ（空でもよい）・スマホは答える欄まで近く */
+.lp .a6-ex{display:inline-block;margin-left:10px;padding:1px 10px;border-radius:999px;border:1.5px solid var(--deep);font-size:var(--xs);color:var(--deep);vertical-align:2px}
+@media(max-width:900px){
+}
+/* 採点2回目のあと：会社のことは開いて入れる（任意） */
+
+/* ===== 2026-12-27 作り直し（田村さんが選んだC案「社長としおりの掛け合い」） =====
+   空色の面＋下にたまご色の大きな楕円の一部（地面）。左に源さん、右にしおり、間に会話。
+   最後の吹き出しが「あなたの番」で、その場で答えられる。色は 地＝空色、文字＝紺、しおり＝黄、社長＝白、押す所＝青だけ。 */
+.lp .c6{position:relative;overflow:hidden;background:#eaf3ff;border-bottom:1px solid #e1e9f3}
+.lp .c6::before{content:"";position:absolute;left:-15%;right:-15%;bottom:-520px;height:760px;border-radius:50%;background:#fff5d6;pointer-events:none}
+.lp .c6-in{position:relative;z-index:1;padding-top:44px;padding-bottom:40px}
+.lp .c6-top{text-align:center}
+.lp .c6-tag{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;margin:0;font-size:var(--s);font-weight:700;color:var(--ai)}
+.lp .c6-tag b{display:inline-block;padding:3px 14px;border-radius:999px;background:var(--deep);color:#fff}
+.lp .c6 h1{margin:16px 0 0;color:var(--deep);font-feature-settings:"palt"}
+.lp .c6-lead{margin:14px auto 0;max-width:760px;font-size:var(--m);font-weight:700;line-height:1.65;color:var(--sumi)}
+.lp .c6-talk{display:grid;grid-template-columns:200px minmax(0,1fr) 200px;gap:20px;align-items:end;max-width:1120px;margin:28px auto 0}
+.lp .c6-gen,.lp .c6-shi{width:200px;height:auto;display:block}
+.lp .c6-bubs{display:flex;flex-direction:column;gap:12px;max-width:680px;width:100%;margin:0 auto}
+.lp .c6-b{margin:0;max-width:84%;padding:12px 18px;border-radius:20px;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:700;font-size:var(--s);line-height:1.6;color:var(--deep);background:#fff;border:2px solid var(--deep);opacity:0;animation:c6in .4s ease-out forwards}
+.lp .c6-b small{display:block;font-size:12px;font-weight:700;color:#3d4851;line-height:1.5}
+.lp .c6-b.s{align-self:flex-end;border-radius:20px 20px 4px 20px;background:var(--yellow);border-color:var(--yellow)}
+.lp .c6-b.g{align-self:flex-start;border-radius:20px 20px 20px 4px}
+.lp .c6-bubs > .c6-b:nth-child(2){animation-delay:.25s}
+.lp .c6-bubs > .c6-b:nth-child(3){animation-delay:.5s}
+.lp .c6-ask .c6-b{animation-delay:.75s}
+@keyframes c6in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.lp .c6-b{animation:none;opacity:1}}
+.lp .c6-cap{margin:-4px 0 0;text-align:center;font-size:12px;color:#3d4851}
+.lp .c6-ask{display:flex;flex-direction:column;gap:12px;margin-top:6px;padding-top:16px;border-top:2px dashed #b7c9de}
+.lp .c6-turn em{display:inline-block;margin-left:10px;padding:1px 10px;border-radius:999px;background:#fff;color:var(--deep);font-style:normal;font-size:12px;vertical-align:2px}
+.lp .c6-in-b{width:84%;box-shadow:0 0 0 4px rgba(47,111,219,.12);border-color:var(--push)}
+.lp .c6-in-b textarea{display:block;box-sizing:border-box;width:100%;margin:4px 0 8px;border:0;border-bottom:1.5px solid #c9d4e0;background:transparent;resize:vertical;font:16px/1.6 var(--font-kaku),sans-serif;color:var(--sumi);padding:4px 0}
+.lp .c6-in-b textarea:focus{outline:none;border-bottom-color:var(--push)}
+.lp .c6-in-b textarea::placeholder{color:#7d8995}
+.lp .c6-go{display:flex;width:100%;max-width:520px;align-self:center}
+.lp .c6-go .pb-t{flex:1;text-align:center}
+.lp .c6-note{margin:0;text-align:center;font-size:var(--xs);color:#3d4851;line-height:1.6}
+.lp .c6-more{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 28px;margin-top:24px}
+.lp .c6-aio{margin:0;font-size:var(--xs);color:#3d4851}
+.lp .c6-aio b{color:var(--deep)}
+@media(max-width:1000px){
+ .lp .c6-talk{grid-template-columns:150px minmax(0,1fr) 150px;gap:12px}
+ .lp .c6-gen,.lp .c6-shi{width:150px}
+}
+@media(max-width:760px){
+ .lp .c6-in{padding-top:20px;padding-bottom:28px}
+ .lp .c6-tag{font-size:var(--xs)}
+ .lp .c6 h1{margin-top:12px}
+ .lp .c6-lead{margin-top:10px;line-height:1.6}
+ .lp .c6-talk{grid-template-columns:1fr;margin-top:18px}
+ .lp .c6-gen,.lp .c6-shi{display:none}
+ .lp .c6-bubs{gap:10px}
+ .lp .c6-b{max-width:92%;padding:9px 14px 9px 52px;position:relative;min-height:50px}
+ .lp .c6-b::before{content:"";position:absolute;left:10px;top:10px;width:32px;height:32px;border-radius:50%;background:#fff center/cover no-repeat}
+ .lp .c6-b.s::before{background-image:url(/guide/shiori-face.webp)}
+ .lp .c6-b.g::before{background-image:url(/guide/gen-face.webp)}
+ .lp .c6-in-b::before{display:none}
+ .lp .c6-in-b{width:100%;max-width:100%;padding-left:14px}
+ .lp .c6-more{flex-direction:column;gap:12px}
+}
+/* PCは 源さん｜会話の見本｜あなたの番｜しおり の4列で、最初の画面に収める */
+@media(min-width:761px){
+ .lp .c6-talk{grid-template-columns:150px minmax(0,1fr) minmax(0,1fr) 150px;gap:24px;max-width:1200px;align-items:center;margin-top:24px}
+ .lp .c6-gen,.lp .c6-shi{width:150px;align-self:end}
+ .lp .c6-bubs{max-width:none}
+ .lp .c6-b{max-width:92%;font-size:16px;padding:10px 16px}
+ .lp .c6-ask{margin-top:0;padding:18px;border-top:0;border:2px solid var(--deep);border-radius:20px;background:#fff;box-shadow:0 14px 32px rgba(20,50,79,.12)}
+ .lp .c6-ask .c6-b{max-width:100%}
+ .lp .c6-in-b{width:100%}
+ .lp .c6-in{padding-top:36px;padding-bottom:32px}
+ .lp .c6-lead{margin-top:10px}
+ .lp .c6-more{margin-top:20px}
+}
+@media(min-width:761px) and (max-width:1100px){
+ .lp .c6-talk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .lp .c6-gen,.lp .c6-shi{display:none}
+}
+@media(max-width:760px){
+ .lp .c6::before{bottom:-700px}
+ .lp .c6-aio{text-align:center}
+}
+@media(min-width:761px){
+ .lp .c6-in{padding-top:28px}
+ .lp .c6 h1{margin-top:12px}
+ .lp .c6-gen,.lp .c6-shi{width:170px}
+ .lp .c6-talk{grid-template-columns:170px minmax(0,1fr) minmax(0,1fr) 170px;margin-top:20px}
+ .lp .c6-ask{gap:10px;padding:16px}
+}
+/* 採点C1のあと：スマホは会話の見本を詰め、答える欄を最初の画面に近づける／STEP3の逃げ道 */
+.lp .st-help{margin-top:12px!important;padding:12px 14px;border-radius:12px;background:var(--egg);color:var(--sumi);font-size:var(--xs);line-height:1.7}
+.lp .st-help b{display:block;color:var(--deep);font-size:var(--s)}
+@media(max-width:760px){
+ .lp .c6-b{font-size:15px;line-height:1.5;padding:8px 12px 8px 46px;min-height:44px}
+ .lp .c6-b::before{width:28px;height:28px;left:9px;top:8px}
+ .lp .c6-bubs .c6-b small{display:none}
+ .lp .c6-bubs{gap:8px}
+ .lp .c6-cap{margin-top:-2px}
+ .lp .c6-ask{margin-top:2px;padding-top:12px;gap:10px}
+ .lp .c6-talk{margin-top:14px}
+}
+@media(max-width:760px){.lp .c6-b.c6-in-b{padding:10px 14px}}
+/* 採点C2のあと */
+.lp .aff-pts{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
+.lp .aff-pts li{padding:14px 18px 14px 50px;position:relative;background:#fff;border-radius:14px;border:1.5px solid #d6dee8}
+.lp .aff-pts li::before{content:"";position:absolute;left:18px;top:19px;width:18px;height:10px;border-left:3px solid var(--deep);border-bottom:3px solid var(--deep);transform:rotate(-45deg)}
+.lp .aff-pts b{display:block;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-size:var(--s);color:var(--deep);line-height:1.55}
+.lp .aff-pts span{display:block;margin-top:2px;font-size:var(--xs);color:#3d4851;line-height:1.7}
+.lp .c6-note{color:var(--sumi);font-size:14px}
+.lp .c6-sp-only{display:none}
+@media(max-width:760px){
+ .lp .c6-l1{display:none}
+ .lp .c6-turn{display:none}
+ .lp .c6-sp-only{display:inline;color:var(--deep);font-size:13px}
+ .lp .c6-pc-only{display:none}
+ .lp .c6-ask{padding-top:10px}
+ .lp .c6-in{padding-top:16px}
+ .lp .c6-note{font-size:13.5px}
+}
+/* 採点C3のあと */
+.lp .sph-cap{font-weight:700}
+.lp .aff-note{margin:12px 0 0;padding:10px 14px;border-left:4px solid var(--deep);background:#fff;font-size:var(--xs);font-weight:700;color:var(--sumi);line-height:1.7}
+.lp .c6-hint{display:block;margin-top:2px;font-size:13px;font-weight:500;color:#3d4851;line-height:1.55;font-family:var(--font-kaku),sans-serif}
+.lp .c6-in-b{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.lp .c6-in-b > small,.lp .c6-in-b > .c6-hint,.lp .c6-in-b > textarea{flex:0 0 100%}
+.lp .c6-in-b > textarea{margin:0}
+.lp .c6-in-b .space-y-1{flex:none}
+.lp .c6-exb{min-height:44px;padding:0 14px;border:0;background:none;color:var(--push);font:700 14px var(--font-maru),var(--font-kaku),sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media(max-width:760px){
+ .lp .c6-hint{display:none}
+ .lp .c6-tag{margin:0}
+ .lp .c6 h1{margin-top:8px}
+ .lp .c6-lead{margin-top:6px}
+ .lp .c6-talk{margin-top:10px}
+ .lp .c6-cap{font-size:11.5px;margin:-4px 0 0}
+ .lp .c6-ask{gap:8px;padding-top:8px}
+ .lp .c6-in-b textarea{rows:2}
+ .lp .c6-in-b .space-y-1 button{min-height:44px;padding:0 14px;font-size:14px}
+}
+@media(min-width:1101px){
+ .lp .c6-talk{grid-template-columns:150px minmax(0,1fr) minmax(0,1.2fr) 150px;gap:20px}
+ .lp .c6-gen,.lp .c6-shi{width:150px}
+}
+@media(min-width:761px){
+ .lp .c6-turn{padding:8px 16px}
+ .lp .c6-in-b{padding:10px 16px;gap:4px 10px}
+ .lp .c6-hint{margin:0}
+}
+@media(max-width:760px){
+ .lp .c6-hint{display:block;font-size:12.5px;margin:0}
+ .lp .c6-hint .c6-sp-only{color:#3d4851;font-size:12.5px}
+ .lp .c6-ask{padding-top:6px;margin-top:0}
+ .lp .c6-in-b{gap:4px 10px;padding:8px 14px}
+}
+@media(max-width:760px){.lp .c6-in{padding-top:10px}.lp .c6-talk{margin-top:8px}.lp .c6-bubs{gap:7px}}
+/* 幅の確かめ（820・320）で崩れた所 */
+@media(min-width:761px) and (max-width:1100px){
+ .lp .c6-talk{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .lp .c6-gen,.lp .c6-shi{display:none}
+}
+@media(max-width:360px){.lp .c6 h1{font-size:27px!important}}
