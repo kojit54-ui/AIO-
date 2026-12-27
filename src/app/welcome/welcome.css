@@ -1499,3 +1499,5 @@
 .lp .steps-s.v2 .by{border-radius:6px}
 /* 採点9回目：選んでいない方の切りかえも「押せる札」に見えるよう白い面と細い枠（明るい青は使わない） */
 .lp .toolp .tab[aria-selected=false]{background:#fff!important;border:1px solid #cdd6e0!important}
+/* 本番確認：右の受信トレイの題が3行に割れたので、左右の比を 1.7：1 に戻す（2つのボタンは同じ幅のまま収まる） */
+@media(min-width:961px){.lp .h5 .hero3-in{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)!important}}
