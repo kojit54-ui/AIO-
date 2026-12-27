@@ -25,7 +25,9 @@ export interface BillingRow {
   cancelAtPeriodEnd: boolean;
   trialUsed: boolean;
   hasCustomer: boolean;
-  /** はじめの3社の特典が終わる時刻（特典なしは null）。src/lib/billing/launchOffer.ts */
+  /** 先着の段階価格の月額（税込。なしは null）。src/lib/billing/launchOffer.ts */
+  earlyPriceYen?: number | null;
+  /** 先着価格が終わる時刻（ずっと・なしは null） */
   launchOfferUntil?: string | null;
 }
 
@@ -98,14 +100,13 @@ export function billingDayLabel(day: number): string {
 }
 
 /** 申し込みの最終確認でボタンの近くに出す項目（DECISIONS 2026-11-07 の必須事項） */
-export function confirmRows(nowMs: number, withTrial = true, launchOffer = false): [string, string][] {
-  // はじめの3社の特典は、お試しから始める会社だけ（src/lib/billing/launchOffer.ts）。割引は申し込みから3か月＝請求3回分
-  if (!launchOffer || !withTrial) return confirmRowsBase(nowMs, withTrial);
-  const half = yen(Math.round(PRICE_YEN_TAX_INCLUDED / 2));
+export function confirmRows(nowMs: number, withTrial = true, earlyPriceIncl: number | null = null, earlyNote = ""): [string, string][] {
+  // 先着の段階価格は、お試しから始める会社だけ（src/lib/billing/launchOffer.ts）
+  if (!earlyPriceIncl || !withTrial) return confirmRowsBase(nowMs, withTrial);
   const s = trialSchedule(nowMs);
   return confirmRowsBase(nowMs, true).map(([k, v]): [string, string] => {
-    if (k === "初回の請求") return [k, `${jstDate(s.trialEndMs)}に ${half}（税込。特典で半額）`];
-    if (k === "毎月の請求") return [k, `そのあと${billingDayLabel(s.billingDay)}に自動で請求。2回目・3回目は ${half}、4回目から ${yen(PRICE_YEN_TAX_INCLUDED)}（税込）`];
+    if (k === "初回の請求") return [k, `${jstDate(s.trialEndMs)}に ${yen(earlyPriceIncl)}（税込。先着価格）`];
+    if (k === "毎月の請求") return [k, `そのあと${billingDayLabel(s.billingDay)}に ${yen(earlyPriceIncl)}（税込）を自動で請求。${earlyNote}`];
     return [k, v];
   });
 }
@@ -130,10 +131,11 @@ function confirmRowsBase(nowMs: number, withTrial: boolean): [string, string][] 
   ];
 }
 
-/** その日に請求する月額（税込）。はじめの3社の特典のあいだは半額（launchOffer.ts と同じ数え方） */
-export function chargeAt(atIso: string | null, offerUntil: string | null | undefined): number {
-  if (!atIso || !offerUntil) return PRICE_YEN_TAX_INCLUDED;
-  return new Date(atIso).getTime() < new Date(offerUntil).getTime() ? Math.round(PRICE_YEN_TAX_INCLUDED / 2) : PRICE_YEN_TAX_INCLUDED;
+/** その日に請求する月額（税込）。先着の段階価格があれば、その値段（期限があれば期限まで） */
+export function chargeAt(atIso: string | null, offerUntil: string | null | undefined, earlyPriceYen: number | null | undefined = null): number {
+  if (!earlyPriceYen) return PRICE_YEN_TAX_INCLUDED;
+  if (offerUntil && atIso && new Date(atIso).getTime() >= new Date(offerUntil).getTime()) return PRICE_YEN_TAX_INCLUDED;
+  return earlyPriceYen;
 }
 
 export interface BillingView {
@@ -156,13 +158,13 @@ export function billingView(b: BillingRow): BillingView {
         : {
             tone: "ok",
             title: "お試し中",
-            detail: `無料で解約できる期限：${deadline}（日本時間）。解約しなければ、${end(b.trialEnd)}に初回の ${yen(chargeAt(b.trialEnd, b.launchOfferUntil))}（税込）を請求します`,
+            detail: `無料で解約できる期限：${deadline}（日本時間）。解約しなければ、${end(b.trialEnd)}に初回の ${yen(chargeAt(b.trialEnd, b.launchOfferUntil, b.earlyPriceYen))}（税込）を請求します`,
           };
     }
     case "active":
       return b.cancelAtPeriodEnd
         ? { tone: "warn", title: "解約の手続き済み", detail: `${last(b.currentPeriodEnd)}まで使えます。そのあとの請求はありません` }
-        : { tone: "ok", title: "ご利用中", detail: `次の請求は${end(b.currentPeriodEnd)}に ${yen(chargeAt(b.currentPeriodEnd, b.launchOfferUntil))}（税込）です` };
+        : { tone: "ok", title: "ご利用中", detail: `次の請求は${end(b.currentPeriodEnd)}に ${yen(chargeAt(b.currentPeriodEnd, b.launchOfferUntil, b.earlyPriceYen))}（税込）です` };
     case "past_due":
       return { tone: "warn", title: "カードでのお支払いができていません", detail: "カードを確かめるか、ほかのカードに変えてください。しばらくは、このまま使えます" };
     case "incomplete":

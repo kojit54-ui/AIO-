@@ -21,7 +21,7 @@ import { SiteFooter, SiteHeader, useStartLink } from "@/components/site";
 import { useInView } from "@/components/landing";
 import { FAQ } from "@/lib/faq";
 import { SIGNUP_HREF, TRY_HREF, isSignupOpen } from "@/lib/signup";
-import { LAUNCH_OFFER_CONDITION, LAUNCH_OFFER_PRICE_YEN, LAUNCH_OFFER_SEATS, LAUNCH_OFFER_MONTHS, launchOfferShown } from "@/lib/billing/launchOffer";
+import { EARLY_SEATS_PER_TIER, EARLY_TIERS, EARLY_TOTAL_SEATS, launchOfferShown } from "@/lib/billing/launchOffer";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { AIO_CHECK_LIST } from "@/lib/aioCheck";
 import { ARTICLES_PER_MONTH_LABEL } from "@/lib/articleQuota";
@@ -588,11 +588,13 @@ function Offer({ tool, setTool, tryRef }: { tool: Tool; setTool: (t: Tool) => vo
                 <p>申し込みのときにカードを登録します。お試しのあいだに解約すれば、料金はかかりません。</p>
                 {launchOfferShown() && (
                   <div className="launch">
-                    <b className="launch-tag">はじめの{LAUNCH_OFFER_SEATS}社だけ</b>
+                    <b className="launch-tag">先着{EARLY_TOTAL_SEATS}社の段階価格</b>
                     <p className="launch-h">
-                      最初の{LAUNCH_OFFER_MONTHS}か月は<span className="nw">月額{LAUNCH_OFFER_PRICE_YEN.toLocaleString("ja-JP")}円（税込）</span>
+                      先着{EARLY_SEATS_PER_TIER}社は<span className="nw">月額{EARLY_TIERS[0].priceEx / 10_000}万円（税抜）</span>
                     </p>
-                    <p className="launch-s">{LAUNCH_OFFER_CONDITION}。申し込みの最後の画面で選べます。席が埋まりしだい終わります。</p>
+                    <p className="launch-s">
+                      {EARLY_TIERS.slice(1).map((t) => `${t.from}社目から${t.priceEx / 10_000}万円`).join("、")}。申し込んだ時点の値段が、解約するまでずっと続きます。
+                    </p>
                   </div>
                 )}
                 <Link href={SIGNUP_HREF} className="btn big" style={{ marginTop: 16, width: "100%" }}>

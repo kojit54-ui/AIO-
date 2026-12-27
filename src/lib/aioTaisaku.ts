@@ -6,6 +6,7 @@
 import { ARTICLES_PER_MONTH_LABEL } from "@/lib/articleQuota";
 import { MONTHLY_MENTION_CHECKS } from "@/lib/growth/mentionQuestions";
 import { SERVICE_NAME } from "@/lib/brand";
+import { EARLY_LADDER, launchOfferShown } from "@/lib/billing/launchOffer";
 import { AIO_CHECK_LIST } from "@/lib/aioCheck";
 
 const CHECKS = AIO_CHECK_LIST.length;
@@ -44,7 +45,7 @@ export const AIO_TAISAKU_FAQ: { q: string; a: string }[] = [
   { q: "製造業向けのAIO対策サービスはありますか？", a: `あります。${SERVICE_NAME}は、町工場や中小の製造業のためのAIO対策サービスです。社長が質問に答えるだけで、発注を考える人とAIに伝わる記事の下書きができます。` },
   { q: "製造業のAIO対策では、何をするのですか？", a: "発注する人がAIに聞く質問を知り、その答えになる自社の事実（材質・ロット・納期・設備・事例など）を記事にして、自社のホームページに載せます。そのうえで、AIの答えに自社が出たかを確かめます。" },
   { q: "小さな町工場でも、AIO対策を頼めますか？", a: "はい。一人親方から30人くらいまでの会社を想定しています。文章を書く必要はなく、声か文字で質問に答えるだけです。" },
-  { q: "AIO対策の費用はいくらですか？", a: `${SERVICE_NAME}は月額55,000円（税込。税抜50,000円）で、記事は${ARTICLES_PER_MONTH_LABEL}です。はじめての方は7日間の無料お試しから始められます。` },
+  { q: "AIO対策の費用はいくらですか？", a: `${SERVICE_NAME}は月額55,000円（税込。税抜50,000円）で、記事は${ARTICLES_PER_MONTH_LABEL}です。${launchOfferShown() ? `いまは先着の段階価格があり、${EARLY_LADDER}。申し込んだ時点の値段は、解約するまで変わりません。` : ""}はじめての方は7日間の無料お試しから始められます。` },
   { q: "社長が質問に答えるだけで、ブログ記事の下書きを作ってもらえますか？", a: "はい。案内役しおりが一問ずつ聞き、答えから記事の下書きを作ります。事実の確認と、ホームページへの掲載は御社で行います。" },
   { q: "AIに必ず紹介されるようになりますか？", a: "約束はできません。AIの答えは、AIを作る会社が決めるためです。紹介されやすい形で事実を書きため、紹介されたかを毎月確かめて、次に書く記事に生かします。" },
   { q: "AIO対策とSEO対策は、どうちがいますか？", a: "SEO対策は検索結果の順位、AIO対策はAIの答えの中で紹介されることを目指します。土台はどちらも同じで、読む人の役に立つ自社の事実を、分かりやすく書くことです。" },

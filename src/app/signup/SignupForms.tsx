@@ -7,7 +7,7 @@ import { LoginStage } from "@/components/landing";
 import { Notice } from "@/components/ui";
 import { trackEvent } from "@/lib/analytics";
 import { CodeForm } from "@/app/login/EmailLogin";
-import { LAUNCH_OFFER_CONDITION, LAUNCH_OFFER_SUMMARY, LAUNCH_OFFER_TITLE } from "@/lib/billing/launchOffer";
+import { EARLY_DURATION_LABEL, EARLY_LADDER, EARLY_TITLE } from "@/lib/billing/launchOffer";
 import { CONFIRM_PATH, PRICE_LABEL, TRIAL_DAYS, confirmRows } from "@/lib/billing/plan";
 import { ORG_NAME_MAX } from "@/lib/orgName";
 import { PERSON_NAME_MAX } from "@/lib/personName";
@@ -112,6 +112,8 @@ export function SignupStart({ testMode, closed, codeEnabled }: { testMode: boole
 export function ConfirmStep({
   nowMs,
   seatsLeft = null,
+  earlyPriceIncl = null,
+  earlyPriceEx = null,
   orgName,
   orgFixed,
   email,
@@ -120,8 +122,11 @@ export function ConfirmStep({
   error,
 }: {
   nowMs: number;
-  /** はじめの3社の特典の残り。null・0なら出さない */
+  /** 先着の段階価格の、いまの段の残り。null なら出さない */
   seatsLeft?: number | null;
+  /** いまの段の月額（税込・税抜）。null なら通常の値段 */
+  earlyPriceIncl?: number | null;
+  earlyPriceEx?: number | null;
   orgName: string;
   orgFixed: boolean;
   email: string;
@@ -129,9 +134,8 @@ export function ConfirmStep({
   testMode: boolean;
   error: string | null;
 }) {
-  const [offer, setOffer] = useState(false);
-  const offerOpen = withTrial && !!seatsLeft && seatsLeft > 0;
-  const rows = confirmRows(nowMs, withTrial, offerOpen && offer);
+  const early = withTrial && earlyPriceIncl ? earlyPriceIncl : null;
+  const rows = confirmRows(nowMs, withTrial, early, "解約するまで、この値段のままです");
   const [agree, setAgree] = useState(false);
   return (
     <LoginStage
@@ -142,7 +146,7 @@ export function ConfirmStep({
     >
       {testMode && <TestModeNote />}
       <Steps now={2} />
-      <form action={goToCheckout} onSubmit={() => trackEvent("begin_checkout", { trial: withTrial ? 1 : 0, launch_offer: offerOpen && offer ? 1 : 0 })} className="card space-y-4 p-6">
+      <form action={goToCheckout} onSubmit={() => trackEvent("begin_checkout", { trial: withTrial ? 1 : 0, early_price: early ?? 0 })} className="card space-y-4 p-6">
         <dl className="divide-y divide-line rounded-2xl border-2 border-line text-sm sm:text-base">
           <div className="grid grid-cols-[6.5rem_1fr] gap-2 px-3 py-2.5 sm:grid-cols-[8rem_1fr]">
             <dt className="font-bold text-muted">会社名</dt>
@@ -165,17 +169,15 @@ export function ConfirmStep({
             </div>
           ))}
         </dl>
-        {offerOpen && (
-          <label className="flex items-start gap-3 rounded-2xl border-2 border-brand/40 bg-brand-soft/40 p-3">
-            <input type="checkbox" name="launchOffer" checked={offer} onChange={(e) => setOffer(e.target.checked)} className="mt-1 h-6 w-6 shrink-0 accent-brand" />
-            <span className="text-sm leading-relaxed">
-              <b className="text-base text-ink">
-                {LAUNCH_OFFER_TITLE}を使う<span className="ml-1 text-xs font-bold text-brand-dark">（残り{seatsLeft}社）</span>
-              </b>
-              <br />
-              {LAUNCH_OFFER_SUMMARY}。{LAUNCH_OFFER_CONDITION}。
-            </span>
-          </label>
+        {early && (
+          <div className="rounded-2xl border-2 border-brand/40 bg-brand-soft/40 p-3 text-sm leading-relaxed">
+            <b className="text-base text-ink">
+              {EARLY_TITLE}：月額{(earlyPriceEx ?? 0).toLocaleString("ja-JP")}円（税抜）
+              {seatsLeft ? <span className="ml-1 text-xs font-bold text-brand-dark">（この値段は残り{seatsLeft}社）</span> : null}
+            </b>
+            <br />
+            この値段は、{EARLY_DURATION_LABEL}。{EARLY_LADDER}。
+          </div>
         )}
         <label className="flex items-start gap-3 rounded-2xl bg-sun-soft/50 p-3">
           <input type="checkbox" name="agree" checked={agree} onChange={(e) => setAgree(e.target.checked)} className="mt-1 h-6 w-6 shrink-0 accent-brand" />
