@@ -29,7 +29,8 @@ export function useStartLink() {
   return { signedIn, href };
 }
 
-/** shiryoFrom を渡したページ（入口ページ）だけ、上の帯に「資料をもらう」を出す。数えるため from を付けて /shiryo へ */
+/** shiryoFrom を渡したページ（入口ページ）だけ、上の帯に「資料をもらう」を出す。数えるため from を付けて /shiryo へ。
+ *  「資料をもらう」「無料で試す」は同じ幅・同じ高さ・同じ枠の太さ（2026-12-27 ボタンを揃える。入口ページ下の固定帯と同じ言葉） */
 export function SiteHeader({ shiryoFrom }: { shiryoFrom?: string } = {}) {
   const { signedIn, href } = useStartLink();
   const pathname = usePathname();
@@ -49,15 +50,16 @@ export function SiteHeader({ shiryoFrom }: { shiryoFrom?: string } = {}) {
         </nav>
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           {shiryoFrom && (
-            <Link href={`/shiryo?from=${shiryoFrom}`} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full border-2 border-[#2f6fdb] bg-white px-2.5 text-[13px] sm:px-4 sm:text-sm font-bold tracking-wide text-[#2f6fdb] transition-colors hover:bg-[#eef3f9]">
-              <span className="sm:hidden">資料（無料）</span>
-              <span className="hidden sm:inline">資料をもらう（無料）</span>
+            <Link href={`/shiryo?from=${shiryoFrom}`} className="inline-flex min-h-10 min-w-[6.5rem] items-center justify-center whitespace-nowrap rounded-full border-2 border-[#2f6fdb] bg-white px-1.5 text-[13px] font-bold text-[#2f6fdb] shadow-[0_3px_0_#c3d4f1] transition-colors hover:bg-[#eef3f9] sm:min-w-[8.5rem] sm:px-4 sm:text-sm">
+              資料をもらう
+              <span aria-hidden className="ml-1 inline-grid size-4 place-items-center rounded-full bg-[#2f6fdb] text-[10px] font-black text-white sm:ml-1.5 sm:size-[18px]">→</span>
             </Link>
           )}
           {shiryoFrom ? (
             <>
-              <Link href={TRY_HREF} className="inline-flex min-h-10 items-center whitespace-nowrap rounded-full bg-[#2f6fdb] px-3 text-[13px] font-bold tracking-wide text-white transition-colors hover:bg-[#2258b8] sm:px-5 sm:text-sm">
+              <Link href={TRY_HREF} className="inline-flex min-h-10 min-w-[6.5rem] items-center justify-center whitespace-nowrap rounded-full border-2 border-[#2f6fdb] bg-[#2f6fdb] px-1.5 text-[13px] font-bold text-white shadow-[0_3px_0_#1d4fae] transition-colors hover:bg-[#2258b8] sm:min-w-[8.5rem] sm:px-4 sm:text-sm">
                 無料で試す
+                <span aria-hidden className="ml-1 inline-grid size-4 place-items-center rounded-full bg-white text-[10px] font-black text-[#2f6fdb] sm:ml-1.5 sm:size-[18px]">→</span>
               </Link>
               <Link href={href} className="hidden whitespace-nowrap px-1 text-[13px] font-bold text-sumi/80 underline underline-offset-4 md:inline">
                 {signedIn ? "続きから" : "ログイン"}
@@ -126,7 +128,7 @@ export function SiteFooter() {
 function FooterList({ title, links }: { title: string; links: { href: string; label: string }[] }) {
   return (
     <div>
-      <p className="mb-2 text-sm font-black text-brand">{title}</p>
+      <p className="mb-2 text-sm font-black text-indigo">{title}</p>
       <ul className="space-y-1.5 text-sm">
         {links.map((l) => (
           <li key={l.href}>
