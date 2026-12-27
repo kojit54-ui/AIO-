@@ -7,6 +7,7 @@ import { aioReviewerRules, aioWriterRules } from "@/lib/aioNews";
 import { PURPOSE_FOR_AI } from "@/lib/brand";
 import { industryFactsFor, mfgReviewerRules, mfgWriterRules, readerQuestionsFor, readerTermsFor, whatWorksFor } from "@/lib/manufacturing";
 import type { GenerationInput } from "./input";
+import imageGuide from "./imageGuide.json";
 
 /** outline・body・rewrite は書き手、review と aio_check は点検役、images は画像の提案役が受け持つ（docs/DECISIONS.md 2026-10-23、2026-11-02） */
 export type GenerationKind = "outline" | "body" | "review" | "rewrite" | "images" | "aio_check";
@@ -107,7 +108,7 @@ ${PURPOSE_FOR_AI}
 - 大事なものから順に、最大10件にしてください。直すところが無ければ findings は空にしてください。
 - 返答は指定したJSONだけにしてください。${aioReviewerRules()}`;
 
-/** 画像の提案役。アイキャッチ1枚と、見出しごとの画像を提案させる */
+/** 画像の提案役。アイキャッチ1枚と、見出しごとの画像を提案させる。頼み方の決まりは imageGuide.json（スキル shizen-na-gazou から） */
 export const IMAGE_SYSTEM_PROMPT = `あなたは、中小企業のブログ記事に付ける画像を考えるアートディレクターです。
 
 守ること：
@@ -116,6 +117,8 @@ export const IMAGE_SYSTEM_PROMPT = `あなたは、中小企業のブログ記�
   - photo_idea：会社が自分で撮れる写真の提案（日本語、1〜2文）
   - alt：画像の代替テキスト（日本語、短く）
   - image_prompt：画像を生成する場合の指示（英語）。文字・数字・ロゴ・看板を入れず、実在の人物や特定の施工事例に見えない、説明用のイメージにしてください。
+- image_prompt は、AIっぽく見えないように次を守ってください（作風・縦横・文字なしの条件は、あとからこちらで足します）。
+${imageGuide.ideaRules.map((r) => `  - ${r}`).join("\n")}
 - 返答は指定したJSONだけにしてください。`;
 
 const BODY_SPEC = `{"title_candidates": string[3], "body": [{"type":"heading","level":2|3,"text":string} | {"type":"paragraph","text":string} | {"type":"list","ordered":boolean,"items":string[]}], "fact_checks": [{"excerpt": string, "kind": "number"|"achievement"|"price"|"customer_name"|"other"}], "needs_info": string[]}`;

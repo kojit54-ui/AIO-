@@ -1,6 +1,6 @@
 // 読みもの（/column）の写真を Gemini の画像モデルで作り、public/column/<名前>.webp に保存する。
 // 使い方：GEMINI_API_KEY=... node scripts/column/photo.mjs <名前> "<撮りたい場面（日本語でよい）>"
-// 実在の会社・製品・人に見えないよう、文字・ロゴ・顔のアップを入れない指示を足す。画面には「写真はイメージです」と出す。
+// 実在の会社・製品・人に見えないよう、文字・ロゴ・顔のアップを入れない指示を足す。指示文は保存先と同じ名前の .txt にも残す。画面には「写真はイメージです」と出す。
 // 1枚あたりの費用はおおむね数円〜十数円（Google AI Studio の前払い残高から引かれる）。
 
 import { GoogleGenAI } from "@google/genai";
@@ -19,10 +19,15 @@ if (!key) {
 }
 const model = process.env.GOOGLE_IMAGE_MODEL || "gemini-3.1-flash-image";
 
-const prompt = `A candid documentary photograph for a Japanese small manufacturing company's blog.
+// 頼み方は、スキル「shizen-na-gazou」から取り入れた src/lib/ai/imageGuide.json と同じ決まりを使う（お客様の記事の画像と共通）。
+const guide = JSON.parse(fs.readFileSync(new URL("../../src/lib/ai/imageGuide.json", import.meta.url), "utf8"));
+const en = (lines) => lines.map((l) => l.en).join("\n");
+
+const prompt = `A photograph for a Japanese small manufacturing company's blog.
 Scene: ${scene}
-Style: shot on a full-frame camera with a 35mm lens, natural window light mixed with fluorescent factory light, realistic colors, slight film grain, shallow depth of field, real-world imperfections (oil stains, scratches, worn floor, tidy but used tools). Composition like a magazine feature, not a stock photo.
-Strict rules: no text, no letters, no logos, no brand names, no watermarks, no signage. If people appear, show hands, backs or side views only — no close-up faces. Nothing futuristic, no glowing effects, no robots, no holograms. Looks like a real photo taken in Japan in the 2020s.`;
+${en(guide.photo)}
+Column rules: if people appear, show hands, backs or side views only — no close-up faces. Nothing futuristic, no robots, no holograms. Looks like a real photo taken in Japan in the 2020s.
+${en(guide.common)}`;
 
 const ai = new GoogleGenAI({ apiKey: key });
 const res = await ai.models.generateContent({
@@ -36,6 +41,8 @@ if (!data) {
   process.exit(2);
 }
 const out = `public/column/${name}.webp`;
+fs.mkdirSync("scripts/column/prompts", { recursive: true });
+fs.writeFileSync(`scripts/column/prompts/${name}.txt`, prompt + "\n");
 await sharp(Buffer.from(data, "base64")).resize({ width: 1600, height: 900, fit: "cover" }).webp({ quality: 80 }).toFile(out);
 console.log(`保存しました：${out}（${Math.round(fs.statSync(out).size / 1024)}KB）`);
 console.log("四隅までウォーターマーク・文字・ロゴがないか見てから使う。alt は40字以上で場面と記事の話を書く（docs/COLUMN_BACKLOG.md）");
