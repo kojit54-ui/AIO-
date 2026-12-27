@@ -2,6 +2,7 @@
 // 生成する画像には文字を入れない（日本語の文字が崩れやすいため）。実在の事例に見える写真も避ける。
 // 提供元は Google（既定）と OpenAI を差し替えられる。サーバー側でだけ使う。
 
+import imageGuide from "./imageGuide.json";
 import type { ImageSuggestion } from "./prompt";
 
 export type ImageMode = "suggest" | "generate";
@@ -22,10 +23,14 @@ export const IMAGE_STYLES: readonly ImageStyle[] = ["photo", "illustration", "si
 /** サイトの雰囲気のメモの上限（文字数） */
 export const MAX_IMAGE_MOOD = 200;
 
+// 作風ごとの書き方と共通の条件は、スキル「shizen-na-gazou」「design-no-hikidashi」から取り入れた
+// src/lib/ai/imageGuide.json にまとめている（管理画面 /admin/image-rules で同じ中身を見られる。docs/DECISIONS.md 2026-12-27）。
+const en = (lines: { en: string }[]) => lines.map((l) => l.en).join(" ");
+
 const STYLE_LINES: Record<ImageStyle, string> = {
-  photo: "Style: realistic, photograph-like image with natural light and a calm composition, for a small business blog, 16:9.",
-  illustration: "Style: clean, soft, explanatory illustration for a small business blog, 16:9.",
-  site: "Style: match the visual mood of the company's website described below, for a small business blog, 16:9.",
+  photo: `Style: realistic, photograph-like image for a small business blog. ${en(imageGuide.photo)}`,
+  illustration: `Style: explanatory illustration for a small business blog. ${en(imageGuide.illustration)}`,
+  site: `Style: match the visual mood of the company's website described below, for a small business blog. Keep to three colors or fewer, taken from that mood. ${en(imageGuide.illustration.slice(2, 5))}`,
 };
 
 export function styleLine(style: ImageStyle = "illustration", mood = ""): string {
@@ -35,9 +40,7 @@ export function styleLine(style: ImageStyle = "illustration", mood = ""): string
 }
 
 /** すべての画像に付ける共通の条件。AIの書いた image_prompt と作風より後ろに置き、上書きされないようにする */
-export const IMAGE_RULES =
-  "Do not include any text, letters, numbers, captions, signs, logos or watermarks. " +
-  "Do not depict identifiable real people, real brands, or anything that looks like a documented real project or customer case.";
+export const IMAGE_RULES = en(imageGuide.common);
 
 export function buildImagePrompt(s: Pick<ImageSuggestion, "imagePrompt">, style?: ImageStyle, mood?: string): string {
   return `${s.imagePrompt.trim()}\n\n${styleLine(style, mood)}\n${IMAGE_RULES}`;

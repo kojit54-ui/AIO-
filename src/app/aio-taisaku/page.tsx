@@ -3,7 +3,7 @@ import Link from "next/link";
 import { SERVICE_NAME } from "@/lib/brand";
 import { AIO_INCLUDES, AIO_STEPS, AIO_TAISAKU_FAQ, AIO_TAISAKU_PATH, AIO_TAISAKU_SUMMARY, AIO_WAYS } from "@/lib/aioTaisaku";
 import { serviceJsonLd } from "@/lib/about";
-import { LAUNCH_OFFER_CONDITION, LAUNCH_OFFER_SUMMARY, LAUNCH_OFFER_TITLE, launchOfferShown } from "@/lib/billing/launchOffer";
+import { EARLY_DURATION_LABEL, EARLY_LADDER, EARLY_TITLE, launchOfferShown } from "@/lib/billing/launchOffer";
 import { INDEX_ROBOTS, SITE_URL } from "@/lib/publicPages";
 import { SIGNUP_HREF, TRY_HREF, isSignupOpen } from "@/lib/signup";
 
@@ -105,7 +105,7 @@ export default function AioTaisakuPage() {
         </p>
         {open && launchOfferShown() && (
           <p className="mt-4 rounded-md border-2 border-[#2f6fdb] bg-white p-4 leading-relaxed">
-            <b>{LAUNCH_OFFER_TITLE}</b>：{LAUNCH_OFFER_SUMMARY}。{LAUNCH_OFFER_CONDITION}。席が埋まりしだい終わります。
+            <b>{EARLY_TITLE}</b>：{EARLY_LADDER}。申し込んだ時点の値段は、{EARLY_DURATION_LABEL}。
           </p>
         )}
         <div className="mt-6 flex flex-wrap gap-3">

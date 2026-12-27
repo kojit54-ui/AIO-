@@ -1382,7 +1382,7 @@
 .lp .toolp .panel{padding:8px 0 0}
 .lp .btn2 small{font-weight:500;opacity:1}
 
-/* はじめの3社の特典（2026-12-24） */
+/* 先着の段階価格（2026-12-27。元は 2026-12-24 のはじめの3社の特典） */
 .lp .launch{margin-top:16px;background:#fff;border:2px solid var(--ai,#2f6fd6);border-radius:14px;padding:14px 16px;color:var(--sumi)}
 .lp .launch-tag{display:inline-block;background:#ffe27a;color:#3b2f00;font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px}
 .lp .wait .launch-h{font-size:var(--s,17px);font-weight:800;margin-top:6px;color:var(--sumi);opacity:1}
@@ -1501,3 +1501,42 @@
 .lp .toolp .tab[aria-selected=false]{background:#fff!important;border:1px solid #cdd6e0!important}
 /* 本番確認：右の受信トレイの題が3行に割れたので、左右の比を 1.7：1 に戻す（2つのボタンは同じ幅のまま収まる） */
 @media(min-width:961px){.lp .h5 .hero3-in{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)!important}}
+
+/* ===== 2026-12-27 スキル（design-no-hikidashi）で点検：表紙より下を薄味に・飾りを減らす ===== */
+/* 01の言い切り：濃い帯を、うすい青の面に（ぼかしの検査で、表紙より先に目に入っていた） */
+.lp .ba-band{background:#eaf1fb;color:var(--deep);border:0}
+.lp .ba-band::after{border-top-color:#eaf1fb}
+/* 料金表の見出し列：濃い紺の柱を、うすい面と紺の字に（黒いかたまりが1か所だけ浮いていた） */
+.lp .ptab th{background:#f1f5fa;color:var(--deep);border-bottom-color:#e3e9f0}
+/* 数字の帯：役目のない丸い印の絵を外したので、数字を左上にそろえる */
+@media(max-width:760px){
+ .lp #proof .stats .stat{grid-template-columns:auto 1fr!important;align-items:baseline}
+}
+/* 02：写真と会話の高さをそろえ、下の大きな空きをなくす */
+@media(min-width:901px){
+ .lp section.split{min-height:0}
+ .lp .split .stx{padding:80px 56px}
+ .lp .sph{aspect-ratio:1/1}
+ .lp .sph img{object-position:60% 50%}
+}
+/* 料金の申し込み：ほかのボタンと同じ決まり（主・lg・右はしの矢印）に */
+.lp .wait .w-apply{display:flex;width:100%;margin-top:16px}
+@media(min-width:901px){.lp section.split{padding-top:24px!important;padding-bottom:24px!important}}
+/* 「有料版の内容」の見出しと表が離れていた（関係の近い物は近く） */
+.lp .pr-sub{margin:56px 0 0}
+.lp .pr-sub + .pr{margin-top:16px}
+.lp .wait .w-flow{margin:16px 0 0;font-size:var(--xs);font-weight:700;color:var(--deep);line-height:1.6}
+.lp .wait .w-flow + .w-apply{margin-top:8px}
+/* 04：有料版の内容と申し込みを先に、無料の道具をその下に（料金と条件を早く確かめたい人のため） */
+.lp #price .lead + .pr-sub{margin-top:32px}
+.lp #price .pr + .toolp{margin-top:56px}
+/* 表紙：サービス名の「AIO」の意味を、一言の下に小さく（採点で3回「意味が分からない」と言われた） */
+.lp .h5 .h5-aio{margin:6px 0 0;font-size:var(--xs);color:#4c5761;line-height:1.6}
+.lp .h5 .h5-aio b{color:var(--deep);font-weight:700}
+/* 採点5回目：AIOの説明を読める大きさ・濃さに。2種類の「無料」の違いを04の頭で */
+.lp .h5 .h5-aio{font-size:var(--s);color:var(--sumi)}
+.lp #price .free2{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px}
+.lp #price .free2 li{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:var(--s);color:var(--sumi)}
+.lp #price .free2 b{min-width:12em;color:var(--deep)}
+.lp #price .free2 + .pr-sub{margin-top:32px}
+.lp .wait .w-flow{margin-top:8px}

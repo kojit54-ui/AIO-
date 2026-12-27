@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import { EmptyState } from "@/components/ui";
 import { getOrgBilling, signupGate } from "@/lib/billing/server";
 import { isTestMode } from "@/lib/billing/stripe";
-import { launchOfferSeatsLeft } from "@/lib/billing/launchOfferServer";
+import { currentEarlyTier } from "@/lib/billing/launchOfferServer";
 import { isLoginCodeEnabled } from "@/lib/auth/loginCode";
 import { createAdminSupabase } from "@/lib/supabase/admin";
 import { isSupabaseConfigured } from "@/lib/supabase/env";
@@ -57,12 +57,14 @@ export default async function SignupPage({ searchParams }: { searchParams: Promi
     const { data: org } = await admin.from("organizations").select("name").eq("id", member.organization_id).single();
     orgName = org?.name ?? orgName;
   }
-  // はじめの3社の特典の残り（お試しから始める会社だけ。読めないときは出さない）
-  const seatsLeft = withTrial && !closed ? await launchOfferSeatsLeft() : null;
+  // 先着の段階価格のいまの段と残り（お試しから始める会社だけ。読めないときは通常の値段で出す）
+  const early = withTrial && !closed ? await currentEarlyTier() : null;
   return (
     <ConfirmStep
       nowMs={nowMs()}
-      seatsLeft={seatsLeft}
+      earlyPriceIncl={early?.tier.priceIncl ?? null}
+      earlyPriceEx={early?.tier.priceEx ?? null}
+      seatsLeft={early?.seatsLeft ?? null}
       orgName={orgName}
       orgFixed={!!member}
       email={auth.user.email ?? ""}

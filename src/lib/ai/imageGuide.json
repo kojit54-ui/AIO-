@@ -1,0 +1,49 @@
+{
+  "version": "2026-12-27",
+  "reviewBy": "2027-03-27",
+  "sources": [
+    {
+      "skill": "shizen-na-gazou",
+      "title": "AIっぽく見えない画像の作り方",
+      "usedFor": "お客様の記事の画像の提案と、画像を作る時のAIへの頼み方。読みもの（/column）の写真"
+    },
+    {
+      "skill": "design-no-hikidashi",
+      "title": "デザインの引き出し",
+      "usedFor": "画像の主役は1つ・色数・脇役は細かく書きすぎない、の決まり。サイトの見た目を直す作業（Claude）"
+    }
+  ],
+  "ideaRules": [
+    "image_prompt に「高品質」「美しい」「プロ」「映画のよう」のような飾りの言葉を書かず、書いていない所を具体的な事実で埋める（何をしている途中か、どこで、どんな光か、使ったあとが分かる物2〜3個）。",
+    "人を描く時は、1人ずつ年ごろ・体つき・髪・服・手の動きを書き分け、だれもカメラを見ないようにする。",
+    "主役は1つ。背景は場所が分かる物1つだけにし、脇役は細かく書きすぎない。",
+    "物の名前は細かく書く（「工具」でなく「ノギス」、「機械」でなく「ボール盤」）。",
+    "「AI」「便利」「安心」を、ロボット・青い光・盾・電球で表さない。その結果どうなるか（片づいた作業台、定時に明かりを消す作業場）を場面にする。",
+    "会社の実際の製品・施工例・お店・実在の人に見える画像は作らせない。それらは photo_idea で「自分で撮る写真」として提案する。",
+    "作家・作品・会社・キャラクターの名前を書かない。"
+  ],
+  "photo": [
+    { "ja": "広告の撮影ではなく、同僚が横からスマホで撮った、ふつうの記録写真に見せる", "en": "Make it look like an ordinary record photo that a coworker took from the side with a smartphone, not an advertising shoot." },
+    { "ja": "何かをしている途中か、した直後の場面にし、だれもカメラを見ない", "en": "Show a moment in the middle of an action or just after it. Nobody looks at the camera." },
+    { "ja": "光はその場所にふつうにある光（昼の蛍光灯、くもりの窓）。影は一方向にそろえ、夕日・逆光・光るもやは使わない", "en": "Light: the light that is normally there, such as daytime fluorescent ceiling light or an overcast window. Shadows fall consistently in one direction. No sunset, no backlight, no glow or haze." },
+    { "ja": "主役はまん中から少しずらし、端の物は切れてよい。スマホのように背景もぼかさない", "en": "Place the main subject slightly off-center; objects at the edges may be cut off. Keep the background in focus, as a smartphone would." },
+    { "ja": "使ったあとが分かる物を2〜3個（机の傷、丸めた布、飲みかけの湯のみ、使い込んだ手袋）", "en": "Include two or three ordinary signs of use, such as a scratched workbench, a crumpled cloth, a half-finished cup of tea or worn work gloves." },
+    { "ja": "人は1人ずつ違う年ごろ・体つき・服にし、肌には毛穴・しみ・しわ・赤みを残す。作り笑いにしない", "en": "If people appear, make each person different in age, build, hair and clothes. Skin shows pores, spots, wrinkles and slight redness, with light or no makeup. Relaxed or closed mouth, no posed smile." },
+    { "ja": "町工場なら大きな窓ではなく、低い天井・部品箱・書類棚にする（大きな窓は教室に見える）", "en": "If the place is a small factory or workshop, show a low ceiling, parts bins and document shelves rather than large windows." },
+    { "ja": "色はひかえめで、白は白く（黄色くしない）", "en": "Muted, natural colors. Whites stay white, not yellowish." }
+  ],
+  "illustration": [
+    { "ja": "画材は1つに決める（ペンと水彩、色鉛筆、2色の版画など）", "en": "Use a single medium only, such as pen and watercolor, colored pencil, or a two-color print." },
+    { "ja": "色は白い地に、ひかえめな2〜4色だけ", "en": "Use only two to four muted colors on a white ground." },
+    { "ja": "細かく描くのは主役だけ。背景は場所が分かる物1つにして、余白を3割残す", "en": "Draw fine detail only on the main subject. Keep the background to one object that tells the place, and leave about 30% empty space." },
+    { "ja": "線は太さがゆれ、かすれや版のずれが少しある。塗りは平ら", "en": "Lines vary in weight with a slight wobble, a little dry texture or slight print misregistration. Flat fills." },
+    { "ja": "つや・光・ほほ紅・キラキラ・なめらかなグラデーションは入れない", "en": "No gloss, glow, blush, sparkles or smooth gradients." },
+    { "ja": "人は年・顔の形・体つき・髪型・向きを変え、手もとを見る静かな顔か小さな笑顔。歯は見せない。手はにぎった形に省いてよい", "en": "If people appear, vary age, face shape, build, hairstyle and body direction. Calm faces looking at their hands, or a small closed-mouth smile; no teeth. Hands may be simplified." }
+  ],
+  "common": [
+    { "ja": "縦横は16:9", "en": "Aspect ratio 16:9." },
+    { "ja": "「AI」「便利」「安心」をロボット・青い光・盾・電球で表さず、その結果の場面にする", "en": "Do not express ideas such as AI, convenience or safety with robots, blue glowing light, shields or light bulbs; show the resulting everyday scene instead." },
+    { "ja": "文字・数字・看板・ロゴ・ウォーターマークを入れない", "en": "Do not include any text, letters, numbers, captions, signs, logos or watermarks." },
+    { "ja": "実在の人・ブランド・本物の事例やお客様の写真に見える物にしない", "en": "Do not depict identifiable real people, real brands, or anything that looks like a documented real project or customer case." }
+  ]
+}
