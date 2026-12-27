@@ -1387,3 +1387,115 @@
 .lp .launch-tag{display:inline-block;background:#ffe27a;color:#3b2f00;font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px}
 .lp .wait .launch-h{font-size:var(--s,17px);font-weight:800;margin-top:6px;color:var(--sumi);opacity:1}
 .lp .wait .launch-s{font-size:13px;margin-top:4px;color:#4b5563;opacity:1}
+
+/* ===== 2026-12-27 ボタンを1つの決まりに（田村さん「ボタンを揃えてほしい」・3者合意） =====
+   主＝.pb.main（青の塗り）、副＝.pb.sub（白地に青い2px枠）。形・高さ・角・影・矢印・字の大きさは同じ。
+   参考：NTT東日本のkintone LP（資料と無料トライアルが同じ213×48px）、invox（同じ191×56pxの2つ） */
+.lp .pb{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:12px;border-radius:999px;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:700;letter-spacing:.02em;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .2s,transform .1s,box-shadow .1s;border:2px solid var(--push)}
+.lp .pb.lg{min-height:60px;padding:0 18px 0 28px;font-size:var(--s)}
+.lp .pb.sm{min-height:48px;padding:0 12px 0 16px;font-size:var(--xs);gap:6px}
+.lp .pb .pb-a{flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-style:normal;font-size:13px;transition:transform .2s}
+.lp .pb.sm .pb-a{width:20px;height:20px;font-size:11px}
+.lp .pb:hover .pb-a{transform:translateX(3px)}
+.lp .pb.main{background:var(--push);color:#fff;box-shadow:0 4px 0 #1d4fae}
+.lp .pb.main .pb-a{background:rgba(255,255,255,.22)}
+.lp .pb.main:hover{background:#2258b8;border-color:#2258b8}
+.lp .pb.sub{background:#fff;color:var(--push);box-shadow:0 4px 0 #c3d4f1}
+.lp .pb.sub .pb-a{background:#e6eefb}
+.lp .pb.sub:hover{background:#eef3f9}
+.lp .pb:active{transform:translateY(3px);box-shadow:0 1px 0 #1d4fae}
+.lp .pb.sub:active{box-shadow:0 1px 0 #c3d4f1}
+.lp .pb:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.lp .pb.on-dark.main{border-color:#fff;box-shadow:0 4px 0 #0b2238}
+.lp .pb.on-dark.sub{border-color:#fff;box-shadow:0 4px 0 #0b2238}
+/* 2つ並べる時は同じ幅（主の長さに合わせる） */
+.lp .pbpair{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:14px;align-items:end}
+.lp .pbpair .cta-c{display:flex;flex-direction:column;align-items:center;gap:8px}
+.lp .pbpair .pb{width:100%}
+@media(min-width:761px){.lp .pbpair{grid-template-columns:repeat(2,370px)}}
+@media(min-width:961px){.lp .h5 .pbpair{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px}.lp .h5 .pbpair .pb.lg{padding:0 14px 0 20px}}
+.lp .midcta.withbook .pbpair{margin:0 auto}
+@media(max-width:760px){
+ .lp .pbpair{grid-template-columns:1fr;width:100%;gap:18px}
+ .lp .pb.lg{min-height:56px;padding:0 12px 0 18px;letter-spacing:0;gap:8px}
+ .lp .pb.lg .pb-a{width:22px;height:22px;font-size:12px}
+}
+.lp .fcard .pb,.lp .tool1 .pb,.lp .w-shiryo .pb{width:100%}
+@media(min-width:761px){.lp .w-shiryo .pb{width:auto;min-width:280px}}
+/* 下の固定帯：上の帯と同じ言葉の2つを同じ幅で */
+@media(max-width:760px){.lp .dock{grid-template-columns:1fr 1fr!important;gap:10px}.lp .dock .pb{width:100%;min-height:48px}}
+
+/* STEPの担当札（invox の「自動化／お客様」の考え方）：だれがやるかを先に */
+.lp .steps-s.v2>li{position:relative}
+.lp .steps-s.v2 .by{position:absolute;top:-15px;right:16px;display:inline-flex;align-items:baseline;gap:6px;padding:3px 12px;border-radius:999px;background:#fff;border:1.5px solid var(--deep);color:var(--deep);font-size:var(--xs);font-weight:700;line-height:1.5}
+.lp .steps-s.v2 .by small{font-size:var(--xs);font-weight:500;color:var(--mute)}
+.lp .steps-s.v2 .by.ai{background:var(--deep);color:#fff}
+.lp .steps-s.v2 .by.ai small{color:#cfe0f1}
+
+/* 数字の単位は1段小さく（大きい数字が先に目に入る） */
+.lp .stats .stat b .u{font-size:var(--m);font-weight:700;margin-left:2px}
+
+/* 料金欄の条件：行の中の小さなまとまりが1行に分かれないように */
+.lp .wait .terms span span{display:inline;padding:0;border:0}
+/* 最初の画面（PC）は左の列が狭いので、主の長さに合わせて主7：副5。高さ・形・字の大きさは同じ */
+@media(min-width:961px){.lp .h5 .pbpair{grid-template-columns:minmax(0,7fr) minmax(0,5fr);max-width:640px}.lp .h5 .pbpair .pb.lg{padding:0 14px 0 22px;letter-spacing:0}}
+.lp .fcard .pb{margin-top:auto}
+@media(max-width:760px){.lp .fcard{padding:26px 14px 16px}.lp .fcard .pb.lg,.lp .tool1 .pb.lg{padding:0 10px 0 14px}}
+/* 採点1回目：最初の画面も2つを同じ幅に（左の列を広げる）。青い帯の上でも副は青い枠のまま。受付の案内ボタンも同じ部品の形に */
+@media(min-width:961px){
+ .lp .h5 .hero3-in{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)!important;gap:28px!important}
+ .lp .h5 .pbpair{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:none;gap:12px}
+ .lp .h5 .pbpair .pb.lg{padding:0 10px 0 16px;gap:8px}
+}
+.lp .pb.on-dark.sub{border-color:var(--push)}
+.lp .wait .btn-primary{min-height:60px;border-radius:999px;border:2px solid var(--push);background:var(--push);color:#fff;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-size:var(--s);font-weight:700;box-shadow:0 4px 0 #1d4fae!important;display:flex;align-items:center;justify-content:center;gap:10px}
+.lp .wait .btn-primary::after{content:"→";display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.22);font-size:13px}
+.lp .wait .btn-primary:active{transform:translateY(3px);box-shadow:0 1px 0 #1d4fae!important}
+/* 採点2回目：料金欄の資料ボタンも青い文字・同じ幅。最後の点検は文字リンクに（ボタンの形は主・副の2つだけ）。スマホの段の上下を詰める */
+.lp .wait .w-shiryo .pb,.lp .wait .w-shiryo .pb span{color:var(--push)!important}
+.lp .wait .w-shiryo .pb{width:100%!important;min-width:0}
+.lp .final .tlink.up{background:none!important;padding:0!important;border-radius:0!important;color:var(--deep)!important;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){.lp section.s{padding-top:64px!important;padding-bottom:64px!important}.lp .steps-s.v2 .scr{font-size:var(--xs)}}
+/* 採点3回目：切りかえは「ボタン」に見せない（灰色の台に、選んだ方だけ紺。明るい青は使わない）。受付の案内は副の形にして、いま試す主ボタンと競わせない */
+.lp .toolp .tabs{background:#eef1f5;border:0;border-radius:12px;padding:4px}
+.lp .toolp .tab,.lp .toolp .tab:hover{background:transparent;border:0!important;box-shadow:none;border-radius:9px;color:var(--sumi)}
+.lp .toolp .tab[aria-selected=true],.lp .toolp .tab[aria-selected=true]:hover{background:var(--deep);color:#fff}
+.lp .wait .btn-primary{background:#fff!important;color:var(--push)!important;box-shadow:0 4px 0 #c3d4f1!important}
+.lp .wait .btn-primary::after{background:#e6eefb}
+.lp .wait .btn-primary:active{box-shadow:0 1px 0 #c3d4f1!important}
+/* 採点4回目：矢印は右はしの決まった位置（文字の長さで動かない）。札はどこでもボタンの真上・中央・三角つき。受付の案内は白い内枠でひとまとまりに */
+.lp .pb{position:relative}
+.lp .pb.lg{padding:0 50px!important}
+.lp .pb.lg .pb-a{position:absolute;right:14px;top:50%;margin-top:-13px}
+.lp .pb.sm{padding:0 32px 0 14px!important}
+.lp .pb.sm .pb-a{position:absolute;right:10px;top:50%;margin-top:-10px}
+.lp .pb:hover .pb-a{transform:translateX(3px)}
+@media(max-width:760px){.lp .pb.lg{padding:0 40px 0 18px!important}.lp .pb.lg .pb-a{right:12px;margin-top:-11px}.lp .fcard .pb.lg,.lp .tool1 .pb.lg{padding:0 36px 0 12px!important}}
+@media(min-width:961px){.lp .h5 .pbpair .pb.lg{padding:0 42px 0 14px!important}}
+.lp .cta-c .cap{position:relative!important;top:auto!important;left:auto!important;align-self:center}
+.lp .cta-c .cap::after{content:""!important;display:block}
+.lp .fcard .cta-c{margin-top:auto;width:100%}
+.lp .wait .wl{background:#fff;padding:16px;border-radius:14px;border:1px solid #d6dde6}
+@media(min-width:961px){.lp .h5 .hero3-in{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr)!important}.lp .h5 .pbpair .pb.lg{letter-spacing:0;padding:0 44px 0 16px!important}}
+@media(min-width:961px){.lp .h5 .hero-tx{max-width:none}.lp .h5 .hero-tx .ctas{max-width:none}}
+@media(min-width:961px){.lp .h5 .hero-tx .ctas{align-self:stretch}.lp .h5 .pbpair{width:100%}}
+/* 採点5回目：受付の案内ボタンも矢印を右はしに・1行に */
+.lp .wait .btn-primary{position:relative;white-space:nowrap;padding:0 46px!important}
+.lp .wait .btn-primary::after{position:absolute;right:14px;top:50%;margin-top:-13px}
+@media(max-width:760px){.lp .wait .btn-primary{min-height:56px;padding:0 40px 0 16px!important}.lp .wait .btn-primary::after{right:12px}}
+/* 採点6回目：スマホでも主ボタンの下に手間の一言。札はどの地の上でも枠と三角つき。段の上下を少し詰める（PC） */
+@media(max-width:760px){.lp .h5 .h5-under{display:block!important;margin:6px 0 10px;font-size:var(--xs);text-align:center}.lp .h5 .pbpair{gap:22px}}
+.lp .pbpair .cap{background:#fff!important;border:1.5px solid var(--deep)!important;color:var(--deep)!important}
+.lp .pbpair .cap::after{background:#fff!important;border-right:1.5px solid var(--deep)!important;border-bottom:1.5px solid var(--deep)!important;position:absolute;left:50%;bottom:-6px;width:8px;height:8px;transform:translateX(-50%) rotate(45deg)}
+@media(min-width:761px){.lp section.s{padding-top:104px;padding-bottom:104px}}
+.lp .h5 .pbpair{align-items:start}
+.lp .h5 .pbpair .h5-under{display:block!important;margin:4px 0 0!important;font-size:var(--xs)!important;text-align:center;flex-basis:auto}
+@media(max-width:760px){.lp .h5 .pbpair .h5-under{margin:2px 0 4px!important}}
+/* 採点7回目：矢印をくっきり（主は白い丸に青い矢印、副は青い丸に白い矢印）。青い帯の上でも主に白い枠を付けない。担当札は角の小さい札に */
+.lp .pb.main .pb-a{background:#fff;color:var(--push);font-weight:900}
+.lp .pb.sub .pb-a{background:var(--push);color:#fff;font-weight:900}
+.lp .pb.on-dark.main{border-color:var(--push)}
+.lp .wait .btn-primary::after{background:var(--push)!important;color:#fff;font-weight:900}
+.lp .steps-s.v2 .by{border-radius:6px}
+/* 採点9回目：選んでいない方の切りかえも「押せる札」に見えるよう白い面と細い枠（明るい青は使わない） */
+.lp .toolp .tab[aria-selected=false]{background:#fff!important;border:1px solid #cdd6e0!important}

@@ -74,13 +74,8 @@ export function Welcome({ makers, asOf }: { makers: MfgShowcase; asOf: string })
           <FinalCall onCheck={openCheck} />
         </div>
         <div className={`dock ${dockHidden ? "hide" : ""}`}>
-          <Link className="btn2 sm" href={shiryoHref("dock")}>
-            資料（無料）<small>メールでお届け</small>
-          </Link>
-          <Link className="btn" href={TRY_HREF}>
-            <span className="nw">1問答えて、</span>
-            <span className="nw">記事の書き出しを見る</span>
-          </Link>
+          <ShiryoBtn place="dock" size="sm" />
+          <TryBtn size="sm" />
         </div>
       </div>
       <SiteFooter />
@@ -93,18 +88,43 @@ function shiryoHref(place: string) {
   return `/shiryo?from=welcome-${place}`;
 }
 
-/** 2つ目のボタン：資料をもらう（白地に青い枠。押せる物なので青） */
-function ShiryoBtn({ place, light = false }: { place: string; light?: boolean }) {
+/**
+ * 入口ページのボタンは2種類×2サイズだけ（2026-12-27 田村さん「ボタンを揃えてほしい」・3者合意）。
+ * 主＝試す（青の塗り）、副＝資料（白地に青い枠）。形・高さ・角・影・矢印・字の大きさは同じで、色だけで主を前に出す。
+ * 中身は1行だけ。「無料」「メールでお届け」などの補足はボタンの上の札（.cap）に出す。
+ * lg＝本文の中、sm＝下の固定帯（上の帯は SiteHeader が同じ決まりで出す）。矢印は右はしの決まった位置。
+ */
+function TryBtn({ size = "lg", onDark = false }: { size?: "lg" | "sm"; onDark?: boolean }) {
   return (
-    <Link className={`btn2 ${light ? "light" : ""}`} href={shiryoHref(place)}>
-      <span className="b2-main">
-        <span className="nw">資料をもらう</span>
-        <span className="nw">（無料）</span>
-      </span>
-      <small>メールでお届け</small>
+    <Link className={`pb main ${size} ${onDark ? "on-dark" : ""}`} href={TRY_HREF}>
+      <span className="pb-t">{size === "sm" ? "無料で試す" : "1問答えて、記事の書き出しを見る"}</span>
+      <i className="pb-a" aria-hidden>→</i>
     </Link>
   );
 }
+
+/** 資料をもらう（文言は田村さんの指定のまま・どこでも同じ）。from を付けて /shiryo へ */
+function ShiryoBtn({ place, size = "lg", onDark = false }: { place: string; size?: "lg" | "sm"; onDark?: boolean }) {
+  return (
+    <Link className={`pb sub ${size} ${onDark ? "on-dark" : ""}`} href={shiryoHref(place)}>
+      <span className="pb-t">資料をもらう</span>
+      <i className="pb-a" aria-hidden>→</i>
+    </Link>
+  );
+}
+
+/** ボタンと、その上の札（押す前に分かってほしい条件） */
+function CtaCap({ cap, children }: { cap: string; children: React.ReactNode }) {
+  return (
+    <div className="cta-c">
+      <span className="cap">{cap}</span>
+      {children}
+    </div>
+  );
+}
+
+const CAP_TRY = "登録なし・無料";
+const CAP_BOOK = "無料・メールでお届け";
 
 /** 画面に入ったら .in を付ける（ふわっと出す） */
 function Reveal({ children, className = "" }: { children: React.ReactNode; className?: string }) {
@@ -163,21 +183,15 @@ function Hero({ heroRef, signedIn, href }: { heroRef: React.RefObject<HTMLElemen
             <span className="nw">技術記事の下書きができます。</span>
           </p>
           <div className="ctas">
-            <div className="pair capd">
-              <div className="cta-c">
-                <span className="cap">登録なし・無料</span>
-                <Link className="btn big" href={TRY_HREF}>
-                  <span className="nw">1問答えて、</span>
-                  <span className="nw">記事の書き出しを見る</span>
-                  <i className="arw" aria-hidden>→</i>
-                </Link>
-              </div>
-              <div className="cta-c">
-                <span className="cap">進め方と料金を1冊に</span>
+            <div className="pbpair">
+              <CtaCap cap={CAP_TRY}>
+                <TryBtn />
+                <p className="h5-under">社名・地域・仕事を入れて、1問答えるだけ。</p>
+              </CtaCap>
+              <CtaCap cap={CAP_BOOK}>
                 <ShiryoBtn place="hero" />
-              </div>
+              </CtaCap>
             </div>
-            <p className="h5-under">声で答えても、文字で打っても大丈夫です。</p>
             {signedIn && (
               <Link className="tlink" href={href}>
                 ログイン中です。続きから
@@ -374,7 +388,7 @@ function CountUp({ to, suffix, run }: { to: number; suffix: string; run: boolean
   return (
     <b>
       {n.toLocaleString()}
-      {suffix}
+      <small className="u">{suffix}</small>
     </b>
   );
 }
@@ -391,12 +405,13 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             <span className="nw">技術記事の<em className="mk">下書き</em>に。</span>
           </h2>
           <p className="lead">
-            <span className="nw">仕事の工夫を、AI検索も読み取れる記事に。</span>
+            <span className="nw">仕事の工夫を、発注先を探す人にもAI検索にも伝わる記事に。</span>
             <span className="nw">確かめて載せるのは御社です。</span>
           </p>
           <ol className="steps-s v2">
             <li>
               <span className="sn">STEP<b>1</b></span>
+              <span className="by">御社<small>答える</small></span>
               <h3>声で答える</h3>
               <div className="scr" aria-hidden>
                 <p className="qq maru">何個から受けていますか？</p>
@@ -407,10 +422,10 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
                 <p className="qt">1個から。20個くらいまでなら…</p>
               </div>
               <p>しおりが1問ずつ聞きます。声でも文字でも。</p>
-              <p className="who-does"><span className="role">社長・担当者</span>答える</p>
             </li>
             <li>
               <span className="sn">STEP<b>2</b></span>
+              <span className="by ai">AI<small>下書き・点検</small></span>
               <h3>下書きになる</h3>
               <div className="scr doc2" aria-hidden>
                 <small>記事の下書き（見本）</small>
@@ -419,10 +434,10 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
               </div>
               <span className="chk out">AIの点検：{CHECKS}項目</span>
               <p>AIが下書きし、数字の書き方など{CHECKS}項目を点検します。</p>
-              <p className="who-does ai"><span className="role">AI</span>下書き・表現の点検</p>
             </li>
             <li>
               <span className="sn">STEP<b>3</b></span>
+              <span className="by">御社<small>確かめて掲載</small></span>
               <h3>確かめて載せる</h3>
               <div className="scr pub" aria-hidden>
                 <p><span className="bx on" />数字と事実を確かめた</p>
@@ -433,8 +448,7 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
                   <span className="pubb">③ 公開</span>
                 </div>
               </div>
-              <p>事実を御社で確かめ、ホームページへ。載せ方は手順でご案内します。</p>
-              <p className="who-does"><span className="role">社長・担当者</span>確かめて掲載</p>
+              <p>事実を御社で確かめて載せます。自分で載せる時は、下書きをコピーして更新画面へ。担当の方に頼む時は、下書きを渡すだけです。</p>
             </li>
           </ol>
         </Reveal>
@@ -461,23 +475,22 @@ function Solution({ total, industries, asOf, onCheck }: { total: number; industr
             </div>
             <div className="stat">
               <span className="si" aria-hidden><IconEar /></span>
-              <b>2011年</b>
+              <b>2011<small className="u">年</small></b>
               <span>から運営会社が続ける聞き取り</span>
             </div>
           </div>
           <p className="note">{asOf}時点の項目数（悩み・発注する人の疑問・事例など。自社で集めて仕分けたもの）</p>
           <div className="midcta withbook">
-            <Link className="btn big onai" href={TRY_HREF}>
-              <span className="nw">1問答えて、</span>
-              <span className="nw">記事の書き出しを見る</span>
-              <i className="arw" aria-hidden>→</i>
-            </Link>
-            <div className="bookgrp">
-              <Cover />
-              <ShiryoBtn place="features" light />
+            <div className="pbpair">
+              <CtaCap cap={CAP_TRY}>
+                <TryBtn onDark />
+              </CtaCap>
+              <CtaCap cap={CAP_BOOK}>
+                <ShiryoBtn place="features" onDark />
+              </CtaCap>
             </div>
             <a className="tlink" href="#try" onClick={onCheck}>
-              ホームページの無料点検はこちら
+              ホームページの無料点検を試す
             </a>
           </div>
         </Reveal>
@@ -620,14 +633,11 @@ function WriteTool() {
       <div className="tool1">
         <h3>1分で、自社の記事の書き出し。</h3>
         <ol>
-          <li>会社のことを3つ入れる</li>
+          <li>社名・地域・仕事を入れる</li>
           <li>質問に1つ答える（声でも）</li>
           <li>AIがその場で書く</li>
         </ol>
-        <Link className="btn big" href={TRY_HREF}>
-          <span className="nw">1問答えて、</span>
-          <span className="nw">記事の書き出しを見る&nbsp;→</span>
-        </Link>
+        <TryBtn />
         <p className="note">登録なし・無料。答えた文章は保存しません（文字数と回数だけ数えます）。</p>
       </div>
       <div className="out">
@@ -879,27 +889,25 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
         </h2>
         <div className="fin-cards">
           <div className="fcard try">
-            <span className="cap">登録なし・無料・声でもOK</span>
             <h3>1問だけ、試す</h3>
-            <p>答えると、その場で記事の書き出しの見本が出ます。</p>
-            <Link className="btn big" href={TRY_HREF}>
-              <span className="nw">1問答えて、</span>
-              <span className="nw">記事の書き出しを見る</span>
-              <i className="arw" aria-hidden>→</i>
-            </Link>
+            <p>答えると、その場で記事の書き出しの見本が出ます。声でも大丈夫です。</p>
+            <CtaCap cap={CAP_TRY}>
+              <TryBtn />
+            </CtaCap>
           </div>
           <div className="fcard book">
-            <span className="cap">メールでお届け</span>
             <h3>資料で、ゆっくり確かめる</h3>
             <div className="fb-row">
               <Cover />
               <p>進め方・料金・御社で行うことを1冊に。</p>
             </div>
-            <ShiryoBtn place="final" />
+            <CtaCap cap={CAP_BOOK}>
+              <ShiryoBtn place="final" />
+            </CtaCap>
           </div>
         </div>
         <a className="tlink up" href="#try" onClick={onCheck}>
-          ホームページを無料で点検
+          ホームページの無料点検を試す
         </a>
         <p className="fin-meta">記事の体験は、登録なし・無料。メールアドレスも電話番号もいりません。</p>
         </div>
