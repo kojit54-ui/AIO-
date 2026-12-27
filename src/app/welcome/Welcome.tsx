@@ -286,7 +286,7 @@ function Hero({
               特別なことはしてないよ。薄い板を治具で押さえて溶接するくらいかな
             </p>
             <p className="c6-b s">
-              <small>しおり（AIの案内役）</small>
+              <small>しおり</small>
               それです。発注する人が知りたいのは、その段取りです
             </p>
             <p className="c6-cap">やりとりはイメージです。</p>
@@ -340,7 +340,7 @@ function AskTurn() {
     <form className="c6-ask" action="/try" method="get" onSubmit={go}>
       <input type="hidden" name="mode" value="quick" />
       <p className="c6-b s c6-turn">
-        <small>しおり（AIの案内役）</small>
+        <small>しおり</small>
         <span id="c6-q">社長の工夫も、ひと言どうぞ。</span>
         <em>{CAP_TRY}</em>
       </p>
@@ -390,16 +390,10 @@ function AskTurn() {
           →
         </i>
       </button>
-      <p className="c6-note">
-        <span className="nw">
-          このあと会社のことを3つ（社名・地域・仕事）入れると、
-        </span>
-        <span className="nw">その場で書き出しができます。</span>
-        <br />
-        <span className="nw">カードもメールアドレスもいりません。</span>
-        <span className="nw">答えた文章は保存しません。</span>
-        <span className="nw">お客様の名前は書かなくて大丈夫です。</span>
-      </p>
+      <ul className="c6-note">
+        <li>次に社名・地域・仕事を入れると、その場で書き出しができます。</li>
+        <li>登録・カード・メールアドレスは不要。答えは保存しません。</li>
+      </ul>
     </form>
   );
 }
@@ -1253,7 +1247,7 @@ function CheckTool() {
               alt=""
               width={140}
               height={140}
-              style={{ width: 40, height: "auto" }}
+              style={{ width: 72, height: "auto" }}
             />
             <span>
               {busy

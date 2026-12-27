@@ -1738,3 +1738,130 @@
  .lp .c6-gen,.lp .c6-shi{display:none}
 }
 @media(max-width:360px){.lp .c6 h1{font-size:27px!important}}
+
+/* =====================================================================
+   2026-12-28 ページ全体の決まり（田村さん「要素の作りこみが甘い。素人くさい」→ Claude・GPT・Gemini の見立てで原因を言葉にし、決まりを1枚に）
+   docs/ブラッシュアップの記録.md「ページ全体の決まり」と同じ。ここより下に、別の色・枠・影を足さない。
+   - 地の色：白 #fff と うすい青灰 #f3f6fa の交互。濃い紺は数字の帯1つだけ。たまご色 #fff5d6 は「しおりの声」と最後の呼びかけだけ
+   - 文字：紺 #14324f（見出し・本文の強調）、墨 #1a232c（本文）、補足 #4f5d6b（13px以上）
+   - 押す所だけ明るい青 #2f6fdb（ボタン・リンク・選んだタブ・入力中の枠）
+   - 枠：1px #d8e0e8 の1種類。濃い紺や2pxの枠、点線で囲まない
+   - 角：入力欄・中の部品 8px／カード・写真 16px／ボタン・札 999px
+   - 影：浮かせるカード（質問カード）だけ 0 12px 32px rgba(20,50,79,.08)。ボタンの下の厚みは2pxまで
+   - 余白：8の倍数（8・16・24・32・48・64・96）
+   ===================================================================== */
+.lp{--ln:#d8e0e8;--bg2:#f3f6fa;--sub:#4f5d6b;--shadow:0 12px 32px rgba(20,50,79,.08)}
+/* 地の色 */
+.lp #affinity,.lp #price{background:var(--bg2)}
+.lp #how,.lp #fit,.lp .a6-peek,.lp #problem{background:#fff}
+.lp .final{background:#fff5d6}
+.lp section.s.white{border-top:0}
+/* 枠を1種類に */
+.lp .bcard.before,.lp .bcard.after,.lp .toolp,.lp .launch,.lp .no,.lp .wait,.lp .terms,.lp .scr,.lp .cms,.lp .a6-doc,.lp .aff-pts li,.lp .tab{border:1px solid var(--ln)!important}
+.lp .steps-s > li,.lp .fit > div{border:1px solid var(--ln)!important}
+.lp .voice.ok{border:0;background:var(--bg2)}
+.lp .toolp,.lp .launch{border-radius:16px}
+.lp .launch{background:#fff}
+.lp .aff-note{border-left:0;border-radius:8px;background:#fff;border:1px solid var(--ln)}
+/* ボタンの厚みを控えめに、札は枠のない小さな文字に */
+.lp .pb.main{box-shadow:0 2px 0 #1d4fae}
+.lp .pb.sub{box-shadow:none}
+.lp .pb.main.on-dark,.lp .pb.sub.on-dark{box-shadow:none}
+.lp .cap{border:0;background:none;padding:0 0 2px;font-weight:700;color:var(--deep)}
+.lp .cap::after{display:none}
+/* 補足の文字は読める濃さに */
+.lp .note,.lp .eqnote,.lp .c6-cap,.lp .a6-peek-note,.lp .c6-note,.lp .pick{color:var(--sub)}
+/* STEPは中身の高さで（空いた箱に見せない） */
+.lp .steps-s{align-items:start}
+/* 写真の注意書きは写真の下へ（写真に箱を重ねない） */
+.lp .sph{overflow:visible}
+.lp .sph-cap{position:absolute;left:0;right:0;top:100%;bottom:auto;margin-top:8px;padding:0;background:none;border:0;border-radius:0;font-size:13px;font-weight:500;color:var(--sub)}
+/* よくある質問は幅いっぱいに */
+.lp .faqw{max-width:none}
+
+/* ---- 最初の画面（C案）を決まりに合わせる ---- */
+.lp .c6-b{border:1px solid var(--ln);background:#fff;color:var(--sumi)}
+.lp .c6-b.s{background:#fff5d6;border-color:#f3e3a8;color:var(--deep)}
+.lp .c6-b small{font-size:12px;color:var(--sub)}
+.lp .c6-ask{border:0!important;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:24px!important}
+.lp .c6-turn{background:none!important;border:0!important;padding:0!important;max-width:100%!important;display:flex;align-items:center;gap:12px;font-size:var(--m)!important;color:var(--deep)}
+.lp .c6-turn::before{content:"";flex:none;width:40px;height:40px;border-radius:50%;background:#fff5d6 url(/guide/shiori-face.webp) center/cover no-repeat;position:static!important;display:block!important}
+.lp .c6-turn small{display:none}
+.lp .c6-turn em{margin-left:auto;background:var(--bg2);font-size:12px;color:var(--deep);padding:2px 10px}
+.lp .c6-in-b{border:0!important;box-shadow:none!important;background:none!important;padding:0!important;width:100%!important;max-width:100%!important}
+.lp .c6-in-b::before{display:none!important}
+.lp .c6-in-b > small{display:none}
+.lp .c6-in-b textarea{box-sizing:border-box;width:100%;min-height:104px;margin:0;padding:12px 14px;border:1px solid #c4cfdb;border-radius:8px;background:#f8fafc;resize:none;font:16px/1.7 var(--font-kaku),sans-serif}
+.lp .c6-in-b textarea:focus{outline:0;border-color:var(--push);background:#fff;box-shadow:0 0 0 3px rgba(47,111,219,.2)}
+.lp .c6-hint{order:-1;color:var(--sub)}
+.lp .c6-in-b .space-y-1 button{min-height:44px;border-width:1px;font-size:14px}
+.lp .c6-go{max-width:none}
+/* 人物は会話のそばに大きく、地面（たまご色の丘）に立たせる */
+@media(min-width:1101px){
+ .lp .c6-talk{grid-template-columns:200px minmax(0,1fr) minmax(0,1.1fr) 200px;gap:24px;align-items:end;max-width:1240px}
+ .lp .c6-gen,.lp .c6-shi{width:200px;margin-bottom:-40px}
+ .lp .c6-bubs{align-self:center}
+ .lp .c6-ask{align-self:center}
+}
+@media(max-width:760px){
+ .lp .c6-b{padding:10px 12px 10px 48px}
+ .lp .c6-b.s::before,.lp .c6-b.g::before{border:1px solid var(--ln)}
+ .lp .c6-ask{padding:16px!important;margin-top:4px;border-top:0!important}
+ .lp .c6-turn{display:flex!important;font-size:16px!important;padding:0!important}
+ .lp .c6-turn::before{width:32px;height:32px}
+ .lp .c6-in-b textarea{min-height:84px}
+ .lp .c6-sp-only{display:none!important}
+ .lp .c6-pc-only{display:inline!important}
+ .lp .c6-hint .c6-pc-only{font-size:12.5px}
+}
+.lp .c6-turn{flex-wrap:wrap;row-gap:4px;font-size:20px!important;line-height:1.45}
+.lp .c6-turn em{white-space:nowrap}
+@media(min-width:1101px){
+ .lp .c6-talk{grid-template-columns:170px minmax(0,.92fr) minmax(0,1.08fr) 170px}
+ .lp .c6-gen,.lp .c6-shi{width:170px}
+}
+@media(max-width:760px){
+ .lp .c6-turn{font-size:16px!important}
+ .lp .c6-turn em{margin-left:0}
+ .lp .c6-hint{display:none!important}
+ .lp .c6-in-b textarea{min-height:76px;padding:10px 12px}
+ .lp .c6-ask{gap:8px}
+}
+@media(min-width:761px){.lp .c6-turn em{margin-left:52px}}
+@media(max-width:760px){
+ .lp .c6-turn em{display:none}
+ .lp .c6-turn{font-size:15px!important}
+ .lp .c6-in-b textarea{min-height:64px}
+ .lp .c6-cap{margin:-6px 0 0}
+ .lp .c6-ask{padding:14px!important}
+}
+/* 札は全部、枠も吹き出しの角もない小さな文字に（!important の古い指定も上書き） */
+.lp .cap,.lp .pbpair .cap,.lp .cta-c .cap{background:none!important;border:0!important;padding:0 0 4px!important;font-size:13px;font-weight:700;color:var(--deep)!important;box-shadow:none!important}
+.lp .cap::after,.lp .pbpair .cap::after,.lp .cta-c .cap::after{display:none!important}
+.lp #proof .cap,.lp #proof .pbpair .cap,.lp #proof .cta-c .cap{color:#fff!important}
+/* 選んだタブ＝今いる所は明るい青 */
+.lp .tab[aria-selected=true],.lp .tab[aria-selected=true]:hover,.lp .toolp .tab[aria-selected=true],.lp .toolp .tab[aria-selected=true]:hover{background:var(--push);border-color:var(--push);color:#fff}
+/* 点検ボタンも主ボタンと同じ形（両はし丸・厚み2px） */
+.lp .toolp .btn{border-radius:999px;box-shadow:0 2px 0 #1d4fae;min-height:52px;padding:0 32px;font-size:17px}
+/* 2026-12-28 三者採点D1のあと：注意書きは2行・左ぞろえ、黄色の残りを外す、人物を会話に寄せる */
+.lp .c6-note{list-style:none;margin:12px 0 0!important;padding:0!important;text-align:left!important;font-size:13px!important;line-height:1.6;color:var(--sub)}
+.lp .c6-note li{position:relative;padding-left:14px}
+.lp .c6-note li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:#9aa8b6}
+.lp .eb{background:none!important;padding:0!important;border:0!important}
+.lp .eb .n{background:var(--deep);color:#fff}
+.lp .eb.light .n{background:#fff;color:var(--deep)}
+.lp .st-help{background:var(--bg2)!important;border:1px solid var(--ln)}
+@media(min-width:1101px){
+ .lp .c6-talk{max-width:1140px;grid-template-columns:150px minmax(0,.92fr) minmax(0,1.08fr) 150px;gap:20px}
+ .lp .c6-gen,.lp .c6-shi{width:150px;margin-bottom:-24px}
+}
+.lp .c6-note li{font-size:14px!important;line-height:1.6!important;margin:0!important}
+/* 2026-12-28 三者採点D2のあと：決まりの外に残った黄色・濃い枠・山形を外す */
+.lp .c6::before{display:none}
+.lp .launch-tag,.lp .tp-tag{background:var(--bg2)!important;color:var(--deep)!important;border:0!important}
+.lp .by{border:1px solid var(--ln)!important;background:#fff!important;color:var(--deep)!important}
+.lp .by.ai,.lp li:nth-child(2) > .by{background:var(--bg2)!important}
+.lp .mk{background:none!important;color:var(--deep);text-decoration:underline;text-decoration-color:#9fb6d0;text-decoration-thickness:3px;text-underline-offset:6px}
+.lp .mk::before,.lp .mk::after{display:none!important}
+.lp .steps-s .st-help{border:0!important}
+.lp .by,.lp .by *,.lp .by small{color:var(--deep)!important}
