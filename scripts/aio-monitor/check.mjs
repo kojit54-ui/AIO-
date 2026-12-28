@@ -19,7 +19,7 @@ async function gpt(q) {
   const res = await fetch("https://api.openai.com/v1/responses", {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
-    body: JSON.stringify({ model: process.env.OPENAI_SEARCH_MODEL || "gpt-5.2", input: q, tools: [{ type: "web_search" }], store: false, max_output_tokens: 2500 }),
+    body: JSON.stringify({ model: process.env.OPENAI_SEARCH_MODEL || "gpt-5.2", input: q, tools: [{ type: "web_search" }], tool_choice: "required", store: false, max_output_tokens: 2500 }),
   });
   if (!res.ok) throw new Error(`gpt ${res.status}`);
   const j = await res.json();
@@ -28,7 +28,7 @@ async function gpt(q) {
 }
 
 async function gemini(q) {
-  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`, {
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_SEARCH_MODEL || "gemini-flash-latest"}:generateContent?key=${process.env.GEMINI_API_KEY}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ contents: [{ parts: [{ text: q }] }], tools: [{ google_search: {} }] }),
