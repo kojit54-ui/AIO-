@@ -1027,5 +1027,8 @@
 - 次：ほかの公開ページ（/about・/shiryo・/column・/aio-taisaku）へ同じ点検を広げる。
 
 
+### 2026-12-28 CC（定期作業 5:13）読みもの「ホームページが検索に出てこないのはなぜ？｜自社で確かめる順番」（not-in-search）
+- ブランチ：claude/column-daily-20261228-0513。冒頭の写真1枚（真上から灰色の鉄の作業台、穴4つのアルミ部品1つ。1枚目は真上の指示が無視され人と小物が写り作り直し）。ほかの見出しは図。校閲5回で Gemini 9.8/9.6「はい」・GPT 9.4/9.3（残りの指摘も反映）。出典に how-search-works・essentials/technical を定数で追加。
 ### 2026-12-28 CC（定期作業 11:13）読みもの「町工場のホームページがAIに紹介されるには、どこに相談すればいい？｜制作会社・SEO会社・AIO対策サービスの違い」（where-to-consult）
 - 候補の先頭「AIO対策の会社は、どう選ぶ？」は aio-choose とほぼ重なるので後回し（BACKLOGに理由）。相談先3種の受け持ち・site:で見てから決める順番に。出典に third-party-seo（定数 GOOGLE_THIRD_PARTY_SEO）を追加。校閲4回で GPT 9.5/9.4・Gemini 9.7/9.5「はい」。写真は冒頭1枚（2回目で合格）。
+- 12/28 マージ前に main を取り込み（ai-writing・where-to-consult の後ろに来るので出だしの表情を ask に）、新しい公開前の関門（columnPrecheck）に合わせて unique を足し、出典に無い言い方4か所を直した。関門は通過。
