@@ -1,6 +1,6 @@
 # AIO：このサービスが目指すこと
 
-最終更新：2026-12-20（次の見直し：毎週月曜の定期更新。下の「更新の決まり」）
+最終更新：2026-12-28（次の見直し：毎週月曜の定期更新。下の「更新の決まり」）
 
 AIO（AI検索に紹介されるための工夫）は、このサービスを作るときの土台の考え方です。画面、質問、AIへの指示、点検は、すべてここに合わせます。AI検索の仕組みは日々変わるため、このファイルは常に最新に保ちます（田村さん、2026-10-23）。
 
@@ -87,7 +87,7 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - AIは答えの中で、会社や記事を紹介する。紹介された会社に問い合わせが来る
 - だから、AIに「この地域でこのことなら、この会社」と紹介される記事を、顧客が自分で書き続けられるようにする
 
-## いま分かっている公式の考え方（2026-12-20 時点）
+## いま分かっている公式の考え方（2026-12-28 時点）
 
 公式のページは、この作業環境からは直接開けないことが多かった。下は検索結果と報道からの要約で、正確な文言は未確認（「公式ページを読んで確認」と書いたものを除く）。
 
@@ -123,6 +123,10 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
   - 2026年12月16日に「2027年1月のコアアップデート」が予告された（ダッシュボードの公式の記録。「システムが内容をどう評価するかの改善」が狙い、2027年1月に開始予定）。中身の説明は無く、何が変わるかは未確認。次の週次の確認で開始・終了を追う
   - 2026年12月11日：Search Central の更新記録は、掲示板・質問サイト向けの UGC の新しいデータの仕組みの条件の更新だけ（中小の製造業の記事には関係しない）
   - 報道：AIモード・AIによる概要の広告がブラジル・メキシコに広がった（2026年12月16日、Google の広告担当の X の投稿として報道。Google 広告のヘルプは未更新）。AIモードの有料プラン向けに新しいAI（Gemini Helium）が入り始めた（2026年12月18日とする報道。標準は Gemini 4 Hydrogen のまま）。Google アナリティクスに生成AIのページ別のレポートが足された（2026年12月10日とする報道）。どれも公式のページでは確かめられず未確認。広告とモデルの話で、記事が紹介される条件は変わらない
+- 2026年12月21日〜27日（Search Central の更新記録と検索ステータス ダッシュボードを、この作業環境で読んで確認）：
+  - 2026年12月10日に、Google の検索品質評価ガイドライン（評価者向けの手引き、https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf）が約15か月ぶりに改訂されていた（前の週までの確認で見落としていた件。PDFは未読、Search Engine Journal など複数の報道で確認）。新しく「古い内容のページ」の項ができ、古い内容を新しく見せるための偽の日付（中身を変えずに日付や年だけ書き換える）は「低い／最も低い」評価の例に入った。更新していないだけでは低くならず、書いた時点で質が高く、読む人が過去の情報だと分かれば高い評価もありうる。ほかに、大げさな商品の言い方（害は小さくても読む人を少し誤らせる）を「低い」とする項、いくつもの条件がまじった質問の項、AIが作った答えの中の事実の誤りは役に立たず信頼できないとする項が足された（報道）。Google は「小さな更新で、評価の考え方は変えていない」と説明しており、評価者の手引きは順位を直接決めるものではない。偽の日付をどう見分けるかも書かれていない
+  - Search Central の更新記録は12月11日のあとに新しい項目が無く、検索ステータス ダッシュボードにも新しい項目は無かった。2027年1月のコアアップデートは予告（12月16日）のまま、まだ始まっていない
+  - 報道：Google Cloud のブログが「AIの検索で出典をクリックする人はずっと少ない」「llms.txt・Markdown を用意するとよい」と書き、その後に記事を消した（Search Engine Roundtable、2026-12-21。Google 検索の公式の考え方（llms.txt は使わない）は変わっていない）。AIモードの答えに「あなたの場所について」の表示と地図が出る、AIによる概要にクーポンの番号が出る、AIモードが続けての質問か新しい質問かを見分ける仕組みを直す、という話もあるが、どれも観察や担当者の投稿で未確認。Gemini Helium は引き続き有料プランだけ（報道）
 
 **OpenAI（ChatGPT の検索）**
 - ChatGPT の検索に出るには、サイトが OAI-SearchBot（検索用のクローラー）を拒否していないこと。学習用の GPTBot とは別に設定できる。出る位置は保証されない。順位の付け方は公開されていない
@@ -135,10 +139,11 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - 2026年11月23日〜29日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。報道では、答えの上にウェブのリンクを5つ並べる画面の試験と、ChatGPT での引用を測る分析の道具を OpenAI が作っているという話が出ている（どちらも公式の確認なし、未確認）
 - 2026年11月30日〜12月6日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。報道では、買い物の手伝いの機能を英国・欧州などに広げた話（2026年12月2日）が出ているが、通販の話で、会社の記事が紹介される条件は変わらない。Business Hub の登録が米国の外の通販・オンラインサービスにも広がったという記事（2026年11月19日とする）もあるが、OpenAI の公式ページでは確かめられず未確認。日本の製造業が登録できるかも引き続き未確認
 - 2026年12月7日〜13日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。調査会社の集計（引用先の種類の移り変わり）の紹介記事はあるが、新しい公式の確認は無い（未確認）
+- 2026年12月21日〜27日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。公式のリリースノートの項目は、メール（12月15日）、Apple Watch のアプリ（12月17日）、音声の新版（12月18日）、会議の記録（12月22日）、音を作る機能（12月23日）で、検索・引用・会社の紹介の話ではない（リリースノートをこの作業環境で読んで確認）
 - 2026年12月14日〜20日：ChatGPT の検索の引用の仕方を変えたという公式の発表は見つからなかった。公式のリリースノートの12月の項目は、病院・検査の予約探し（2026年12月9日、米国）、画像で作ったグッズの注文（12月10日、米国）、音声と画面共有（12月18日）で、会社の記事が紹介される条件の話ではない（リリースノートをこの作業環境で読んで確認）。「ChatGPT の検索は2026年8月に終わった」と書くまとめページもあるが、公式の記録とヘルプ（Searching the web with ChatGPT）は今も検索を案内しており、根拠の無い誤りとみる
 
 **Perplexity・Claude**
-- 2026年10月〜12月20日に、引用の条件が変わったという公式の発表は見つからなかった（未確認）。Perplexity が報道機関に収入を分ける仕組みの参加社が100社を超えたという紹介記事（2026年11月19日）があるが、報道機関向けの話で、会社の記事が紹介される条件は変わらない（公式ページは未読）
+- 2026年10月〜12月27日に、引用の条件が変わったという公式の発表は見つからなかった（未確認）。Perplexity の大きな資金調達の報道（2026年12月中ごろ）はあるが、引用の条件の話ではない。Perplexity が報道機関に収入を分ける仕組みの参加社が100社を超えたという紹介記事（2026年11月19日）があるが、報道機関向けの話で、会社の記事が紹介される条件は変わらない（公式ページは未読）
 
 **このサービスへの意味**
 - 小手先の技（専用ファイル、専用の目印、細切れの記事）より、その会社にしかない体験・数字・答えを、読む人に役立つ形で書くことが一番の近道。下の「材料」はこの考え方に沿っている
@@ -150,6 +155,7 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 - Google のAIの答えは、その人の最近の検索に合わせて変わるようになった（2026年11月、日本で使えるかは未確認）。「AIに聞いたら出た・出ない」は人によって違いうるので、効果は1回の検索結果ではなく、Search Console の「生成AIの掲載結果」の表示回数の推移で見る
 - Search Console の「生成AIの掲載結果」で、AIによる概要・AIモードからのクリック数とクリック率も見られるようになった（2026年12月1日、公式）。「AIに紹介されたか（表示回数）」だけでなく「紹介されて読みに来てもらえたか（クリック）」まで数字で確かめられる。紹介されてもクリックされなければ売上にならないので、「この会社にしかない体験」と「次の一歩」を書く大切さが数字でも見えるようになった。似た検索語のグループで、どんな相談のときにAIに出ているかも分かる（順に提供）。9つの材料は変えない。Search Console をつないだ顧客の画面で、AIからのクリックも見せられるかは、API で取れるかを確かめてから考える（未確認）
 - Google の新しいAI最適化ガイド（2026年12月2日、公式）は「ありふれていない独自の内容を、読む人のために、自分の知っていることから書く」をいちばん前に置いた。社長から聞いた体験・数字・答えで書くこのサービスのやり方そのもので、9つの材料と質問は変えない。AIが一般論だけで書いた記事（どの会社にも当てはまる内容）は、Google の言う「ありふれた内容」になりやすいので、点検で引き続き止める
+- Google の評価者向けの手引き（2026年12月10日改訂）は、中身を変えずに日付だけ新しくすることと、大げさな言い方を「低い」評価の例にした。このサービスは記事の日付を書き換えて新しく見せることをしない。記事を見直すときは、日付だけでなく中身（数字・事例・答え）を新しくする。大げさに言わない（材料の「信頼」）とも合う。9つの材料と質問は変えない
 - AIの検索に出るには、その会社の検索用ロボットにサイトを読ませる必要がある。ChatGPT の検索は OAI-SearchBot（GPTBot は学習用で、止めても検索には関わらない）、Claude の検索は Claude-SearchBot（ClaudeBot は学習用）、Google のAIによる概要・AIモードは Googlebot（Google-Extended は検索に関わらない）。出典：developers.openai.com/api/docs/bots、support.claude.com/en/articles/8896518（2026-12-19 確認）
 
 ## AIに紹介される記事の材料
@@ -212,9 +218,12 @@ AIO（AI検索に紹介されるための工夫）は、このサービスを作
 | 2026-12-13 | 週次の確認。Google の「AI features and your website」が「AI最適化ガイド」にまとめられた（2026-12-02、公式ページを読んで確認。要点は「SEOのまま、ありふれていない独自の内容を人のために書く」、やらなくてよいことは前と同じ）ことを追記し、知識表の Google の項目をこのガイドに差し替えた（公式で正式に始まったものなので、書き手・点検役への指示も「ありふれた一般論にしない」に更新）。「優先するソース」が「お気に入り」に呼び名変更、まとめサイト・仕入れ先の表示が AIモードにも、12月のスパム アップデート（12-08、約1日）を公式の記録として追記。12月のコアアップデートの開始、AIモードの会社名カード、Search Console API の生成AIデータは未確認。ChatGPT・Perplexity・Claude は公式の変化なし。9つの材料と質問は変えない | 公式：https://developers.google.com/search/docs/fundamentals/ai-optimization-guide 、https://developers.google.com/search/updates 、https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history ／報道：https://grixhub.com/google-ai-optimization-guide-december-2026-updates/ 、https://www.newsbreak.com/news/5061260817128-google-adds-ai-overviews-and-ai-mode-data-to-the-search-console-api |
 | 2026-12-15 | 「検索上位でも選ばれない理由」を追加（ゼロクリック・AIによる概要とクリック・AIで候補を絞る買い方・AIは大手を挙げやすい・差別化とニッチ・指標の切り分け）。知識表に報道・調査として3件（AIへの指示なし）足した。9つの材料と質問は変えない | 田村さんの参考資料（月刊コタムレポート2026年12月号）と、その出典（Pew Research Center、SparkToro、株式会社Itera、Vaer AI、BrightLocal、中小企業白書。Itera と Vaer AI はページを開いて数値を確認） |
 | 2026-12-20 | 週次の確認。Google の2026年12月のコアアップデートが12月2日に始まり12月18日に終わった（公式の記録。狙いは長く込み入った質問とパーソナライズされた結果。前の週の未確認を解消）ことと、2027年1月のコアアップデートの予告（12月16日、内容の評価の改善）を追記し、知識表に1件（公式。順位の見直しでサイト側にしてほしいことの変更は無いため、AIへの指示なし）足した。AIモードの広告の国の拡大・有料プランの新しいAI・Google アナリティクスの生成AIのレポートは報道だけで未確認。ChatGPT・Perplexity・Claude は引用の決まりの公式の変化なし。9つの材料と質問は変えない | 公式：https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X 、https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp 、https://developers.google.com/search/updates 、https://help.openai.com/en/articles/6825453-chatgpt-release-notes ／報道：https://www.clicky.co.uk/blog/google-december-core-update-ai-click-data 、https://keywordseverywhere.com/news/google-ai-mode/ |
+| 2026-12-28 | 週次の確認。Google の検索品質評価ガイドライン（評価者向けの手引き）の2026年12月10日の改訂（偽の日付・古い内容・大げさな言い方を「低い」評価の例に。Google は「評価の考え方は変えていない」）を、前の週までの見落としとして追記し、知識表に1件（公式の文書だがPDFは未読で、順位を直接決めるものでもないため、AIへの指示なし）足した。Search Central の更新記録・検索ステータス ダッシュボードに12月11日より後の新しい項目は無く、2027年1月のコアアップデートは未開始。Google Cloud ブログの記事の取り下げ、AIモードの場所の表示などは報道・観察だけで未確認。ChatGPT・Perplexity・Claude は引用の決まりの公式の変化なし。9つの材料と質問は変えない | 公式：https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf 、https://developers.google.com/search/updates 、https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history 、https://help.openai.com/en/articles/6825453-chatgpt-release-notes ／報道：https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/ 、https://www.useryze.com/news/google-search-quality-rater-guidelines-december-2026-fake-dates-outdated-content 、https://www.seroundtable.com/recap-12-21-2026-42807.html |
 
 ## 参考
 
+- 検索品質評価ガイドラインの2026年12月10日の改訂（公式の文書、PDFは未読）：https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf 。報道：https://www.searchenginejournal.com/googles-quality-rater-guidelines-update-is-not-minor-as-claimed-4-changes-compared/601673/ 、https://www.useryze.com/news/google-search-quality-rater-guidelines-december-2026-fake-dates-outdated-content
+- 12月21日ごろの動きのまとめ（Google Cloud ブログの取り下げ、AIモードの場所の表示など。報道・未確認）：https://www.seroundtable.com/recap-12-21-2026-42807.html
 - 2026年12月のコアアップデート（公式の記録、2026-11-24予告・12-02開始・12-18完了）：https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X 。2027年1月のコアアップデートの予告（2026-12-16）：https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp 。報道：https://www.clicky.co.uk/blog/google-december-core-update-ai-click-data
 - 12月中ごろの AIモードの細かな動き（広告の国の拡大・Gemini Helium・アナリティクスのレポート。報道のまとめ、未確認）：https://keywordseverywhere.com/news/google-ai-mode/
 - ChatGPT のリリースノート（公式）：https://help.openai.com/en/articles/6825453-chatgpt-release-notes
