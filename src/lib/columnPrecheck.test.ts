@@ -1,5 +1,5 @@
 // 読みものの公開前の関門（docs/COLUMN_BACKLOG.md「公開前の関門」）。ネットと AI を使うので COLUMN_PRECHECK=slug のときだけ動く。
-// 使い方：COLUMN_PRECHECK=<slug> npx vitest run src/lib/columnPrecheck.test.ts
+// 使い方：COLUMN_PRECHECK=<slug> npx vitest run src/lib/columnPrecheck.test.ts（古い記事の直しは COLUMN_PRECHECK_MODE=fix も付ける）
 //   → 結果を /tmp/column-review/precheck-<slug>.md に書く。1つでも落ちたら、その回は公開しない。
 // 調べること：
 //   1. ほかのサイトに無い中身（unique）が書いてある
@@ -16,6 +16,8 @@ import { COLUMNS, type Column } from "./column";
 import { claimNumbers, columnText, htmlToText, linkState, numberHasBasis, similarColumns, tooSimilar, type LinkState } from "./columnQuality";
 
 const slug = process.env.COLUMN_PRECHECK ?? "";
+// 古い記事の直し（COLUMN_PRECHECK_MODE=fix）では「既存の記事と同じ問い」で止めず、報告に回す（まとめる・消すは田村さんに聞く）
+const fixMode = process.env.COLUMN_PRECHECK_MODE === "fix";
 const FACTS: string = JSON.parse(fs.readFileSync("scripts/column/facts.json", "utf8")).facts;
 const OUT_DIR = "/tmp/column-review";
 
@@ -168,7 +170,11 @@ describe.skipIf(!slug)("読みものの公開前の関門", () => {
         try {
           const v = parseVerdict(raw);
           for (const u of v.unsupported) fails.push(`${who}：出典に無い・食い違う「${u.claim}」— ${u.why}`);
-          if (v.sameQuestionAs) fails.push(`${who}：既存の記事 ${v.sameQuestionAs} と同じ問い`);
+          if (v.sameQuestionAs) {
+            const msg = `${who}：既存の記事 ${v.sameQuestionAs} と同じ問い`;
+            if (fixMode) notes.push(`${msg}（まとめる・消すかは田村さんに聞く）`);
+            else fails.push(msg);
+          }
           if (!v.uniqueOk) fails.push(`${who}：ほかのサイトに無い中身と言えない — ${v.uniqueWhy}`);
           else notes.push(`${who}：ほかに無い中身 — ${v.uniqueWhy}`);
         } catch (e) {
