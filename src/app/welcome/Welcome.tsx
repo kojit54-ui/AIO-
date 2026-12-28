@@ -269,20 +269,29 @@ function Hero({
             height={400}
             priority
           />
-          <div className="c6-bubs">
-            <p className="c6-b s">
-              <small>しおり（AIの案内役）</small>
-              最近、いちばん工夫した仕事は何ですか？
-            </p>
-            <p className="c6-b g">
-              <small>社長</small>
-              特別なことはしてないよ。薄い板を治具で押さえて溶接するくらいかな
-            </p>
-            <p className="c6-b s">
-              <small>しおり</small>
-              それです。発注する人が知りたいのは、その段取りです
-            </p>
-            <p className="c6-cap">やりとりはイメージです。</p>
+          <div className="c6-phone">
+            <span className="c6-ph-bar" aria-hidden>
+              しおりと話す
+            </span>
+            <div className="c6-bubs">
+              <p className="c6-b s">
+                <small>しおり（AIの案内役）</small>
+                最近、いちばん工夫した仕事は何ですか？
+              </p>
+              <p className="c6-b g">
+                <small>社長</small>
+                特別なことはしてないよ。薄い板を治具で押さえて溶接するくらいかな
+              </p>
+              <p className="c6-b s">
+                <small>しおり</small>
+                それです。発注する人が知りたいのは、その段取りです
+              </p>
+              <p className="c6-cap">やりとりはイメージです。</p>
+            </div>
+            <div className="c6-ph-doc" aria-hidden>
+              <small>記事の下書き（見本）</small>
+              <b>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</b>
+            </div>
           </div>
           <AskTurn />
           <Image
