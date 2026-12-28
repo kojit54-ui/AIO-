@@ -1633,7 +1633,7 @@
  .lp .c6-b{max-width:92%;padding:9px 14px 9px 52px;position:relative;min-height:50px}
  .lp .c6-b::before{content:"";position:absolute;left:10px;top:10px;width:32px;height:32px;border-radius:50%;background:#fff center/cover no-repeat}
  .lp .c6-b.s::before{background-image:url(/guide/shiori-face.webp)}
- .lp .c6-b.g::before{background-image:url(/welcome/gen-face-2.webp)}
+ .lp .c6-b.g::before{background-image:url(/welcome/gen-face-3.webp)}
  .lp .c6-in-b::before{display:none}
  .lp .c6-in-b{width:100%;max-width:100%;padding-left:14px}
  .lp .c6-more{flex-direction:column;gap:12px}
@@ -1960,7 +1960,7 @@
 .lp .c6-phone .c6-bubs{gap:12px!important}
 .lp .c6-phone .c6-b{padding:12px 14px 12px 50px!important;font-size:15px;line-height:1.65!important;max-width:none!important;width:auto!important;margin:0!important}
 .lp .c6-phone .c6-b.s::before,.lp .c6-phone .c6-b.g::before{content:"";position:absolute;left:10px;top:10px;width:30px;height:30px;border-radius:50%;background:#fff5d6 url(/guide/shiori-face.webp) center/cover;display:block}
-.lp .c6-phone .c6-b.g::before{background-image:url(/welcome/gen-face-2.webp);background-color:#eef3f9}
+.lp .c6-phone .c6-b.g::before{background-image:url(/welcome/gen-face-3.webp);background-color:#eef3f9}
 .lp .c6-phone .c6-b{position:relative}
 .lp .c6-ph-doc{margin-top:16px;padding:12px 14px;border-radius:8px;background:var(--bg2);border:1px solid var(--ln)}
 .lp .c6-ph-doc small{display:block;font-size:12px;color:var(--sub)}

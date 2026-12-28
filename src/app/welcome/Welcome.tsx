@@ -150,9 +150,9 @@ function BigTry({ onDark = false }: { onDark?: boolean }) {
       </span>
       <Image
         className="bcta-who"
-        src="/welcome/hero-shacho-2.webp"
+        src="/welcome/hero-shacho-3.webp"
         alt=""
-        width={431}
+        width={457}
         height={615}
       />
     </Link>
@@ -319,7 +319,7 @@ function Hero({
           </p>
           <Image
             className="c7-team"
-            src="/welcome/hero-team-4.webp"
+            src="/welcome/hero-team-5.webp"
             alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、案内役のしおりと職人が見守っている挿絵"
             width={1188}
             height={626}
@@ -503,7 +503,7 @@ function Peek() {
           <li className="a6-f1">
             <span className="a6-n">社長のひと言</span>
             <div className="a6-say">
-              <Image src="/welcome/gen-face-2.webp" alt="" width={56} height={56} />
+              <Image src="/welcome/gen-face-3.webp" alt="" width={56} height={56} />
               <p>
                 厚さ1mmのステンレスを、ゆがまないよう自社の治具で押さえて溶接してる。試作は1個から20個まで受けてるよ。
               </p>
