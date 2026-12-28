@@ -111,6 +111,17 @@ export interface Column {
   /** 結びを話すときのしおりの表情（2026-11-09 田村さん「最後の結びもしゃべらせて」）。intro・talk と違う顔にする */
   closingMood?: IntroMood;
   sources?: { label: string; url: string }[];
+  /**
+   * ほかのサイトに無い中身を1つ（読む人には出さない、公開前の関門で使う）。
+   * 2026-12-29 から必須：言えない記事は出さない（docs/COLUMN_BACKLOG.md「公開前の関門」、columnQuality.ts）。
+   * 例：「町工場の社長が打ち合わせで実際に聞ける質問を、答えの良し悪しの見分け方つきで並べた」。一般論（「AIOは大切」）は不可
+   */
+  unique?: string;
+  /**
+   * 公開後に中身を直した記録。updated を新しくするときは、同じ日付の記録を必ず足す（日付だけ新しくしない。column.test.ts が検査）。
+   * kind：お金・法律・体・安全にかかわる誤りの直しは "risk"（先に直す）、それ以外は "content"
+   */
+  revisions?: { date: string; kind: "risk" | "content"; what: string }[];
 }
 
 const GOOGLE_AI_FEATURES = { label: "Google検索セントラル「AI 機能とウェブサイト」", url: "https://developers.google.com/search/docs/appearance/ai-features?hl=ja" };

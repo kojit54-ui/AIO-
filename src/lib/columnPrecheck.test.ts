@@ -1,0 +1,186 @@
+// 読みものの公開前の関門（docs/COLUMN_BACKLOG.md「公開前の関門」）。ネットと AI を使うので COLUMN_PRECHECK=slug のときだけ動く。
+// 使い方：COLUMN_PRECHECK=<slug> npx vitest run src/lib/columnPrecheck.test.ts
+//   → 結果を /tmp/column-review/precheck-<slug>.md に書く。1つでも落ちたら、その回は公開しない。
+// 調べること：
+//   1. ほかのサイトに無い中身（unique）が書いてある
+//   2. ほかの記事と似すぎていない（文字の重なり）
+//   3. 出典のリンクが切れていない
+//   4. 根拠が要る数字が、出典のページかサービスの事実（scripts/column/facts.json）に出てくる
+//   5. 書いた Claude とは別の AI（GPT、つながらなければ Gemini）が、出典の本文と突き合わせる：
+//      出典に無い事実・同じ問いの既存記事・unique が本当にほかに無い中身か
+// キー（OPENAI_API_KEY・GEMINI_API_KEY）の値は表に出さない。
+
+import fs from "node:fs";
+import { describe, expect, it } from "vitest";
+import { COLUMNS, type Column } from "./column";
+import { claimNumbers, columnText, htmlToText, linkState, numberHasBasis, similarColumns, tooSimilar, type LinkState } from "./columnQuality";
+
+const slug = process.env.COLUMN_PRECHECK ?? "";
+const FACTS: string = JSON.parse(fs.readFileSync("scripts/column/facts.json", "utf8")).facts;
+const OUT_DIR = "/tmp/column-review";
+
+async function fetchPage(url: string): Promise<{ status: number | null; text: string }> {
+  try {
+    const r = await fetch(url, {
+      redirect: "follow",
+      signal: AbortSignal.timeout(25_000),
+      headers: { "user-agent": "Mozilla/5.0 (compatible; column-precheck)", "accept-language": "ja,en;q=0.8" },
+    });
+    const type = r.headers.get("content-type") ?? "";
+    const body = type.includes("pdf") ? "" : await r.text();
+    return { status: r.status, text: htmlToText(body) };
+  } catch {
+    return { status: null, text: "" };
+  }
+}
+
+interface AiVerdict {
+  unsupported: { claim: string; why: string }[];
+  sameQuestionAs: string | null;
+  uniqueOk: boolean;
+  uniqueWhy: string;
+}
+
+function aiBrief(c: Column, sources: { label: string; url: string; text: string }[]): string {
+  const others = COLUMNS.filter((o) => o.slug !== c.slug)
+    .map((o) => `- ${o.slug}：${o.title}`)
+    .join("\n");
+  const src = sources
+    .map((s) => `### ${s.label}（${s.url}）\n${s.text ? s.text.slice(0, 24_000) : "（本文を読めなかった）"}`)
+    .join("\n\n")
+    .slice(0, 90_000);
+  return `あなたは、小さな製造業の社長に向けた読みもの（AIOえらばれ帳の /column）の事実確認係です。書いたのは別のAIです。甘くせず、根拠のある指摘だけをしてください。
+
+## 調べること
+A. 記事の中の「確かめられる事実」を1つずつ、下の「出典の本文」か「サービスの事実」と突き合わせる。対象は次の4種類だけ：
+   - 数字（割合・金額・件数・期間・日数・順位など）
+   - Google・OpenAI など会社や役所が「こう案内している／こう決めている」という文
+   - 法律・制度・補助金・税・安全・健康にかかわる文
+   - このサービス（AIOえらばれ帳）ができること・料金・条件
+   出典にもサービスの事実にも無い、または食い違うものを unsupported に入れる。一般的な助言（「項目は少ないほうが答えやすい」など）や、架空の例と明記された聞き書きは対象外。
+B. 既存の記事の中に、この記事と「同じ問いに答えている」ものがあれば、その slug を sameQuestionAs に入れる（言いかえでも同じ問いなら同じ。切り口が違い、読む人が両方読む理由があるなら null）。
+C. 「ほかのサイトに無い中身」として書き手が挙げたもの（unique）が、①記事の中に実際にあり、②「AIO対策とは」などの一般的な解説サイトにふつうに載っている内容ではないか。両方そろえば uniqueOk を true。
+
+## サービスの事実
+${FACTS}
+
+## 書き手が挙げた「ほかのサイトに無い中身」
+${c.unique ?? "（書かれていない）"}
+
+## 既存の記事（slug：題名）
+${others}
+
+## 記事（${c.slug}）
+${columnText(c)}
+
+## 出典の本文
+${src || "（出典なし）"}
+
+## 答え方
+次の JSON だけを返してください（前後に文章を付けない）：
+{"unsupported":[{"claim":"記事の文","why":"出典のどこと食い違うか、または出典に無いこと"}],"sameQuestionAs":null,"uniqueOk":true,"uniqueWhy":"一文で"}`;
+}
+
+async function askGpt(brief: string): Promise<string> {
+  const r = await fetch("https://api.openai.com/v1/responses", {
+    method: "POST",
+    headers: { "content-type": "application/json", authorization: `Bearer ${process.env.OPENAI_API_KEY ?? ""}` },
+    body: JSON.stringify({ model: process.env.REVIEW_GPT_MODEL || "gpt-6.1-sol", input: brief, store: false }),
+    signal: AbortSignal.timeout(240_000),
+  });
+  const j = await r.json();
+  if (!r.ok) throw new Error(`GPT ${r.status}`);
+  return j.output_text ?? j.output?.flatMap((o: { content?: { text?: string }[] }) => o.content ?? []).map((x: { text?: string }) => x.text ?? "").join("\n");
+}
+
+async function askGemini(brief: string): Promise<string> {
+  const model = process.env.REVIEW_GEMINI_MODEL || "gemini-4-argon";
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY ?? "" },
+    body: JSON.stringify({ contents: [{ role: "user", parts: [{ text: brief }] }], generationConfig: { responseMimeType: "application/json" } }),
+    signal: AbortSignal.timeout(240_000),
+  });
+  const j = await r.json();
+  if (!r.ok) throw new Error(`Gemini ${r.status}`);
+  return j.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("") ?? "";
+}
+
+function parseVerdict(raw: string): AiVerdict {
+  const m = raw.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error("AIの答えが JSON ではありません");
+  const v = JSON.parse(m[0]);
+  return { unsupported: v.unsupported ?? [], sameQuestionAs: v.sameQuestionAs ?? null, uniqueOk: v.uniqueOk === true, uniqueWhy: v.uniqueWhy ?? "" };
+}
+
+describe.skipIf(!slug)("読みものの公開前の関門", () => {
+  it(
+    `${slug} を出してよいか`,
+    async () => {
+      const c = COLUMNS.find((x) => x.slug === slug);
+      expect(c, `${slug} が COLUMNS にない`).toBeTruthy();
+      if (!c) return;
+      const fails: string[] = [];
+      const notes: string[] = [];
+
+      // 1. ほかのサイトに無い中身
+      if (!c.unique || c.unique.trim().length < 20) fails.push("ほかのサイトに無い中身（unique）が書かれていない（20字以上）");
+
+      // 2. 似すぎ
+      const near = tooSimilar(c, COLUMNS);
+      for (const h of near) fails.push(`似すぎ：${h.slug}（骨組み ${h.core.toFixed(2)}・題名 ${h.title.toFixed(2)}）`);
+      const top = similarColumns(c, COLUMNS).slice(0, 3);
+      notes.push(`いちばん近い記事：${top.map((h) => `${h.slug}（${h.core.toFixed(2)}／${h.title.toFixed(2)}）`).join("、")}`);
+
+      // 3. 出典のリンク
+      const pages: { label: string; url: string; text: string; state: LinkState }[] = [];
+      for (const s of c.sources ?? []) {
+        const p = await fetchPage(s.url);
+        const state = linkState(s.url, p.status);
+        pages.push({ ...s, text: state === "ok" ? p.text : "", state });
+        if (state === "broken") fails.push(`切れたリンク：${s.url}（${p.status ?? "つながらない"}）`);
+        if (state === "blocked") notes.push(`要確認：${s.url} はロボットの読み込みを断る所（${p.status}）。ここの数字は根拠に使えない`);
+      }
+
+      // 4. 根拠の要る数字
+      const basis = [FACTS, ...pages.map((p) => p.text)].join("\n");
+      const nums = claimNumbers(columnText(c, { fiction: false }));
+      const noBasis = nums.filter((n) => !numberHasBasis(n, basis));
+      for (const n of noBasis) fails.push(`出どころに無い数字：「${n}」（出典を足すか、数字を書かない）`);
+      notes.push(`調べた数字：${nums.join("、") || "なし"}`);
+
+      // 5. 別の AI が出典と突き合わせる
+      const brief = aiBrief(c, pages);
+      let who = "GPT";
+      let raw = "";
+      try {
+        raw = await askGpt(brief);
+      } catch (e) {
+        notes.push(`GPT につながらない（${(e as Error).message}）→ Gemini で確かめた`);
+        who = "Gemini";
+        try {
+          raw = await askGemini(brief);
+        } catch (e2) {
+          fails.push(`別のAIでの突き合わせができない（${(e2 as Error).message}）`);
+        }
+      }
+      if (raw) {
+        try {
+          const v = parseVerdict(raw);
+          for (const u of v.unsupported) fails.push(`${who}：出典に無い・食い違う「${u.claim}」— ${u.why}`);
+          if (v.sameQuestionAs) fails.push(`${who}：既存の記事 ${v.sameQuestionAs} と同じ問い`);
+          if (!v.uniqueOk) fails.push(`${who}：ほかのサイトに無い中身と言えない — ${v.uniqueWhy}`);
+          else notes.push(`${who}：ほかに無い中身 — ${v.uniqueWhy}`);
+        } catch (e) {
+          fails.push(`${who} の答えを読めない（${(e as Error).message}）`);
+        }
+      }
+
+      fs.mkdirSync(OUT_DIR, { recursive: true });
+      const report = `# 公開前の関門：${c.slug}\n\n結果：${fails.length ? "出さない" : "出してよい"}\n\n## 落ちたところ\n${fails.map((f) => `- ${f}`).join("\n") || "- なし"}\n\n## メモ\n${notes.map((n) => `- ${n}`).join("\n")}\n`;
+      fs.writeFileSync(`${OUT_DIR}/precheck-${c.slug}.md`, report);
+      expect(fails, report).toEqual([]);
+    },
+    600_000,
+  );
+});
