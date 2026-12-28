@@ -150,7 +150,7 @@ AI時代の前提として動画が挙げたこと：AIによる概要が出る�
 6. docs に書いた最新が、画面とAIへの指示にも届いているかを確かめる（同じ表から読む形にしてテストでそろえる）
 
 ### D. 毎週の知識の更新（月曜）
-1. Google・OpenAI・Perplexity・Anthropic の公式の発表と、信頼できる報道を読む。国内のAIOの実績や事例（報道・調査）も読む
+1. docs/skills/aio-chishiki/SOURCES.md の一覧（公式A1〜A10・報道B1〜B3・測定で引用されたページ）を上から全部開く。その都度の検索だけに頼らない。見た先と変化の有無を SOURCES.md の「確認の記録」に1行残す
 2. docs/AIO.md に、日付・出典・公式か報道か・未確認を書き足す
 3. 同じPRで src/lib/aioNews.ts に1件ずつ足し、AIO_NEWS_UPDATED を AIO.md の最終更新と同じ日にする（ずれるとテストが落ちる）。title・forClient は社長に向けたやさしい言葉で、関係する材料があれば point と soWeAsk（「だから〇〇を聞いています」）を書く。forWriter・forReviewer は公式で正式開始のものだけ
 4. 古くなった項目は消す。材料や質問の考え方が変わるときは DECISIONS.md に理由を書き、src/lib/aio.ts の AIO_POINTS と質問も直す
