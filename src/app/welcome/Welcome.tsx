@@ -319,7 +319,7 @@ function Hero({
           </p>
           <Image
             className="c7-team"
-            src="/welcome/hero-team-2.webp"
+            src="/welcome/hero-team-3.webp"
             alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、案内役のしおりと職人が見守っている挿絵"
             width={1222}
             height={626}
@@ -1455,9 +1455,9 @@ function CheckTool() {
         {!result ? (
           <div className="ph">
             <Image
-              src="/welcome/shiori-cheer-2.webp"
+              src="/welcome/shiori-cheer-3.webp"
               alt=""
-              width={368}
+              width={363}
               height={600}
               style={{ width: 72, height: "auto" }}
             />
@@ -1677,9 +1677,9 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
             <Eyebrow n="06" text="まずは1問" />
             <div className="fin-say">
               <Image
-                src="/welcome/shiori-cheer-2.webp"
+                src="/welcome/shiori-cheer-3.webp"
                 alt="案内役のしおり"
-                width={368}
+                width={363}
                 height={600}
               />
               <p className="say maru">
