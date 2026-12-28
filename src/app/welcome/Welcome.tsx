@@ -503,7 +503,7 @@ function Peek() {
           <li className="a6-f1">
             <span className="a6-n">社長のひと言</span>
             <div className="a6-say">
-              <Image src="/guide/gen-face.webp" alt="" width={56} height={56} />
+              <Image src="/welcome/gen-face-2.webp" alt="" width={56} height={56} />
               <p>
                 厚さ1mmのステンレスを、ゆがまないよう自社の治具で押さえて溶接してる。試作は1個から20個まで受けてるよ。
               </p>
@@ -1455,10 +1455,10 @@ function CheckTool() {
         {!result ? (
           <div className="ph">
             <Image
-              src="/guide/shiori-point.webp"
+              src="/welcome/shiori-cheer-2.webp"
               alt=""
-              width={140}
-              height={140}
+              width={368}
+              height={600}
               style={{ width: 72, height: "auto" }}
             />
             <span>
@@ -1677,10 +1677,10 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
             <Eyebrow n="06" text="まずは1問" />
             <div className="fin-say">
               <Image
-                src="/guide/shiori-cheer.webp"
+                src="/welcome/shiori-cheer-2.webp"
                 alt="案内役のしおり"
-                width={239}
-                height={400}
+                width={368}
+                height={600}
               />
               <p className="say maru">
                 うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。
