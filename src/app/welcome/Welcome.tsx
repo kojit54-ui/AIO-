@@ -122,6 +122,43 @@ function shiryoHref(place: string) {
  * 中身は1行だけ。「無料」「メールでお届け」などの補足はボタンの上の札（.cap）に出す。
  * lg＝本文の中、sm＝下の固定帯（上の帯は SiteHeader が同じ決まりで出す）。矢印は右はしの決まった位置。
  */
+/**
+ * 2026-12-28 田村さん「こうゆう。ボタンの。」（言葉に強弱のある大きな帯のボタン）。
+ * 途中と最後の「試す」は、この帯1つで見せる。行き先は TryBtn と同じ。
+ */
+function BigTry({ onDark = false }: { onDark?: boolean }) {
+  return (
+    <Link className={`bcta ${onDark ? "on-dark" : ""}`} href={TRY_HREF}>
+      <span className="bcta-hand" aria-hidden>
+        <svg viewBox="0 0 48 32">
+          <path d="M3 12.5h22.5a3.2 3.2 0 0 1 0 6.4H19M19 18.9h4.5a3 3 0 0 1 0 6H18M18 24.9h3a2.8 2.8 0 0 1 0 5.6h-8.5C7 30.5 3 26.7 3 21.5v-9M3 12.5c4-1 7.5-4.2 9-9.5 3-.6 4.5 2.2 3.5 5L14.5 12.5h18a3.2 3.2 0 0 1 0 6.4" />
+        </svg>
+      </span>
+      <span className="bcta-t">
+        <span className="bcta-main">
+          <em>1問</em>
+          <span className="nw">答えて、</span>
+          <span className="nw">書き出しを見る</span>
+        </span>
+        <span className="bcta-sub">
+          <span className="nw">登録なし・無料。</span>
+          <span className="nw">メールアドレスもいりません</span>
+        </span>
+      </span>
+      <span className="bcta-go" aria-hidden>
+        →
+      </span>
+      <Image
+        className="bcta-who"
+        src="/welcome/hero-shacho-1.webp"
+        alt=""
+        width={457}
+        height={610}
+      />
+    </Link>
+  );
+}
+
 function TryBtn({
   size = "lg",
   onDark = false,
@@ -248,17 +285,74 @@ function Hero({
           <p className="c6-tag">
             <b>製造業の社長へ</b>
           </p>
-          <h1>
-            <span className="nw">ホームページから、</span>
-            <span className="nw">しっかり問い合わせが</span>
+          {/* 2026-12-28 田村さん「文字のポイントの抑揚。文字の魅せ方」→ 言葉は田村さんのまま、大事な言葉だけ大きく */}
+          <h1 className="c7-h1">
+            <span className="nw">
+              <span className="k-s">ホームページから、</span>
+            </span>
+            <span className="nw">
+              <span className="k-s">しっかり</span>
+              <span className="k-l">問い合わせ</span>
+              <span className="k-s">が</span>
+            </span>
             <br />
-            <span className="nw">入ったら、</span>
-            <span className="nw">最高ですよね。</span>
+            <span className="nw">
+              <span className="k-s">入ったら、</span>
+              <span className="k-xl">最高</span>
+              <span className="k-m">ですよね。</span>
+            </span>
           </h1>
           <p className="c6-lead">
             <span className="nw">書かなくていい。</span>
             <span className="nw">答えるだけで、技術記事の下書きに。</span>
           </p>
+        </div>
+        {/* 2026-12-28 田村さん「このくらいのインパクトあってよい」（参考 clear.sankakusha.or.jp）→ 大きな絵と雲の吹き出しで、何が・いくらかを一目で */}
+        <div className="c7-stage">
+          <p className="c7-cloud l">
+            <small>話すだけで</small>
+            <b>
+              技術記事の
+              <br />
+              下書きに
+            </b>
+          </p>
+          <Image
+            className="c7-team"
+            src="/welcome/hero-team-1.webp"
+            alt="町工場の社長がスマホに向かって仕事の工夫を話し、事務の人と職人がうなずいている挿絵"
+            width={1224}
+            height={626}
+            priority
+          />
+          <p className="c7-cloud r">
+            {isSignupOpen() && launchOfferShown() ? (
+              <>
+                <small>先着{EARLY_SEATS_PER_TIER}社は</small>
+                <b>
+                  月{EARLY_TIERS[0].priceIncl.toLocaleString("ja-JP")}
+                  <span>円</span>
+                </b>
+                <small>（税込）</small>
+              </>
+            ) : (
+              <>
+                <small>記事は</small>
+                <b>
+                  毎月1本
+                  <span>から</span>
+                </b>
+              </>
+            )}
+          </p>
+        </div>
+        <div className="c7-cta">
+          <CtaCap cap={CAP_TRY}>
+            <TryBtn />
+          </CtaCap>
+          <CtaCap cap={CAP_BOOK}>
+            <ShiryoBtn place="hero" />
+          </CtaCap>
         </div>
         <div className="c6-talk">
           <Image
@@ -304,9 +398,6 @@ function Hero({
           />
         </div>
         <div className="c6-more">
-          <CtaCap cap={CAP_BOOK}>
-            <ShiryoBtn place="hero" />
-          </CtaCap>
           {signedIn && (
             <Link className="tlink" href={href}>
               ログイン中です。続きから
@@ -899,9 +990,7 @@ function Solution({
           </p>
           <div className="midcta withbook">
             <div className="pbpair">
-              <CtaCap cap={CAP_TRY}>
-                <TryBtn onDark />
-              </CtaCap>
+              <BigTry />
               <CtaCap cap={CAP_BOOK}>
                 <ShiryoBtn place="features" onDark />
               </CtaCap>
@@ -1602,15 +1691,7 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
               <span className="nw">声で試してみませんか。</span>
             </h2>
             <div className="fin-cards">
-              <div className="fcard try">
-                <h3>1問だけ、試す</h3>
-                <p>
-                  答えると、その場で記事の書き出しの見本が出ます。声でも大丈夫です。
-                </p>
-                <CtaCap cap={CAP_TRY}>
-                  <TryBtn />
-                </CtaCap>
-              </div>
+              <BigTry />
               <div className="fcard book">
                 <h3>資料で、ゆっくり確かめる</h3>
                 <div className="fb-row">
