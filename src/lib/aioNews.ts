@@ -29,7 +29,7 @@ export interface AioNewsItem {
 }
 
 /** 知識表を最後に見直した日。docs/AIO.md の「最終更新」と同じ日にする（テストで確かめる） */
-export const AIO_NEWS_UPDATED = "2026-12-20";
+export const AIO_NEWS_UPDATED = "2026-12-28";
 
 /** 新しい順に並べる */
 export const AIO_NEWS: AioNewsItem[] = [
@@ -44,6 +44,18 @@ export const AIO_NEWS: AioNewsItem[] = [
       "Google の検索の順位の大きな見直し（12月のコアアップデート）が、12月18日に終わりました。長く込み入った質問への答えを良くするのが狙いです。お客様は「この材料で、この数量だと、どこに頼めばいい？」のように、くわしく相談するようになっています。そうした実際の相談に、自社の言葉で答えている記事が大切です。順位が動いたときは、終わってから1週間ほど待って数字を比べましょう。1月にも次の見直しが予告されています。",
     point: "qa",
     soWeAsk: "お客様から実際によく聞かれる、くわしい相談",
+  },
+  {
+    id: "2026-12-10-google-rater-guidelines-dates",
+    date: "2026-12-10",
+    source: "official",
+    sourceName: "Google 検索品質評価ガイドライン",
+    url: "https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf",
+    title: "Googleは「日付だけ新しくした記事」を低く見ます",
+    forClient:
+      "Google が、検索の質を確かめる人のための手引きを新しくしました（2026年12月）。中身はそのままで日付や年だけを書き換えて新しく見せるページや、少し大げさな言い方のページは、評価が低い例に入りました。古い記事でも、書いた時点で役に立ち、いつの情報か分かれば低くはなりません。記事を見直すときは、日付ではなく、いまの数字や新しい事例に書き直すことが大切です。",
+    point: "trust",
+    soWeAsk: "いまの正しい数字や、最近の事例",
   },
   {
     id: "2026-12-02-google-ai-optimization-guide",
