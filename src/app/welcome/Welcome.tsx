@@ -150,10 +150,10 @@ function BigTry({ onDark = false }: { onDark?: boolean }) {
       </span>
       <Image
         className="bcta-who"
-        src="/welcome/hero-shacho-1.webp"
+        src="/welcome/hero-shacho-2.webp"
         alt=""
-        width={457}
-        height={610}
+        width={431}
+        height={615}
       />
     </Link>
   );
@@ -319,9 +319,9 @@ function Hero({
           </p>
           <Image
             className="c7-team"
-            src="/welcome/hero-team-1.webp"
-            alt="町工場の社長がスマホに向かって仕事の工夫を話し、事務の人と職人がうなずいている挿絵"
-            width={1224}
+            src="/welcome/hero-team-2.webp"
+            alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、案内役のしおりと職人が見守っている挿絵"
+            width={1222}
             height={626}
             priority
           />
