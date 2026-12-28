@@ -319,9 +319,9 @@ function Hero({
           </p>
           <Image
             className="c7-team"
-            src="/welcome/hero-team-3.webp"
+            src="/welcome/hero-team-4.webp"
             alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、案内役のしおりと職人が見守っている挿絵"
-            width={1222}
+            width={1188}
             height={626}
             priority
           />
@@ -1455,10 +1455,10 @@ function CheckTool() {
         {!result ? (
           <div className="ph">
             <Image
-              src="/welcome/shiori-cheer-3.webp"
+              src="/guide/shiori-point.webp"
               alt=""
-              width={363}
-              height={600}
+              width={140}
+              height={140}
               style={{ width: 72, height: "auto" }}
             />
             <span>
@@ -1677,10 +1677,10 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
             <Eyebrow n="06" text="まずは1問" />
             <div className="fin-say">
               <Image
-                src="/welcome/shiori-cheer-3.webp"
+                src="/guide/shiori-cheer.webp"
                 alt="案内役のしおり"
-                width={363}
-                height={600}
+                width={239}
+                height={400}
               />
               <p className="say maru">
                 うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。
