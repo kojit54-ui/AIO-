@@ -356704,5 +356704,7576 @@
    "publisher": "JLCCNC（海外のオンライン加工サービス）",
    "date": null
   }
+ },
+ {
+  "id": "buyer-2247",
+  "kind": "buyer",
+  "title": "仕入先の回答待ちが商談を止める",
+  "summary": "オルトサークル社の調査では、BtoB商材の仕入先からの回答に4時間以上かかるとの声が約6割。売る側の回答待ちが商談機会を逃す原因になると指摘している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "商社が工場の返信を待つ時間を短くする工夫",
+  "source": {
+   "title": "「BtoB商材の仕入先との情報連携・販売支援」に関する調査",
+   "url": "https://altcircle.jp/download/whitepaper-supplier-information-sharing-survey",
+   "publisher": "オルトサークル",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4452",
+  "kind": "success",
+  "title": "24時間以内の詳しい返信で商談化",
+  "summary": "ある製造業の社内データとして、24時間以内に詳しく連絡した案件は商談化率が6割超、3日以上かかった案件は15%まで下がったと紹介。費用をかけない改善策として扱っている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "問い合わせに当日返すための社内ルールの作り方",
+  "source": {
+   "title": "24時間以内の返信で商談率1.7倍に。製造業が実現した\"無料の改善策\"とは",
+   "url": "https://be-marke.jp/articles/tips-altenas1",
+   "publisher": "BeMARKE",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4453",
+  "kind": "success",
+  "title": "正式見積の前に対応可否だけ返す",
+  "summary": "受注率が高い製造業の特徴として返信の速さを挙げ、正式な見積を待たずに当日中に「対応できるか」だけを先に返す会社が多いと解説している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "見積の前に送る「受けられます」の一報",
+  "source": {
+   "title": "受注率が高い製造業の共通点｜問い合わせ対応8つの工夫",
+   "url": "https://marketing.techport.co.jp/archives/42644/",
+   "publisher": "テックポート",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2248",
+  "kind": "buyer",
+  "title": "発注者は複数社へ同時に問い合わせる",
+  "summary": "見込み客は複数社に同時に問い合わせ、返信の速さと内容を比べているとして、一次返信は1時間以内、遅くとも当日中を目安に勧めている（支援会社の記事）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "問い合わせの返信スピードは1時間以内が目安｜成約率との関係",
+   "url": "https://lead2x.goal-seek.net/blog/inquiry-response-speed/",
+   "publisher": "GoalSeek",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1992",
+  "kind": "pain",
+  "title": "初回対応に半日かかる会社が多い",
+  "summary": "Workato社がBtoB企業114社を調べた結果として、5分以内に対応できたのは1社のみ、初回対応はメールで平均約12時間だったと紹介（元の調査は記事経由の引用）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "問い合わせ対応とは？重要性・課題・改善方法を解説",
+   "url": "https://asulever.com/2026/06/10/4905/",
+   "publisher": "asulever",
+   "date": "2026-06"
+  }
+ },
+ {
+  "id": "question-2943",
+  "kind": "question",
+  "title": "返信が速いのに失注するのはなぜ？",
+  "summary": "見積依頼への返信スピードだけでは受注は決まらないという視点の記事。速さに加え、前提条件や確認事項など返信の中身も比べられていることを答えに入れたい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "見積依頼の返信スピード：速く返しても失注する理由",
+   "url": "https://www.sizemarker.com/ja/blog/rfq-response-time",
+   "publisher": "sizemarker",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4454",
+  "kind": "success",
+  "title": "図面なし・スケッチで受ける相談窓口",
+  "summary": "生産管理システム会社の相談サービスは、手描きスケッチやメモ、写真があれば図面なしで相談でき、製造業のグループが内容を見て進め方や見積を提案する。1個の試作にも対応。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "図面がない人の最初の一歩をやさしく案内する",
+  "source": {
+   "title": "プラッとものづくり｜図面なしで相談できる試作・装置開発のビジネスマッチング",
+   "url": "https://platto.technoa.co.jp/",
+   "publisher": "テクノア",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2944",
+  "kind": "question",
+  "title": "図面がなくても製品は作れる？",
+  "summary": "アイデア段階でも相談はできるが、図面なしで相談できることと、そのまま作れることは別。形や精度によっては先に図面化や寸法の確認が要ると答えに書くとよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "設計図面がなくても製品は作れる？アイデアを形にする方法",
+   "url": "https://www.techs-s.com/media/show/346",
+   "publisher": "テクノア（ものづくりコラム）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2249",
+  "kind": "buyer",
+  "title": "部品名が分からなくても相談したい",
+  "summary": "部品名や寸法が分からない人でも、現物・写真・型番・用途など手元の情報から一次整理してくれる窓口があると、相談の敷居が下がる。現物から図面化し量産手配まで受ける例。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "「部品の名前が分からない」から始める相談",
+  "source": {
+   "title": "図面なしの部品・製品製作相談｜現物から図面化、試作〜量産手配まで",
+   "url": "https://youtown.co.jp/parts-without-drawings",
+   "publisher": "YOUTOWN",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2945",
+  "kind": "question",
+  "title": "図面なしの相談で何を伝える？",
+  "summary": "目的や解決したい困りごと、使う場面、形・寸法・材質の希望と決まっていない点、数量や希望時期を整理して伝えると話が早い。答えに「未定でもよい」と添える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "図面なしでも製造相談は可能｜YUIFAB ものづくり相談室",
+   "url": "https://yuifab.com/sodanshitsu/zumennashi",
+   "publisher": "YUIFAB",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4455",
+  "kind": "success",
+  "title": "図面ない段階から試作・量産まで伴走",
+  "summary": "東京の板金工場が展示会の紹介で、図面がない段階からイメージや手描きスケッチを聞き取り、図面化・試作を重ねて量産まで付き合った実績を打ち出している。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "出展者詳細（nano tech 2026）",
+   "url": "https://unified3.jcdbizmatch.jp/nanotech2026dec/eGuide/jp/Exhibitor/Details/je68wG",
+   "publisher": "nano tech 実行委員会",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "success-4456",
+  "kind": "success",
+  "title": "手描きの絵からCADで形にすると掲げる",
+  "summary": "小さな加工工場のサイトが「マンガのような手描きでもCADで形にする」「個人の依頼も受ける」を前面に出し、図面がない人が問い合わせやすい入口を作っている。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "相談できる町工場（会社紹介ページ）",
+   "url": "https://narukawa-s.storeinfo.jp/",
+   "publisher": "小規模加工工場の紹介ページ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4457",
+  "kind": "success",
+  "title": "構想段階の相談を案件にする入口",
+  "summary": "大阪の試作・開発企業向けに、構想段階の相談を案件化する問い合わせの設計を解説。図面が固まる前の人向けの入口を別に作る考え方。",
+  "industries": [
+   "装置",
+   "組立"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "八尾市の試作・開発企業サイト｜構想段階の相談を案件化する問い合わせ設計",
+   "url": "https://myajo.net/tips/21476/",
+   "publisher": "myajo",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4458",
+  "kind": "success",
+  "title": "技術ページ末尾に「分かる範囲で」",
+  "summary": "技術ページの最後が「お問い合わせ」だけだと相談をためらわせる。材質・形状・おおよその数量・希望時期など分かる範囲で書けばよいと案内すると、見積相談が出やすい。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "町工場のホームページで見積もり相談を増やすには？ 金属加工の技術ページの作り方",
+   "url": "https://www.jline.net/learn/marketing/metalworking-technical-pages/",
+   "publisher": "jline",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2946",
+  "kind": "question",
+  "title": "見積で熱処理や検査は書くべき？",
+  "summary": "熱処理・表面処理・検査項目・報告書を見積に含めるかを最初に書かないと、後で費用が変わる。追加工程は値段に効くので、要るかどうかを明記するよう答えに入れる。",
+  "industries": [
+   "切削加工",
+   "熱処理",
+   "表面処理"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "切削加工の見積もり依頼で必要な情報｜費用に影響する要因と確認ポイント",
+   "url": "https://www.pcbgogo.jp/article/cutting-machining-quotation.html",
+   "publisher": "PCBGOGO",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4459",
+  "kind": "success",
+  "title": "決まっていない項目は「未定」と書く",
+  "summary": "深穴加工の会社は、図面がそろっていなくても、決まっていない項目は空欄でなく「未定」と書いて送るとやり取りが早いと案内。8項目の確認表で依頼者の迷いを減らしている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "見積依頼の確認表を記事にして配る",
+  "source": {
+   "title": "深穴加工の見積り依頼で伝えるべき8項目｜図面がなくても相談できるポイント",
+   "url": "https://www.hi-tak.co.jp/deep-hole-quote-checklist/",
+   "publisher": "深穴加工会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2947",
+  "kind": "question",
+  "title": "旋盤加工は何を準備して頼む？",
+  "summary": "旋盤加工を頼むときの見積から発注までの流れと準備物を解説する記事。図面・材質・数量・納期に加え、どこまで決まっているかを伝える流れを答えに入れる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "旋盤加工を依頼するには？見積もりから発注までの流れと準備するものを解説",
+   "url": "https://thin-walled-lathe.com/news/p3029/",
+   "publisher": "薄肉旋盤加工の専門サイト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4460",
+  "kind": "success",
+  "title": "見積回答に前提条件を書いて返す",
+  "summary": "金額だけ返すと後で食い違う。材質・数量・公差・表面処理など見積の前提と、図面との違いや確認したい点を回答に書いておくとトラブルを防げると解説。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "見積書に書く「前提条件」のひな形",
+  "source": {
+   "title": "見積回答の書き方：前提条件と確認事項で後のトラブルを防ぐ",
+   "url": "https://machikoba.fixense.co.jp/column/mitsumori-kaitou/",
+   "publisher": "町工場Web営業部",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2250",
+  "kind": "buyer",
+  "title": "加工会社から聞き返されやすい点",
+  "summary": "加工会社は、その公差で加工できるか、指定材を仕入れられるか、表面処理後の寸法を守れるかを聞き返すことが多い。材質・調質・公差・処理・数量・検査が主な確認先。",
+  "industries": [
+   "金属加工",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "アルミ加工の依頼で失敗しない7つの確認項目｜公差・材質・表面処理の伝え方",
+   "url": "https://lefixea.jp/mfg/articles/aluminum-processing-order74",
+   "publisher": "Lefixea",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2948",
+  "kind": "question",
+  "title": "図面のほかに何を伝えると良い？",
+  "summary": "用途を伝えると加工しやすい形の提案が返ってくることがある。公差は機能に関わる所に絞ると費用を抑えやすい。答えに「何に使うか」を書く大切さを入れる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造の見積もり依頼｜図面以外に伝えるべき6つの情報",
+   "url": "https://grip-space.co.jp/mfg-db/column/drawing-rfq",
+   "publisher": "製造会社データベース",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4461",
+  "kind": "success",
+  "title": "図面添付を必須にしない",
+  "summary": "図面添付を必須にすると相談前の離脱が増えることがあるため、「図面あり・なし・NDA後に提出」を選べる形が現実的とする制作会社の解説。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip",
+   "article_idea"
+  ],
+  "articleIdea": "図面なしでも送れる問い合わせフォームの作り方",
+  "source": {
+   "title": "問い合わせフォーム改善の鉄則9選｜離脱を減らす設計ポイント",
+   "url": "https://www.alpha-planning.co.jp/column/contact-form-improvement",
+   "publisher": "アルファプランニング",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1993",
+  "kind": "pain",
+  "title": "問い合わせが担当者ごとに埋もれる",
+  "summary": "製造業のWeb問い合わせを管理するツールの選び方を解説。メールや電話がばらばらに届き、誰が返したか分からなくなる取りこぼしを防ぐ視点で書ける。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "製造業のWeb問い合わせ管理ツールを選ぶポイント",
+   "url": "https://seizougyo-shacho.com/2026/07/22/web-inquiry-management-manufacturing/",
+   "publisher": "製造業社長.com",
+   "date": "2026-07"
+  }
+ },
+ {
+  "id": "success-4462",
+  "kind": "success",
+  "title": "一次返信は受領と回答予定日を書く",
+  "summary": "見積書がまだ出せなくても、受け取ったことと回答予定日を先に伝えるのが基本とする解説。返信の型を決めておくと現場が忙しくても返せる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "見積書メールへの返信の仕方とは？注意点を場面ごとに見本付きで解説",
+   "url": "https://www.keihi.com/column/24839/",
+   "publisher": "keihi.com",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2949",
+  "kind": "question",
+  "title": "自動返信メールには何を書く？",
+  "summary": "問い合わせへの自動返信の文面の作り方と例文。受付した内容、いつまでに誰から返すか、急ぎの連絡先を入れると、送った側が不安にならない。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "問い合わせの自動返信メール｜受付の文面の作り方と例文",
+   "url": "https://atsoho.com/blog/contact-auto-reply-email",
+   "publisher": "atsoho",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4463",
+  "kind": "success",
+  "title": "確認事項は箇条書きで一度に聞く",
+  "summary": "見積依頼への返信で、追加で聞きたいこと（希望納期、数量の上限、仕様資料の有無など）は箇条書きでまとめて一度に聞くと往復が減るという例文の解説。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "見積依頼への返信メール例文【受付・追加質問・回答が遅れるとき】",
+   "url": "https://noside-ltd.co.jp/blog/quote-reply-mail/",
+   "publisher": "ノーサイド",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4464",
+  "kind": "success",
+  "title": "断り・お詫びも型を用意する",
+  "summary": "問い合わせ返信の例文を、初回・見積・お断り・お詫びの場面別にまとめた記事。断る返信も型にしておくと、放置せずに返せる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "問い合わせ返信メールの例文15選｜初回・見積・お断り・お詫び",
+   "url": "https://tech-sync.jp/blog/inquiry-reply-examples.html",
+   "publisher": "tech-sync",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2950",
+  "kind": "question",
+  "title": "確認前に納期を約束していい？",
+  "summary": "社内や外注先への確認が済んでいないなら、希望日に間に合うと先に約束せず「◯日までに確認状況を連絡します」と書くのが適切、と解説。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "問い合わせの返信例文｜受付・見積もり・お断りまで使える7つの文面と返す目安",
+   "url": "https://web-prepa.com/inquiry-response/",
+   "publisher": "web-prepa",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4465",
+  "kind": "success",
+  "title": "受け取った事実と未確定を分ける",
+  "summary": "見積依頼への返信は場面ごとに書き方が違う。受け取った事実と、まだ決まっていないこと（社内確認が要る条件）を分けて書くと誤解が減る。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "見積依頼への返信メールはどう書く?場面別の例文を調査!",
+   "url": "https://www.qol-blog.com/%E8%A6%8B%E7%A9%8D%E4%BE%9D%E9%A0%BC%E3%81%B8%E3%81%AE%E8%BF%94%E4%BF%A1%E3%83%A1%E3%83%BC%E3%83%AB%E3%81%AF%E3%81%A9%E3%81%86%E6%9B%B8%E3%81%8F%E5%A0%B4%E9%9D%A2%E5%88%A5%E3%81%AE%E4%BE%8B%E6%96%87/",
+   "publisher": "ビジネス・勉強の言葉調査ブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4466",
+  "kind": "success",
+  "title": "断る時も次に頼める関係を残す",
+  "summary": "相見積もりの断り方の解説。結論を早く、理由は一言、手間へのお礼を添え、次の機会につなぐ一文で締めると関係が残る。工場側が辞退する時にも使える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "受けられない依頼への上手な断り方",
+  "source": {
+   "title": "相見積もりの断り方と例文：メール・電話で次も頼める関係を残す書き方",
+   "url": "https://www.mysource.jp/knowledge/quote-decline",
+   "publisher": "マイソース",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4467",
+  "kind": "success",
+  "title": "見積辞退の文例を手元に置く",
+  "summary": "見積を辞退するときのお断り・お礼の文例をWordで配布。受けられない依頼にも早く丁寧に返すための下書きとして使える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "見積辞退メールの例文｜お断り・失注時のお礼",
+   "url": "https://robse.jp/templates/mitsumori-jitai/",
+   "publisher": "robse",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2251",
+  "kind": "buyer",
+  "title": "小ロットは得意な工場を選ぶ",
+  "summary": "量産向けの工場は段取りや工具準備の手間から少量では採算が合いにくい。小ロットは試作・単品を得意とする工場に相談するのが近道という考え方。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "金属加工を小ロットで頼みたいときの相談先の考え方",
+   "url": "https://www.machicoco.co.jp/en/archives/32657",
+   "publisher": "MACHICOCO",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2951",
+  "kind": "question",
+  "title": "試作・少量はどこに頼めばいい？",
+  "summary": "小ロットの金属加工の依頼先と、試作・少量生産で失敗しない進め方を解説。段取り費は数量に関係なくかかるので1個は割高になると答えに書く。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "小ロットの金属加工はどこに依頼する？試作・少量生産で失敗しない進め方",
+   "url": "https://www.anazawa.co.jp/2026/07/20/small-lot/",
+   "publisher": "金属加工会社のコラム",
+   "date": "2026-07"
+  }
+ },
+ {
+  "id": "buyer-2252",
+  "kind": "buyer",
+  "title": "工場は個人か法人かも見ている",
+  "summary": "個人の持ち込み依頼の解説。工場は新規の依頼者が個人か法人か、小ロットか量産かを見て受けるか決める。図面なし・予算があいまい・急ぎすぎも断られる理由に。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "個人でも安心！金属加工の持ち込み依頼ガイド：流れとポイントを解説",
+   "url": "https://ryo-u.com/column/mochikomi/",
+   "publisher": "金属加工会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2952",
+  "kind": "question",
+  "title": "材質不明の持ち込みは断られる？",
+  "summary": "材質の分からない材料、中古部品への追加工、熱処理済み部品は工場にとってリスクが高く断られやすい。技術がないのではなく責任の線引きができないためと説明。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "岡山でレーザー加工と金属持ち込みに強い、失敗しない依頼先と頼み方ガイド",
+   "url": "https://nishizakiseikou.com/archives/1849",
+   "publisher": "レーザー加工会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2953",
+  "kind": "question",
+  "title": "図面のない部品を現物から作れる？",
+  "summary": "現物から作り直すときは、摺動面やはめあい部など使って減った箇所を先に見分け、元の設計寸法に戻す所と現物どおりでよい所を分ける。そのまま測ると組み付かない恐れ。",
+  "industries": [
+   "機械部品",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "図面のない部品を現物から作るには｜リバースエンジニアリングで復元する手順と外注先の選び方",
+   "url": "https://teknia.co.jp/archives/4572",
+   "publisher": "テクニア",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4468",
+  "kind": "success",
+  "title": "写真とおおよその寸法で概算相談",
+  "summary": "測定・リバースエンジニアリングを行う会社が、まず現物写真とおおよその寸法を送れば写真だけでも概算の相談ができると案内し、相談の入口を低くしている。",
+  "industries": [
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "測定・リバースエンジニアリング",
+   "url": "https://www.fujita-k.co.jp/technology/measurement-reverse/",
+   "publisher": "機械加工会社の技術紹介",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4469",
+  "kind": "success",
+  "title": "受ける前に権利を確かめると明記",
+  "summary": "図面のない部品を復元する会社が、受注前に権利を確認してNDAを結び、重要保安部品は無理に受けないと明記。依頼者に安心感を与える書き方。",
+  "industries": [
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "受けない仕事を書くと信頼が増す",
+  "source": {
+   "title": "リバースエンジニアリングで図面のない部品も復元・高精度加工",
+   "url": "https://mageyasan.co.jp/reverse-engineering/",
+   "publisher": "加工会社のサービス紹介",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2253",
+  "kind": "buyer",
+  "title": "廃盤部品でも現物から再製作",
+  "summary": "メーカーが廃盤にした部品でも、図面がなければ現物から測って再製作する方法があると紹介。設備の保守担当が探す場面を想定した記事。",
+  "industries": [
+   "機械部品",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "【部品復元】図面なし・メーカー廃盤でも諦めない！現物から再製作するリバースエンジニアリングの手順",
+   "url": "https://www.fujitakogyo-inc.jp/blog/column/209117",
+   "publisher": "金属加工会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2254",
+  "kind": "buyer",
+  "title": "図面だけ作って加工は別に頼む",
+  "summary": "現物からの再製作では、図面データの作成だけを頼み、加工は別の会社に出すといった分けた発注ができる場合もある。",
+  "industries": [
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "図面のない部品の再製作（リバースエンジニアリング）",
+   "url": "https://nakayama-tekko.com/reverse-engineering/",
+   "publisher": "鉄工所のサービス紹介",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2954",
+  "kind": "question",
+  "title": "図面はNDAの前に送っていい？",
+  "summary": "秘密保持契約は秘密情報を渡す前に結ぶのが基本。詳細図面は送る前に結ぶのが望ましく、図面の元の持ち主（顧客など）との契約条件も先に確かめる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "図面の秘密保持契約はいつ結ぶ？見積依頼前に押さえたい5つの判断基準",
+   "url": "https://lefixea.jp/mfg/articles/quote-request-drawing-confidentiality3",
+   "publisher": "Lefixea",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2955",
+  "kind": "question",
+  "title": "NDAを結んでから見積依頼できる？",
+  "summary": "射出成形会社のQ&Aで、NDAを結んでから図面を出して見積を頼めるかという問いに応じている。答えに「先にNDAを」と言える窓口がある安心感を書ける。",
+  "industries": [
+   "樹脂成形"
+  ],
+  "useFor": [
+   "question_example",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "NDA（機密保持契約）を結んでからの、図面提出・見積依頼は可能でしょうか？",
+   "url": "https://precision-injection-molding.com/qa/category-02/14097/",
+   "publisher": "精密射出成形会社のQ&A",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2032",
+  "kind": "term",
+  "title": "秘密保持契約（NDA）",
+  "summary": "図面や仕様など秘密の情報を見せる前に、ほかに漏らさない・目的外に使わないと約束する契約。記載事項や電子契約での結び方も確かめておくとよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "秘密保持契約(NDA)の作り方｜記載事項・収入印紙の要否・電子契約での締結",
+   "url": "https://kuryugroup.co.jp/blog/nda-keiyakusho/",
+   "publisher": "玖柳",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2956",
+  "kind": "question",
+  "title": "NDAはいつ必要になる？",
+  "summary": "NDAが要る場面と、結ぶ前に確かめる項目（秘密の範囲、期間、返却・廃棄など）を解説する事務所の記事。最初の問い合わせ時に案内できる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "秘密保持契約書（NDA）はいつ必要？締結前に確認する項目と注意点",
+   "url": "https://office-shinohara.net/column/nda",
+   "publisher": "行政書士事務所のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2957",
+  "kind": "question",
+  "title": "外注した図面の著作権は誰のもの？",
+  "summary": "外注で作った図面の著作権や機密保持がどうなるかを解説する設計事務所のコラム。図面を作ってもらう依頼者が最初に気にする点として答えに入れたい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "外注した図面の著作権や機密保持はどうなるの？",
+   "url": "https://www.aza-works.com/archives/116",
+   "publisher": "設計事務所のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2033",
+  "kind": "term",
+  "title": "概算見積",
+  "summary": "仕様や数量が決まる前に出すおおよその金額。予算取りや社内の判断に使う。「この金額で引き受けます」という申し込みではなく、前提つきの目安の情報。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "概算見積もりとは｜正式見積との違い・書き方・注意書きの例文",
+   "url": "https://www.templex.jp/articles/gaisan-mitsumori",
+   "publisher": "templex",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2034",
+  "kind": "term",
+  "title": "本見積（正式見積）",
+  "summary": "仕様・数量・条件が決まってから出す詳しい見積。概算は早く出せるが誤差が大きく、条件が変われば出し直しになることが多い。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "本見積と概算見積の違いを徹底解説！初心者でも分かる見積の基礎と使い分けのコツ",
+   "url": "https://chigai3.fromation.co.jp/archives/13052",
+   "publisher": "fromation",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4470",
+  "kind": "success",
+  "title": "概算見積に注意書きを添える",
+  "summary": "概算見積書には前提条件や変わる可能性を注意書きで添えると、後の誤解を防げるという解説。工場の一次返信で概算を出す時に使える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "「概算見積書」の正しい理解とは？注意書きについて",
+   "url": "https://www.canaris.jp/post-2218",
+   "publisher": "canaris",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2035",
+  "kind": "term",
+  "title": "参考見積",
+  "summary": "役所などが予算を立てるために求める見積。正式な発注の約束ではない。本見積・概算見積との違いと、出すときの書き方を解説。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "参考見積とは？本見積・概算見積との違いと、役所に出すときの書き方",
+   "url": "https://touroku.hyakusyo.co.jp/column/gaisan-mitsumori-kakikata",
+   "publisher": "入札ウォッチ",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2036",
+  "kind": "term",
+  "title": "支給材（材料の支給）",
+  "summary": "発注者が材料を用意して加工会社に渡すこと。材料費は外れても、受け入れ確認・保管・残材管理の手間は残る。不足や寸法違いの時の扱いを先に決めておく。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "筐体製作の見積書を読み解く6項目｜加工費・治具・検査の内訳",
+   "url": "https://lefixea.jp/mfg/articles/manufacturing-gap-enclosures-1211",
+   "publisher": "Lefixea",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2037",
+  "kind": "term",
+  "title": "3D PDF",
+  "summary": "3Dの形をPDFで見られるようにしたファイル。CADを持たない人とも形を共有しやすい。手元の3Dデータを3D PDFにする無料お試し変換も出た（2021年）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "手元にある3Dデータを手軽に3D PDFへ、無償のお試し変換サービス提供開始",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2110/25/news019.html",
+   "publisher": "MONOist",
+   "date": "2021-10"
+  }
+ },
+ {
+  "id": "term-2038",
+  "kind": "term",
+  "title": "購買と調達",
+  "summary": "発注者側の仕事の呼び方。製造業の購買・調達業務の中身と課題を解説。問い合わせしてくる相手が何を任されているかを知る手がかりになる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造業における購買・調達業務とは？課題の解決方法も紹介",
+   "url": "https://www.cct-inc.co.jp/koto-online/archives/2",
+   "publisher": "コアコンセプト・テクノロジー",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2255",
+  "kind": "buyer",
+  "title": "再委託の管理も確かめられる",
+  "summary": "新しい仕入先を開拓する発注者は、外注・再委託先をどう管理しているかを質問で確かめる。工場側は先にサイトで答えておけると強い。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "製造業の新規仕入先開拓で外注・再委託先の管理体制を確かめる6つの質問",
+   "url": "https://lefixea.jp/mfg/articles/new-supplier-development74",
+   "publisher": "Lefixea",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2584",
+  "kind": "trend",
+  "official": false,
+  "title": "購買担当が生成AIで製品を調べる",
+  "summary": "テックポート社の独自調査として、購買・調達担当が生成AIをどう使って製品を購入しているかをまとめた記事。AI検索で見つかる書き方の根拠に使える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "【独自調査】購買・調達担当は生成AIをどのように活用して製品を購入しているのか",
+   "url": "https://marketing.techport.co.jp/archives/42096/",
+   "publisher": "テックポート",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1994",
+  "kind": "pain",
+  "title": "専門外の工場に当たり断られ続ける",
+  "summary": "スタートアップの事例で、断られ続けた理由は工場の専門外に当たっていたことと図面がなかったこと。同じ仕組みの製品を本業で作る工場に絞ると組める相手が見つかった。",
+  "industries": [
+   "組立",
+   "装置"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "スタートアップのものづくり支援の事例",
+   "url": "https://optisource.co.jp/case-studies/startup-manufacturing/",
+   "publisher": "オプティソース",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2958",
+  "kind": "question",
+  "title": "最初の問い合わせで工場が知りたいことは？",
+  "summary": "工場が最初に知りたいのは「自社で引き受けられる話か」。製品の概要、数量、希望納期、手元の資料を短くまとめて送ると返信をもらいやすい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "スタートアップのものづくり｜工場探しから試作で仕様を決めるまでにつまずく所",
+   "url": "https://optisource.co.jp/startup-manufacturing-prototype/",
+   "publisher": "オプティソース",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2256",
+  "kind": "buyer",
+  "title": "試作から量産まで描ける相手を選ぶ",
+  "summary": "町工場とスタートアップの溝を扱うインタビュー。試作の部材がそのまま量産に使えないこともあるため、初期から量産まで見通せる相手に相談するのが大事と語られている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "町工場とスタートアップの溝は埋まるか——Garage Sumidaが目指す次世代町工場のあり方",
+   "url": "https://fabcross.jp/interview/20190207_hamano_products.html",
+   "publisher": "fabcross",
+   "date": "2019-02"
+  }
+ },
+ {
+  "id": "success-4471",
+  "kind": "success",
+  "title": "町工場どうしの連携で試作を受ける",
+  "summary": "東京の町工場が周りの町工場と連携し、スタートアップなどの試作・開発相談を受ける取り組み。1社で受けきれない依頼も仲間と分けて応えられる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "町工場の連携でモノづくりの新価値創造",
+   "url": "https://j-net21.smrj.go.jp/special/social/20200923.html",
+   "publisher": "J-Net21（中小企業基盤整備機構）",
+   "date": "2020-09"
+  }
+ },
+ {
+  "id": "trend-2585",
+  "kind": "trend",
+  "official": false,
+  "title": "町工場とスタートアップをつなぐ事業",
+  "summary": "大阪商工会議所が主導する「町工場×スタートアップ コネクト」に参画した企業の発表。事務局が面談を重ねてから町工場との組み合わせを行う。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "大阪商工会議所が主導する「町工場×スタートアップ コネクト」に共同参画",
+   "url": "https://www.atpress.ne.jp/news/1448529",
+   "publisher": "@Press",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4472",
+  "kind": "success",
+  "title": "持続化補助金で最多はHP制作・改修",
+  "summary": "Leon Strategy社がミラサポplusの事例331件を集めた整理では、最も多い取り組みはホームページ制作・改修で、業種別では製造業が113件で最多だったとしている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "小規模持続化補助金でホームページ・LPを作る・改修する 採択事例110選",
+   "url": "https://leon-strategy.com/jizokuka-homepage",
+   "publisher": "Grantia（Leon Strategy）",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "success-4473",
+  "kind": "success",
+  "title": "補助金でHPを整え新規顧客を得た",
+  "summary": "東北経済産業局の小規模事業者持続化補助金の事例集（山形県分）に、販路開拓の取り組みで新規顧客の獲得につながった製造業の例が載っている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "小規模事業者持続化補助金 事例集（山形県）",
+   "url": "https://www.tohoku.meti.go.jp/s_cyusyo/topics/pdf/180308_yamagata.pdf",
+   "publisher": "東北経済産業局",
+   "date": "2018-03"
+  }
+ },
+ {
+  "id": "success-4474",
+  "kind": "success",
+  "title": "遊休スペースと無料HPで新部門",
+  "summary": "東北経済産業局の事例集（福島県分ほか）で、工場の空きスペース活用と無料ホームページ作成サービスを組み合わせ、溶接の技術を生かした新部門を立ち上げた例。",
+  "industries": [
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "小規模事業者持続化補助金 事例集（福島県）",
+   "url": "https://www.tohoku.meti.go.jp/s_cyusyo/topics/pdf/180308_fukushima.pdf",
+   "publisher": "東北経済産業局",
+   "date": "2018-03"
+  }
+ },
+ {
+  "id": "success-4475",
+  "kind": "success",
+  "title": "出せない事例はテストピースで見せる",
+  "summary": "守秘義務で製品を出せないときは、テストピースや試作品の写真を使い、社名や製品名は伏せて用途の種類だけを書く。受けない仕事を書くと合う相談が増えるとも。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "守秘義務があっても書ける加工事例の作り方",
+  "source": {
+   "title": "「頼みたくなる工場」に見える会社ページの書き方｜設備・加工事例・対応範囲の伝え方",
+   "url": "https://matchkouba.jp/2026/10/01/sheet-metal-company-page-writing/",
+   "publisher": "マッチ工場",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "success-4476",
+  "kind": "success",
+  "title": "事例の代わりに対応範囲を書く",
+  "summary": "加工事例を公開できない製造業向けに、「高品質・短納期」のような言葉ではなく、相談できる内容と範囲を具体的に書くと問い合わせにつながると解説。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "加工事例を公開できない諏訪の製造業へ。問い合わせにつながる「対応範囲」の伝え方",
+   "url": "https://keyword-kings.jp/column/suwa-seizogyo-taio-hani/",
+   "publisher": "keyword-kings",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4477",
+  "kind": "success",
+  "title": "聞かれたことを事例とFAQに足す",
+  "summary": "実際の問い合わせで聞かれた内容を、加工事例やよくある質問に書き足していく方法を提案。返信で何度も説明したことがそのまま記事のネタになる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "返信メールでよく書く説明をFAQ記事にする",
+  "source": {
+   "title": "製造業のホームページ制作：載せる内容と、問い合わせを増やす作り方",
+   "url": "https://coadex.online/blog/seizogyo-hp-seisaku",
+   "publisher": "coadex",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4478",
+  "kind": "success",
+  "title": "問い合わせが増えたサイトの共通点",
+  "summary": "制作会社が製造業ホームページの成功事例から、問い合わせを増やすサイトの共通点をまとめた記事。強みの具体化と相談の入口の分かりやすさが中心。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造業ホームページ制作の成功事例｜問い合わせを増やすサイトの共通点",
+   "url": "https://i-sheep.jp/blog/seizogyojirei-hp/",
+   "publisher": "i-sheep",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4479",
+  "kind": "success",
+  "title": "展示会・紹介頼みから抜け出す",
+  "summary": "製造業のコンテンツマーケティングの解説。展示会や紹介に頼らず、記事で見込み客に見つけてもらう流れを作る考え方をまとめている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "製造業のコンテンツマーケティング完全ガイド——展示会・紹介頼みから脱却する方法",
+   "url": "https://magazine.balubo.jp/manufacturing-content-marketing",
+   "publisher": "balubo",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4480",
+  "kind": "success",
+  "title": "社長・技術者が名前を出して発信",
+  "summary": "福岡で中小企業向けに行われたSNS講義で、社長や技術者が名前を出して現場の工夫を語り、XなどSNSの短い投稿で接点を作り、詳しくはnoteに残す進め方が紹介された。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "NAVICUS代表、福岡の中小企業が販路と採用を考えるSNS講義",
+   "url": "https://news.toremaga.com/economy/bussiness/4433433.html",
+   "publisher": "とれまがニュース",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4481",
+  "kind": "success",
+  "title": "動画は再生数より売上で見る",
+  "summary": "中小企業のYouTube活用で、再生数を追うより問い合わせや売上につながる使い方を考えるべきとする制作会社の解説。加工の様子を見せる動画にも当てはまる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "中小企業のためのYouTube生存戦略：再生数に頼らず「売上」を最大化する完全攻略ガイド",
+   "url": "https://e-nexts.co.jp/blog-post/youtube-success-strategy/",
+   "publisher": "イーネクスト",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4482",
+  "kind": "success",
+  "title": "技術を英語でも発信し海外から引き合い",
+  "summary": "愛知の精密バルブ・ポンプメーカーが技術力を評価され、世界60カ国の顧客に選ばれるようになった海外展開の事例を、支援会社が紹介している。",
+  "industries": [
+   "精密機器"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "製造業の海外展開事例｜世界60カ国から選ばれる理由とは",
+   "url": "https://www.s-bokan.com/blog/post-43166/",
+   "publisher": "s-bokan",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4483",
+  "kind": "success",
+  "title": "写真を送ってもらい概算を返す",
+  "summary": "LINE公式アカウントで顧客が送った写真や動画を見て、チャットで概算を返す使い方の解説。来社前でも相談が来やすくなる。製造業では図面や材質も別に聞く必要がある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "LINE公式アカウントで見積もりを自動化する方法と活用術を解説",
+   "url": "https://lme.jp/media/line/line-estimate/",
+   "publisher": "L Message",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1995",
+  "kind": "pain",
+  "title": "LINEは工場側から先に送れない",
+  "summary": "LINE公式アカウントの標準のチャット機能では、運営側から先にメッセージを送れない。写真見積を受ける仕組みでは、相談者に最初の一言を送ってもらう工夫が要る。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "LINE公式アカウントで構築する見積もり・査定システムの完全攻略ガイド",
+   "url": "https://www.lstepoffcial.com/column/line-quotation/",
+   "publisher": "MARKELINE",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4484",
+  "kind": "success",
+  "title": "営業経験なしで大手を開拓",
+  "summary": "営業担当がいない町工場が、外部の営業支援を使って大手企業との取引を次々に開拓した事例。営業代行会社の自社メディアの記事で、成果は割り引いて読む。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "営業ノウハウなしでも大手企業を町工場が次々と開拓！成功の秘訣とは",
+   "url": "https://anytive.com/magazine/hokuyo/",
+   "publisher": "Any-Magazine（営業代行会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4485",
+  "kind": "success",
+  "title": "不況時でも大手3社を新規開拓",
+  "summary": "コロナ禍でも町工場が大手企業3社を新規に開拓した方法を紹介する、営業代行会社の自社記事。紹介や展示会が止まった時期の打ち手として。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "コロナ禍でも町工場が大手企業3社を新規開拓成功させた方法とは？",
+   "url": "https://anytive.com/magazine/?p=695",
+   "publisher": "Any-Magazine（営業代行会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1996",
+  "kind": "pain",
+  "title": "特別な技術がないと売れない思い込み",
+  "summary": "「すごい技術がないから営業できない」という町工場の思い込みに対し、普通の加工でも新規開拓はできるとする営業代行会社の記事。発信でも「当たり前の仕事」を書く価値に通じる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "すごい技術は営業に不要！普通の町工場でも新規開拓できる方法",
+   "url": "https://anytive.com/magazine/sugoi/",
+   "publisher": "Any-Magazine（営業代行会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2257",
+  "kind": "buyer",
+  "title": "購買担当から図面をもらう質問",
+  "summary": "町工場が商談で図面をもらうために購買担当へ聞く3つの質問を紹介。相手の困りごとを先に聞くと見積の機会が生まれやすいという考え方。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "町工場が商談で図面をもらう方法｜購買担当への3つの質問",
+   "url": "https://anytive.com/magazine/zumen/",
+   "publisher": "Any-Magazine（営業代行会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2586",
+  "kind": "trend",
+  "official": false,
+  "title": "取適法施行3か月後の実態調査",
+  "summary": "Sansan社が取適法の施行から3か月後の実態を調べた結果をImpress Watchが報道。取引条件の書面や価格協議の現場での変化を知る手がかり。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Sansan、取適法施行3か月後の実態調査",
+   "url": "https://cloud.watch.impress.co.jp/docs/news/2097706.html",
+   "publisher": "クラウド Watch（Impress）",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "success-4486",
+  "kind": "success",
+  "title": "節目の年にサイトを発注者と求職者の両方向けに",
+  "summary": "神奈川の板金会社が創業60周年を機にサイトを作り直した。ねらいは「頼みやすさ」と「働く人が見えること」の2つで、受注と採用を同じサイトで支える形にした（企業の発表）。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "創業◯周年でサイトを直すなら何を足すか",
+  "source": {
+   "title": "【創業60周年】町工場は日本のインフラ。町工場を人気就職先にするため、タシロが取り組む挑戦とは",
+   "url": "https://prtimes.jp/main/html/rd/p/000000012.000072459.html",
+   "publisher": "PR TIMES（企業の発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4487",
+  "kind": "success",
+  "title": "沿革は設備を入れた年で並べる",
+  "summary": "同じ板金会社の沿革は、創業から最新のレーザー加工機の導入までを年表で並べている。設備の更新の歴史が、そのまま「今できる加工」の裏付けとして読める。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "沿革を設備導入の年表にする書き方",
+  "source": {
+   "title": "【創業60周年】町工場は日本のインフラ。町工場を人気就職先にするため、タシロが取り組む挑戦とは",
+   "url": "https://prtimes.jp/main/html/rd/p/000000012.000072459.html",
+   "publisher": "PR TIMES（企業の発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4488",
+  "kind": "success",
+  "title": "若い後継者の言葉を代表あいさつの核に",
+  "summary": "20代で家業の板金工場を継いだ後継者が、会社をどうしたいかを自分の言葉で語った取材記事。継いだ理由と目指す姿を語ることで、求職者に会社の向きが伝わる例になっている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "継いだ理由を代表あいさつに書く",
+  "source": {
+   "title": "20代で町工場を継いだ若手後継者が目指す「人生をよくする会社」とは",
+   "url": "https://media.yayoi-kk.co.jp/23709/",
+   "publisher": "弥生",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2959",
+  "kind": "question",
+  "title": "代表あいさつには何を書けばいい？",
+  "summary": "答えに入れたいこと：経営の考え、会社を始めたきっかけ、社名の由来、これまでの歩み。顔写真と本人の言葉があると、求職者や金融機関の不安が減るとサーバー会社の解説は勧めている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "代表あいさつに入れる4つの話",
+  "source": {
+   "title": "ホームページの代表挨拶の書き方!記憶に残る魅力的な文章とは",
+   "url": "https://www.xserver.ne.jp/bizhp/the-company-presidents-greeting/",
+   "publisher": "エックスサーバー",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1997",
+  "kind": "pain",
+  "title": "代表の顔と言葉が無いと不安がられる",
+  "summary": "代表者の写真やあいさつが無いサイトは、求職者・金融機関・取引先に「誰がやっている会社か分からない」と不安を与えやすい。特別な事情がなければ載せたほうがよい、とする解説がある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "ホームページの代表挨拶の書き方!記憶に残る魅力的な文章とは",
+   "url": "https://www.xserver.ne.jp/bizhp/the-company-presidents-greeting/",
+   "publisher": "エックスサーバー",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2258",
+  "kind": "buyer",
+  "title": "行政の書式が聞く会社概要の項目",
+  "summary": "浜松市の工場立地の事前調査の書式は、代表者・設立年月日・資本金・従業員数・主な取引先・外注の割合・業務内容などを書かせる。相手が会社を判断するときの基本の項目の目安になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "会社概要に最低限そろえる項目",
+  "source": {
+   "title": "市街化調整区域における工場立地の事前調査について",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/documents/148057/tiikisinnkour60101.doc",
+   "publisher": "浜松市",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1998",
+  "kind": "pain",
+  "title": "サイトが紙の会社案内の写しのまま",
+  "summary": "中小製造業のサイトの多くは、紙の会社案内をそのまま載せた形にとどまっている。会社概要だけでは検索で見つからず、何を頼める会社かも伝わりにくい、という問題提起の連載。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "会社案内サイトから一歩進める方法",
+  "source": {
+   "title": "連載第6回：ホームページは「会社案内」のままでいいですか？ 中小製造業のための、はじめてのWebマーケティングとSEO",
+   "url": "https://note.com/btobmarketing/n/n3d42252b4d8a",
+   "publisher": "note（BtoBマーケティングの連載）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4489",
+  "kind": "success",
+  "title": "地図検索の整備から新規受注",
+  "summary": "東京の金型・金属加工の会社が、公的な支援を受けて地図検索（Googleの会社情報）を整え、新規受注につなげた。続けてサイトを分かりやすい階層に作り直し、検索の言葉選びも見直した。",
+  "industries": [
+   "金型",
+   "金属加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "地図検索の登録から受注までの流れ",
+  "source": {
+   "title": "MEO対策に取り組み新規受注を獲得 さらにWebサイトの構造をツリー型へ改修 SEO強化などのデジタル施策で事業の成長が加速",
+   "url": "https://digiport.tokyo/cases/case238/",
+   "publisher": "東京都中小企業振興公社（デジポート）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4490",
+  "kind": "success",
+  "title": "名刺代わりのサイトを集客の道具に",
+  "summary": "同じ事例では、サイトを「名刺代わり」から「問い合わせが来る道具」に変えることを目標にした。キーワードを選んでから内容を増やし、全国から確度の高い相談が入るようになったとされる。",
+  "industries": [
+   "金型",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "MEO対策に取り組み新規受注を獲得 さらにWebサイトの構造をツリー型へ改修 SEO強化などのデジタル施策で事業の成長が加速",
+   "url": "https://digiport.tokyo/cases/case238/",
+   "publisher": "東京都中小企業振興公社（デジポート）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2259",
+  "kind": "buyer",
+  "title": "発注者が新しい外注先を探す6つのきっかけ",
+  "summary": "買い手が新しい仕入れ先を探すのは、技術の壁、品質の問題、納期の遅れ、生産能力の不足、コスト、取引先の分散のどれかが起きたとき、と整理されている。記事はこの困りごとに答える形で書くとよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "外注先を替えたい時に読む記事",
+  "source": {
+   "title": "製造業の新規サプライヤー開拓のタイミング（間違いだらけの製造業デジタルマーケティング）",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2301/12/news189_3.html",
+   "publisher": "MONOist",
+   "date": "2023-01"
+  }
+ },
+ {
+  "id": "question-2960",
+  "kind": "question",
+  "title": "会社概要に「創業◯年」は書くべき？",
+  "summary": "答えに入れたいこと：設立年月は必ず載せ、「創業◯年」と続いた年数を見せると安心材料になる。合わせて事業内容・所在地・代表者を正確に書くとよい、と制作会社は解説している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "会社概要ページの書き方|信頼されるプロフィール構成",
+   "url": "https://jinrai.co.jp/blog/company-profile-page/",
+   "publisher": "ジンライ（制作会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4491",
+  "kind": "success",
+  "title": "会社概要は「必須」「あるとよい」に分けて整える",
+  "summary": "会社概要の項目を、必ず載せるもの（社名・所在地・設立・代表など）と、あると信頼が増すものに分け、項目ごとに書くときの要点を添えて整える構成が紹介されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "会社概要ページの項目チェック表",
+  "source": {
+   "title": "会社概要ページの書き方|信頼されるプロフィール構成",
+   "url": "https://jinrai.co.jp/blog/company-profile-page/",
+   "publisher": "ジンライ（制作会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2260",
+  "kind": "buyer",
+  "title": "取引前の信用調査で見られる5つ",
+  "summary": "新しい取引の前、買い手は基本情報・財務・信用の履歴・取引の状況・業界での評判を調べる。サイトの会社概要は、その最初の「基本情報」の確認に使われる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "取引前に見られる会社情報とは",
+  "source": {
+   "title": "信用調査(与信調査)とは?わかりやすく解説!|調査する目的・やり方など",
+   "url": "https://www.onamae.com/business/article/148544/",
+   "publisher": "お名前.com（GMO）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2261",
+  "kind": "buyer",
+  "title": "大口・長期の取引ほど事前に調べられる",
+  "summary": "大きな金額や長く続く取引ほど、契約の前に相手の信用を確かめることが大切だとされる。支払う力のほか、反社会的勢力との関わりがないかも確認の目的に入る。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "与信管理とは（契約ウォッチ）",
+   "url": "https://keiyaku-watch.jp/media/kisochishiki/yoshin-kanri/",
+   "publisher": "契約ウォッチ",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2039",
+  "kind": "term",
+  "title": "与信限度額と発注の上限",
+  "summary": "取引先にどこまで後払いで売ってよいかの上限のこと。決算書・資本金・取引実績・支払い状況などから決める。発注側も、小さな会社に一度にどれだけ頼むかを同じ考えで決めることがある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "与信管理・与信限度額の基礎（マネーフォワード クラウド）",
+   "url": "https://biz.moneyforward.com/accounting/basic/73084/",
+   "publisher": "マネーフォワード",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2262",
+  "kind": "buyer",
+  "title": "発注前に登記と公式サイトを照らし合わせる",
+  "summary": "発注前のチェックでは、登記事項証明書・公式サイト・信用調査会社の情報で、設立年・所在地・代表者・資本金・主な事業・主な取引先を確かめる方法が紹介されている。サイトと登記の食い違いは疑われやすい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "会社概要と登記をそろえる理由",
+  "source": {
+   "title": "取引先の信用調査のやり方|与信枠の設定と発注前チェック",
+   "url": "https://atsoho.com/blog/client-70",
+   "publisher": "アットソーホー",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2040",
+  "kind": "term",
+  "title": "資本金と従業員数が見られる理由",
+  "summary": "資本金と従業員数は、会社の規模と安定のおおまかな目安として信用調査会社のデータにも整理されている。小さな会社は数字の小ささより、正確に書いてあることが大事。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "従業員数・資本金ファイル（東京商工リサーチ）",
+   "url": "https://www.tsr-net.co.jp/service/detail/file-employees-capital.html",
+   "publisher": "東京商工リサーチ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2961",
+  "kind": "question",
+  "title": "取引銀行は会社概要に書いたほうがいい？",
+  "summary": "答えに入れたいこと：県の会社概要の様式にも「主な取引金融機関」の欄があるほど、一般的な項目。書くと実在と継続の目安になる。載せるかは会社の方針で決めてよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "会社概要の様式（三重県）",
+   "url": "https://www.pref.mie.lg.jp/common/content/000891580.pdf",
+   "publisher": "三重県",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2962",
+  "kind": "question",
+  "title": "主な取引先の名前を出してもいい？",
+  "summary": "答えに入れたいこと：県の企業概要の様式にも主な取引先の欄があり、載せる会社は多い。ただし秘密保持の約束や相手の意向があるので、事前に確かめてから載せる。業種名で書く方法もある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "取引先名を出す前に確かめること",
+  "source": {
+   "title": "企業概要（和歌山県 様式）",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/060100/pfisuishin1/wakayamabanpfi/d00153884_d/fil/besshi2pdf.pdf",
+   "publisher": "和歌山県",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4492",
+  "kind": "success",
+  "title": "売上急落のあと最初にしたのがサイト作り",
+  "summary": "神奈川の鉄工所で、売上が5分の1に落ちたとき2代目がまず自社サイトを作った。周りの町工場はまだ持っておらず、検索した会社から問い合わせが入り、地元の外からの依頼も来るようになった。",
+  "industries": [
+   "金属加工",
+   "製缶"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "営業が苦手な町工場がまず作るページ",
+  "source": {
+   "title": "売上「5分の1」に急落した「町の鉄工所」 立て直したのは「継ぐ気なんて全くなかった」2代目、初めての営業活動へ",
+   "url": "https://kenja-succession.com/articles/strategy/interview-ishibashi-tekkojo-1/",
+   "publisher": "事業承継の取材メディア",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-1999",
+  "kind": "pain",
+  "title": "継ぐ気がなかった後継者の初めての営業",
+  "summary": "家業を継ぐつもりがなかった2代目が、売上の急落をきっかけに初めて営業に向き合った話。営業の経験がない後継者ほど、まずサイトに「何ができるか」を書き出すことが入口になる。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "売上「5分の1」に急落した「町の鉄工所」 立て直したのは「継ぐ気なんて全くなかった」2代目、初めての営業活動へ",
+   "url": "https://kenja-succession.com/articles/strategy/interview-ishibashi-tekkojo-1/",
+   "publisher": "事業承継の取材メディア",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2000",
+  "kind": "pain",
+  "title": "来た仕事を受けるだけの下請け",
+  "summary": "下請けの町工場は、来た仕事を場当たり的に受け続けがちで、何で選ばれているかが言えない。後継者が継ぎたくなるには、狭い分野で「ここなら1位」を作ることが大事だと説く。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "うちが1位になれる狭い分野の見つけ方",
+  "source": {
+   "title": "下請け町工場は場当たり的な受注から脱却！後継者に選ばれる1位づくりの設計図",
+   "url": "https://www.nna-osaka.co.jp/about-nna/sato-blog/post-16450/",
+   "publisher": "経営コンサルタントのブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2001",
+  "kind": "pain",
+  "title": "採用も会社を売り込む仕事になった",
+  "summary": "人の採用も、求職者に会社を売り込む活動になっている。町工場の跡継ぎにとって、サイトやSNSで会社の中身を発信することが、取引先探しと同じくらい大事だと指摘されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "【町工場の跡継ぎ】事業承継「5つの成功ポイント」と経営戦略",
+   "url": "https://pro-d-use.jp/blog/successor-of-local-factory/",
+   "publisher": "プロフェッショナル・ディ・ユース（コンサル）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4493",
+  "kind": "success",
+  "title": "後継者がブログで知ってもらう",
+  "summary": "横浜の後継者塾で出会った町工場の経営者は、まず知ってもらうためにブログを書き続けていると語る。自社製品づくりと合わせ、作り手の考えを言葉にして出すことが入口になっている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "町工場と後継者と自社製品",
+   "url": "https://www.otaka-ss.jp/partner/20211104/",
+   "publisher": "製造業の支援会社のブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2963",
+  "kind": "question",
+  "title": "親の町工場を継いだら最初に何をする？",
+  "summary": "答えに入れたいこと：取引先の偏りを確かめ、サイトや展示会で新しい取引先を広げること。後継者が決まっていない町工場ほど、取引先の開拓が後回しになりやすい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "家業を継いだ人が最初にやること",
+  "source": {
+   "title": "親の町工場を継いだら何をする？後継者が最初にすべきこと",
+   "url": "https://anytive.com/magazine/tugu/",
+   "publisher": "エニタイブ（メディア）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4494",
+  "kind": "success",
+  "title": "工場を開いて中を見てもらう",
+  "summary": "東大阪の町工場などで作る実行委員会が、工場の中の見学ツアーやものづくり体験を開いている。普段は見えない仕事を見てもらうことが、地域の人や若い人に知ってもらう入口になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "工場見学の日をブログで告知する",
+  "source": {
+   "title": "こーばへ行こう！ 実施実績 2023",
+   "url": "https://m-osaka.com/jp/service/open_factory/zisseki_2023.pdf",
+   "publisher": "大阪のものづくり支援団体",
+   "date": "2023"
+  }
+ },
+ {
+  "id": "success-4495",
+  "kind": "success",
+  "title": "見学会の様子は記事の材料になる",
+  "summary": "東大阪の工場見学のイベントは毎年続き、実績がまとめられている。参加した日の様子や来た人の反応は、そのまま会社のブログや代表あいさつの話題になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "工場見学の日を記事にまとめる",
+  "source": {
+   "title": "こーばへ行こう！ 実施実績 2024",
+   "url": "https://m-osaka.com/jp/service/open_factory/zisseki_2024.pdf",
+   "publisher": "大阪のものづくり支援団体",
+   "date": "2024"
+  }
+ },
+ {
+  "id": "trend-2587",
+  "kind": "trend",
+  "official": false,
+  "title": "産地ぐるみの工場公開が研究される",
+  "summary": "燕三条、福井、京都、大阪などで、地域の工場が一斉に中を見せる取り組みが研究されている。中小の工場が集まる産地で、新しい取り組みがどう生まれるかを調べた報告。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "科研費 研究実績報告（KAKENHI-PROJECT-20K13604）",
+   "url": "https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-20K13604/20K136042022hokoku",
+   "publisher": "日本学術振興会 科研費データベース",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "trend-2588",
+  "kind": "trend",
+  "official": true,
+  "title": "県が経営者と若手社員の動画を公開",
+  "summary": "新潟県は若い人の県内就職を後押しするため、県内企業の経営者や若手社員の言葉、職場の様子を動画で紹介しており、掲載は109社にのぼる（新潟県の発表）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "県内企業の動画紹介（新潟県 しごと定住）",
+   "url": "https://www.pref.niigata.lg.jp/sec/shigototeijyu/1356799302219.html",
+   "publisher": "新潟県",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4496",
+  "kind": "success",
+  "title": "動画で工程を見せ、サイトで仕様を詳しく",
+  "summary": "中小製造業向けの資料は、動画で加工の工程や技術を見せ、サイトでは対応できる仕様や加工実績を詳しく書く分担を勧めている（販売元の資料で効果の数字はない）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "加工動画とブログ記事の組み合わせ方",
+  "source": {
+   "title": "中小製造業向け YouTube活用の資料（イプロス掲載）",
+   "url": "https://mono.ipros.com/product/detail/2001035905",
+   "publisher": "イプロス（掲載資料）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4497",
+  "kind": "success",
+  "title": "工程の流れを写真と図で見せる",
+  "summary": "制作会社の発表によると、製造業の採用ページは、写真や図で工程の流れや職場の雰囲気を見せると、応募前の不安を減らせるという。文章だけでは途中で読むのをやめられやすい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "一日の仕事を写真で見せる採用記事",
+  "source": {
+   "title": "製造業の採用情報、デザインページが応募意欲向上に効果的と判明",
+   "url": "https://mypage.atpress.ne.jp/smart/news/4483006",
+   "publisher": "@Press（企業の発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4498",
+  "kind": "success",
+  "title": "見学会で「きつい・汚い」の印象を変えた",
+  "summary": "ハローワークの資料では、製造業の会社が職場見学会を開き、「きつい」「汚い」という印象を変え、参加者の中から採用につながった事例が紹介されている。見せることがすれ違いを減らす。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "職場見学に来た人の声を記事にする",
+  "source": {
+   "title": "職場見学会の事例（ハローワーク資料）",
+   "url": "https://jsite.mhlw.go.jp/kanagawa-hellowork/content/contents/002185841.pdf",
+   "publisher": "厚生労働省 神奈川労働局",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4499",
+  "kind": "success",
+  "title": "海外の展示会とオンライン商談を組み合わせる",
+  "summary": "ジェトロの特集では、海外に出た中小企業が、展示会の出し方を工夫したり、オンライン商談を使ったりして取引先を見つけた事例が紹介されている。英語の会社概要はその受け皿になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "海外からの問い合わせに備える英語の会社概要",
+  "source": {
+   "title": "特集 中小企業の海外ビジネス、成功の秘訣",
+   "url": "https://www.jetro.go.jp/biz/areareports/special/2019/1002.html",
+   "publisher": "日本貿易振興機構（ジェトロ）",
+   "date": "2019"
+  }
+ },
+ {
+  "id": "buyer-2263",
+  "kind": "buyer",
+  "title": "海外の買い手は展示会の商談で探す",
+  "summary": "ジェトロは海外の買い手や代理店を日本に招き、機械系の展示会で日本の中小企業と商談させる取り組みをしている。海外の買い手は商談の前後にサイトで会社を確かめる。",
+  "industries": [
+   "産業機械",
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Trade Promotion（JETRO Philippines）",
+   "url": "https://www.jetro.go.jp/philippines/_472766.html",
+   "publisher": "日本貿易振興機構（ジェトロ）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2589",
+  "kind": "trend",
+  "official": true,
+  "title": "金型の展示会に海外の買い手を招く",
+  "summary": "ジェトロは金型や加工の展示会に海外の買い手を招き、日本の会社との商談を組んでいる（ジェトロの資料）。英語で設備と加工範囲を説明できる会社が話を進めやすい。",
+  "industries": [
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "INTERMOLD 2019 概要（JETRO カナダ）",
+   "url": "https://www.jetro.go.jp/ext_images/canada/pdf/InterMoldOutline2019.pdf",
+   "publisher": "日本貿易振興機構（ジェトロ）",
+   "date": "2019"
+  }
+ },
+ {
+  "id": "buyer-2264",
+  "kind": "buyer",
+  "title": "問い合わせ前に本命は決まっている",
+  "summary": "集客支援会社の記事は、製造業の買い手の約7割が、情報を集めている段階で本命を決めていると紹介する。問い合わせが来る前に、サイトの中身で選ばれるかどうかが決まる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "問い合わせ前に選ばれるサイトの中身",
+  "source": {
+   "title": "製造業の情報収集は「検討前」ではない。 約7割が情報収集段階で本命を決めている理由",
+   "url": "https://www.shopowner-support.net/?p=33692",
+   "publisher": "ショップオーナーサポート（集客支援会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2265",
+  "kind": "buyer",
+  "title": "図面の言葉で検索して事例で判断",
+  "summary": "発注者は図面にある材質や加工の言葉で検索し、たどり着いた加工事例で技術と対応力を判断することが多い、と解説されている。事例ページは図面の言葉で書くとよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "図面に出てくる言葉で加工事例を書く",
+  "source": {
+   "title": "製造業の検索サイト（ショップオーナーサポート）",
+   "url": "https://www.shopowner-support.net/attracting_customers/manufacturing/manufacturing-general/manufacturing-search-site/",
+   "publisher": "ショップオーナーサポート（集客支援会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2964",
+  "kind": "question",
+  "title": "サイトに材質やサイズの範囲まで書く？",
+  "summary": "答えに入れたいこと：対応できる材質・大きさ・個数の範囲をはっきり書くと、合わない相談が減り、合う相談が検索から来やすくなる。技術の特徴と頼む側の得も添える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造業のSEO対策でWebマーケティングを成功させる考え方",
+   "url": "https://www.shopowner-support.net/?p=37249",
+   "publisher": "ショップオーナーサポート（集客支援会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2041",
+  "kind": "term",
+  "title": "構造化データ（会社情報）",
+  "summary": "社名・住所・電話・設立年などを、AIや検索エンジンが読み取りやすい決まった形でページに埋めこむこと。会社を取り違えられにくくなるとされるが、入れても引用される保証はない。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "AI検索と構造化データ（AIO解説ブログ）",
+   "url": "https://0120.co.jp/blog/aio-137/",
+   "publisher": "Web制作会社のブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4500",
+  "kind": "success",
+  "title": "会社の情報を1つのページに集める",
+  "summary": "AI検索で会社の情報を正しく出してもらうには、会社概要・できること・料金などを決まったページに集め、ページどうしで書いてあることが食い違わないようにするのがよい、と解説されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "AIに正しく紹介される会社概要",
+  "source": {
+   "title": "ChatGPT検索で会社情報を正しく出すには",
+   "url": "https://uravation.com/llmo/chatgpt-search-company-info/",
+   "publisher": "ウラベーション（AI支援会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2965",
+  "kind": "question",
+  "title": "会社概要ページにAI向けの設定は要る？",
+  "summary": "答えに入れたいこと：会社情報と所在地の情報を決まった形で埋めこみ、Googleの確認ツールで正しく読めるか試す。まず社名・住所の書き方をサイト中でそろえることが先。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "AEO・構造化データ実装の手順（Qiita）",
+   "url": "https://qiita.com/aeocheck/items/61b381e29251a57fda66",
+   "publisher": "Qiita（技術記事）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2590",
+  "kind": "trend",
+  "official": false,
+  "title": "AIの答えに引用されるサイトづくり",
+  "summary": "生成AIの答えに選ばれるため、記事の組み立て方とサイト全体の整え方を見直す動きが広がっている、と2026年時点の解説がまとめている。会社概要の正確さもその土台になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "AIに引用されるには?生成AIの回答に選ばれる記事構造とサイト対策【2026年時点】",
+   "url": "https://www.issoh.co.jp/column/details/15415/",
+   "publisher": "イッソウ（Web会社）",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "question-2966",
+  "kind": "question",
+  "title": "工場でも地図の会社情報は登録すべき？",
+  "summary": "答えに入れたいこと：来店がない会社でも登録できる。会社どうしの取引では集客より正確さが大事で、社名で検索されたとき住所・電話・営業時間が正しく出るかが判断材料になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "工場がGoogleの会社情報を整える理由",
+  "source": {
+   "title": "Googleビジネスプロフィールの業種別活用法|飲食店・個人事業主・フリーランス・BtoBの使い分け",
+   "url": "https://www.onamae.com/column/gbp/7/",
+   "publisher": "お名前.com（GMO）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2591",
+  "kind": "trend",
+  "official": true,
+  "title": "県が地図の会社情報の登録を案内",
+  "summary": "山梨県は県内の事業者に向けて、Googleの無料の会社情報の登録と使い方を案内していた（2022年時点の資料）。機能は変わるので、最新は公式の案内で確かめる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Googleビジネスプロフィールの案内（山梨県）",
+   "url": "https://www.pref.yamanashi.jp/documents/102296/googlepr.pdf",
+   "publisher": "山梨県",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "success-4501",
+  "kind": "success",
+  "title": "会社どうしの取引でも地図に投稿する",
+  "summary": "会社向けの商売でも、地図の会社情報に投稿を重ね、よい口コミが増えると、社名やサービスを知ってもらう機会が増えるという解説。新しい設備や事例の投稿は工場にも向く。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "リーチよりエンゲージメント。B2B企業もGoogleマイビジネスを使った方がいい理由",
+   "url": "https://napoleoncat.com/ja/blog/2021sep-gmbforb2b/",
+   "publisher": "NapoleonCat",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2266",
+  "kind": "buyer",
+  "title": "個人の開発者はまず1個から頼めるかを見る",
+  "summary": "個人で工場に頼みたい人は、サイトで「1個から」「小ロットの試作」を受けるかを真っ先に確かめる、と神奈川の精密板金の代表への取材記事が伝えている。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "個人の方の1個からの相談を受けます",
+  "source": {
+   "title": "パーソナルなモノづくりを始めたい、個人で工場に発注するポイントとは",
+   "url": "https://voltechno.com/blog/goyo-sheetmetal/",
+   "publisher": "VOLTECHNO（ものづくりメディア）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2967",
+  "kind": "question",
+  "title": "町工場は個人の依頼を受けてくれる？",
+  "summary": "答えに入れたいこと：受ける工場もある。サイトに個人・1個からの可否、図面がない時の相談方法、おおよその費用の決まり方を書いておくと、個人の開発者が安心して問い合わせられる。",
+  "industries": [
+   "板金",
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "パーソナルなモノづくりを始めたい、個人で工場に発注するポイントとは",
+   "url": "https://voltechno.com/blog/goyo-sheetmetal/",
+   "publisher": "VOLTECHNO（ものづくりメディア）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2968",
+  "kind": "question",
+  "title": "個人だと工場に断られる？",
+  "summary": "答えに入れたいこと：断られるのは個人だからではなく、その工場が小ロットに合っていないから、という縫製工場の説明。受けられる最小の数をサイトに書けば、すれ違いが減る。",
+  "industries": [
+   "繊維"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "最小ロットをはっきり書く記事",
+  "source": {
+   "title": "個人でも頼める縫製工場の探し方｜小ロットでオリジナル服を作る方法",
+   "url": "https://www.terao-f.co.jp/%E5%80%8B%E4%BA%BA%E3%81%A7%E3%82%82%E9%A0%BC%E3%82%81%E3%82%8B%E7%B8%AB%E8%A3%BD%E5%B7%A5%E5%A0%B4%E3%81%AE%E6%8E%A2%E3%81%97%E6%96%B9%EF%BD%9C%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E3%81%A7%E3%82%AA/",
+   "publisher": "縫製工場のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2267",
+  "kind": "buyer",
+  "title": "個人を受けないサービスもある",
+  "summary": "試作の受付サービスの中には、今は個人からの依頼を受けていないと明記するところもある。受けるか受けないかをはっきり書くことは、頼む側の手間を減らす親切になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "試作.comとは｜試作.com",
+   "url": "https://www.shisaku.com/about/",
+   "publisher": "試作.com",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2268",
+  "kind": "buyer",
+  "title": "小ロット試作は町工場の小回りが効く",
+  "summary": "治具製作会社のコラムは、小ロットや試作なら町工場のほうが小回りが利くことが多く、メーカーには最低ロットがある場合もあると比べている。比べる記事は頼む側の迷いに答える。",
+  "industries": [
+   "治具"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "メーカーと町工場、どちらに頼む？",
+  "source": {
+   "title": "治具メーカーと町工場の違いを比較｜小ロット試作で頼むべきはどっち？",
+   "url": "https://www.sakakibara-kouki.co.jp/column/%E6%B2%BB%E5%85%B7%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%A8%E7%94%BA%E5%B7%A5%E5%A0%B4%E3%81%AE%E9%81%95%E3%81%84%E3%82%92%E6%AF%94%E8%BC%83%EF%BD%9C%E5%B0%8F%E3%83%AD%E3%83%83%E3%83%88%E8%A9%A6/",
+   "publisher": "治具製作会社のコラム",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2002",
+  "kind": "pain",
+  "title": "サイトをほとんど更新しない会社が半数近く",
+  "summary": "リクルートマーケティングパートナーズの調査では、中小企業の45.5%がサイトを「ほとんど更新しない」と答え、自分で更新できる仕組みを入れている会社は21.1%だった（同社の発表）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Webサイトを「ほとんど更新しない」中小企業は45.5%!CMS導入は全体で21.1%",
+   "url": "https://digitalpr.jp/r/5101",
+   "publisher": "リクルートマーケティングパートナーズ（発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2003",
+  "kind": "pain",
+  "title": "Webの販促は予算と成果が分からない",
+  "summary": "ニフティの2015年の調査では、Webで販促をしている中小企業は51.3%。悩みは「予算がない」36.1%、「成果が分からない」34.3%、「何をすべきか分からない」が上位だった（Web担当者Forumの記事）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "中小企業のWeb販促実施率は51%、悩みは「予算がない」「成果がわからない」「何をすべきかわからない」",
+   "url": "https://webtan.impress.co.jp/n/2015/12/10/21701",
+   "publisher": "Web担当者Forum",
+   "date": "2015-12"
+  }
+ },
+ {
+  "id": "success-4502",
+  "kind": "success",
+  "title": "客と若手の質問から規格品のページを増やす",
+  "summary": "制作会社の紹介では、鋼材を扱う会社が展示会中心の開拓からWebの発信に軸を移し、客や若手社員から聞かれた質問をもとに規格品の説明ページを増やした。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "よく聞かれる質問をそのまま記事に",
+  "source": {
+   "title": "製造業ホームページ成功事例６選｜技術力を受注力へ転換する正解",
+   "url": "https://www.hp-senka.jp/manufacturing/manufacturing-case-studies/",
+   "publisher": "ホームページ制作会社",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4503",
+  "kind": "success",
+  "title": "専門の発信で共同開発の相談が来た",
+  "summary": "支援会社のまとめでは、専門的な技術情報を続けて発信した会社に、技術をよく分かった新しい客が集まり、サイトから共同開発の依頼まで来るようになった例が紹介されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "専門知識を出すと相談の質が上がる",
+  "source": {
+   "title": "【2026年版】製造業オウンドメディア成功事例10選と運用完全ガイド",
+   "url": "https://www.tmcdigital.jp/column/web-marketing/b2b-manufacturing-owned-media/",
+   "publisher": "TMCデジタル（支援会社）",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "question-2969",
+  "kind": "question",
+  "title": "製造業のサイト作りはどこに頼めばいい？",
+  "summary": "答えに入れたいこと：製造業の実績がある制作会社か、加工事例や設備の見せ方を提案できるかを見る。費用の目安と、作ったあと自分で記事を足せるかも確かめる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "製造業に強いホームページ制作会社10選｜制作事例・費用相場・選び方を解説",
+   "url": "https://sevendex.com/post/42331/",
+   "publisher": "セブンデックス（制作会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2004",
+  "kind": "pain",
+  "title": "アクセスはあっても商談にならない",
+  "summary": "製造業のWebでは、人が来ても相談や商談につながらないことが悩みになりやすい。集客から商談までのつなぎ方を事例でまとめた記事がある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造業のマーケティング事例5選｜集客から商談につなげる施策",
+   "url": "https://cro-co.co.jp/media/web-maketing/manufacturing-marketing-case-studies/",
+   "publisher": "クロコ（支援会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2042",
+  "kind": "term",
+  "title": "創業と設立",
+  "summary": "創業は事業を始めたとき、設立は会社として登記したとき。個人で始めてあとから会社にすると年がずれる。会社概要で両方書くと、町工場の長い歴史と今の会社の形が両方伝わる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "創業と設立、どちらを書く？",
+  "source": {
+   "title": "創業と設立の違い（マネーフォワード クラウド会社設立）",
+   "url": "https://biz.moneyforward.com/establish/basic/57335/",
+   "publisher": "マネーフォワード",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2043",
+  "kind": "term",
+  "title": "資本金",
+  "summary": "会社を動かす元手として出資されたお金で、登記簿にも載る。今は1円からでも会社を作れるので、資本金の大きさだけで会社の力は測れない。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "資本金とは（マネーフォワード クラウド会社設立）",
+   "url": "https://biz.moneyforward.com/establish/basic/73605/",
+   "publisher": "マネーフォワード",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2044",
+  "kind": "term",
+  "title": "資本金と借入金の違い",
+  "summary": "資本金は返さなくてよい出資、借入金は返すお金。会社概要に載るのは資本金だけなので、設備に大きくお金をかけた町工場でも、資本金は小さく見えることがある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "資本金と借入金の違いとは?創業時の使い分けや貸借対照表上の扱いを解説",
+   "url": "https://sogyotecho.jp/?p=267427",
+   "publisher": "創業手帳",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2045",
+  "kind": "term",
+  "title": "出資金と資本金",
+  "summary": "出資金は実際に集まったお金そのもの、資本金はその中から外向けの信用として登記した金額、と区別される。発注者が見る数字は登記した資本金のほう。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "出資金と資本金（みずほ銀行）",
+   "url": "https://www.mizuhobank.co.jp/corporate/account/tips/topic_111.html",
+   "publisher": "みずほ銀行",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4504",
+  "kind": "success",
+  "title": "取引銀行は1行でも書いておく",
+  "summary": "実際の会社概要には、取引銀行を支店名まで1行だけ書いている例がある。短い1行でも、実在して続いている会社だという目安として相手に伝わる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "会社概要の例（ある企業の会社概要ページ）",
+   "url": "https://sifi.co.jp/about/outline",
+   "publisher": "中小企業の会社概要ページ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2970",
+  "kind": "question",
+  "title": "代表あいさつで強みを言い切れない",
+  "summary": "答えに入れたいこと：何でもできますではなく、狭い分野で「この加工なら任せて」と言える1つを書く。下請けの町工場ほど得意を言葉にしていないので、取引先に選ばれた理由を聞き直す。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "下請け町工場は場当たり的な受注から脱却！後継者に選ばれる1位づくりの設計図",
+   "url": "https://www.nna-osaka.co.jp/about-nna/sato-blog/post-16450/",
+   "publisher": "経営コンサルタントのブログ",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2269",
+  "kind": "buyer",
+  "title": "個人は会社概要より「何から相談できるか」",
+  "summary": "個人の開発者が工場のサイトで探すのは、会社の大きさより、相談の始め方と小さな数の可否。会社概要の近くに「個人・試作の相談」の入口を置くと迷わない。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "パーソナルなモノづくりを始めたい、個人で工場に発注するポイントとは",
+   "url": "https://voltechno.com/blog/goyo-sheetmetal/",
+   "publisher": "VOLTECHNO（ものづくりメディア）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4505",
+  "kind": "success",
+  "title": "町工場を人気の就職先にと宣言する",
+  "summary": "同じ板金会社は、町工場を人気の就職先にするという目標を外に向けて宣言した。代表の考えをはっきり言うことが、若い求職者に会社を覚えてもらうきっかけになる。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "代表の目標を外に宣言する記事",
+  "source": {
+   "title": "【創業60周年】町工場は日本のインフラ。町工場を人気就職先にするため、タシロが取り組む挑戦とは",
+   "url": "https://prtimes.jp/main/html/rd/p/000000012.000072459.html",
+   "publisher": "PR TIMES（企業の発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2971",
+  "kind": "question",
+  "title": "納期が守れない外注先を替えたい時は？",
+  "summary": "答えに入れたいこと：替えたい理由（納期・品質・コストなど）、代わりに頼める加工範囲、試しに少量から頼めるか、切り替えの段取り。買い手の困りごとに沿って書く。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "外注先の切り替えで確かめること",
+  "source": {
+   "title": "製造業の新規サプライヤー開拓のタイミング（間違いだらけの製造業デジタルマーケティング）",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2301/12/news189_3.html",
+   "publisher": "MONOist",
+   "date": "2023-01"
+  }
+ },
+ {
+  "id": "success-4506",
+  "kind": "success",
+  "title": "社名の由来を書くと覚えてもらえる",
+  "summary": "代表あいさつに社名や商品名の由来、会社を始めたきっかけを入れると、記憶に残り会社の印象づくりにつながる、と解説されている。町工場なら創業者の話が材料になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "社名の由来と創業の話を書く",
+  "source": {
+   "title": "ホームページの代表挨拶の書き方!記憶に残る魅力的な文章とは",
+   "url": "https://www.xserver.ne.jp/bizhp/the-company-presidents-greeting/",
+   "publisher": "エックスサーバー",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2046",
+  "kind": "term",
+  "title": "信用調査（与信調査）",
+  "summary": "取引を始める前に、相手がちゃんと払えるか、続けて取引できるかを調べること。基本情報・財務・評判などを見る。調査会社を使うほか、公式サイトや登記も確かめる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "信用調査(与信調査)とは?わかりやすく解説!|調査する目的・やり方など",
+   "url": "https://www.onamae.com/business/article/148544/",
+   "publisher": "お名前.com（GMO）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2270",
+  "kind": "buyer",
+  "title": "公的な書式と同じ項目なら確認が速い",
+  "summary": "県などの書式で聞かれる会社概要の項目（代表者・設立・資本金・従業員数・取引金融機関など）をサイトでもそろえておくと、相手の担当者が確認の手間をかけずにすむ。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "会社概要の様式（三重県）",
+   "url": "https://www.pref.mie.lg.jp/common/content/000891580.pdf",
+   "publisher": "三重県",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2005",
+  "kind": "pain",
+  "title": "動画を出しても問い合わせにつながらない",
+  "summary": "動画だけでは、見た人が何を頼めるか分からず問い合わせに進まないことがある。動画の説明欄からサイトの加工事例や仕様のページにつなぐ道をつくる必要がある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "中小製造業向け YouTube活用の資料（イプロス掲載）",
+   "url": "https://mono.ipros.com/product/detail/2001035905",
+   "publisher": "イプロス（掲載資料）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2972",
+  "kind": "question",
+  "title": "沿革や会社概要はどれくらいの頻度で直す？",
+  "summary": "答えに入れたいこと：設備の導入、代表の交代、移転、認証の取得、従業員数の変化のたびに直す。古い会社概要は「動いていない会社」に見える。更新日を添えると安心される。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Webサイトを「ほとんど更新しない」中小企業は45.5%!CMS導入は全体で21.1%",
+   "url": "https://digitalpr.jp/r/5101",
+   "publisher": "リクルートマーケティングパートナーズ（発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2271",
+  "kind": "buyer",
+  "title": "保全担当の9割近くが廃番部品で困る",
+  "summary": "空調関連の会社が2026年9月に調達・保守担当360人へ聞いた調査で、86.4%が廃番・生産終了の部品で困った経験があると答えた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "廃番で止まった設備を動かす3つの道",
+  "source": {
+   "title": "製造業の86.4%が廃番部品で困った経験、3Dプリンタなどによる再製作の認知は3割",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2610/21/news023.html",
+   "publisher": "ITmedia MONOist",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "pain-2006",
+  "kind": "pain",
+  "title": "再製作できると知る人は3割だけ",
+  "summary": "同じ調査で、3Dプリンタなどで廃番部品を作り直せると知っていたのは30.3%。作れること自体が知られておらず、伝えるだけで価値になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "「廃番＝終わり」ではないと伝える記事",
+  "source": {
+   "title": "製造業の86.4%が廃番部品で困った経験、3Dプリンタなどによる再製作の認知は3割",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2610/21/news023.html",
+   "publisher": "ITmedia MONOist",
+   "date": "2026-10"
+  }
+ },
+ {
+  "id": "question-2973",
+  "kind": "question",
+  "title": "すり減った部品から元の寸法は分かる？",
+  "summary": "答えには、摩耗の少ない面や相手部品から元の寸法を推し量ること、推定した寸法を図面にして確認してもらう流れを書く。決めつけず確認の手順を見せると安心される。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "現物からの部品再製作（岩井工機掲載ページ）",
+   "url": "https://pr.mono.ipros.com/en/iwaikouki/product/detail/2001643316/",
+   "publisher": "イプロス掲載ページ（大型部品の加工会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4507",
+  "kind": "success",
+  "title": "図面を起こす作業だけを商品にする",
+  "summary": "設計会社が、古い機械や設備の図面がない悩みに向けて、三次元測定器で現物を測りCAD図面を作るサービスを単独で打ち出している。加工しなくても入口になる。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "articleIdea": "図面だけ作る依頼もできます、と伝える",
+  "source": {
+   "title": "現物からCAD図面を作成するサービス（東洋設計掲載ページ）",
+   "url": "https://pr.mono.ipros.com/toyo-sekkei/product/detail/2001536921/",
+   "publisher": "イプロス掲載ページ（測定・設計の会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2047",
+  "kind": "term",
+  "title": "X線CTスキャン",
+  "summary": "部品を壊さずに中の形まで測れる3Dスキャンの方法。据え置きの箱型で、装置がとても高価で大きい。中が見えない部品の複製で候補になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "産業用途で本当に使える3Dスキャンとは? リバースエンジニアリングの勘所",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2605/20/news005.html",
+   "publisher": "ITmedia MONOist",
+   "date": "2026-05"
+  }
+ },
+ {
+  "id": "term-2048",
+  "kind": "term",
+  "title": "点群データとCADモデル",
+  "summary": "3Dスキャンで取れるのは表面の点の集まり（点群）で、そのままでは図面にならない。専用ソフトで編集できるCADモデルに作り直して、はじめて加工や修正に使える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "リバース エンジニアリング",
+   "url": "https://www.autodesk.com/jp/solutions/reverse-engineering",
+   "publisher": "Autodesk",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2592",
+  "kind": "trend",
+  "official": false,
+  "title": "現物から復元は少量多品種で伸びる",
+  "summary": "日刊工業新聞の記事で、積層造形の会社は、リバースエンジニアリングは費用面で大量生産には向かないが、少量多品種の部品では需要が見込めるとみている。",
+  "industries": [
+   "3Dプリンタ",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "リバースエンジニアリングで部品復元（日刊工業新聞）",
+   "url": "https://newswitch.jp/p/26946",
+   "publisher": "ニュースイッチ（日刊工業新聞）",
+   "date": "2021"
+  }
+ },
+ {
+  "id": "trend-2593",
+  "kind": "trend",
+  "official": false,
+  "title": "生産終了の車の部品を3Dプリンタで再供給",
+  "summary": "2021年3月、設計受託の会社と日本HPが、日産の生産終了車の補修部品を共同開発し、注文ごとに作ると発表した。大手も「作り直し」に動いている。",
+  "industries": [
+   "自動車部品",
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "SOLIZEと日本HP、日産ヘリテージ車両の補修部品を3Dプリンタで共同開発",
+   "url": "https://car.watch.impress.co.jp/docs/news/1312473.html",
+   "publisher": "Car Watch",
+   "date": "2021-03"
+  }
+ },
+ {
+  "id": "success-4508",
+  "kind": "success",
+  "title": "大手が示した「デジタル在庫」の効果",
+  "summary": "HPの発表では、日産の旧車部品の取り組みで、部品をデータで持つことで倉庫の費用と廃棄物を減らせると示した。小さな会社も「データを預かる」を強みにできる。",
+  "industries": [
+   "3Dプリンタ",
+   "自動車部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "articleIdea": "再製作のデータを預かるサービスの書き方",
+  "source": {
+   "title": "SOLIZE, HP and Nissan sustainable replacement NISMO heritage parts",
+   "url": "https://press.hp.com/us/en/press-releases/2021/solize-hp-nissan-sustainable-replacement-nismo-heritage-parts.html",
+   "publisher": "HP",
+   "date": "2021"
+  }
+ },
+ {
+  "id": "term-2049",
+  "kind": "term",
+  "title": "デジタル在庫",
+  "summary": "部品を棚に置く代わりに、3Dデータをサーバーに保存しておき、必要な時に作る考え方。補修部品の保管場所と在庫管理を軽くできると解説されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "3Dプリントによるスペアパーツ管理ガイド",
+   "url": "https://jp.rs-online.com/web/content/discovery/ideas-and-advice/3d-printing-spare-parts-management-guide",
+   "publisher": "RSコンポーネンツ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2974",
+  "kind": "question",
+  "title": "設備保全で3Dプリンタは何に使える？",
+  "summary": "答えには、すぐ手に入らない交換部品のつなぎ、治具、試しの形の確認を入れる。金属か樹脂か、強さが足りるかの見極めも必ず添える。",
+  "industries": [
+   "装置",
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "保全における3Dプリントの活用",
+   "url": "https://jp.rs-online.com/web/content/discovery/ideas-and-advice/3d-printing-in-maintenance",
+   "publisher": "RSコンポーネンツ",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2975",
+  "kind": "question",
+  "title": "保守部品は何日でできる？",
+  "summary": "日経クロステックの記事では、射出成形や削り出しで数日〜数週間かかる保守部品が、3Dプリンタなら数時間に縮むとされる。答えには、材料と強さで向き不向きがあることも書く。",
+  "industries": [
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "3Dプリンターによる保守部品製造（日経クロステック資料）",
+   "url": "https://active.nikkeibp.co.jp/atcl/wp/b/21/07/01/01663/",
+   "publisher": "日経BP",
+   "date": "2021-07"
+  }
+ },
+ {
+  "id": "term-2050",
+  "kind": "term",
+  "title": "オンデマンド補修部品",
+  "summary": "注文が来た時に必要な数だけ作る補修部品。型や在庫を持たずに済むため、古い機械の部品供給に向くとして、3Dプリント会社が用途に挙げている。",
+  "industries": [
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "スペアパーツ",
+   "url": "https://www.materialise.com/ja/industrial/applications/spare-parts",
+   "publisher": "Materialise",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2051",
+  "kind": "term",
+  "title": "砂型積層3Dプリンタ",
+  "summary": "砂に樹脂などを1層ずつ重ね、3Dデータから鋳物の砂型を直接作る機械。型以降は普通の鋳造なので、補修部品でも量産品と同じ質を出しやすいとされる。",
+  "industries": [
+   "鋳造"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "砂型積層3Dプリンター事業（住友商事グループ発表）",
+   "url": "https://www.sumitomocorp.com/ja/jp/news/release/2020/group/13780",
+   "publisher": "住友商事",
+   "date": "2020"
+  }
+ },
+ {
+  "id": "term-2052",
+  "kind": "term",
+  "title": "メカニカルステッチ",
+  "summary": "熱を加えず、特殊なボルトと補強板で金属のひび割れを物理的につなぐ補修方法。溶接しにくい鋳物の割れで使われる。部品を作り直すのとは目的が違う。",
+  "industries": [
+   "鋳造",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "鋳物の割れ補修 メカニカル工法",
+   "url": "https://pr.mono.ipros.com/en/hinode-ms/product/detail/2000318873",
+   "publisher": "イプロス掲載ページ（鋳物会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2976",
+  "kind": "question",
+  "title": "図面がない鋳物部品も試作できる？",
+  "summary": "県の工業技術センターの報告で、詳細な図面がなく年に少ししか作らない鋳造部品を、積層造形の鋳型で木型なしに試作した支援例がある。答えには現物採寸から始まる流れを書く。",
+  "industries": [
+   "鋳造"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "長崎県工業技術センター 研究報告",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2022/03/1648642197.pdf",
+   "publisher": "長崎県",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "pain-2007",
+  "kind": "pain",
+  "title": "古い木型がすり減り、欠けていく",
+  "summary": "長崎県工業技術センターは、摩耗や欠けのある鋳物の木型を、三次元デジタイザと3Dプリンタで直す方法の検討を計画した。型の老朽化は補修部品の悩みの種。",
+  "industries": [
+   "鋳造",
+   "木工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "長崎県工業技術センター 研究計画",
+   "url": "https://www.pref.nagasaki.jp/shared/uploads/2020/03/1584766949.pdf",
+   "publisher": "長崎県",
+   "date": "2020"
+  }
+ },
+ {
+  "id": "question-2977",
+  "kind": "question",
+  "title": "鋳物の試作を早くする方法は？",
+  "summary": "答えには、木型や金型を作らず3Dプリンタで型や模型を作る方法を入れる。鋳鉄・アルミ・ステンレスで向く方法が違うので、材質を最初に伝えてもらう。",
+  "industries": [
+   "鋳造"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "鋳物試作サービス",
+   "url": "https://mono.ipros.com/product/detail/2000355243",
+   "publisher": "イプロス掲載ページ（鋳物試作の会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2008",
+  "kind": "pain",
+  "title": "金型の溶接補修は勘と経験頼み",
+  "summary": "山梨県産業技術センターの研究提案で、金型の溶接補修は作業者の経験と勘で行われ、溶接部の品質が安定しにくいと課題が示されている。",
+  "industries": [
+   "金型",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "山梨県産業技術センター プロポーザル",
+   "url": "https://www.pref.yamanashi.jp/yitc/proposal/proposal_0112-2.html",
+   "publisher": "山梨県",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4509",
+  "kind": "success",
+  "title": "「他社製・海外製・図面なし」を明記",
+  "summary": "金型修理の会社が、他社製や海外製でも図面の有無を問わず修理・改造を受けると書き、図面がなければ測って図面を起こす流れまで示している。",
+  "industries": [
+   "金型"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "他社製の金型を直すときの流れ",
+  "source": {
+   "title": "金型修理・改造",
+   "url": "https://mono.ipros.com/product/detail/2000429974",
+   "publisher": "イプロス掲載ページ（金型修理の会社A）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4510",
+  "kind": "success",
+  "title": "修理の実績件数を数字で見せる",
+  "summary": "職人集団の会社が、低い熱で溶かすレーザー溶接で金型の手入れを行い、実績が700件を超えると掲げている。数で示すと、初めての発注者が安心しやすい。",
+  "industries": [
+   "金型",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "レーザー溶接による金型メンテナンス",
+   "url": "https://mono.ipros.com/product/detail/2000578168",
+   "publisher": "イプロス掲載ページ（金型溶接の会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2053",
+  "kind": "term",
+  "title": "肉盛りの熱による歪み・ヒケ",
+  "summary": "溶接で金型を盛り直すと、熱で形がゆがんだり、表面がへこんだり（ヒケ）することがある。素材を溶かさない盛り方で避けられると表面処理会社が説明している。",
+  "industries": [
+   "金型",
+   "表面処理"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "放電被覆・肉盛装置による金型補修",
+   "url": "https://pr.mono.ipros.com/technocoat/product/detail/2000792985",
+   "publisher": "イプロス掲載ページ（表面処理の会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2272",
+  "kind": "buyer",
+  "title": "ダイカスト型の持ち込みは大半が補修",
+  "summary": "溶接サービスの会社は、持ち込まれるアルミダイカスト用金型の95%が傷んだ所の補修だと述べている。新しく作るより直して使う需要が大きい。",
+  "industries": [
+   "金型",
+   "鋳造"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "再生溶接サービス",
+   "url": "https://mono.ipros.com/product/detail/2000429982",
+   "publisher": "イプロス掲載ページ（溶接サービスの会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2978",
+  "kind": "question",
+  "title": "直した所は元の金型と同じ強さ？",
+  "summary": "答えには、溶接の材料を母材に近い性質のものから選ぶこと、使い方に合わせて組み合わせる考え方を入れる。どこまで戻るかを正直に書くと信頼される。",
+  "industries": [
+   "金型",
+   "溶接"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "再生溶接サービス",
+   "url": "https://mono.ipros.com/product/detail/2000429982",
+   "publisher": "イプロス掲載ページ（溶接サービスの会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4511",
+  "kind": "success",
+  "title": "旧車の復元と部品修理を看板にする",
+  "summary": "工業会社が旧車の復元や部品修理を受け付けると掲げ、専門の客層に向けて入口を作っている。",
+  "industries": [
+   "自動車部品"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "旧車の復元・部品修理",
+   "url": "https://pr.mono.ipros.com/en/shinmei/product/detail/2000705668",
+   "publisher": "イプロス掲載ページ（旧車修理の会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2273",
+  "kind": "buyer",
+  "title": "旧車オーナーはSNSで部品を探す",
+  "summary": "自動車メディアの2026年の記事で、純正部品が終わった旧車の持ち主は、SNSで情報を交換し欲しい部品を募る。海外通販には粗悪品や届かない危険もあるとされる。",
+  "industries": [
+   "自動車部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "旧車の部品、作り直しという選択肢",
+  "source": {
+   "title": "純正部品はとっくに製造廃止! 旧車乗りがクルマを維持する方法",
+   "url": "https://www.webcartop.jp/2026/02/1813022/2/",
+   "publisher": "WEB CARTOP",
+   "date": "2026-02"
+  }
+ },
+ {
+  "id": "trend-2594",
+  "kind": "trend",
+  "official": false,
+  "title": "絶版車の部品を3Dプリンタで再生",
+  "summary": "バイク・車メディアで、絶版の旧車向けに3Dプリンタで作った再生パーツが、強さも費用も問題ないと紹介された。個人の愛好家も作り直しを知り始めている。",
+  "industries": [
+   "自動車部品",
+   "3Dプリンタ"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "絶版旧車を救え! 3Dプリンターの再生パーツ",
+   "url": "https://bestcarweb.jp/bike/597434?prd=3",
+   "publisher": "ベストカーWeb",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4512",
+  "kind": "success",
+  "title": "旧型バイクのケーブル1本を事例に",
+  "summary": "ケーブルの会社が、旧型バイク向けにオーダーで操作ケーブルを作った事例を載せている。車種や年代で探す人に届く書き方の例になる。",
+  "industries": [
+   "ばね・線材",
+   "自動車部品"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "古いバイクの部品を1本から作った話",
+  "source": {
+   "title": "旧車・旧型バイクのオーダーコントロールケーブル製作事例",
+   "url": "https://mono.ipros.com/product/detail/2000461350",
+   "publisher": "イプロス掲載ページ（ケーブルの会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4513",
+  "kind": "success",
+  "title": "「型式が読めない」相談も受ける",
+  "summary": "工場が、製造中止の部品に代わる品を提案するとし、型式が読めない、図面がない、現物しかない場合も相談できると書いている。困りごとの言葉そのままが入口になる。",
+  "industries": [
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "製造中止部品の代替提案",
+   "url": "https://pr.mono.ipros.com/en/ooya-ods/product/detail/2001636374",
+   "publisher": "イプロス掲載ページ（代替部品提案の工場）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4514",
+  "kind": "success",
+  "title": "トラクター・コンバインの部品を図面なしで",
+  "summary": "製作所が、図面がなくても実物やサンプルから農業機械の部品を作るとし、トラクターやコンバインの修理を名指ししている。機械の名前で探す人に届く。",
+  "industries": [
+   "機械部品",
+   "産業機械"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "articleIdea": "農機の部品が廃番になったら",
+  "source": {
+   "title": "農業機械部品の製作",
+   "url": "https://pr.mono.ipros.com/en/tokyoseisakusho/product/detail/2001601009",
+   "publisher": "イプロス掲載ページ（農機部品の製作所）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2979",
+  "kind": "question",
+  "title": "農機の廃番部品も作り直せる？",
+  "summary": "答えには、3Dスキャナなどで形を取ってCADデータを作り、部品を再現する方法を入れる。材質や熱処理が分からない時の確かめ方も添える。",
+  "industries": [
+   "機械部品",
+   "産業機械"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "農機具部品のリバースエンジニアリング",
+   "url": "https://pr.mono.ipros.com/en/mandai-inc/product/detail/2001610318",
+   "publisher": "イプロス掲載ページ（農機具部品の会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4515",
+  "kind": "success",
+  "title": "商社の目利きで多種小ロットをまとめる",
+  "summary": "機械商社が、製造の知識と協力先とのつながりを生かし、種類が多く数が少ない注文にも応じると打ち出している。1社で無理な仕事の受け皿になれる。",
+  "industries": [
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "多種小ロット生産にも対応",
+   "url": "https://mono.ipros.com/product/detail/2001198028",
+   "publisher": "イプロス掲載ページ（機械商社）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4516",
+  "kind": "success",
+  "title": "地域団体の「技術PRシート」に載る",
+  "summary": "長野・諏訪地域のものづくり団体が、各社の独自技術をまとめたPRシートを公開している。自社サイトが弱くても、地域の一覧から見つけてもらえる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "自社の独自技術PRシート",
+   "url": "https://pr.mono.ipros.com/en/suwamo/product/detail/2001530417",
+   "publisher": "NPO諏訪圏ものづくり推進機構",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2595",
+  "kind": "trend",
+  "official": false,
+  "title": "工場発の品を銀座で売る催し",
+  "summary": "日刊工業新聞社は2025年2月、銀座の書店で工場発の製品を紹介・販売する催しを開き、工場のブランディングや製品を表彰する賞を新しく作った。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "工場発「モノづくり」ポップアップショップ開催",
+   "url": "https://koubo.jp/press-release/prtimes/c33323_r268",
+   "publisher": "公募ガイド（PR TIMES配信）",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "question-2980",
+  "kind": "question",
+  "title": "現物をまねて作るのは法律的に大丈夫？",
+  "summary": "答えには、正しく買った製品を調べること自体は一般に問題ないとされる一方、作ったものの使い方や特許・意匠などの権利で違法になりうると書く。量産前は権利の確認を勧める。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "リバースエンジニアリングとは？違法性",
+   "url": "https://www.kaonavi.jp/dictionary/reverse-engineering/",
+   "publisher": "カオナビ",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2054",
+  "kind": "term",
+  "title": "解析とコピーの違い",
+  "summary": "リバースエンジニアリングは、製品を分解・観察して作り方や仕組みを読み解くこと。読み解くことと、そのまま複製して売ることは別物として説明すると誤解が減る。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "リバースエンジニアリング（用語解説）",
+   "url": "https://business.ntt-east.co.jp/content/bizdrive/word/reverse-engineering.html",
+   "publisher": "NTT東日本",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2981",
+  "kind": "question",
+  "title": "1個だけだとなぜ高い？",
+  "summary": "MONOistの記事で、金型を作らない少量部品を削って作ると1部品の見積が5000円になった例がある。答えには、段取りや準備の費用を少ない数で割るためと書く。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "1個の見積の内訳を見せる",
+  "source": {
+   "title": "1個生産品のコスト管理",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2105/17/news012.html",
+   "publisher": "ITmedia MONOist",
+   "date": "2021-05"
+  }
+ },
+ {
+  "id": "term-2055",
+  "kind": "term",
+  "title": "段取り時間",
+  "summary": "加工の前に、機械に刃物や材料をセットし、条件を合わせる時間。1個でも100個でもほぼ同じだけかかるため、少ない数ほど1個あたりの値段が上がる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "製造原価の考え方",
+   "url": "https://mono.ipros.com/product/detail/2000974301",
+   "publisher": "イプロス掲載ページ（加工会社B）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4517",
+  "kind": "success",
+  "title": "試作1個を歓迎すると言葉で書く",
+  "summary": "加工会社が、素材に合わせた加工方法を提案し、1個の試作でも喜んで相談に乗ると書いている。断られるのが怖い発注者の背中を押す一文になる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "素材に応じた加工方法の提案",
+   "url": "https://mono.ipros.com/product/detail/2000675065",
+   "publisher": "イプロス掲載ページ（加工会社C）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4518",
+  "kind": "success",
+  "title": "「1個〜1000個」と精度の目安を併記",
+  "summary": "加工会社が、1個の単品から1000個ほどの量産まで対応し、精度は±0.5mm程度と書いている。数と精度の目安を並べると、合う仕事だけが来やすい。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "単品加工から量産まで",
+   "url": "https://mono.ipros.com/product/detail/2000621232",
+   "publisher": "イプロス掲載ページ（加工会社D）",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2274",
+  "kind": "buyer",
+  "title": "オンラインで加工を発注する流れ",
+  "summary": "オンラインで加工の注文を受ける国内のサービスが広がっている。発注者は図面を上げて比べる前提で動くので、比べられても選ばれる理由を書いておく。",
+  "industries": [
+   "切削加工",
+   "板金"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "オンライン受注加工・生産サービス",
+   "url": "https://mono.ipros.com/product/detail/2000730784",
+   "publisher": "イプロス掲載ページ（オンライン加工サービス会社）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2596",
+  "kind": "trend",
+  "official": false,
+  "title": "機械加工に絞ったマッチングサイト",
+  "summary": "日刊工業新聞の記事で、加工会社が2022年7月に機械加工に特化したマッチングサイトを公開し、町工場とメーカーの直接取引を後押しすると紹介された。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "機械加工特化のマッチングサイト",
+   "url": "https://newswitch.jp/p/30633",
+   "publisher": "ニュースイッチ（日刊工業新聞）",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "success-4519",
+  "kind": "success",
+  "title": "町工場の技術を見せるYouTubeを開設",
+  "summary": "東大阪の町工場が、技術を発信するYouTubeチャンネルを開いたと発表した。単品の加工は動画で過程を見せると、文字より伝わりやすい。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "町工場の技術を発信するYouTubeチャンネル開設",
+   "url": "https://www.excite.co.jp/news/article/Prtimes_xGz9D9spEJB/",
+   "publisher": "エキサイトニュース（PR TIMES配信）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4520",
+  "kind": "success",
+  "title": "産業機械メーカーがSNSで売上増",
+  "summary": "中小企業庁が2018年版白書から抜き出した事例集に、産業用機械メーカーがSNSを使った宣伝で売上を伸ばした例が載っている。BtoBでもSNSが販路になる裏付け。",
+  "industries": [
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "中小企業白書・小規模企業白書2018 事例集",
+   "url": "https://www.chusho.meti.go.jp/keiei/koyou/2018/180605jinzai004.pdf",
+   "publisher": "中小企業庁",
+   "date": "2018"
+  }
+ },
+ {
+  "id": "buyer-2275",
+  "kind": "buyer",
+  "title": "思い出の品を町工場に直してもらう人",
+  "summary": "日本経済新聞の2020年の記事で、メッキや修理など思い出の品をよみがえらせる依頼を町工場に頼む例が紹介され、個人の依頼に応じる町工場が増えているとされた。",
+  "industries": [
+   "表面処理",
+   "金属加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "question_example"
+  ],
+  "articleIdea": "個人の修理相談を受ける流れ",
+  "source": {
+   "title": "思い出の品蘇れ メッキや修理、町工場に頼んでみた",
+   "url": "https://www.nikkei.com/article/DGXMZO65037690V11C20A0W11300/",
+   "publisher": "日本経済新聞",
+   "date": "2020-10"
+  }
+ },
+ {
+  "id": "success-4521",
+  "kind": "success",
+  "title": "産地の共同窓口で個人の注文を受ける",
+  "summary": "新潟・燕三条では、地元の製造業などが作った窓口が、個人や企業の注文を電話やメールで受けて町工場へつないでいると日経の記事で紹介された。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "個人の注文つなぐ窓口も：輝くネジ、蘇る思い出の品",
+   "url": "https://style.nikkei.com/article/DGXKZO65034340V11C20A0W11300?page=2",
+   "publisher": "NIKKEI STYLE",
+   "date": "2020-10"
+  }
+ },
+ {
+  "id": "success-4522",
+  "kind": "success",
+  "title": "「図面なし」と出張範囲をトップに",
+  "summary": "九州の町工場が、図面なしの試作・機械製作・部品製作・修理・設備の手入れをトップに並べ、出張できる県名まで書いている。地域と困りごとで探す人に届く。",
+  "industries": [
+   "装置",
+   "機械部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "図面なし試作・部品製作・修理（町工場の公式サイト）",
+   "url": "https://kpft.jp/",
+   "publisher": "九州の町工場（公式サイト）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4523",
+  "kind": "success",
+  "title": "写真と動画で受ける見積窓口",
+  "summary": "LINEの運用ツール会社の解説によると、LINE公式アカウントを見積の窓口にすると、写真や動画で状況が分かり、電話やメールより問い合わせの壁が下がる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "LINE公式アカウントで見積もりを自動化する方法",
+   "url": "https://lme.jp/media/line/line-estimate/",
+   "publisher": "LME",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2056",
+  "kind": "term",
+  "title": "青焼きの古い図面",
+  "summary": "昔の図面の複写方式で、青地に白線などで写した紙の図面。年月で薄れ、読みにくくなる。古い機械の再製作では、まずこれを読めるデータにする作業がいる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "図面の文書電子化 特設ページ",
+   "url": "https://newscast.jp/news/7410883",
+   "publisher": "NEWSCAST（キンコーズ発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2982",
+  "kind": "question",
+  "title": "古い紙の図面はCADにできる？",
+  "summary": "答えには、紙をスキャンしてPDFにするのと、線を引き直して編集できるCADにするのは別作業だと書く。青焼きや手書きにも対応する変換サービスがある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "source": {
+   "title": "図面の文書電子化 特設ページ",
+   "url": "https://newscast.jp/news/7410883",
+   "publisher": "NEWSCAST（キンコーズ発表）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2597",
+  "kind": "trend",
+  "official": false,
+  "title": "紙図面のスキャン代行が製造業向けに",
+  "summary": "2025年6月、製造業向けに紙図面をPDFにする代行サービスが始まったと報じられた。業務用スキャナで1日最大10万枚、古い青焼きも読めるとしている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造業向けに紙の図面を電子化するスキャン代行サービスを開始",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2507/07/news016.html",
+   "publisher": "ITmedia MONOist",
+   "date": "2025-07"
+  }
+ },
+ {
+  "id": "trend-2598",
+  "kind": "trend",
+  "official": false,
+  "title": "紙図面のデータ化を代行する動き",
+  "summary": "日刊工業新聞によると、製造業向けサービスの会社が2023年、顧客の紙図面をデータにする代行を始めた。古い図面を持つ発注者が増え、図面整備の需要が見える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "紙図面データ化代行（日刊工業新聞）",
+   "url": "https://www.nikkan.co.jp/articles/view/00660256",
+   "publisher": "日刊工業新聞",
+   "date": "2023"
+  }
+ },
+ {
+  "id": "success-4524",
+  "kind": "success",
+  "title": "ゴム製品の型を現物から復元",
+  "summary": "ゴム会社が、図面がなくても現物から金型を復元して生産を再開できるとし、新しく型を作るより予算を抑えられると説明している（金額の根拠は示されていない）。",
+  "industries": [
+   "ゴム",
+   "金型"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "廃番のゴム部品を現物から作り直す",
+  "source": {
+   "title": "現物からのゴム金型復元",
+   "url": "https://pr.mono.ipros.com/en/shinei-rubber/product/detail/2000942746",
+   "publisher": "イプロス掲載ページ（ゴム会社A）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2983",
+  "kind": "question",
+  "title": "型なしでゴム部品を削って作れる？",
+  "summary": "答えには、少量や試作なら型を作らずゴムを削る方法があること、NBR・シリコン・フッ素ゴムなどで向き不向きがあることを入れる。型を作ると少量では割高になる。",
+  "industries": [
+   "ゴム"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "ゴムの切削加工 1個から対応",
+   "url": "https://mono.ipros.com/product/detail/2000675084",
+   "publisher": "イプロス掲載ページ（ゴム加工会社B）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2057",
+  "kind": "term",
+  "title": "特許表示は「努力義務」",
+  "summary": "特許法187条は、製品や包装に特許の表示を付けるよう「努める」とするだけで、付けなくても罰則はない。米国と違い、損害賠償を求める条件にもなっていない。表示の効き目は、まねの抑止と製品の信頼感。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "「特許取得済み」を製品とサイトに書く意味",
+  "source": {
+   "title": "特許表示に関する解説（ニュースレター）",
+   "url": "https://www.amt-law.com/asset/res/publication_20250220001_ja_001.pdf",
+   "publisher": "アンダーソン・毛利・友常法律事務所",
+   "date": "2025-02"
+  }
+ },
+ {
+  "id": "question-2984",
+  "kind": "question",
+  "title": "製品に特許番号を書いた方がいい？",
+  "summary": "答えに入れること：法律上の義務ではないが、法律事務所の解説ではまねの抑止や付加価値の効果が挙げられる。番号まで書けば、読む人が自分で確かめられる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許表示に関する解説（ニュースレター）",
+   "url": "https://www.amt-law.com/asset/res/publication_20250220001_ja_001.pdf",
+   "publisher": "アンダーソン・毛利・友常法律事務所",
+   "date": "2025-02"
+  }
+ },
+ {
+  "id": "pain-2009",
+  "kind": "pain",
+  "title": "特許と関係ない品に「特許」と書く危険",
+  "summary": "特許法188条は、特許に関係しない物やその包装、広告に、特許の表示や紛らわしい表示を付けることを禁じている。別の製品の特許を流用したような書き方は避ける。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "「特許技術採用」と書く前の点検",
+  "source": {
+   "title": "特許法第188条（虚偽表示の禁止）",
+   "url": "https://www.ne.jp/asahi/nara/phoenix/Article188.htm",
+   "publisher": "特許法の条文紹介サイト（個人運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2985",
+  "kind": "question",
+  "title": "「特許出願中」と書いてもいい？",
+  "summary": "答えに入れること：表記の決まりはなく「出願済」「申請中」も見かける。ただし審査で拒絶されたり取り下げたりして出願が消えたら、すぐ表示を消す。サイトの古いページも直す。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "出願中・登録済みの正しい書き分け",
+  "source": {
+   "title": "特許出願中の表示についての解説",
+   "url": "https://meetsmore.com/services/patent-attorney/media/98808",
+   "publisher": "ミツモア",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2986",
+  "kind": "question",
+  "title": "米国向けで「Patent Pending」はいつから？",
+  "summary": "答えに入れること：米国では表示してよい時期と、虚偽表示とされる危険がある。輸出品の箱や英語のサイトは、国内向けとは別に表示を点検する。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "米国でPatent Pendingと表示してよいタイミングと虚偽表示リスク・実務上の対策",
+   "url": "https://patent-revenue.iprich.jp/%E4%B8%80%E8%88%AC%E5%90%91%E3%81%91/6099/",
+   "publisher": "IPリッチ（特許収益化メディア）",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2058",
+  "kind": "term",
+  "title": "実用新案技術評価書",
+  "summary": "実用新案は形だけを見て早く登録される。そのため権利を使う前に、特許庁の審査官が先の技術を調べた「評価書」を相手に見せて警告することが求められる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "articleIdea": "実用新案登録品とサイトに書くときの注意",
+  "source": {
+   "title": "知的財産権制度入門テキスト（実用新案制度）",
+   "url": "https://www.jpo.go.jp/news/shinchaku/event/seminer/text/document/2025_nyumon/1_2_2.pdf",
+   "publisher": "特許庁",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "pain-2010",
+  "kind": "pain",
+  "title": "評価書なしで警告すると賠償の恐れ",
+  "summary": "実用新案で、評価書を示さず相当の注意もせずに警告した後、登録が無効になると、相手に与えた損害を償う責任を負う。まねされた時こそ慌てず専門家に。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "知的財産テキスト No.50",
+   "url": "https://www.chugoku.meti.go.jp/ip/doc/text_no50.pdf",
+   "publisher": "中国経済産業局",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2987",
+  "kind": "question",
+  "title": "実用新案と特許、どちらで出す？",
+  "summary": "答えに入れること：特許は出願から20年、実用新案は10年。特許は審査請求と厳しい審査があり、実用新案は審査なしで登録される。製品の寿命と守りたい中身で選ぶ。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "小さな改良品は実用新案でいい？",
+  "source": {
+   "title": "特許と実用新案の違い",
+   "url": "https://www.intepat.com/ja/blog/difference-patent-utility-model",
+   "publisher": "Intepat",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2059",
+  "kind": "term",
+  "title": "実用新案は「物の形」だけ守る",
+  "summary": "実用新案が守るのは、物の形・構造・組み合わせの工夫。作り方や加工方法は対象外で、特許でしか守れない。工法が強みの町工場は特許を考える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "実用新案とは",
+   "url": "https://studying.jp/chizai/about-more/model.html",
+   "publisher": "スタディング（知的財産管理技能検定講座）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2988",
+  "kind": "question",
+  "title": "実用新案から特許に切り替えられる？",
+  "summary": "答えに入れること：出願から3年以内なら、実用新案の出願を特許の出願に変えられる場合がある（特許法46条）。登録後は変えられないので早めに相談。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "実用新案と特許の違い",
+   "url": "https://biz.moneyforward.com/contract/basic/9514/",
+   "publisher": "マネーフォワード クラウド契約",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2060",
+  "kind": "term",
+  "title": "特許は出願から20年で切れる",
+  "summary": "特許権は原則として出願の日から20年で終わる。医薬品などでは最長5年の延長が認められることがある。登録日からではなく出願日から数える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "特許権の存続期間は？",
+   "url": "https://keiyaku-watch.jp/media/hourei/sonzokukikan/",
+   "publisher": "契約ウォッチ",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2011",
+  "kind": "pain",
+  "title": "特許料の払い忘れで権利が消える",
+  "summary": "特許料は年ごとに納める。期限を過ぎても6か月は通常の2倍の額で追納できるが、それも過ぎると権利は消える。サイトの「特許取得」もそのままになりがち。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "自社の特許、まだ生きている？の確かめ方",
+  "source": {
+   "title": "権利の維持（特許料の納付）",
+   "url": "https://www.jpo.go.jp/system/process/toroku/kenri_iji.html",
+   "publisher": "特許庁",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2061",
+  "kind": "term",
+  "title": "特許料の追納（2倍）",
+  "summary": "納付期限を過ぎても、6か月の追納期間なら通常の2倍の料金で権利を保てる。過ぎると消滅。年金の管理表を作り、サイト更新の時期と合わせて見直す。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "権利の維持（特許料の納付）",
+   "url": "https://www.jpo.go.jp/system/process/toroku/kenri_iji.html",
+   "publisher": "特許庁",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2989",
+  "kind": "question",
+  "title": "期限が切れた特許をまだ載せていい？",
+  "summary": "答えに入れること：特許は出願から20年で終わる（特許法67条）。終わった後も「特許取得」とだけ書くと誤解を招く。「特許取得（期間満了）」など今の状態を添える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許法第67条（存続期間）",
+   "url": "https://www.ne.jp/asahi/nara/phoenix/Article67.htm",
+   "publisher": "特許法の条文紹介サイト（個人運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2990",
+  "kind": "question",
+  "title": "特許番号はどこで確かめられる？",
+  "summary": "答えに入れること：特許庁は、J-PlatPatの簡易検索に出願番号か登録番号を半角で入れ、「経過情報」で審査や登録の状況を見る方法を案内している。番号を載せると読む人が確かめられる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "自社の特許番号の見方を記事にする",
+  "source": {
+   "title": "J-PlatPatで権利の状況を確認する方法",
+   "url": "https://www.jpo.go.jp/system/process/toroku/j-platpat_kakunin.html",
+   "publisher": "特許庁",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2062",
+  "kind": "term",
+  "title": "経過情報（特許の今の状態）",
+  "summary": "J-PlatPatの経過情報では、審査中か、拒絶されたか、審査請求がされていないかなどが分かる。北海道大学の資料が調べ方を案内している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許情報の調べ方（講習資料）",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/62740/01_Pat.pdf",
+   "publisher": "北海道大学",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2991",
+  "kind": "question",
+  "title": "会社の名前で特許を探せる？",
+  "summary": "答えに入れること：出願人の名前と技術の言葉を組み合わせて探せる。1970年までの古い特許は文字になっておらず、番号や分類から探す必要がある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "特許情報の調べ方（講習資料）",
+   "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/62740/01_Pat.pdf",
+   "publisher": "北海道大学",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2063",
+  "kind": "term",
+  "title": "同じ特許でも番号がいくつもある",
+  "summary": "同じ案件でも、公報ごとに別の番号が付く（出願番号・公開番号・登録番号など）。サイトに載せる時は、どの番号かを書き添えると探しやすい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許番号から特許原文献を入手する(その1)~特許情報プラットフォーム(J-PlatPat)~",
+   "url": "https://ndlsearch.ndl.go.jp/rnavi/stm/1ipdl",
+   "publisher": "国立国会図書館",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2064",
+  "kind": "term",
+  "title": "公開特許公報と特許公報",
+  "summary": "特許庁は出願から原則1年6か月後に公開特許公報を出し、登録された後は特許公報で公開する。「出願中」でも1年半たてば中身は誰でも見られる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "特許番号から特許原文献を入手する(その1)~特許情報プラットフォーム(J-PlatPat)~",
+   "url": "https://ndlsearch.ndl.go.jp/rnavi/stm/1ipdl",
+   "publisher": "国立国会図書館",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2992",
+  "kind": "question",
+  "title": "出願中の技術はどこまで書いていい？",
+  "summary": "答えに入れること：出願の中身は原則1年6か月で公開される。それまでは、仕組みの細部より「何が良くなったか」を中心に書くと安全。迷えば弁理士に確認。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許番号から特許原文献を入手する(その1)~特許情報プラットフォーム(J-PlatPat)~",
+   "url": "https://ndlsearch.ndl.go.jp/rnavi/stm/1ipdl",
+   "publisher": "国立国会図書館",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2599",
+  "kind": "trend",
+  "official": true,
+  "title": "中小の特許出願は全体の16%",
+  "summary": "特許庁の特許行政年次報告書2025年版によると、2024年の国内の出願人による特許出願のうち、中小企業は16.0％（約3.8万件）だった。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許行政年次報告書2025年版",
+   "url": "https://www.jpo.go.jp/resources/report/nenji/2025/document/index/0103.pdf",
+   "publisher": "特許庁",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "trend-2600",
+  "kind": "trend",
+  "official": true,
+  "title": "令和7年度の知財功労賞",
+  "summary": "中部経済産業局の2025年4月の発表では、経済産業大臣表彰が個人2名・企業等7者、特許庁長官表彰が個人5名・企業等14者。中部5県から企業2者が長官表彰。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "令和7年度「知財功労賞」の受賞者決定",
+   "url": "https://www.chubu.meti.go.jp/b36tokkyo/press_2025/20250411/press_20250411.pdf",
+   "publisher": "中部経済産業局",
+   "date": "2025-04"
+  }
+ },
+ {
+  "id": "trend-2601",
+  "kind": "trend",
+  "official": true,
+  "title": "令和8年度の知財功労賞",
+  "summary": "中部経済産業局は2026年4月10日に令和8年度の受賞者を発表。中部5県から企業1者が経済産業大臣表彰、個人1名と企業4者が特許庁長官表彰を受けた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "令和8年度「知財功労賞」の受賞者を決定しました",
+   "url": "https://www.chubu.meti.go.jp/b36tokkyo/press_2026/20260410/press_20260410.pdf",
+   "publisher": "中部経済産業局",
+   "date": "2026-04"
+  }
+ },
+ {
+  "id": "term-2065",
+  "kind": "term",
+  "title": "知財功労賞の表彰区分",
+  "summary": "知財功労賞には「知財活用企業（特許）」や「デザイン経営企業」などの区分がある。受賞を載せる時は年度・表彰の種類・区分まで書くと伝わる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "令和7年度「知財功労賞」の受賞者決定",
+   "url": "https://www.chubu.meti.go.jp/b36tokkyo/press_2025/20250411/press_20250411.pdf",
+   "publisher": "中部経済産業局",
+   "date": "2025-04"
+  }
+ },
+ {
+  "id": "success-4525",
+  "kind": "success",
+  "title": "洗浄技術の特許で他県の大手から問い合わせ",
+  "summary": "東北の中小企業が独自の洗浄技術を権利化して知名度が上がった。ホームページや口コミを通じ、他県の大手から問い合わせ、同業からも協力の依頼が届き、仕事と売上が増えた。",
+  "industries": [
+   "表面処理",
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "特許技術をサイトで分かりやすく伝える",
+  "source": {
+   "title": "東北地域企業 知的財産活用事例集 2023",
+   "url": "https://www.tohoku.meti.go.jp/2004_tokkyo/topics/pdf/240517_2.pdf",
+   "publisher": "東北経済産業局",
+   "date": "2024-03"
+  }
+ },
+ {
+  "id": "success-4526",
+  "kind": "success",
+  "title": "入札で出願中の技術を示して受注",
+  "summary": "水草を取り除く装置の会社が、入札の際に特許出願中の独自技術を示し、県内での受注額を上回る額の受注につなげた（知財総合支援窓口の事例）。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "官公庁向けに独自技術をどう示すか",
+  "source": {
+   "title": "特許を活用した受注の拡大",
+   "url": "https://chizai-portal.inpit.go.jp/supportcase/2021/05/post-993.html",
+   "publisher": "INPIT（知財総合支援窓口）",
+   "date": "2021-05"
+  }
+ },
+ {
+  "id": "success-4527",
+  "kind": "success",
+  "title": "展示会の反響から特許を検討し受注へ",
+  "summary": "新潟の製造業が、展示会で注目された商品について窓口の助言で商標・特許を検討。その後、見積もりや手配、出張デモの依頼が多く寄せられた。",
+  "industries": [
+   "装置",
+   "all"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "新商品についての特許・商標取得支援",
+   "url": "https://chizai-portal.inpit.go.jp/supportcase/2018/10/post-730.html",
+   "publisher": "INPIT（知財総合支援窓口）",
+   "date": "2018-10"
+  }
+ },
+ {
+  "id": "success-4528",
+  "kind": "success",
+  "title": "特許の部品を載せた上位機種を展示会で拡販",
+  "summary": "親会社が特許を取った歯科ユニット用の温水器を、最上位の歯科ユニットに採用し、展示会などで売り込んで拡販を進めている（窓口の事例）。",
+  "industries": [
+   "医療機器"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許権を使用した商品展開",
+   "url": "https://chizai-portal.inpit.go.jp/supportcase/2017/12/-1-81.html",
+   "publisher": "INPIT（知財総合支援窓口）",
+   "date": "2017-12"
+  }
+ },
+ {
+  "id": "success-4529",
+  "kind": "success",
+  "title": "新しい紙素材を出展で広め受注が順調",
+  "summary": "伝統工芸の風合いを再現する印刷を施した紙素材を開発。イベントやフェアに出展して問い合わせが増え、ノベルティを中心に受注販売が順調に進んでいる。",
+  "industries": [
+   "印刷",
+   "紙加工"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "印伝風印刷を施した紙素材の開発",
+   "url": "https://chizai-portal.inpit.go.jp/supportcase/2018/12/post-712.html",
+   "publisher": "INPIT（知財総合支援窓口）",
+   "date": "2018-12"
+  }
+ },
+ {
+  "id": "success-4530",
+  "kind": "success",
+  "title": "技術は秘匿しECの見せ方で受注増",
+  "summary": "食品包装容器の会社が、特許は見送り技術を秘匿にした。ECサイトの掲載方法を工夫すると、インスタグラムで売っていた時より受注が大幅に増えた。意匠での権利化を検討中。",
+  "industries": [
+   "パッケージ",
+   "プラスチック加工品"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "特許を取らない技術の伝え方",
+  "source": {
+   "title": "知財の秘匿化とECサイトを活用した販路開拓",
+   "url": "https://chizai-portal.inpit.go.jp/supportcase/2026/03/ec.html",
+   "publisher": "INPIT（知財総合支援窓口）",
+   "date": "2026-03"
+  }
+ },
+ {
+  "id": "success-4531",
+  "kind": "success",
+  "title": "海外で商標を出し現地の大手店で販売",
+  "summary": "大阪の支援機関の事例集では、台湾で商標を出願した利用者が、台湾の大手生活雑貨店の数店舗で自社ブランド品を扱ってもらえたと紹介されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "MOBIO知財サポートチーム 支援事例",
+   "url": "https://m-osaka.com/jp/service/ip/support_example_2406.pdf",
+   "publisher": "MOBIO（ものづくりビジネスセンター大阪）",
+   "date": "2024-06"
+  }
+ },
+ {
+  "id": "success-4532",
+  "kind": "success",
+  "title": "特許取得を広報の切り口にする",
+  "summary": "広報代行会社のコラムは、「特許取得済み」という事実は技術の独自性を客観的に示すものだとして、プレスリリースや取材を呼ぶ切り口に使う方法を解説している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "特許が取れた時のお知らせ記事",
+  "source": {
+   "title": "広報で特許取得をPRし取材を呼ぶ方法",
+   "url": "https://pressrelease-syokunin.com/column/10797/",
+   "publisher": "プレスリリース職人（広報代行）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4533",
+  "kind": "success",
+  "title": "大手との共同特許の出願を発信",
+  "summary": "金属加工の日本金属が、トヨタ自動車との共同特許を出願したことをプレスリリースで公表した。共同開発の成果を出願の段階で知らせる形。",
+  "industries": [
+   "金属加工",
+   "自動車部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "日本金属株式会社、トヨタ自動車株式会社との共同特許を申請",
+   "url": "https://prtimes.jp/main/html/rd/p/000000065.000063791.html",
+   "publisher": "PR TIMES（日本金属）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2602",
+  "kind": "trend",
+  "official": false,
+  "title": "金属業界の特許資産ランキング",
+  "summary": "パテント・リザルトが2025年11月に発表した鉄鋼・非鉄金属・金属製品業界の特許資産規模ランキングは、1位JFEスチール、2位日本製鉄、3位住友電気工業。",
+  "industries": [
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "【鉄鋼・非鉄金属・金属製品】特許資産規模ランキング2025",
+   "url": "https://www.dreamnews.jp/press/0000335627",
+   "publisher": "ドリームニューズ（パテント・リザルト）",
+   "date": "2025-11"
+  }
+ },
+ {
+  "id": "pain-2012",
+  "kind": "pain",
+  "title": "特許は大企業のものと思い込む",
+  "summary": "特許事務所への取材記事は、特許は大企業だけのものではなく、中小企業の成長を支える「知財経営」の道具になると説いている。費用と手間を理由に最初から諦めがち。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "特許は大企業だけのものではない！中小企業の成長を支える「知財経営」とは",
+   "url": "https://getnews.jp/archives/3762277",
+   "publisher": "ガジェット通信",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2013",
+  "kind": "pain",
+  "title": "競合の出願が増え自社の余地が狭まる",
+  "summary": "知財ニュースのメディアは、出願が増えると競合の権利が先に広がり、中小メーカーが権利を取れる範囲が狭まるおそれがあると指摘している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "出願急増の波に乗り遅れるな——中小企業の特許戦略を今見直す理由",
+   "url": "https://patentrelease.com/patent-surge-2025-sme-strategy/",
+   "publisher": "パテントリリース",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "question-2993",
+  "kind": "question",
+  "title": "特許の相談はどこにすればいい？",
+  "summary": "答えに入れること：INPITは47都道府県に知財総合支援窓口を置き、弁理士や中小企業診断士などの専門家を派遣している（経済産業省の資料）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "INPITの中小企業支援（知財フォーラム資料）",
+   "url": "https://www.meti.go.jp/policy/economy/chizai/chiteki/pdf/forum/reiwa7/06_250624_INPIT.pdf",
+   "publisher": "経済産業省（INPIT資料）",
+   "date": "2025-06"
+  }
+ },
+ {
+  "id": "trend-2603",
+  "kind": "trend",
+  "official": true,
+  "title": "知財と販売促進の合同相談会",
+  "summary": "2026年11月26日、新潟県の知財総合支援窓口とよろず支援拠点が合同の個別相談会を開く予定。特許・商標・意匠と、販路や商品開発の相談をまとめて受ける。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "知財と販売促進 なんでも個別相談会",
+   "url": "https://j-net21.smrj.go.jp/snavi2/articles/194958",
+   "publisher": "J-Net21（中小企業基盤整備機構）",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "trend-2604",
+  "kind": "trend",
+  "official": true,
+  "title": "市が販路拡大の知財相談を案内",
+  "summary": "高山市の令和8年度の案内では、ブランディング、売上・販路拡大、第二創業などを目的とした知的財産の相談を受け付けている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "知的財産 無料相談のご案内（令和8年度）",
+   "url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/002/851/r8flyer.pdf",
+   "publisher": "高山市",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "trend-2605",
+  "kind": "trend",
+  "official": true,
+  "title": "特許庁の中小14社の知財事例集",
+  "summary": "特許庁は2024年7月23日、知財に取り組む中小企業14社を取材した事例集「中小企業の舞台裏 14事例」を公開した。知財活動を14に分類して紹介している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "特許庁「知財活動事例集」を公開 中小企業14社の取り組みを紹介",
+   "url": "https://sogyotecho.jp/news/20240729chizai",
+   "publisher": "創業手帳",
+   "date": "2024-07"
+  }
+ },
+ {
+  "id": "success-4534",
+  "kind": "success",
+  "title": "デザインを意匠で守りブランドに",
+  "summary": "中部経済産業局は2018年、製造業が集まる中部の中小企業15社が意匠制度を使ってブランド化した事例集を出した。工業製品の形の工夫も守れる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "「工業デザインに関する意匠制度活用事例集」を刊行しました",
+   "url": "https://www.chubu.meti.go.jp/b36tokkyo/press/20180305/design/29fy0305_press_design.pdf",
+   "publisher": "中部経済産業局",
+   "date": "2018-03"
+  }
+ },
+ {
+  "id": "buyer-2276",
+  "kind": "buyer",
+  "title": "技能士の在籍は取引にも効く",
+  "summary": "厚生労働省の資料では、技能検定が働く人の力を高めるのに役立つとする事業所は8割。採用や昇進、資格手当に使われ、技能士がいることが取引にも良い影響を与えているとされる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "技能士の人数を会社案内に載せる意味",
+  "source": {
+   "title": "技能検定制度について（資料）",
+   "url": "https://www.mhlw.go.jp/content/11601000/001061834.pdf",
+   "publisher": "厚生労働省",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2994",
+  "kind": "question",
+  "title": "技能士の人数はどう書けばいい？",
+  "summary": "答えに入れること：「技能士多数」ではなく、職種・作業・級・人数・時点をそろえて書く。技能士の存在は取引にも良い影響があると国の資料も示す。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "技能士の一覧表の作り方",
+  "source": {
+   "title": "技能検定制度について（資料）",
+   "url": "https://www.mhlw.go.jp/content/11601000/001061834.pdf",
+   "publisher": "厚生労働省",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4535",
+  "kind": "success",
+  "title": "技能士1人の合格から社内勉強会へ",
+  "summary": "宮城県の板金会社では、訓練校で技能士を取った社員をきっかけに社内で検定の勉強会が始まり、受検費と資格手当を出している。社長は顧客へのより良い製品にもつながると話す。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "社員の資格取得を記事にする",
+  "source": {
+   "title": "技能検定活用事例（宮城県）",
+   "url": "https://www.pref.miyagi.jp/documents/21321/661317_1.pdf",
+   "publisher": "宮城県",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2606",
+  "kind": "trend",
+  "official": true,
+  "title": "技能検定の結果は毎年夏に公表",
+  "summary": "厚生労働省は2024年7月26日に令和5年度の技能検定の実施状況を公表した。毎年の受検・合格の数字が出るので、記事で使う時は年度を添える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "令和5年度「技能検定」の実施状況が厚生労働省より公表されました",
+   "url": "https://waza.mhlw.go.jp/info/2024/0726-post-97.html",
+   "publisher": "厚生労働省（技能検定・技能振興サイト）",
+   "date": "2024-07"
+  }
+ },
+ {
+  "id": "term-2066",
+  "kind": "term",
+  "title": "ものづくりマイスターの認定条件",
+  "summary": "1級技能士相当以上（特級・1級技能士、現代の名工、技能五輪の銅賞以上など）で、実務15年以上、指導経験が複数回ある人が対象。全国で約1万5千名が認定・登録。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "若年技能者人材育成支援等事業（ものづくりマイスター制度）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/monozukuri_master/index.html",
+   "publisher": "厚生労働省",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2995",
+  "kind": "question",
+  "title": "若手の技能指導を外から頼める？",
+  "summary": "答えに入れること：厚生労働省の制度で、認定された熟練技能者が中小企業などに出向き、主に15〜35歳未満の若手に実技を教える。窓口は都道府県技能振興コーナー。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "若年技能者人材育成支援等事業（ものづくりマイスター制度）",
+   "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/monozukuri_master/index.html",
+   "publisher": "厚生労働省",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2067",
+  "kind": "term",
+  "title": "溶接管理技術者とISO 14731",
+  "summary": "溶接の段取りや品質を管理する技術者の仕事と責任は、ISO 14731（JIS Z 3410）で決められていると三菱電機の論文が整理している。日本ではWES 8103の資格がこれに当たる。",
+  "industries": [
+   "溶接",
+   "製缶"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "三菱電機技報 2019年12月号 論文",
+   "url": "https://www.giho.mitsubishielectric.co.jp/giho/pdf/2019/1912111.pdf",
+   "publisher": "三菱電機",
+   "date": "2019-12"
+  }
+ },
+ {
+  "id": "buyer-2277",
+  "kind": "buyer",
+  "title": "鉄骨工場は資格者を種類別に並べる",
+  "summary": "広島労働局の資料にある国交省Mグレード認定工場の例では、WES1級2名、2級6名、鉄骨製作管理技術者1級4名、AW検定9名など、資格ごとに人数を示している。",
+  "industries": [
+   "溶接",
+   "製缶",
+   "建材・金物"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "溶接の資格者一覧を載せる",
+  "source": {
+   "title": "建設・製造業の安全衛生資料（鉄骨製作工場の例）",
+   "url": "https://jsite.mhlw.go.jp/hiroshima-roudoukyoku/content/contents/002731333.pdf",
+   "publisher": "広島労働局",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2068",
+  "kind": "term",
+  "title": "鉄骨の検査・管理の技術者資格",
+  "summary": "日建連のQ&Aでは、2018年4月時点で鉄骨工事管理責任者約7,195名、建築鉄骨製品検査技術者約9,033名、超音波検査技術者約3,661名、高力ボルト接合管理技術者約7,128名とされる。",
+  "industries": [
+   "溶接",
+   "建材・金物"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "鉄骨工事Q&A A-8-1",
+   "url": "https://www.nikkenren.com/kenchiku/sekou/steel_frame_Q&A/A-8-1.pdf",
+   "publisher": "日本建設業連合会",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2069",
+  "kind": "term",
+  "title": "ロボット溶接オペレータの資格",
+  "summary": "日建連のQ&Aでは、ロボット溶接の資格として日本溶接協会の建築鉄骨ロボット溶接オペレータと、AW検定協会のロボット溶接オペレータが挙げられている。",
+  "industries": [
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "鉄骨工事Q&A A-3-19",
+   "url": "https://www.nikkenren.com/kenchiku/sekou/steel_frame_Q&A/A-3-19.pdf",
+   "publisher": "日本建設業連合会",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2070",
+  "kind": "term",
+  "title": "ISO 3834（溶接の品質要求）",
+  "summary": "溶接の工程の品質管理に絞った国際規格。ISO 9001を取っていなくても単独で使える。認証では、まず求める品質のレベルを決め、その後の審査で実施を確かめる。",
+  "industries": [
+   "溶接",
+   "製缶"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "ISO 3834 溶接品質要求事項",
+   "url": "https://www.tuv.com/japan/jp/iso-3834.html",
+   "publisher": "テュフ ラインランド ジャパン",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2996",
+  "kind": "question",
+  "title": "ISO 9001だけでは溶接の証明に足りない？",
+  "summary": "答えに入れること：認証機関の解説では、溶接のような特殊な工程はISO 9001だけでは施工の力を示しにくい。欧州では圧力機器や建設製品で適合の根拠に使われる。",
+  "industries": [
+   "溶接",
+   "製缶"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "ISO 3834: A crucial quality requirement for exporting welded products to Europe",
+   "url": "https://insights.tuv.com/blog/iso-3834-a-crucial-quality-requirement-for-exporting-welded-products-to-europe",
+   "publisher": "TÜV Rheinland",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2278",
+  "kind": "buyer",
+  "title": "欧州向け溶接は入札でISO 3834が効く",
+  "summary": "ベルギーの認証機関は、ISO 3834の利点として溶接品質管理の改善、手直しの減少、入札で選ばれる機会が増えることを挙げている。",
+  "industries": [
+   "溶接",
+   "製缶"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "ISO 3834 - Quality requirements for fusion welding of metallic materials",
+   "url": "https://www.vincotte.be/en/building/systemes-de-management-certification/iso-3834-las-kwaliteits-management-systemen",
+   "publisher": "Vinçotte",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2071",
+  "kind": "term",
+  "title": "非破壊検査のレベル1・2・3",
+  "summary": "JIS Z 2305では、レベル1は上位者の監督で検査と記録、レベル2は手順書を現場の指示書に直し検査を監督、レベル3は方法の選択や結果の評価まで担う。",
+  "industries": [
+   "溶接",
+   "鋳造",
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "JIS Z 2305:2013 説明会資料",
+   "url": "https://www.jsndi.jp/qualification/pdf/jis_2013_setsumeikai_shiryou_20150316.pdf",
+   "publisher": "日本非破壊検査協会",
+   "date": "2015-03"
+  }
+ },
+ {
+  "id": "trend-2607",
+  "kind": "trend",
+  "official": true,
+  "title": "非破壊検査のJISが2024年に改正",
+  "summary": "非破壊試験技術者の資格と認証を定めるJIS Z 2305は2024年9月20日に改正され、ISO 9712:2021を基にしている（日本規格協会のプレビュー）。",
+  "industries": [
+   "溶接",
+   "鋳造"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "JIS Z 2305:2024 プレビュー",
+   "url": "https://webdesk.jsa.or.jp/preview/pre_jis_z_02305_000_000_2024_j_ed10_ch.pdf",
+   "publisher": "日本規格協会",
+   "date": "2024"
+  }
+ },
+ {
+  "id": "term-2072",
+  "kind": "term",
+  "title": "QC検定（品質管理検定）",
+  "summary": "品質管理の知識を測る民間検定。日本規格協会の情報として、累計受検者は145万人を超えた（2025年6月時点、ユーキャンの講座ページ）。製造や物流で受検を勧める会社が多い。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "QC検定3級講座 もっと詳しく",
+   "url": "https://www.u-can.co.jp/course/data/in_html/1866/about/",
+   "publisher": "ユーキャン",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "question-2997",
+  "kind": "question",
+  "title": "QC検定を会社で受ける意味は？",
+  "summary": "答えに入れること：日本規格協会への取材記事では、企業の団体受検が多く、社員教育や能力の目安に使われる。全員が品質の考え方を共有でき、問題解決のできる人が育つ。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "品質の資格者がいる理由を書く",
+  "source": {
+   "title": "QC検定についての日本規格協会への取材記事",
+   "url": "https://www.logi-today.com/699786",
+   "publisher": "LOGISTICS TODAY",
+   "date": null
+  }
+ },
+ {
+  "id": "question-2998",
+  "kind": "question",
+  "title": "「特許技術」と「特許取得」は同じ？",
+  "summary": "答えに入れること：自社が権利者なのか、他社の特許の使用許可を受けているのかで書き方を分ける。紛らわしい表示は特許法188条で禁じられている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "特許法第188条（虚偽表示の禁止）",
+   "url": "https://www.ne.jp/asahi/nara/phoenix/Article188.htm",
+   "publisher": "特許法の条文紹介サイト（個人運営）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4536",
+  "kind": "success",
+  "title": "立会検査を全項目リモートに",
+  "summary": "大手の圧縮機メーカーは、顧客が工場へ来て見る立会検査をビデオ通話に切り替え、2020年4月に本格開始、同年10月には全検査項目に広げた（2021年の同社発表）。",
+  "industries": [
+   "産業機械",
+   "装置"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "立会検査をオンラインで受ける流れ",
+  "source": {
+   "title": "リモートWitnessサービスについて",
+   "url": "https://www.mhi.com/jp/group/mco/news/2021/20210419.html",
+   "publisher": "三菱重工コンプレッサ",
+   "date": "2021-04"
+  }
+ },
+ {
+  "id": "buyer-2279",
+  "kind": "buyer",
+  "title": "発注者は立会の移動と費用を減らしたい",
+  "summary": "リモート立会の狙いとして、顧客側の移動時間と出張費の削減が挙げられている。発注者にとって「来なくても確かめられる」ことは選ぶ理由になる。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "リモートWitnessサービスについて",
+   "url": "https://www.mhi.com/jp/group/mco/news/2021/20210419.html",
+   "publisher": "三菱重工コンプレッサ",
+   "date": "2021-04"
+  }
+ },
+ {
+  "id": "success-4537",
+  "kind": "success",
+  "title": "試験の立会を自社の会議室から",
+  "summary": "第三者試験機関では、電波暗室の映像をビデオ通話で流し、顧客は自社の会議室から担当技術者へ直接指示できる。出張の時間と費用の負担を減らすのが狙い。",
+  "industries": [
+   "電子部品",
+   "精密機器"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "試験・検査の立会をオンラインで行う手順",
+  "source": {
+   "title": "これからの第三者認証機関による製品試験 ー リモート立会試験",
+   "url": "https://www.tuvsud.com/ja-jp/resource-centre/stories/remote-witness-testing",
+   "publisher": "テュフズード ジャパン",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2073",
+  "kind": "term",
+  "title": "リモート立会試験",
+  "summary": "試験や検査の様子を映像で中継し、発注者が現地に行かずに見て、その場で質問や指示ができるやり方。Teamsなど一般の会議ツールで行うことが多い。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "横浜テクニカルセンターでのリモート立会試験",
+   "url": "https://www.tuvsud.com/ja-jp/services/testing/remote-witness-testing-in-ytc",
+   "publisher": "テュフズード ジャパン",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2608",
+  "kind": "trend",
+  "official": false,
+  "title": "工場の映像活用は広がるが通信が壁",
+  "summary": "業界誌の2022年展望では、現場に端末を持ち込み遠隔の専門家と結ぶ取り組みが実用化する一方、工場内のネットワーク環境が課題とされた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "工場のリモート対応は2022年も加速、映像活用拡大もネットワーク環境が課題に",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2201/13/news127.html",
+   "publisher": "MONOist",
+   "date": "2022-01"
+  }
+ },
+ {
+  "id": "pain-2014",
+  "kind": "pain",
+  "title": "工場の奥まで電波が届かない",
+  "summary": "映像で現場を見せようとしても、工場内の無線や回線が弱いと映像が止まる。リモート対応の前に通信環境を確かめる必要がある、と業界誌が指摘。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "工場のリモート対応は2022年も加速、映像活用拡大もネットワーク環境が課題に",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2201/13/news127.html",
+   "publisher": "MONOist",
+   "date": "2022-01"
+  }
+ },
+ {
+  "id": "trend-2609",
+  "kind": "trend",
+  "official": true,
+  "title": "国の工事で遠隔臨場が本格実施",
+  "summary": "国土交通省は建設現場の立会などをカメラ映像で行う遠隔臨場を本格実施。移動時間や、立会を待つ受注者の待ち時間が減る効果を報告している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "建設現場の遠隔臨場の本格実施（報道発表）",
+   "url": "https://www.mlit.go.jp/report/press/kanbo08_hh_000881.html",
+   "publisher": "国土交通省",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2074",
+  "kind": "term",
+  "title": "遠隔臨場",
+  "summary": "ウェアラブルカメラなどの映像と音声を使い、離れた場所からWeb会議で段階確認・材料確認・立会を行うこと。国交省は2020年度に試行し、2022年度から本格実施。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "建設現場における遠隔臨場に関する実施要領（案）",
+   "url": "https://www.mlit.go.jp/tec/content/001473624.pdf",
+   "publisher": "国土交通省",
+   "date": "2022-03"
+  }
+ },
+ {
+  "id": "trend-2610",
+  "kind": "trend",
+  "official": true,
+  "title": "工事検査にも遠隔の要領ができた",
+  "summary": "国交省は2023年度の試行結果を受け、2024年3月に工事検査向けの遠隔臨場の実施要領（案）をまとめた。立会の遠隔化は検査の場面にも広がっている。",
+  "industries": [
+   "建材・金物",
+   "製缶"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "遠隔臨場に関する実施要領（案）工事検査編",
+   "url": "https://www.mlit.go.jp/tec/content/001736203.pdf",
+   "publisher": "国土交通省",
+   "date": "2024-03"
+  }
+ },
+ {
+  "id": "question-2999",
+  "kind": "question",
+  "title": "オンライン見学で何が分かる？",
+  "summary": "往復の時間と費用がかからず、双方向なのでその場で質問できるのが利点。答えには「見られる範囲」「質問の仕方」「録画の有無」を書くと親切。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "オンライン工場見学でできること",
+  "source": {
+   "title": "GIGAスクール資料（オンライン見学）",
+   "url": "https://www.city.sakura.lg.jp/material/files/group/78/GIGA02.pdf",
+   "publisher": "佐倉市",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2611",
+  "kind": "trend",
+  "official": true,
+  "title": "県がWeb会議の工場見学を後押し",
+  "summary": "青森県のセミナー案内では、Web会議を使った工場・会社見学は採用だけでなく、商圏の拡大や新規顧客の開拓につながる機会だと紹介された。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Web会議を活用した工場・会社見学セミナー",
+   "url": "https://www.pref.aomori.lg.jp/soshiki/kenmin/sa-renkei/files/20220125-seminar.pdf",
+   "publisher": "青森県",
+   "date": "2022-01"
+  }
+ },
+ {
+  "id": "buyer-2280",
+  "kind": "buyer",
+  "title": "二者監査は一緒に課題を解く場",
+  "summary": "GFSI日本ローカルグループの2024年のアンケートでは、既存取引先への二者監査を、品質や食品安全の課題を買い手と作り手が共同で解決する場として扱っている。",
+  "industries": [
+   "食品製造"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "二者監査に関するアンケート報告（公開用）",
+   "url": "https://www.theconsumergoodsforum.com/jp/wp-content/uploads/sites/2/2024/10/アンケート報告（公開用）-min.pdf",
+   "publisher": "ザ・コンシューマー・グッズ・フォーラム（GFSI日本ローカルグループ）",
+   "date": "2024-10"
+  }
+ },
+ {
+  "id": "pain-2015",
+  "kind": "pain",
+  "title": "監査の準備で10数人が半日拘束",
+  "summary": "京都府の交流会資料には、事前のすり合わせが足りない監査で、製造側が10数人を用意し半日近く拘束された失敗例が載っている。",
+  "industries": [
+   "化粧品OEM",
+   "医療機器"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "京都府薬事支援 交流会資料（監査の受け入れ）",
+   "url": "https://www.pref.kyoto.jp/yakumu/documents/20250307_dguru-pu.pdf",
+   "publisher": "京都府",
+   "date": "2025-03"
+  }
+ },
+ {
+  "id": "success-4538",
+  "kind": "success",
+  "title": "監査前にチェックリストを交わす",
+  "summary": "同じ資料では対策として、チェックリストを事前に送って確認し、目的と日程を共有しておくこと、繁忙期を避けて候補日を広く取ることが挙げられている。",
+  "industries": [
+   "化粧品OEM",
+   "医療機器"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "監査を受ける前の1か月でやること",
+  "source": {
+   "title": "京都府薬事支援 交流会資料（監査の受け入れ）",
+   "url": "https://www.pref.kyoto.jp/yakumu/documents/20250307_dguru-pu.pdf",
+   "publisher": "京都府",
+   "date": "2025-03"
+  }
+ },
+ {
+  "id": "trend-2612",
+  "kind": "trend",
+  "official": false,
+  "title": "遠隔監査が正式な監査方法に",
+  "summary": "Nemkoの解説によると、ISO 19011の2026年版では遠隔監査が緊急時の代わりではなく、計画して管理する正式な方法として扱われ、用語も定義された。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "第2回 ISO 19011:2026の核心は遠隔監査 オンライン監査をどう計画すべきか",
+   "url": "https://www.nemko.com/ja/blog/第2回iso-190112026の核心は-遠隔監査-オンライン監査をどう計画すべきか",
+   "publisher": "Nemko",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2075",
+  "kind": "term",
+  "title": "遠隔監査（リモート監査）",
+  "summary": "監査される場所以外から行う監査。ビデオ会議だけでなく、クラウドの記録確認、画面共有での文書確認、担当者への聞き取りも含む。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "第2回 ISO 19011:2026の核心は遠隔監査 オンライン監査をどう計画すべきか",
+   "url": "https://www.nemko.com/ja/blog/第2回iso-190112026の核心は-遠隔監査-オンライン監査をどう計画すべきか",
+   "publisher": "Nemko",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4539",
+  "kind": "success",
+  "title": "審査前に接続テストを済ませる",
+  "summary": "LRQAのリモート審査の流れでは、審査日の前に会議ツールで顧客と接続テストを行う。映像・音声・画面共有を前もって試すのが基本。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "リモート審査のご案内（CIN068）",
+   "url": "https://assets.lrqa.com/m/676bfd38c2c8da6c/original/CIN068__Remote_Audit-JP-2022.pdf",
+   "publisher": "LRQA",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "question-3000",
+  "kind": "question",
+  "title": "食品の認証もオンラインで受けられる？",
+  "summary": "LRQAの資料では、リモート審査はどんな場合にも使えるわけではなく、食品関連の規格には適用されないと書かれている。規格ごとの可否を確かめるよう答える。",
+  "industries": [
+   "食品製造"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "リモート審査のご案内（CIN068）",
+   "url": "https://assets.lrqa.com/m/676bfd38c2c8da6c/original/CIN068__Remote_Audit-JP-2022.pdf",
+   "publisher": "LRQA",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "term-2076",
+  "kind": "term",
+  "title": "ウェアラブルカメラ",
+  "summary": "頭や体につけてハンズフリーで撮影できる小型カメラ。スマホより映像のブレが少なく、遠隔での立会や検査で使われることが増えている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "遠隔臨場とは",
+   "url": "https://canon.jp/business/trend/remote-presence",
+   "publisher": "キヤノンマーケティングジャパン",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2613",
+  "kind": "trend",
+  "official": true,
+  "title": "県も遠隔臨場の要領を定める",
+  "summary": "長野県林務部の要領では、受注者がウェアラブルカメラ等で撮った映像と音声を共有システムで監督職員に送り、双方向でやり取りして確認する方式を示した。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "林務部 遠隔臨場の実施要領",
+   "url": "https://www.pref.nagano.lg.jp/rinsei/documents/rinnmuennkakurinjyou030601.pdf",
+   "publisher": "長野県",
+   "date": "2021-06"
+  }
+ },
+ {
+  "id": "success-4540",
+  "kind": "success",
+  "title": "出張できない時期を遠隔診断で補う",
+  "summary": "江戸川区の助成事例では、蒸気機器のメーカーが国内外の出張ができなくなった時期に、スマートグラスを入れて代理店の現場診断を遠隔で支えた。",
+  "industries": [
+   "産業機械"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "遠隔で現場を見て答える仕組み",
+  "source": {
+   "title": "江戸川区 助成事業 事例（スマートグラス）",
+   "url": "https://www.city.edogawa.tokyo.jp/documents/23284/zengineering.pdf",
+   "publisher": "江戸川区",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4541",
+  "kind": "success",
+  "title": "映像を記録して改善に使う",
+  "summary": "日立ソリューションズの事例では、スマートグラス越しの作業者視点の映像や熟練者との会話を集めて見える化し、作業の改善や分析に生かしている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Lumada ユースケース スマートグラスによる遠隔支援",
+   "url": "https://future.hitachi-solutions.co.jp/digitalsolution/sp/usecase/case/pdf/lumada_uc_01123.pdf",
+   "publisher": "日立ソリューションズ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4542",
+  "kind": "success",
+  "title": "オンライン商談の流れをページに書く",
+  "summary": "建材メーカーのサイトでは、Zoomでの商談を日程決め→ID・パスコード発行→当日URLから入室という流れで案内している。手順が見えると申し込みやすい。",
+  "industries": [
+   "建材・金物"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "オンライン打ち合わせの申込み方",
+  "source": {
+   "title": "オンライン商談のご紹介",
+   "url": "https://www.sanwa.co.jp/seihin_joho/online-businesstalk/index.html",
+   "publisher": "三和シヤッター工業",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3001",
+  "kind": "question",
+  "title": "オンライン打ち合わせの準備は？",
+  "summary": "相手が複数人なら有料版を用意、相手のカメラの有無を事前に確認、初めての相手にはダウンロード手順を伝えておく、などが勧められている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "初めてのWeb打ち合わせで準備すること",
+  "source": {
+   "title": "Zoomで商談する時の準備",
+   "url": "https://allabout.co.jp/gm/gc/486338",
+   "publisher": "All About",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2614",
+  "kind": "trend",
+  "official": true,
+  "title": "市が図面協議を画面共有で試行",
+  "summary": "浜松市は、設計図書の審査や協議をZoomなどの画面共有で行う試行をした。図面の打ち合わせをオンラインで進める流れは公共でも広がっている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "オンラインによる設計協議の試行 概要",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/documents/162978/onlinegaiyou.pdf",
+   "publisher": "浜松市",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4543",
+  "kind": "success",
+  "title": "画面共有用の会社紹介スライド",
+  "summary": "青森の支援機関の資料では、商談時にZoomで画面共有して自社を説明するPRスライドを用意する方法を示している。短いスライドが初回の打ち合わせを助ける。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "初回のオンライン商談で見せる資料",
+  "source": {
+   "title": "オンライン商談の準備資料（画面共有用PRスライド）",
+   "url": "https://www.21aomori.or.jp/images/2021/12/c7b30fa2805f6dd39c5ae35bd5d730e5201d6a7e.pdf",
+   "publisher": "21あおもり産業総合支援センター",
+   "date": "2021-12"
+  }
+ },
+ {
+  "id": "success-4544",
+  "kind": "success",
+  "title": "VR工場見学を自社サイトで公開",
+  "summary": "愛知県の工場は、来訪が難しくなったことを機に、360度・4K画質のVR工場見学をMatterportで撮影し、自社サイトで全国に公開した。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "サイトで見られる工場見学の作り方",
+  "source": {
+   "title": "VR工場見学を自社サイトで全国公開",
+   "url": "https://mono.ipros.com/news/detail/75472",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4545",
+  "kind": "success",
+  "title": "VR見学を作り直して遠方に届ける",
+  "summary": "来社の多い製造業の会社がVR工場見学を3年ぶりに作り直した。遠方や海外の人、見学後に見返したい人向け。同社の発表では2025年に3,693社が来社。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "VR工場見学 3年ぶりのリニューアル",
+   "url": "https://kyodonewsprwire.jp/release/202606110720",
+   "publisher": "共同通信PRワイヤー",
+   "date": "2026-06"
+  }
+ },
+ {
+  "id": "term-2077",
+  "kind": "term",
+  "title": "FAT（工場立会検査）",
+  "summary": "装置などを出荷する前に、作り手の工場で仕様どおり動くかを確かめる検査。外観・安全装置・試運転・書類の確認などを行い、不具合は出荷前に直す。",
+  "industries": [
+   "装置",
+   "産業機械",
+   "治具"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "articleIdea": "出荷前の立会検査で見る項目",
+  "source": {
+   "title": "Factory Acceptance Test (FAT) Checklist",
+   "url": "https://vention.io/tools/checklists/fats",
+   "publisher": "Vention",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2078",
+  "kind": "term",
+  "title": "FATとSATの違い",
+  "summary": "FATは納める前に作り手の工場で中心の機能を確かめる検査、SATは納めた先の実際の環境で期待どおり動くかを確かめる検査。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Factory Acceptance Testing (FAT): Pre-Shipment Quality Verification Guide",
+   "url": "https://www.bioprocessonline.com/doc/factory-acceptance-testing-fat-pre-shipment-quality-verification-guide-0001",
+   "publisher": "Bioprocess Online",
+   "date": "2026-07"
+  }
+ },
+ {
+  "id": "success-4546",
+  "kind": "success",
+  "title": "故障解析の立会をオンラインで",
+  "summary": "OKIエンジニアリングは、会議システムと高解像度カメラで、顧客が遠隔から解析の様子をリアルタイムで見られるオンライン立会解析を始めた。",
+  "industries": [
+   "電子部品"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "OKIエンジニアリング、オンライン立会解析サービス",
+   "url": "https://car.watch.impress.co.jp/docs/news/1257981.html",
+   "publisher": "Car Watch",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4547",
+  "kind": "success",
+  "title": "海外工場での試打ち立会を案内",
+  "summary": "金型メーカーが、海外の自社工場で試打ちに立ち会えることを打ち出し、金型を送らずに済むので輸送コストと工期を縮められると発信している。",
+  "industries": [
+   "金型"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "当社タイ工場での立会いが可能!輸送コストおよび工期の短縮にもメリットがあります",
+   "url": "https://mono.ipros.com/product/detail/2000516190",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2079",
+  "kind": "term",
+  "title": "第二者監査（顧客による監査）",
+  "summary": "取引先が自分の供給者を監査すること。リスク評価、監視、品質の仕組み、製品監査、工程監査、成績などが観点として挙げられる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "第二者監査 研修",
+   "url": "https://www.lrqa.com/ja-jp/training/second-party-audit/",
+   "publisher": "LRQA",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3002",
+  "kind": "question",
+  "title": "自動車部品の顧客監査で見るのは？",
+  "summary": "書類の有無より運用の証拠が重視される。PFMEA・管理計画書・PPAPの記録がつながっているか、重要特性に測り方と合否基準があるかを説明できるようにする。",
+  "industries": [
+   "自動車部品"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "顧客監査で見られる書類のつながり",
+  "source": {
+   "title": "Conducting Effective Supplier Audits: IATF 16949 Best Practices",
+   "url": "https://dev.to/beefedai/conducting-effective-supplier-audits-iatf-16949-best-practices-239",
+   "publisher": "DEV Community",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2080",
+  "kind": "term",
+  "title": "顧客固有要求事項（CSR）",
+  "summary": "自動車メーカーなどが規格に上乗せして供給者に求める独自の決まり。監査では認証の有効性とあわせて、拠点ごとのCSRへの対応が確かめられる。",
+  "industries": [
+   "自動車部品"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Conducting Effective Supplier Audits: IATF 16949 Best Practices",
+   "url": "https://dev.to/beefedai/conducting-effective-supplier-audits-iatf-16949-best-practices-239",
+   "publisher": "DEV Community",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2016",
+  "kind": "pain",
+  "title": "コアツールが分かる人がいない",
+  "summary": "認証機関SGSの資料では、IATFの監査で「コアツール知識の不足」が項目に挙がる。FMEAや管理計画書を説明できる人を育てておく必要がある。",
+  "industries": [
+   "自動車部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "IATF 資料（SGS）",
+   "url": "https://online.flippingbook.com/view/1064463925/8-9",
+   "publisher": "SGS",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3003",
+  "kind": "question",
+  "title": "監査員はどこを見て判断する？",
+  "summary": "TÜV SÜDの研修案内では、チェックリストをなぞるだけでなく、工程の実態をつかみ客観的な証拠で不適合を判断する力が大事とされる。現場の記録が答えになる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "IATF 16949 リフレッシュ研修",
+   "url": "https://www.tuvsud.com/ja-jp/services/training/ac/psms/iatf-16949-refresh",
+   "publisher": "テュフズード ジャパン",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3004",
+  "kind": "question",
+  "title": "食品工場の監査ではどう指摘される？",
+  "summary": "関東信越厚生局は、HACCP関連の承認施設への立入検査での指摘事例を公開している。過去の指摘と直した記録をそろえておくのが準備の基本。",
+  "industries": [
+   "食品製造"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "総合衛生管理製造過程承認施設 立入検査の結果（指摘事例）",
+   "url": "https://kouseikyoku.mhlw.go.jp/kantoshinetsu/shokuhin/haccp/haccp_kousyukai/documents/h29_marusou_kanshikekka.pdf",
+   "publisher": "関東信越厚生局",
+   "date": "2017"
+  }
+ },
+ {
+  "id": "success-4548",
+  "kind": "success",
+  "title": "中継はふだんの会議ツールで",
+  "summary": "オンライン工場見学の解説では、リアルタイム中継はZoomなどの会議ツールを使うのが手軽だとしている。専用機材より先に、今ある道具で始められる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "オンライン工場見学とは？メリットや開催方法、実施事例などを解説",
+   "url": "https://www.takara-sc.co.jp/column/3432/",
+   "publisher": "タカラサプライコミュニケーションズ",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2281",
+  "kind": "buyer",
+  "title": "一次確認は遠隔、訪問は最後に",
+  "summary": "工場視察の解説では、訪問をゼロにせず一次確認を遠隔で済ませ、現地訪問を最終段階に絞ると、受け入れの手間を減らし商談を早められるとしている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "遠隔で先に工場を見てもらう順番",
+  "source": {
+   "title": "取引先の工場視察・監査をオンライン化する方法",
+   "url": "https://advalay.jp/29808/",
+   "publisher": "アドバレイ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4549",
+  "kind": "success",
+  "title": "バーチャル見学を商談と採用に兼用",
+  "summary": "制作会社アドバレイの解説では、製造業のバーチャル工場見学を遠隔商談と採用の両方に使い、コストを減らした進め方を紹介している。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "製造業のバーチャル工場見学 導入事例｜遠隔商談・採用でコストを削減した進め方",
+   "url": "https://advalay.jp/29688/",
+   "publisher": "アドバレイ",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4550",
+  "kind": "success",
+  "title": "生産現場をライブで在宅視察",
+  "summary": "長野の機械メーカーが、ライブ映像で生産現場を在宅のまま視察できる取り組みを始めたと報じられた。来られない発注者にも現場を見せられる。",
+  "industries": [
+   "産業機械"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "中小製造業5社がライブ配信でミニ展示会",
+   "url": "https://newswitch.jp/p/22520",
+   "publisher": "ニュースイッチ（日刊工業新聞）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4551",
+  "kind": "success",
+  "title": "出荷前の立会検査をリモートで",
+  "summary": "船舶向け機器のメーカーが、コロナ禍でも顧客に安心してもらうため、出荷前の立会検査をリモートで行っているとサイトで発信した。",
+  "industries": [
+   "装置",
+   "電子部品"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "リモートでの出荷前立会検査を実施しています",
+   "url": "https://www.jrcs.co.jp/news/article/20211129/",
+   "publisher": "JRCS",
+   "date": "2021-11"
+  }
+ },
+ {
+  "id": "success-4552",
+  "kind": "success",
+  "title": "検査映像を専用回線で共有",
+  "summary": "工作機械メーカーは出荷前検査の映像をオンライン会議で顧客とリアルタイムに共有。顧客情報を守るため専用回線を使うなどセキュリティーにも配慮した。",
+  "industries": [
+   "産業機械"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "検査の立ち会いもオンライン化、参加人数の拡大の利点も",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00072/00004/",
+   "publisher": "日経クロステック（日経ものづくり）",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4553",
+  "kind": "success",
+  "title": "オンラインなら立会人数を増やせる",
+  "summary": "検査の立ち会いをオンライン化すると、現地に来られなかった関係者も参加でき、参加人数を広げられる利点がある、と日経ものづくりが紹介。",
+  "industries": [
+   "産業機械",
+   "装置"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "検査の立ち会いもオンライン化、参加人数の拡大の利点も",
+   "url": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00072/00004/",
+   "publisher": "日経クロステック（日経ものづくり）",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2017",
+  "kind": "pain",
+  "title": "制御盤の立会で時間がとられる",
+  "summary": "制御盤づくりでは顧客の立ち会いが壁になりやすい。業界紙は、オンラインを使ったリモート検査で乗り越える方法を解説している。",
+  "industries": [
+   "装置",
+   "電子部品"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "【制御盤製造のDXの壁とその解決策20】顧客の立ち会い時の壁 オンラインを活用してリモート検査を",
+   "url": "https://www.automation-news.jp/2023/04/70794/",
+   "publisher": "オートメーション新聞",
+   "date": "2023-04"
+  }
+ },
+ {
+  "id": "success-4554",
+  "kind": "success",
+  "title": "立会を録画して作業の証拠に",
+  "summary": "同じ記事では、リモート検査の様子を録画しておけば、作業のエビデンス（証拠）としても使えると述べている。後から見返せる記録は信頼につながる。",
+  "industries": [
+   "装置",
+   "電子部品"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "articleIdea": "検査動画を記録として残す",
+  "source": {
+   "title": "【制御盤製造のDXの壁とその解決策20】顧客の立ち会い時の壁 オンラインを活用してリモート検査を",
+   "url": "https://www.automation-news.jp/2023/04/70794/",
+   "publisher": "オートメーション新聞",
+   "date": "2023-04"
+  }
+ },
+ {
+  "id": "success-4555",
+  "kind": "success",
+  "title": "タブレットと事前動画で立会",
+  "summary": "中小水力発電プラントのメーカーは2021年9月に初のリモート工場立会検査を実施。社内無線LANとタブレットに、事前に撮った動画も交えて見せた。",
+  "industries": [
+   "産業機械",
+   "装置"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "小さな会社のリモート立会の始め方",
+  "source": {
+   "title": "第一回 リモート「工場立会検査」の実施について",
+   "url": "https://www.eaml.co.jp/news/756/",
+   "publisher": "イームル工業",
+   "date": "2021-09"
+  }
+ },
+ {
+  "id": "success-4556",
+  "kind": "success",
+  "title": "想定より確認できたと好評",
+  "summary": "同社によると、リモート立会を受けた顧客から「当初想定していたより状況が確認できた」という声が出た。実施後の感想を発信するのも有効。",
+  "industries": [
+   "産業機械",
+   "装置"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "第一回 リモート「工場立会検査」の実施について",
+   "url": "https://www.eaml.co.jp/news/756/",
+   "publisher": "イームル工業",
+   "date": "2021-09"
+  }
+ },
+ {
+  "id": "pain-2018",
+  "kind": "pain",
+  "title": "初めてのリモート立会は手探り",
+  "summary": "同社は回を重ねて、検査スペースの設営や役割分担、それぞれの動きが明確になり、スムーズにできるようになったとしている。最初は準備に手間がかかる。",
+  "industries": [
+   "産業機械",
+   "装置"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "第一回 リモート「工場立会検査」の実施について",
+   "url": "https://www.eaml.co.jp/news/756/",
+   "publisher": "イームル工業",
+   "date": "2021-09"
+  }
+ },
+ {
+  "id": "trend-2615",
+  "kind": "trend",
+  "official": true,
+  "title": "消防検査も写真・動画で",
+  "summary": "札幌市消防局はオンライン検査のマニュアルを出し、写真・動画の出し方や、個人情報・機密情報の漏えい防止の注意をまとめている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "オンライン検査マニュアル",
+   "url": "https://www.city.sapporo.jp/shobo/yobo/onlinekensa/documents/onlinemanual.pdf",
+   "publisher": "札幌市消防局",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2616",
+  "kind": "trend",
+  "official": true,
+  "title": "輸出の検査もウェブ会議で",
+  "summary": "植物防疫所は、ウェブ会議システムを使ったリモート検査の案内（2024年1月版）を公開。輸出に関わる検査もオンラインで受けられる場面がある。",
+  "industries": [
+   "食品製造"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "ウェブ会議システムを利用したリモート検査のご案内",
+   "url": "https://www.maff.go.jp/pps/j/information/shomeisho/attach/pdf/webugoannai.pdf",
+   "publisher": "農林水産省 植物防疫所",
+   "date": "2024-01"
+  }
+ },
+ {
+  "id": "success-4557",
+  "kind": "success",
+  "title": "見学で納め先と使われ方も話す",
+  "summary": "守口市の企業見学の要領では、機械の紹介だけでなく、製品をどこに納め、どこで使われるかまで伝えるよう求めている。取引先向けの見学にも通じる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "source": {
+   "title": "企業見学の実施要領",
+   "url": "https://www.city.moriguchi.osaka.jp/material/files/group/22/4_2025morecruitzisiyouryo2.docx",
+   "publisher": "守口市",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "success-4558",
+  "kind": "success",
+  "title": "見学は時刻ごとの動線を決める",
+  "summary": "NITEの見学ルート資料では、案内役の配置と時刻ごとの移動経路を細かく決めている。グループに分けて動線を管理すると見学が乱れない。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "工場見学ルート資料",
+   "url": "https://www.nite.go.jp/data/000009619.pdf",
+   "publisher": "製品評価技術基盤機構（NITE）",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2617",
+  "kind": "trend",
+  "official": false,
+  "title": "オンライン商談は4回に1回",
+  "summary": "ディップが2022年3月に発表した法人営業1000人の調査では、オンライン商談率は平均24.1%。すべてをオンラインにしたい人は少なく、対面との割合を探っている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "意外かも? コロナ禍でも進まず、オンライン商談率は4回に1回 成功のコツは準備にあり",
+   "url": "https://www.j-cast.com/kaisha/2022/03/23433635.html?p=all",
+   "publisher": "J-CAST会社ウォッチ",
+   "date": "2022-03"
+  }
+ },
+ {
+  "id": "buyer-2282",
+  "kind": "buyer",
+  "title": "仕様の確認と見積は対面に残りやすい",
+  "summary": "購買のオンライン化の調査で、購買側は仕様・技術情報の確認、価格交渉、見積依頼を課題に挙げた。ここを事前資料や動画で補うと打ち合わせが早く進む。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "見積前に送ると早い資料",
+  "source": {
+   "title": "コロナ禍でもなくならないBtoB取引の“FAX出社”、購買・営業活動のオンライン化には6割以上が「関心あり」",
+   "url": "https://netshop.impress.co.jp/node/7666",
+   "publisher": "ネットショップ担当者フォーラム",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4559",
+  "kind": "success",
+  "title": "板金を動画で見せるZoom見学会",
+  "summary": "岩崎通信機は2025年2月、設備と加工の流れを見せるZoomのオンライン工場見学セミナーを開催。板金の発注者が生産の様子を想像しにくい悩みに応えた。",
+  "industries": [
+   "板金"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "板金加工の流れを見学会で伝える",
+  "source": {
+   "title": "動画でご紹介する工場見学セミナー ~実際の生産現場を見て、聞いて、板金加工を理解しよう~",
+   "url": "https://mono.ipros.com/product/detail/2001505846",
+   "publisher": "イプロス",
+   "date": "2025-02"
+  }
+ },
+ {
+  "id": "success-4560",
+  "kind": "success",
+  "title": "熟練者が事務所から遠隔で支える",
+  "summary": "遠隔支援の導入事例では、熟練者が現場に行かず事務所から映像を見て指示し、コストの削減を見込めたと紹介されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "熟練者は事務所からサポート!コストの削減を見込めた事例をご紹介",
+   "url": "https://mono.ipros.com/product/detail/2000858435",
+   "publisher": "イプロス",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2283",
+  "kind": "buyer",
+  "title": "区の展示商談会で発注先を探す",
+  "summary": "大田区の加工技術展示商談会（2023年9月）には約60社の製造業者が出展し、事前のオンライン申込制だった。発注者は地域の商談会でも探している。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Ota City Machining Technique Exhibition",
+   "url": "https://digi-joho.com/japan/event-news-topics/777-ota-city-machining-technique-exhibition.html",
+   "publisher": "Digi-Joho",
+   "date": "2023-09"
+  }
+ },
+ {
+  "id": "term-2081",
+  "kind": "term",
+  "title": "外部提供者の管理（ISO 9001の8.4）",
+  "summary": "発注する側が、仕入れ先や外注先を評価・選び・監視する決まり。取引先の監査や評価表は、この項目に基づいて行われることが多い。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Audit Checklist: Purchasing",
+   "url": "https://safetyculture.com/library/manufacturing/audit-checklist-purchasing-xmbvfpl0aangiibs",
+   "publisher": "SafetyCulture",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3005",
+  "kind": "question",
+  "title": "工場監査ではどんな項目が並ぶ？",
+  "summary": "監査チェックリストの例では、品質管理、工程管理、設備保全、安全衛生、環境、事業継続計画、ISOやIATFの認証状況まで確認される。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "工場監査のチェック項目と準備",
+  "source": {
+   "title": "Factory Audit Checklist",
+   "url": "https://safetyculture.com/library/manufacturing/factory-audit-checklist-hrlh7ydncl8c1bga",
+   "publisher": "SafetyCulture",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2082",
+  "kind": "term",
+  "title": "工場訪問と監査の違い",
+  "summary": "監査は特定の規格への適合を確かめるもの。工場訪問は、取引関係全体をより広く見て評価するもの、と整理されている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Supplier site visit（Procurement Glossary）",
+   "url": "https://www.tacto.ai/en/procurement-glossary/supplier-site-visit",
+   "publisher": "Tacto",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3006",
+  "kind": "question",
+  "title": "立会検査はオンラインでもできる？",
+  "summary": "大手の圧縮機・工作機械メーカーや中小の発電機器メーカーが実施例を出している。答えには使う道具、見られる範囲、録画の有無を書く。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "リモート立会のよくある質問",
+  "source": {
+   "title": "第一回 リモート「工場立会検査」の実施について",
+   "url": "https://www.eaml.co.jp/news/756/",
+   "publisher": "イームル工業",
+   "date": "2021-09"
+  }
+ },
+ {
+  "id": "success-4561",
+  "kind": "success",
+  "region": "overseas",
+  "title": "作業動画が工場を持つ足がかりに",
+  "summary": "米国。中古フライス盤の作業をYouTubeに上げ始めた個人が、動画をきっかけにCNCを買い、やがて加工工場を開いたという話が業界ポッドキャストで紹介された。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "動画を始めて仕事がどう変わったか",
+  "source": {
+   "title": "I Just Bought a CNC Machine and Figured It Out as I Went | 40",
+   "url": "https://pocketcasts.com/podcast/the-impractical-machinists/0a97f780-2057-013d-5e03-0acc26574db2/i-just-bought-a-cnc-machine-and-figured-it-out-as-i-went-40/1ebe5c7b-d46c-4995-94b3-f3165a2487b2",
+   "publisher": "The Impractical Machinists (Pocket Casts)",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2284",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "広告ゼロでも人のつながりで満杯",
+  "summary": "米国アイダホ。YouTubeで独学した20歳の工場主は広告費を使わず、仕事は人間関係から得ていると語る。小さな工場の受注は今も紹介が軸になりうる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "He Bought His First CNC at 17 — Now His Shop Is Booked Solid at 20 | 43",
+   "url": "https://pocketcasts.com/podcast/the-impractical-machinists/0a97f780-2057-013d-5e03-0acc26574db2/he-bought-his-first-cnc-at-17-now-his-shop-is-booked-solid-at-20-43/4af7d3fe-7f16-4bce-946e-7d65dd3551c9",
+   "publisher": "The Impractical Machinists (Pocket Casts)",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2618",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "見込み客は動画で加工先を探す",
+  "summary": "米国。板金・製缶の業界誌The Fabricatorは2022年2月、見込み客が製造の解決策をオンライン動画で探していると取り上げ、動画を営業の道具として位置づけた。",
+  "industries": [
+   "板金",
+   "製缶",
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "動画で見せたい加工の流れ",
+  "source": {
+   "title": "The role of online video in metal fabrication sales and marketing",
+   "url": "https://www.thefabricator.com/thefabricator/article/shopmanagement/the-role-of-online-video-in-metal-fabrication-sales-and-marketing",
+   "publisher": "The Fabricator",
+   "date": "2022-02"
+  }
+ },
+ {
+  "id": "success-4562",
+  "kind": "success",
+  "region": "overseas",
+  "title": "新工場で撮った設備紹介動画",
+  "summary": "米国。ある部品メーカーが新本社工場で設備と倉庫を映した「できること」紹介動画を作り公開した。設備一覧を文字で並べるより、動く姿で能力を伝える型。",
+  "industries": [
+   "金属加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "articleIdea": "設備紹介を動画と記事でセットに",
+  "source": {
+   "title": "michigan mfg intl releases new video",
+   "url": "https://www.thefabricator.com/thefabricator/news/shopmanagement/michigan-mfg-intl-releases-new-video",
+   "publisher": "The Fabricator",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4563",
+  "kind": "success",
+  "region": "overseas",
+  "title": "趣味の溶接動画から人気発信者へ",
+  "summary": "米国。ガレージで溶接を楽しんでいた人がYouTubeで人気を得た経緯を業界誌が紹介。手元の作業をそのまま見せる動画が多くの視聴者を集めうる例。",
+  "industries": [
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "from garage hobbyist to youtube star",
+   "url": "https://www.thefabricator.com/thewelder/article/arcwelding/from-garage-hobbyist-to-youtube-star",
+   "publisher": "The Fabricator (The WELDER)",
+   "date": "2017"
+  }
+ },
+ {
+  "id": "success-4564",
+  "kind": "success",
+  "region": "overseas",
+  "title": "溶接のやり方動画から材料販売へ",
+  "summary": "米国。溶接のやり方動画を作り続けた発信者が、視聴者の集まりを土台に材料のネット販売を始めた経緯を業界ポッドキャストが紹介。教える動画が販路になる例。",
+  "industries": [
+   "溶接",
+   "金属加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "教える動画から売り場へつなぐ",
+  "source": {
+   "title": "Building The Fabrication Series and a welder community on YouTube",
+   "url": "https://www.thefabricator.com/podcast/episode/the-fabricator-podcast/building-the-fabrication-series-and-a-welder-community-on-youtube-with-justin-merrill",
+   "publisher": "The Fabricator Podcast",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4565",
+  "kind": "success",
+  "region": "overseas",
+  "title": "経験ゼロから13年、SNSで育った溶接業",
+  "summary": "米国。2012年に未経験で溶接業を始めた経営者が、SNSや地元の集まりでのつながりが成長の鍵だったと語り、YouTubeを始めて13年たったと振り返る。",
+  "industries": [
+   "溶接"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Welding Business Owner Podcast: Rockin 2 Industries",
+   "url": "https://www.buzzsprout.com/1850458/episodes/18528637-mike-rockin-2-industries",
+   "publisher": "Welding Business Owner Podcast",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4566",
+  "kind": "success",
+  "region": "overseas",
+  "title": "溶接業とYouTubeを両輪で回す",
+  "summary": "カナダの溶接協会のポッドキャスト。溶接・製缶の事業を持ちながら、教える動画と楽しめる動画のYouTubeを続ける職人を紹介。本業の信頼と発信が支え合う形。",
+  "industries": [
+   "溶接",
+   "製缶"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Episode 147 with Alex Jordan and Max Ceron",
+   "url": "https://www.buzzsprout.com/1282604/13843199-episode-147-with-alex-jordan-and-max-ceron?t=0",
+   "publisher": "CWB Association Welding Podcast",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4567",
+  "kind": "success",
+  "region": "overseas",
+  "title": "木工動画1本が1.89億回再生",
+  "summary": "カナダ・アルバータ。木工の作り手が、自分の動画で最も見られたものは1億8900万回再生だったとGlobal Newsに語った。ものづくりの手元は短い動画で大きく届きうる。",
+  "industries": [
+   "木工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "手元のショート動画の撮り方",
+  "source": {
+   "title": "social media influencer woodworking mechanics alberta",
+   "url": "https://globalnews.ca/news/9516010/social-media-influencer-woodworking-mechanics-alberta",
+   "publisher": "Global News",
+   "date": "2023"
+  }
+ },
+ {
+  "id": "success-4568",
+  "kind": "success",
+  "region": "overseas",
+  "title": "SNSは必須でないが知名度に効く",
+  "summary": "米国。Modern Machine Shopのコラムは、SNSは必須ではないものの、会社を知ってもらう手軽な手段だと述べる。受注の直接の窓口より認知の入口と考える。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Benefits of Being Social",
+   "url": "https://www.mmsonline.com/columns/benefits-of-being-social",
+   "publisher": "Modern Machine Shop",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2619",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "加工の業界誌も動画の読者を持つ",
+  "summary": "米国。Modern Machine Shopの2026年版媒体資料によると、2025年6月時点で動画の登録者は2万2600人、SNSのフォロワーは7万7000人。業界の読み手は動画でも情報を得ている。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "MMS 2026 media kit",
+   "url": "https://www.gardnerweb.com/cdn/CMS/brand/GW/build/media-kits/2026/mms2026mediakitianl.pdf",
+   "publisher": "Gardner Business Media",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "success-4569",
+  "kind": "success",
+  "region": "overseas",
+  "title": "ネットの定番ネタで若手に届く",
+  "summary": "米国。ある金型会社が、若者向け人材の映像会社と組み、ネットで流行る定番の形式を使った動画で若い機械工に呼びかけた。会社のサイトにも同様の動画を並べている。",
+  "industries": [
+   "金型"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "articleIdea": "採用動画は流行の形式を借りる",
+  "source": {
+   "title": "video could this be the first real machine shop meme",
+   "url": "https://www.techspex.com/articles/video-could-this-be-the-first-real-machine-shop-meme",
+   "publisher": "Techspex",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4570",
+  "kind": "success",
+  "region": "overseas",
+  "title": "飾らない現場動画の方が信じられる",
+  "summary": "米国。制作会社WeCreateは、買い手は電話前にネットで工場を調べると説明。短い工場内の歩き撮りや加工の早回しを勧め、作り込まない映像の方が本物らしく伝わるとする（同社の見解）。",
+  "industries": [
+   "切削加工",
+   "金属加工"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "スマホで撮る工場1分ツアー",
+  "source": {
+   "title": "How to Find Customers for Machine Shops and Contract Manufacturers",
+   "url": "https://www.wecreate.com/insights/how-to-find-customers-for-machine-shops-contract-manufacturers",
+   "publisher": "WeCreate",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4571",
+  "kind": "success",
+  "region": "overseas",
+  "title": "新しい機械や加工中の部品を撮る",
+  "summary": "米国。入門書シリーズの記事は、工場のSNSにYouTubeを加え、新しく入れた旋盤の紹介や部品を削る様子を撮ることを勧める。設備導入は動画の題材になる。",
+  "industries": [
+   "切削加工"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "articleIdea": "新しい設備が入った日の記事",
+  "source": {
+   "title": "Finding (and Keeping) New Machine Shop Customers",
+   "url": "https://www.dummies.com/article/finding-keeping-new-machine-shop-customers-249236",
+   "publisher": "Dummies",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4572",
+  "kind": "success",
+  "region": "overseas",
+  "title": "毎週金曜の動画で7年、700万回再生",
+  "summary": "英国チェシャー。工具箱用の発泡材の中敷きを作る小さなメーカーは毎週金曜夜に無料の動画を上げ続け、7年で700万回超の再生を集め、成長の源としているとBdailyが報じた。",
+  "industries": [
+   "プラスチック加工品",
+   "ゴム"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "週1本を続ける動画の型",
+  "source": {
+   "title": "Small North West business leverages Youtube for massive growth",
+   "url": "https://www.bdaily.co.uk/articles/2022/08/24/small-north-west-business-leverages-youtube-for-massive-growth",
+   "publisher": "Bdaily",
+   "date": "2022-08"
+  }
+ },
+ {
+  "id": "success-4573",
+  "kind": "success",
+  "region": "overseas",
+  "title": "SNSは目標を問い合わせ数で決める",
+  "summary": "英国。The Engineerの協賛記事は、技術系企業のSNSは相手を決め、問い合わせ数など測れる目標を立てて事例を出す手順を勧め、LinkedIn・YouTube・Instagramを有望とした。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Does social media work for engineers and how can you make it work for you",
+   "url": "https://www.theengineer.co.uk/content/news/promoted-content-does-social-media-work-for-engineers-and-how-can-you-make-it-work-for-you",
+   "publisher": "The Engineer",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4574",
+  "kind": "success",
+  "region": "overseas",
+  "title": "自作動画を最初の実績紹介に",
+  "summary": "ドイツ。ドルトムント手工業会議所の相談員は、自分で撮った動画が問い合わせや受注の最初の実績紹介になりうると述べ、YouTubeを使う職人はまだ少ないとした。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Videoportale können bei Kundengewinnung helfen",
+   "url": "https://www.handwerksblatt.de/die-handwerkskammern-in-deutschland/hwk-dortmund/videoportale-konnen-bei-kundengewinnung-helfen",
+   "publisher": "Handwerksblatt",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2620",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "B2Bでも発信者と組む動きが増加",
+  "summary": "欧州。部品データ会社CADENASの解説は、発信者と組む宣伝はB2Bではまだ珍しいが増えつつあり、産業の宣伝で見落とされた機会だとする。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "influencer marketing for manufacturers",
+   "url": "https://www.3dfindit.com/en/corporate/engiclopedia/influencer-marketing-for-manufacturers",
+   "publisher": "3Dfindit (CADENAS)",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2621",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "営業と見本市頼みの中堅が転換期",
+  "summary": "ドイツ。W&Vは、外回り営業と見本市で顧客を築いてきた中堅メーカーにとって、その経路の重みが下がっていると論じ、製品や顧客の物語をデジタルで語るよう勧める。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "隠れた強みを物語で見せる",
+  "source": {
+   "title": "Mittelstand: Warum der Begriff Hidden Champion überholt ist",
+   "url": "https://www.wuv.de/starke-marken-2024/mittelstand-warum-der-begriff-hidden-champion-ueberholt-ist",
+   "publisher": "W&V",
+   "date": "2024"
+  }
+ },
+ {
+  "id": "success-4575",
+  "kind": "success",
+  "region": "overseas",
+  "title": "見習い募集の主な窓口をTikTokに",
+  "summary": "スイス。ある電気工事会社は2020年からTikTokを見習い募集の主な窓口にし、広告会社と13〜15歳向けの流行形式の短い動画を作った。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "articleIdea": "中学生に届く職場紹介",
+  "source": {
+   "title": "Jaisli-Xamax AG woos apprentices via TikTok",
+   "url": "https://www.organisator.ch/en/?p=11755",
+   "publisher": "Organisator",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4576",
+  "kind": "success",
+  "region": "overseas",
+  "title": "見習い自身がTikTokを運営",
+  "summary": "ドイツ。工作機械メーカーの公式ページによると、同社の見習いが毎週TikTokに投稿し、フォロワーは5万人超、200万回を超えた動画もある。2023年に雇用主ブランドの賞を受けた。",
+  "industries": [
+   "産業機械",
+   "切削加工"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "若手社員が撮る職場の1週間",
+  "source": {
+   "title": "Influencers at HERMLE",
+   "url": "https://hermle.de/en/company-career/career/training/tiktok-award",
+   "publisher": "HERMLE",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2622",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "大手は動画で応募を受け付け始めた",
+  "summary": "オーストリア。国鉄ÖBBは見習いの応募をTikTok動画で受け付ける試みを初めて行い、過去最多の650人の採用を目指したとRailtargetが報じた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Innovative Recruitment: ÖBB Launches Apprentice Search with TikTok Applications",
+   "url": "https://www.railtarget.eu/business/innovative-recruitment-bb-launches-apprentice-search-with-tiktok-applications-4519.html",
+   "publisher": "Railtarget",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2623",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "若者3割がTikTokで職業訓練を探す",
+  "summary": "ドイツ。Statistaの調査では若者の約3割が職業訓練先探しにTikTokを使う一方、そこで見習い募集を出す会社は4%未満だった。小さな会社が目立てる余地がある。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "見習い募集を短い動画で",
+  "source": {
+   "title": "Social media use for job and employee search in Germany",
+   "url": "https://statista.com/statistics/1537062/social-media-use-job-employee-search-germany",
+   "publisher": "Statista",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2285",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "B2Bの買い手の95%が動画を重視",
+  "summary": "米国。動画配信会社Brightcoveの2022年の調査では、B2Bの買い手の95%が購入を進めるうえで動画が大事な役割を持つと答えた（動画関連企業の調査）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Brightcove: B2B video and the sales cycle",
+   "url": "https://www.newscaststudio.com/2022/04/12/brightcove-b2b-video-sales-cycle",
+   "publisher": "NewscastStudio",
+   "date": "2022-04"
+  }
+ },
+ {
+  "id": "buyer-2286",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "大型設備の下調べは売り手のサイト",
+  "summary": "米国。IENとRH Blakeの報告では、大型設備の購入を調べる情報源の1位は売り手のWebサイトで、YouTube動画は上位5つより下だった。動画はサイトの補助役。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "Top 5 Places Manufacturers Go When Researching Big Equipment Purchases",
+   "url": "https://www.ien.com/video/video/22949406/top-5-places-manufacturers-go-when-researching-big-equipment-purchases",
+   "publisher": "IEN",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2287",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "技術者の半数超が週1時間以上動画",
+  "summary": "米国。GlobalSpecとTREW Marketingの2022年の調査で、技術者の96%が仕事の動画を見ており、半数以上は週1時間以上見ていた。データシートなど技術資料も好まれる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "2022 State of Marketing to Engineers",
+   "url": "https://pt.slideshare.net/CJHaight/2022-250984070",
+   "publisher": "GlobalSpec / TREW Marketing (SlideShare)",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "buyer-2288",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "技術者が一番頼るのは細かい技術情報",
+  "summary": "米国。GlobalSpecとTREW Marketingの2023年版では、技術者が判断で最も役立つとしたのはデータシートやCAD図など具体的な技術資料で、実演や事例など使い方の情報が次だった。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "動画の横に仕様と図面を置く",
+  "source": {
+   "title": "2023 State of Marketing to Engineers research report",
+   "url": "https://fr.slideshare.net/CJHaight/research-report-255240698",
+   "publisher": "GlobalSpec / TREW Marketing (SlideShare)",
+   "date": "2023"
+  }
+ },
+ {
+  "id": "buyer-2289",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "技術者は購入の半分以上をネットで",
+  "summary": "米国。TREW MarketingとGlobalSpecの2021年の発表によると、技術者は購入までの道のりの半分以上をデジタルの情報に頼っており、仕事で毎週動画を見る人も多い。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Engineers rely on digital content for more than 50% of the buyer's journey",
+   "url": "https://prnewswire.com/news-releases/engineers-rely-on-digital-content-for-more-than-50-of-the-buyers-journey-new-research-report-by-trew-marketing-and-globalspec-reveals-301204892.html",
+   "publisher": "PR Newswire (TREW Marketing)",
+   "date": "2021"
+  }
+ },
+ {
+  "id": "trend-2624",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "技術者調査がAIとSNSも追い始めた",
+  "summary": "米国。TREW Marketingは2024年版の技術者向け調査で、AIへの考え、仕事でのSNS、展示会、メルマガ、ポッドキャストと動画を扱った。技術者の情報源が広がっている。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "TREW Marketing Announces 2024 State of Marketing to Engineers Research",
+   "url": "https://prnewswire.com/news-releases/trew-marketing-announces-2024-state-of-marketing-to-engineers-research-at-industrial-marketing-summit-302051290.html",
+   "publisher": "PR Newswire (TREW Marketing)",
+   "date": "2024"
+  }
+ },
+ {
+  "id": "buyer-2290",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "欧州の技術者は売り手サイトとAIを併用",
+  "summary": "欧州。Elektorの紹介では、欧州の技術者が売り手のサイトをどう使うか、GitHubが判断材料として伸びていること、生成AIへの信頼が割れていることが話題になった。",
+  "industries": [
+   "電子部品",
+   "基板実装"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "The State of Marketing to Engineers (Webinar)",
+   "url": "https://www.elektormagazine.com/news/state-marketing-engineers-webinar",
+   "publisher": "Elektor",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2291",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "比べる仕入れ先は5社未満が7割",
+  "summary": "米国。Thomasの2019年の調査（買い手266人）では71%が5社未満しか比べずに決め、73%が会社のサイトをよく見ると答えた。候補に入るにはサイトが要。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "new thomas report reveals industrial buyer habits",
+   "url": "https://www.thomasnet.com/insights/new-thomas-report-reveals-industrial-buyer-habits/",
+   "publisher": "Thomas",
+   "date": "2019-01"
+  }
+ },
+ {
+  "id": "buyer-2292",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "買い手は360度の工場見学で下見",
+  "summary": "香港。調達サイトGlobal Sourcesは、買い手が出向かずに工場を確かめられる360度の工場見学を載せている（自社サービスの紹介）。工場の映像が下見の材料になる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "articleIdea": "出向かなくても分かる工場紹介",
+  "source": {
+   "title": "Inspect Verified Manufacturers Remotely: 360° Virtual Factory Tours",
+   "url": "https://www.globalsources.com/knowledge/virtual-factory-tours-on-globalsources-com/",
+   "publisher": "Global Sources",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2625",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "工場の確認を映像で行う流れ",
+  "summary": "海外（アジア調達）。品質相談会社のブログは、映像と書類共有での遠隔の工場確認が増えたとし、IIAの数字として監査の遠隔・併用が2021年に79%に達したと紹介（二次引用）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "remote factory audit",
+   "url": "https://www.qcadvisor.com/blog/remote-factory-audit/",
+   "publisher": "QC Advisor",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3007",
+  "kind": "question",
+  "region": "overseas",
+  "title": "遠隔の工場確認では何を見せる？",
+  "summary": "米国。受託製造会社の例では、高画質動画での施設見学、求められた書類の確認、製造記録の確認を組み合わせた。答えには見学動画・書類・記録の3点をそろえると書くとよい。",
+  "industries": [
+   "医療機器",
+   "化学・塗料・接着剤"
+  ],
+  "useFor": [
+   "question_example",
+   "article_idea"
+  ],
+  "articleIdea": "遠隔で工場を確かめたい方へ",
+  "source": {
+   "title": "Virtual facility audits now available",
+   "url": "https://www.aldevron.com/blog/virtual-facility-audits-now-available",
+   "publisher": "Aldevron",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4577",
+  "kind": "success",
+  "region": "overseas",
+  "title": "客先監査を映像で受ける仕組み",
+  "summary": "米国。基板実装の受託会社SigmaTronの工場が、客先の監査を遠隔で受けられる仕組みを作ったとI-Connect007が報じた。来社できない買い手にも工場を見せられる。",
+  "industries": [
+   "基板実装",
+   "電子部品"
+  ],
+  "useFor": [
+   "article_idea"
+  ],
+  "source": {
+   "title": "SigmaTron Elk Grove Village develops virtual customer audit",
+   "url": "https://iconnect007.com/article/125770/sigmatrons-elk-grove-village-develops-virtual-customer-audit/125773/smt",
+   "publisher": "I-Connect007",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2083",
+  "kind": "term",
+  "region": "overseas",
+  "title": "バーチャル評価とは",
+  "summary": "英国。Sedexの遠隔評価は、事前準備のあと動画での工場見学と、書類・管理の仕組みの確認を行う。取引先の点検を出向かずに行うやり方。",
+  "industries": [
+   "繊維",
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Sedex launches COVID-19 virtual assessment tool",
+   "url": "https://www.ecotextile.com/2020100226761/materials-production-news/sedex-launches-covid-19-virtual-assessment-tool.html",
+   "publisher": "Ecotextile News",
+   "date": "2020-10"
+  }
+ },
+ {
+  "id": "question-3008",
+  "kind": "question",
+  "region": "overseas",
+  "title": "遠隔監査だけで取引は決まる？",
+  "summary": "米国。NSFの医薬品の遠隔監査は施設の映像見学を含むが、最後は現地の確認で仕上げる流れ。答えでは、映像は最初のふるい分けで、決定前に来社を案内すると書くとよい。",
+  "industries": [
+   "医療機器",
+   "化学・塗料・接着剤"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "Pharmaceutical Remote Audit Process",
+   "url": "https://www.nsf.org/newsroom/pharmaceutical-remote-audit-process",
+   "publisher": "NSF",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4578",
+  "kind": "success",
+  "region": "overseas",
+  "title": "ショートは長い実演への予告編",
+  "summary": "海外。マーケ会社Kolectは、産業機械の会社にとってYouTubeショートは実演の代わりではなく、もっと見たいと思わせる予告編として使うとよいと説く（同社の見解）。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "ショートから詳しい記事へ誘う",
+  "source": {
+   "title": "YouTube Shorts for Complex Products",
+   "url": "https://www.kolect.ai/blog/234",
+   "publisher": "Kolect",
+   "date": null
+  }
+ },
+ {
+  "id": "trend-2626",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "ショートは毎日500億回以上見られる",
+  "summary": "海外。Oktopostの2025年7月の記事は、YouTubeショートは1日500億回超見られ、長い動画への入口になると紹介。同じ動画を使い回さず媒体ごとに作り分けるよう勧める。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "How short-form video is changing B2B social media in 2025",
+   "url": "https://www.oktopost.com/blog/short-form-video-b2b-marketing-2025/",
+   "publisher": "Oktopost",
+   "date": "2025-07"
+  }
+ },
+ {
+  "id": "trend-2627",
+  "kind": "trend",
+  "official": false,
+  "region": "overseas",
+  "title": "短い動画はB2Bでも必須に",
+  "summary": "海外。Informa TechTargetは2025年、短い動画がB2Bで「あれば良い」から「必須」に変わったとし、長さはおおむね90秒未満とした。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "4 short form video trends for B2B marketing in 2025",
+   "url": "https://www.informatechtarget.com/blog/4-short-form-video-trends-for-b2b-marketing-in-2025/",
+   "publisher": "Informa TechTarget",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "question-3009",
+  "kind": "question",
+  "region": "overseas",
+  "title": "B2Bの動画は何秒がいい？",
+  "summary": "海外。動画制作会社90 Secondsは、B2Bの動画は60秒未満にし、価値や気づきに絞るよう勧める。答えには「1本1テーマ・1分以内」と目安を書くとよい（制作会社の見解）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "B2B video marketing trends in 2025",
+   "url": "https://90seconds.com/blog/b2b-video-marketing-trends-in-2025-best-practices-to-stay-ahead/",
+   "publisher": "90 Seconds",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "success-4579",
+  "kind": "success",
+  "region": "overseas",
+  "title": "1本の切り抜きを発信と営業に両用",
+  "summary": "海外。Contentlyは、編集した1本の短い動画を、公開の発信にも営業資料にも使う例を紹介。撮った素材を何度も使えば手間が減る。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "The B2B brand's guide to short-form video in 2025",
+   "url": "https://contently.com/2025/10/08/the-b2b-brands-guide-to-short-form-video-in-2025/",
+   "publisher": "Contently",
+   "date": "2025-10"
+  }
+ },
+ {
+  "id": "pain-2019",
+  "kind": "pain",
+  "region": "overseas",
+  "title": "「8割放置」の数字は根拠が弱い",
+  "summary": "米国。展示会の名刺の8割は連絡されないという定番の数字について、PFFCの記事は確かな裏付けがないと指摘。実際に調べると約半数には連絡していたが、営業と販促で「フォロー」の意味がずれていた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Why Do Salespeople Only Follow Up On 20% Of Trade Show Leads?",
+   "url": "https://pffc-online.com/blog/millman/11212-why-do-salespeople-only-follow-up-on-20-of-the-trade-show-leads",
+   "publisher": "PFFC",
+   "date": "2013"
+  }
+ },
+ {
+  "id": "success-4580",
+  "kind": "success",
+  "region": "overseas",
+  "title": "最初の連絡は会期後24〜48時間",
+  "summary": "海外。メール配信会社Flodeskは、相手の記憶が新しいうちに展示会後24〜48時間で最初のメールを送り、関心や業種、検討段階で分けて送るよう勧める。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "trade show follow up email sequence",
+   "url": "https://flodesk.com/tips/trade-show-follow-up-email-sequence",
+   "publisher": "Flodesk",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4581",
+  "kind": "success",
+  "region": "overseas",
+  "title": "メーカーへのフォローは短く要点だけ",
+  "summary": "英国。Make It Britishは、作り手は忙しく多くのメールを受けるので、誰か・どこで会ったか・何が欲しいかを短く書くよう勧める。遅れると他の来場者に埋もれる。",
+  "industries": [
+   "繊維",
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "How to follow-up after a trade show",
+   "url": "https://makeitbritish.co.uk/blog/how-to-follow-up-after-a-trade-show/",
+   "publisher": "Make It British",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4582",
+  "kind": "success",
+  "region": "overseas",
+  "title": "フォローは週末と深夜を避ける",
+  "summary": "海外。オンライン展示会のvFairsは、展示会後の見込み客へのメールを週末や深夜に送らないよう勧める。送る曜日と時間も返事の数を左右する。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Tips for following up with sales prospects after a virtual exhibition",
+   "url": "https://vfairs.com/?p=8208",
+   "publisher": "vFairs",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4583",
+  "kind": "success",
+  "region": "overseas",
+  "title": "展示会後のメールは3通で組む",
+  "summary": "米国。住宅建材の展示会は、数日後にブース写真付きのお礼、1週間後に役立つ情報、2週間後にサイトや実演への案内という3通のメールを勧め、会話の中身に触れるよう説く。",
+  "industries": [
+   "建材・金物",
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "展示会後に送る3通の中身",
+  "source": {
+   "title": "9 Effective Follow-up Strategies for Trade Show Leads",
+   "url": "https://blog.buildersshow.com/2023/06/9-effective-follow-up-strategies-for-trade-show-leads/",
+   "publisher": "NAHB International Builders' Show",
+   "date": "2023-06"
+  }
+ },
+ {
+  "id": "success-4584",
+  "kind": "success",
+  "region": "overseas",
+  "title": "展示会後はすぐ売り込まない",
+  "summary": "米国。工作機械の団体AMTは、価格まで話した相手でなければ会期後に強く売り込むと逆効果とし、ブースで交わした会話に触れて「会った人」からの連絡と分かるメールを勧める。",
+  "industries": [
+   "産業機械",
+   "切削加工"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "The Show Is Done. Now Comes the Follow-Up",
+   "url": "https://www.amtonline.org/article/the-show-is-done-now-comes-the-follow-up",
+   "publisher": "AMT",
+   "date": "2022"
+  }
+ },
+ {
+  "id": "success-4585",
+  "kind": "success",
+  "region": "overseas",
+  "title": "会話ごとに一言メモを残す",
+  "summary": "米国。AMTはIMTSの出展者に、来場者と話したらすぐ相手や会話を思い出せるメモを取り、会期の熱があるうちに早く連絡するよう勧める。メモが後の記事やメールの材料になる。",
+  "industries": [
+   "産業機械",
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Stronger IMTS Results in 4 Simple Steps",
+   "url": "https://www.amtonline.org/article/stronger-imts-results-in-4-simple-steps",
+   "publisher": "AMT",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4586",
+  "kind": "success",
+  "region": "overseas",
+  "title": "小さなブースは会期前の発信で勝つ",
+  "summary": "米国。AMTは3m四方の小さなブースでは会期前の告知が最大の差になるとし、来場者が既に自社を知っていれば後のフォローも楽になると説く。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "article_idea",
+   "writer_hint"
+  ],
+  "articleIdea": "出展前に書くお知らせ記事",
+  "source": {
+   "title": "Size Doesn't Matter: How Smaller Exhibitors Can Maximize ROI at IMTS 2026",
+   "url": "https://amtonline.org/article/size-doesnt-matter-how-smaller-exhibitors-can-maximize-roi-at-imts-2026",
+   "publisher": "AMT",
+   "date": "2026"
+  }
+ },
+ {
+  "id": "success-4587",
+  "kind": "success",
+  "region": "overseas",
+  "title": "フォローは会期中から始める",
+  "summary": "米国。FABTECHの担当者は、上手な出展者は会期中からフォローを始め、資料請求への返事がブース訪問の数日内に届くようにしているとThe Fabricatorで述べた。",
+  "industries": [
+   "板金",
+   "溶接"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Successful tradeshow tips for attendees and exhibitors",
+   "url": "https://www.thefabricator.com/thefabricator/article/shopmanagement/successful-tradeshow-tips-for-attendees-and-exhibitors",
+   "publisher": "The Fabricator",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4588",
+  "kind": "success",
+  "region": "overseas",
+  "title": "名刺に展示会名の印をつけて追う",
+  "summary": "米国。自動化の団体A3の記事は、48時間以内の連絡、関心ごとの出し分けに加え、名刺に展示会名の印をつけて商談の進み方を追うよう勧める。数か月後の受注も展示会の成果と分かる。",
+  "industries": [
+   "装置",
+   "産業機械"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Amplify trade show ROI for manufacturers with data-driven insights",
+   "url": "https://www.automate.org/news/amplify-trade-show-roi-for-manufacturers-with-data-driven-insights/aph",
+   "publisher": "Automate (A3)",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2020",
+  "kind": "pain",
+  "region": "overseas",
+  "title": "2回連絡したあと追わなくなる",
+  "summary": "米国。産業向け名簿会社の記事は、1〜2回連絡したあと営業のフォローが途切れがちだと指摘する（同社は外部委託を勧める立場）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Maximizing Value from Industrial Trade Show Leads",
+   "url": "https://www.industryselect.com/blog/how-to-maximize-industrial-trade-show-leads",
+   "publisher": "IndustrySelect",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4589",
+  "kind": "success",
+  "region": "overseas",
+  "title": "会期前に面談を予約しておく",
+  "summary": "英国。Lead Forensicsは、ブースでの飛び込みの会話より事前に予約した面談の方が商談につながりやすいと説く（数字は示していない）。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "How to Maximize Lead Generation at Manufacturing Trade Shows",
+   "url": "https://www.leadforensics.com/?p=12088",
+   "publisher": "Lead Forensics",
+   "date": null
+  }
+ },
+ {
+  "id": "pain-2021",
+  "kind": "pain",
+  "region": "overseas",
+  "title": "全ての名刺を追うのは6社に1社",
+  "summary": "米国。販促品会社4imprintの2019年の調査（300超の団体）では、8割超が2週間以内にフォローする一方、展示会の名刺すべてを追う団体は6社に1社だった。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "4imprint trade show survey (press release)",
+   "url": "https://info.4imprint.com/?p=44490",
+   "publisher": "4imprint",
+   "date": "2019"
+  }
+ },
+ {
+  "id": "pain-2022",
+  "kind": "pain",
+  "region": "overseas",
+  "title": "展示会の効果測定に悩む出展者",
+  "summary": "英国。展示ブース用品のDiscount Displaysの2025年の調査（100人超）では、効果の測り方や名刺の扱いが課題に挙がり、会期後のフォローの仕組みが答えとされた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "The Future of Trade Shows 2025",
+   "url": "https://www.discountdisplays.co.uk/our-blog/?p=4608",
+   "publisher": "Discount Displays",
+   "date": "2025"
+  }
+ },
+ {
+  "id": "success-4590",
+  "kind": "success",
+  "region": "overseas",
+  "title": "熱い名刺から先に連絡する",
+  "summary": "英国。海外見本市の活用記事は、集めた名刺を見込みの高さで分け、一番熱い相手にすぐ連絡するよう勧める。全員に同じ連絡をするより成果が出やすい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "making the most of an international trade fair",
+   "url": "https://www.inkl.com/news/making-the-most-of-an-international-trade-fair",
+   "publisher": "inkl",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4591",
+  "kind": "success",
+  "region": "overseas",
+  "title": "フォローの段取りは出発前に作る",
+  "summary": "英国。小規模事業者向けのProwessは、見込み客が冷めないうちに動けるよう、フォローの計画は出展に出かける前に作るよう勧め、連絡先の扱いは英国の個人情報の法に沿うよう注意する。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Exhibition tips",
+   "url": "https://prowess.org.uk/exhibition-tips",
+   "publisher": "Prowess",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4592",
+  "kind": "success",
+  "region": "overseas",
+  "title": "展示会から来た仕事を全部記録",
+  "summary": "英国。職人向けサイトCheckatradeは、展示会をきっかけに得た新しい仕事をすべて記録するよう勧める。次に出るかどうかを数字で決められる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Why are trade shows important for tradespeople?",
+   "url": "https://www.checkatrade.com/blog/trade/grow-business/exhibiting-at-a-trade-show",
+   "publisher": "Checkatrade",
+   "date": null
+  }
+ },
+ {
+  "id": "success-4593",
+  "kind": "success",
+  "region": "overseas",
+  "title": "見本市の成果はフォローで決まる",
+  "summary": "ドイツ。シュレスヴィヒ＝ホルシュタイン商工会議所は、見本市の成果を生むのは一貫したフォローだけだと説く。会期の準備と同じ重さで会期後の段取りを考える。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Messeerfolg",
+   "url": "https://www.ihk.de/schleswig-holstein/ihk-magazin/messen/messeerfolg-3586308",
+   "publisher": "IHK Schleswig-Holstein",
+   "date": null
+  }
+ },
+ {
+  "id": "term-2084",
+  "kind": "term",
+  "region": "overseas",
+  "title": "見本市の効果を測る無料の道具",
+  "summary": "ドイツ。見本市団体AUMAは、出展の計画・計算・評価ができる無料の道具（MesseNutzenCheck）を出しており、見本市後の効果確認はまだ当たり前になっていないとされる。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "Hessische Messeförderung: Marketing",
+   "url": "https://www.frankfurt-main.ihk.de/international/messen-und-ausstellungen/hessische-messefoerderung/marketing-5271686",
+   "publisher": "IHK Frankfurt am Main",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2293",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "見本市の来場者は1日13件の商談",
+  "summary": "ドイツ。AUMAの2024年の調査（9つの国際見本市で2912人）では、来場者は1日平均13.1件の商談相手と会い、海外客は17.8件だった。中小企業にとって国際性が特に大事とされた。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "question_example"
+  ],
+  "source": {
+   "title": "AUMA Studie: Mehrwert von Messebesuchen",
+   "url": "https://www.auma.de/fileadmin/publikationen/auma-studie-mehrwert-von-messebesuchen.pdf",
+   "publisher": "AUMA",
+   "date": "2024"
+  }
+ },
+ {
+  "id": "buyer-2294",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "来場者は専門家と話したい",
+  "summary": "米国。CEIRの「来場者が求めるもの」報告では、新しい技術を見ること、専門家と話す機会、業界の知見を得ることの重要度が最も高かった。ブースには技術の分かる人を立たせたい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint",
+   "article_idea"
+  ],
+  "articleIdea": "ブースで技術者が答える質問集",
+  "source": {
+   "title": "What do trade show attendees really want?",
+   "url": "https://www.meetingstoday.com/articles/128284/what-do-trade-show-attendees-really-want",
+   "publisher": "Meetings Today",
+   "date": null
+  }
+ },
+ {
+  "id": "buyer-2295",
+  "kind": "buyer",
+  "region": "overseas",
+  "title": "購買の情報集めは対面が好まれる",
+  "summary": "米国。CEIRの2018年の資料は、仕事の情報を得て購買を決めるには対面のやりとりが好まれるとした。ただし主催者21団体という小さな調査。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "writer_hint"
+  ],
+  "source": {
+   "title": "CEIR Releases Second and Third Fact Sheet in Attendee ROI Playbook Series",
+   "url": "https://www.bizbash.com/corporate-events/ceir-releases-second-and-third-fact-sheet-in-attendee-roi-playbook-series",
+   "publisher": "BizBash",
+   "date": "2018"
+  }
+ },
+ {
+  "id": "question-3010",
+  "kind": "question",
+  "region": "overseas",
+  "title": "展示会後のメールに何を書く？",
+  "summary": "海外。調達サイトGlobal Sourcesは展示会後のメールの例文と書き方を解説している。答えには、会った場所・話した内容・次にできることの3つを短く入れると書くとよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "shiori_tip"
+  ],
+  "source": {
+   "title": "Trade Show Follow-Up Email: Templates & Tips for Success",
+   "url": "https://www.globalsources.com/knowledge/follow-up-email-after-trade-show/",
+   "publisher": "Global Sources",
+   "date": null
+  }
+ },
+ {
+  "id": "question-3011",
+  "kind": "question",
+  "region": "overseas",
+  "title": "YouTubeは何を撮ればいい？",
+  "summary": "米国。楽器業界の展示会NAMMの講座は、YouTubeでは狙う分野を絞り、それに合う内容を出すよう勧めた。答えには「自社の得意な加工1つに絞る」と書くとよい。",
+  "industries": [
+   "all"
+  ],
+  "useFor": [
+   "question_example",
+   "writer_hint"
+  ],
+  "source": {
+   "title": "YouTube Strategies to Grow Your Customer and Fan Base",
+   "url": "https://Namm.org/thenammshow/2024/session/youtube-strategies-grow-your-customer-and-fan-base-double-session",
+   "publisher": "NAMM",
+   "date": "2024"
+  }
+ },
+ {
+  "id": "question-3012",
+  "kind": "question",
+  "region": "overseas",
+  "title": "展示会で何を聞けば加工先が分かる？",
+  "summary": "米国。精密切削部品の団体PMPAは、来場者として展示会を活かす手引きを出している。答えには、材質・数量・公差など自社の条件を持って行き、その場で聞くと書くとよい。",
+  "industries": [
+   "切削加工",
+   "機械部品"
+  ],
+  "useFor": [
+   "question_example"
+  ],
+  "source": {
+   "title": "Making the Most of a Trade Show Visit",
+   "url": "https://www.pmpa.org/wp-content/uploads/2020/08/Making-the-Most-of-a-Trade-Show-Visit-1.pdf",
+   "publisher": "PMPA",
+   "date": "2018"
+  }
  }
 ]
