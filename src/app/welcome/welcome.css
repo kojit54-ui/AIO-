@@ -2242,3 +2242,24 @@
  .lp .c7-say .c7-navi{order:1;margin:6px 0 0 6px}
  .lp .c7-say .navi-ring{width:104px}
 }
+/* 2026-12-29 田村さん「大きさにメリハリを」→ 主役の挿絵を大きく、しおり（案内役）は小さく脇に、値段は数字だけ大きく */
+@media (min-width:641px){
+ .lp .c7-team{width:min(620px,56%)!important}
+ .lp .c7-say .navi-ring{width:84px}
+ .lp .navi-tag{font-size:11px;padding:3px 10px}.lp .navi-tag b{font-size:13px}
+ .lp .c7-say .c7-cloud.l{padding:10px 14px}
+ .lp .c7-say .c7-cloud.l small{font-size:12px}
+ .lp .c7-say .c7-cloud.l b{font-size:19px}
+ .lp .c7-say .c7-cloud.l::after{left:34px!important}
+ .lp .c7-cloud.r{padding:14px 22px!important}
+ .lp .c7-cloud.r small{font-size:13px}
+ .lp .c7-cloud.r b{font-size:56px!important;line-height:1}
+ .lp .c6-lead{font-size:18px!important}
+}
+@media (max-width:640px){
+ .lp .c7-team{width:80%!important}
+ .lp .c7-say .navi-ring,.lp .c7-navi .navi-ring{width:56px}
+ .lp .c7-say .c7-cloud.l b{font-size:16px}
+ .lp .c7-say .c7-cloud.l small{font-size:11px}
+ .lp .c7-cloud.r b{font-size:28px!important}
+}
