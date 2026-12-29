@@ -2225,3 +2225,20 @@
 .lp .navi-ring::before{height:auto!important;aspect-ratio:1/1;top:auto;bottom:0}
 .lp .navi-ring img,.lp .fin-say .navi-ring img{transform:none}
 @media (max-width:640px){.lp .c7-say .c7-cloud.l br{display:none}}
+/* 2026-12-29 田村さん「元々いた左の女性（事務の人）を戻して良い」→ 挿絵は3人に。しおりは挿絵の外の左上から話す */
+.lp .c7-team{width:min(500px,46%)!important}
+@media (min-width:641px){
+ .lp .c7-say{top:0;left:0}
+ .lp .c7-cloud.r{top:0!important}
+}
+@media (max-width:640px){.lp .c7-team{width:64%!important}}
+@media (min-width:641px){
+ .lp .c7-team{width:min(480px,44%)!important}
+ .lp .c7-say{flex-direction:column;align-items:flex-start;gap:6px;top:0}
+ .lp .c7-say .c7-cloud.l{order:0;padding:14px 18px}
+ .lp .c7-say .c7-cloud.l b{font-size:24px}
+ .lp .c7-say .c7-cloud.l small{font-size:14px}
+ .lp .c7-say .c7-cloud.l::after{left:44px!important;top:auto!important;bottom:-11px!important;margin-top:0!important;border:0!important;border-right:2px solid var(--deep)!important;border-bottom:2px solid var(--deep)!important}
+ .lp .c7-say .c7-navi{order:1;margin:6px 0 0 6px}
+ .lp .c7-say .navi-ring{width:104px}
+}
