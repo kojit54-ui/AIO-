@@ -309,19 +309,22 @@ function Hero({
         </div>
         {/* 2026-12-28 田村さん「このくらいのインパクトあってよい」（参考 clear.sankakusha.or.jp）→ 大きな絵と雲の吹き出しで、何が・いくらかを一目で */}
         <div className="c7-stage">
-          <p className="c7-cloud l">
-            <small>話すだけで</small>
-            <b>
-              技術記事の
-              <br />
-              下書きに
-            </b>
-          </p>
+          <div className="c7-say">
+            <p className="c7-cloud l">
+              <small>聞き役は、わたしです。</small>
+              <b>
+                答えるだけで
+                <br />
+                大丈夫
+              </b>
+            </p>
+            <Navi className="c7-navi" />
+          </div>
           <Image
             className="c7-team"
-            src="/welcome/hero-team-5.webp"
-            alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、案内役のしおりと職人が見守っている挿絵"
-            width={1188}
+            src="/welcome/hero-team-6.webp"
+            alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、となりで職人が見守っている挿絵"
+            width={871}
             height={626}
             priority
           />
@@ -1454,13 +1457,7 @@ function CheckTool() {
       <div className="out" aria-live="polite">
         {!result ? (
           <div className="ph">
-            <Image
-              src="/guide/shiori-point.webp"
-              alt=""
-              width={140}
-              height={140}
-              style={{ width: 72, height: "auto" }}
-            />
+            <Navi className="sm" />
             <span>
               {busy
                 ? "しおりが、ホームページを見ています…"
@@ -1668,6 +1665,25 @@ function faqJsonLd() {
 
 /* ---------------- A：まずは1問 ---------------- */
 
+/** 案内役のしおり。場面の人物（平塗りの挿絵）と横に並べず、丸い枠と名札で「案内する人」と分かる形で出す（2026-12-29 田村さん） */
+function Navi({ className = "" }: { className?: string }) {
+  return (
+    <span className={`navi ${className}`}>
+      <span className="navi-ring">
+        <Image
+          src="/welcome/navi-shiori.webp"
+          alt="AIの案内役のしおり"
+          width={209}
+          height={262}
+        />
+      </span>
+      <span className="navi-tag">
+        AIの案内役<b>しおり</b>
+      </span>
+    </span>
+  );
+}
+
 function FinalCall({ onCheck }: { onCheck: () => void }) {
   return (
     <>
@@ -1676,12 +1692,7 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
           <div>
             <Eyebrow n="06" text="まずは1問" />
             <div className="fin-say">
-              <Image
-                src="/guide/shiori-cheer.webp"
-                alt="案内役のしおり"
-                width={239}
-                height={400}
-              />
+              <Navi />
               <p className="say maru">
                 うまく話せなくても大丈夫。最近の工夫を、ひとつだけ。
               </p>
