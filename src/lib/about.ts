@@ -15,7 +15,9 @@ export const COMPANY = {
   address: "東京都中央区日本橋浜町2-61-11 飯森ビル6F",
   telephone: "03-4570-5405",
   email: CONTACT_EMAIL,
-  founded: "2010年11月",
+  // 設立は2011年11月（2026-12-30 田村さん「2011/11です」）。foundingDate と画面の表記をここだけで持つ
+  founded: "2011年11月",
+  foundingDate: "2011-11",
   business: "ブランド事業、デジタルマーケティング事業（中小企業のホームページ制作・ウェブマーケティングの支援）",
   url: "https://co-tam.co.jp/",
 } as const;
@@ -48,7 +50,7 @@ export function organizationJsonLd() {
     url: COMPANY.url,
     telephone: COMPANY.telephone,
     email: COMPANY.email,
-    foundingDate: "2010-11",
+    foundingDate: COMPANY.foundingDate,
     address: { "@type": "PostalAddress", postalCode: COMPANY.postalCode, addressRegion: "東京都", addressLocality: "中央区", streetAddress: "日本橋浜町2-61-11 飯森ビル6F", addressCountry: "JP" },
   };
 }

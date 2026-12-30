@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import { describe, expect, it, vi } from "vitest";
-import { COMPANY, EDITORIAL_POLICY, PRICE_JPY, PRICE_LABEL, SALES_STATUS, SALES_STATUS_CLOSED, serviceJsonLd } from "@/lib/about";
+import { COMPANY, EDITORIAL_POLICY, PRICE_JPY, PRICE_LABEL, SALES_STATUS, SALES_STATUS_CLOSED, organizationJsonLd, serviceJsonLd } from "@/lib/about";
 import { FAQ } from "@/lib/faq";
 import { TOKUSHOHO } from "@/lib/legal";
 import sitemap from "@/app/sitemap";
@@ -12,6 +12,14 @@ describe("運営会社と編集方針・構造化データ", () => {
     expect(tokushoho).toContain(COMPANY.address.replace(/\s/g, ""));
     expect(tokushoho).toContain(COMPANY.telephone);
     expect(tokushoho).toContain(COMPANY.representative.replace(/\s/g, ""));
+  });
+
+  it("設立は2011年11月。画面の表・本文・検索エンジン用の情報で食い違わない（2026-12-30 田村さん）", () => {
+    expect(COMPANY.founded).toBe("2011年11月");
+    expect(organizationJsonLd().foundingDate).toBe("2011-11");
+    const page = fs.readFileSync("src/app/about/page.tsx", "utf8");
+    expect(page).not.toMatch(/2010年/);
+    expect(page).toContain("{COMPANY.founded}に設立し");
   });
 
   it("料金と受付の状態は、画面・よくある質問・表記と食い違わない", () => {

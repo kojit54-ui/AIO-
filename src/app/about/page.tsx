@@ -259,7 +259,7 @@ export default function AboutPage() {
             <h2 id="company" className="text-sm font-bold tracking-wider text-indigo">運営会社</h2>
             <p className="mt-3 text-2xl font-black leading-snug sm:text-3xl">日本橋で、<span className="inline-block">中小企業の話を</span><span className="inline-block">聞いてきました。</span></p>
             <p className="mt-4 text-sm leading-relaxed">
-              2010年に設立し、2011年から中小企業への聞き取りを重ねてきた{COMPANY.name}が、{SERVICE_NAME}と、AIOの読みものを運営し、文責を持っています。料金は{PRICE_LABEL}です。{SALES_STATUS}
+              {COMPANY.founded}に設立し、中小企業への聞き取りを重ねてきた{COMPANY.name}が、{SERVICE_NAME}と、AIOの読みものを運営し、文責を持っています。料金は{PRICE_LABEL}です。{SALES_STATUS}
             </p>
           </div>
           <div>
