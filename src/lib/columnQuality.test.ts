@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { COLUMNS } from "./column";
-import { QUALITY_GATE_FROM, TOO_SIMILAR, claimNumbers, linkState, numberHasBasis, similarColumns, similarity, tooSimilar } from "./columnQuality";
+import { QUALITY_GATE_FROM, TOO_SIMILAR, claimNumbers, egovLawApiUrl, kanjiNumbersToDigits, linkState, numberHasBasis, similarColumns, similarity, tooSimilar } from "./columnQuality";
 
 // 読みものの質の関門（docs/COLUMN_BACKLOG.md「公開前の関門」）。2026-12-29 田村さん「クオリティアップに尽力、Google検索から弾かれないように」
 describe("読みものの公開前の関門（機械で見るところ）", () => {
@@ -16,6 +16,15 @@ describe("読みものの公開前の関門（機械で見るところ）", () =
     expect(numberHasBasis("約30%", "回答者の30％が")).toBe(true);
     expect(numberHasBasis("約30%", "回答者の300人が")).toBe(false);
     expect(numberHasBasis("3〜5日", "3日から5日")).toBe(true);
+  });
+
+  it("e-Gov の条文ページは法令APIから読み、条文の漢数字を算用数字にして突き合わせる", () => {
+    expect(egovLawApiUrl("https://laws.e-gov.go.jp/law/331AC0000000120")).toBe("https://laws.e-gov.go.jp/api/1/lawdata/331AC0000000120");
+    expect(egovLawApiUrl("https://www.jftc.go.jp/")).toBeNull();
+    expect(kanjiNumbersToDigits("起算して、六十日の期間内")).toBe("起算して、60日の期間内");
+    expect(kanjiNumbersToDigits("百二十日と十日と三千五百")).toBe("120日と10日と3500");
+    expect(kanjiNumbersToDigits("一方的に、一部を、三日")).toBe("一方的に、一部を、3日");
+    expect(numberHasBasis("60日", kanjiNumbersToDigits("六十日の期間内"))).toBe(true);
   });
 
   it("404・つながらないは切れたリンク。ロボットを断る所の403は要確認", () => {
