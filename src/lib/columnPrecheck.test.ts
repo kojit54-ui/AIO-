@@ -13,7 +13,7 @@
 import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 import { COLUMNS, type Column } from "./column";
-import { claimNumbers, columnText, htmlToText, linkState, numberHasBasis, similarColumns, tooSimilar, type LinkState } from "./columnQuality";
+import { claimNumbers, columnText, egovLawApiUrl, htmlToText, kanjiNumbersToDigits, linkState, numberHasBasis, similarColumns, tooSimilar, type LinkState } from "./columnQuality";
 
 const slug = process.env.COLUMN_PRECHECK ?? "";
 // 古い記事の直し（COLUMN_PRECHECK_MODE=fix）では「既存の記事と同じ問い」で止めず、報告に回す（まとめる・消すは田村さんに聞く）
@@ -30,6 +30,12 @@ async function fetchPage(url: string): Promise<{ status: number | null; text: st
     });
     const type = r.headers.get("content-type") ?? "";
     const body = type.includes("pdf") ? "" : await r.text();
+    // e-Gov の条文ページは本文が後から出るので、同じ法令を法令APIから読む（漢数字は算用数字に）
+    const api = r.ok ? egovLawApiUrl(url) : null;
+    if (api) {
+      const law = await fetch(api, { signal: AbortSignal.timeout(25_000) });
+      if (law.ok) return { status: r.status, text: kanjiNumbersToDigits(htmlToText(await law.text())) };
+    }
     return { status: r.status, text: htmlToText(body) };
   } catch {
     return { status: null, text: "" };

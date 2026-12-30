@@ -137,3 +137,33 @@ export function linkState(url: string, status: number | null): LinkState {
   if ((status === 401 || status === 403 || status === 429) && BOT_BLOCKING_HOSTS.includes(host)) return "blocked";
   return "broken";
 }
+
+/**
+ * e-Gov法令検索の条文ページ（laws.e-gov.go.jp/law/<法令ID>）は画面をあとから組み立てるので、本文が取れない。
+ * 関門では同じ法令を e-Gov の法令API（本文入りのXML）から読む。ほかのアドレスは null
+ */
+export function egovLawApiUrl(url: string): string | null {
+  const m = url.match(/^https:\/\/laws\.e-gov\.go\.jp\/law\/([0-9A-Za-z_]+)/);
+  return m ? `https://laws.e-gov.go.jp/api/1/lawdata/${m[1]}` : null;
+}
+
+const KANJI_DIGIT: Record<string, number> = { 〇: 0, 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9 };
+const KANJI_UNIT: Record<string, number> = { 十: 10, 百: 100, 千: 1000 };
+
+/** 条文の漢数字（「六十日」「百二十日」）を算用数字にする。条文の数字を記事の数字と突き合わせるため */
+export function kanjiNumbersToDigits(text: string): string {
+  return text.replace(/[〇一二三四五六七八九十百千]+/g, (s, at: number, all: string) => {
+    // 「一方的」「一部」のような言葉は変えない。十・百・千を含むか、日・円などの単位が続くときだけ数字にする
+    if (!/[十百千]/.test(s) && (s.length > 1 || !/^(日|円|年|月|箇月|週|人|回|割|分)/.test(all.slice(at + s.length)))) return s;
+    let total = 0;
+    let digit = 0;
+    for (const ch of s) {
+      if (ch in KANJI_DIGIT) digit = KANJI_DIGIT[ch];
+      else {
+        total += (digit || 1) * KANJI_UNIT[ch];
+        digit = 0;
+      }
+    }
+    return String(total + digit);
+  });
+}
