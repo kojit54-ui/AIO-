@@ -1190,7 +1190,7 @@ function Offer({
                   </div>
                 )}
                 <p className="w-flow">
-                  カードを登録 → 7日間無料 →
+                  カードを登録 → 7日間無料（<strong className="ky">7日目までの解約は0円</strong>）→
                   8日目から月額。解約はマイページからいつでも。
                 </p>
                 <Link href={SIGNUP_HREF} className="pb main lg w-apply">
@@ -1231,7 +1231,7 @@ function Offer({
               </b>
               <span>
                 <b>無料期間：</b>
-                初めての方は、申込日を含め7日間無料（カード登録が必要）。7日目までの解約は0円
+                初めての方は、申込日を含め7日間無料（カード登録が必要）。<strong className="ky">7日目までの解約は0円</strong>
               </span>
               <span>
                 <b>課金と更新：</b>
@@ -1243,7 +1243,7 @@ function Offer({
               </span>
               <span>
                 <b>解約：</b>
-                マイページからいつでも。更新日の前までに解約すれば次の請求はなく、期間の終わりまで使えます
+                <strong className="ky">マイページからいつでも。</strong>更新日の前までに解約すれば次の請求はなく、期間の終わりまで使えます
                 <span className="nw">（日割りの返金はありません）</span>
               </span>
             </div>
