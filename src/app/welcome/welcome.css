@@ -2326,12 +2326,6 @@
 /* 2026-12-31 採点4回目：選んだタブは紺（押せる所の明るい青と分ける）／スマホのバナーの矢印を社長と重ねない */
 .lp .tab[aria-selected="true"]{background:var(--deep)!important;border-color:var(--deep)!important;color:#fff!important}
 @media(max-width:640px){.lp .bcta .bcta-go{display:none!important}.lp .bcta .bcta-who{right:6px!important}}
-/* 2026-12-31 並び替えの案：会話の見本の段（01のあと） */
-.lp .c6.c6-sub{padding:56px 0 64px!important;min-height:0!important;background:#f3f6fa}
-.lp .c6.c6-sub .c6-talk{margin-top:0!important}
 /* 2026-12-31 案：02は「現場で手がふさがっている社長」の新しい挿絵（同じ社長の絵の使い回しを減らす） */
 .lp .sph.sph-ill:has(.sph-scene){background:#fff;align-items:center;border:1px solid #d8e0e8}
 .lp .sph-ill .sph-scene{width:100%;height:auto;object-fit:contain}
-.lp .c6-sub-h{text-align:center;font-size:clamp(26px,3vw,40px)!important;margin:0 0 28px;color:var(--deep)}
-.lp .c6-sub-h .hk{position:relative;display:inline-block;font-size:1.32em;line-height:1.1;z-index:0}
-.lp .c6-sub-h .hk::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.3em;background:#ffd34d;z-index:-1;border-radius:4px}

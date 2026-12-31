@@ -86,9 +86,8 @@ export function Welcome({
       <div className="lp">
         <main>
           <Hero heroRef={heroRef} signedIn={signedIn} href={href} />
-          <Problem />
-          <TalkSec />
           <Peek />
+          <Problem />
           <Affinity />
           <Solution
             total={makers.total}
@@ -359,30 +358,6 @@ function Hero({
             <ShiryoBtn place="hero" />
           </CtaCap>
         </div>
-        <div className="c6-more">
-          {signedIn && (
-            <Link className="tlink" href={href}>
-              ログイン中です。続きから
-            </Link>
-          )}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/**
- * 2026-12-31 並び替えの案：会話の見本と答える欄を、最初の画面から 01（悩み）のあとへ移す。
- * 採点役（GPT）「会話・入力・成果イメージが 01 の前に続き、問題提起が遠い」への案。
- */
-function TalkSec() {
-  return (
-    <section className="c6 c6-sub" aria-labelledby="c6-sub-h">
-      <div className="wrap c6-in">
-        <h2 id="c6-sub-h" className="c6-sub-h">
-          <span className="nw">たとえば、</span>
-          <span className="nw"><b className="hk">こんな会話</b>です。</span>
-        </h2>
         <div className="c6-talk">
           <Image
             className="c6-gen"
@@ -390,6 +365,7 @@ function TalkSec() {
             alt=""
             width={265}
             height={400}
+            priority
           />
           <div className="c6-phone">
             <span className="c6-ph-bar" aria-hidden>
@@ -422,7 +398,15 @@ function TalkSec() {
             alt=""
             width={230}
             height={400}
+            priority
           />
+        </div>
+        <div className="c6-more">
+          {signedIn && (
+            <Link className="tlink" href={href}>
+              ログイン中です。続きから
+            </Link>
+          )}
         </div>
       </div>
     </section>
