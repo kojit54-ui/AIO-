@@ -2263,3 +2263,66 @@
  .lp .c7-say .c7-cloud.l small{font-size:11px}
  .lp .c7-cloud.r b{font-size:28px!important}
 }
+
+/* 2026-12-31 次の直し：会話の見本のしおりの顔も案内役の黄色い丸に／スマホでも会話の見本を枠と見出しで囲む／スマホの最初の画面を詰める */
+.lp .c6-phone .c6-b.s::before,.lp .c6-turn::before{background:url(/welcome/navi-face.webp) center/cover no-repeat!important;border:2px solid var(--deep)}
+@media(max-width:760px){
+ .lp .c6-phone{background:#fff!important;border:1px solid var(--ln)!important;box-shadow:var(--shadow)!important;padding:12px 12px 14px!important;border-radius:24px}
+ .lp .c6-phone::before{display:block!important;width:56px;height:5px;margin:0 auto 10px}
+ .lp .c6-ph-bar{display:block!important;font-size:13px;padding-bottom:10px;margin-bottom:12px}
+}
+@media(max-width:640px){
+ .lp .c6-tag{margin-bottom:8px!important}
+ .lp .c6-lead{margin-top:8px!important;font-size:15px!important}
+ .lp .c7-stage{margin-top:4px!important}
+ .lp .c7-team{width:72%!important}
+ .lp .c7-say{margin-top:6px!important}
+ .lp .c7-cloud.r{margin-top:6px!important}
+}
+
+/* 2026-12-31 下の段にも文字の抑揚：見出しの大事な1語を大きく、黄色の帯（最初の画面の「最高」と同じ形） */
+.lp .s h2 .hk,.lp .final h2 .hk{position:relative;display:inline-block;font-size:1.32em;line-height:1.1;font-weight:900;color:var(--deep);background:none!important;text-decoration:none!important;font-style:normal;z-index:0;padding:0 .04em}
+.lp .s h2 .hk::after,.lp .final h2 .hk::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.26em;background:#ffd34d;z-index:-1;border-radius:4px}
+.lp .dark h2 .hk{color:#fff}
+/* 02 の挿絵：平塗りの社長＋案内役しおり */
+.lp .sph.sph-ill{background:#eaf2fb;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.lp .sph-ill .sph-man{position:relative;width:auto;height:80%;max-height:470px;object-fit:contain;margin-left:22%}
+.lp .sph-say{position:absolute;left:6%;top:8%;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.lp .sph-bub{position:relative;margin:0;background:#fff;border:2px solid var(--deep);border-radius:16px;padding:10px 14px;font-weight:700;font-size:15px;line-height:1.5;color:var(--deep)}
+.lp .sph-bub::after{content:"";position:absolute;left:28px;bottom:-8px;width:12px;height:12px;background:#fff;border-right:2px solid var(--deep);border-bottom:2px solid var(--deep);transform:rotate(45deg)}
+@media(max-width:900px){.lp .sph.sph-ill{aspect-ratio:4/3}.lp .sph-ill .sph-man{height:92%;margin-left:30%}.lp .sph-bub{font-size:13px;padding:8px 10px}}
+/* 2026-12-31 採点の指摘：02のしおりを社長の挿絵の外（文の側）へ／最初の画面の値段に通常の値段を併記／スマホの会話にも「イメージ」の注記／黄色の帯を「最高」と同じ太さに */
+.lp .sph-say{position:static;flex-direction:row;align-items:center;gap:14px;margin-top:20px}
+.lp .sph-bub::after{left:-8px;top:50%;bottom:auto;margin-top:-6px;border-right:0;border-bottom:2px solid var(--deep);border-left:2px solid var(--deep);transform:rotate(45deg)}
+.lp .sph-ill .sph-man{margin-left:0}
+.lp .c7-usual{display:block;margin-top:4px;font-size:12px!important;font-weight:700;color:var(--sumi)}
+.lp .s h2 .hk::after,.lp .final h2 .hk::after{height:.3em}
+@media(max-width:900px){.lp .c6-phone .c6-cap{display:block!important;font-size:12px}.lp .sph-ill .sph-man{margin-left:0}}
+@media(max-width:640px){.lp .c7-cloud.r{flex-wrap:wrap;justify-content:center;row-gap:0}.lp .c7-cloud.r small.c7-usual{display:block!important;text-align:center;margin-top:0;font-size:11px!important}}
+/* 2026-12-31 採点2回目の指摘：大きなバナーを青塗りで「押せる」形に（1問は黄色）／何のサービスかの一言を大きく／点検欄のしおりにも吹き出し／06の吹き出しに紺の枠／通常の値段を少し大きく */
+.lp .bcta,.lp .bcta.on-dark{background:var(--push)!important;border-color:#1d4fae!important}
+.lp .bcta .bcta-main,.lp .bcta.on-dark .bcta-main{color:#fff!important}
+.lp .bcta .bcta-main em{color:#ffd34d!important}
+.lp .bcta .bcta-sub{color:#e3ecff!important}
+.lp .bcta .bcta-hand{color:#fff}
+.lp .bcta .bcta-go{background:#fff;color:var(--push)}
+.lp .c6-lead{font-size:21px!important;font-weight:700;color:var(--deep)}
+@media(max-width:640px){.lp .c6-lead{font-size:17px!important}}
+.lp .out .ph > span:not(.navi){position:relative;display:inline-block;background:#fff;border:2px solid var(--deep);border-radius:14px;padding:8px 12px;color:var(--deep);font-weight:700;font-size:14px;margin-top:6px}
+.lp .out .ph > span:not(.navi)::before{content:"";position:absolute;left:50%;top:-8px;width:12px;height:12px;margin-left:-6px;background:#fff;border-left:2px solid var(--deep);border-top:2px solid var(--deep);transform:rotate(45deg)}
+.lp .fin-say .say{border:2px solid var(--deep)!important}
+.lp .c7-usual{font-size:13px!important}
+@media(max-width:640px){.lp .c7-cloud.r small.c7-usual{font-size:12px!important}}
+/* 2026-12-31 採点3回目：注記を濃く／入力欄のしおりも紺の細枠／スマホのバナーの内側の余白／スマホの最初の画面をもう一段詰める */
+.lp .c6-cap,.lp .a6-peek-note,.lp .c6-note{color:#33404a!important;font-size:12.5px!important}
+.lp .c6-phone .c6-b.s::before,.lp .c6-turn::before{border:2px solid var(--deep)!important;border-radius:50%!important;box-sizing:border-box}
+@media(max-width:640px){
+ .lp .bcta{padding:22px 100px 22px 24px!important}
+ .lp .c7-h1{margin-top:6px!important}
+ .lp .c6-in{padding-top:6px!important}
+ .lp .c7-team{width:58%!important}
+ .lp .c7-cloud.r{margin-top:2px!important}
+}
+/* 2026-12-31 採点4回目：選んだタブは紺（押せる所の明るい青と分ける）／スマホのバナーの矢印を社長と重ねない */
+.lp .tab[aria-selected="true"]{background:var(--deep)!important;border-color:var(--deep)!important;color:#fff!important}
+@media(max-width:640px){.lp .bcta .bcta-go{display:none!important}.lp .bcta .bcta-who{right:6px!important}}
