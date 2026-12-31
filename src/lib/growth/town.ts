@@ -45,8 +45,8 @@ export function townSteps(db: MockDb, orgId: string, inquiry: boolean, now = new
   return [
     s("hello", "👋", "会社のことを教える", "しおりの質問に3つ答えましょう", !!got.get("hello")),
     s("first", "✏️", "1本書く", "今月の記事を書いてみましょう", !!got.get("first")),
-    s("check", "🔍", "AIOのチェック", "書いた記事でAIOのチェックをしましょう", !!got.get("check")),
-    s("publish", "🚀", "ブログに載せる", "記事を1本ブログに載せましょう", !!got.get("publish")),
+    s("check", "🔍", "記事のチェック", "書いた記事が、AIに伝わる書き方か確かめましょう（AIOのチェック）", !!got.get("check")),
+    s("publish", "🚀", "ブログに載せる", "書いた記事を仕上げて、ブログに1本載せましょう", !!got.get("publish")),
     s("five", "📚", "5本載せる", "記事を5本ブログに載せましょう", !!got.get("five")),
     s("mention", "🤖", "AIに選ばれた", "AIの答えに会社が出てくるか、しおりが調べます", !!got.get("mention"), "ai"),
     s("inquiry", "🤝", "お客様に選ばれた", "記事を読んだ人からお問い合わせが来たら、押してください", inquiry, "people"),
