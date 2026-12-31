@@ -2263,3 +2263,19 @@
  .lp .c7-say .c7-cloud.l small{font-size:11px}
  .lp .c7-cloud.r b{font-size:28px!important}
 }
+
+/* 2026-12-31 次の直し：会話の見本のしおりの顔も案内役の黄色い丸に／スマホでも会話の見本を枠と見出しで囲む／スマホの最初の画面を詰める */
+.lp .c6-phone .c6-b.s::before,.lp .c6-turn::before{background:url(/welcome/navi-face.webp) center/cover no-repeat!important;border:2px solid var(--deep)}
+@media(max-width:760px){
+ .lp .c6-phone{background:#fff!important;border:1px solid var(--ln)!important;box-shadow:var(--shadow)!important;padding:12px 12px 14px!important;border-radius:24px}
+ .lp .c6-phone::before{display:block!important;width:56px;height:5px;margin:0 auto 10px}
+ .lp .c6-ph-bar{display:block!important;font-size:13px;padding-bottom:10px;margin-bottom:12px}
+}
+@media(max-width:640px){
+ .lp .c6-tag{margin-bottom:8px!important}
+ .lp .c6-lead{margin-top:8px!important;font-size:15px!important}
+ .lp .c7-stage{margin-top:4px!important}
+ .lp .c7-team{width:72%!important}
+ .lp .c7-say{margin-top:6px!important}
+ .lp .c7-cloud.r{margin-top:6px!important}
+}
