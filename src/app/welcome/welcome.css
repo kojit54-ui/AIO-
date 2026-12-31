@@ -2103,3 +2103,163 @@
  .lp .bcta-who{right:44px;width:72px}
  .lp .bcta-sub{font-size:13px}
 }
+
+/* 2026-12-29 案内役しおりの決まり（田村さん「しおりはナビゲーターだから絵柄が違う、と分かるように。横並びにしない」。参考 マルヨシ自動車・アババイ）
+   場面の人物＝平塗りの挿絵。しおり＝丸い枠（たまご色・紺のふち）＋紺の名札「案内役 しおり」＋吹き出し。地面に立たせず、場面の人の横に並べない */
+.lp .navi{display:inline-flex;flex-direction:column;align-items:center;flex:none}
+.lp .navi-ring{width:112px;height:112px;border-radius:50%;background:#fff5d6;border:3px solid var(--deep);overflow:hidden;display:block;box-shadow:4px 4px 0 rgba(20,50,79,.12)}
+.lp .navi-ring img,.lp .fin-say .navi-ring img{width:100%!important;height:100%!important;object-fit:cover;display:block}
+.lp .navi-tag{margin-top:-12px;position:relative;background:var(--deep);color:#fff;font-size:12px;font-weight:700;padding:3px 12px;border-radius:999px;white-space:nowrap;line-height:1.5}
+.lp .navi-tag b{margin-left:4px;font-size:14px}
+.lp .c7-team{width:min(440px,40%)!important}
+.lp .c7-navi{position:absolute;left:23%;top:46%;z-index:2}
+.lp .c7-cloud.l{left:2%}
+.lp .c7-cloud.l::after{right:8%;left:auto}
+.lp .fin-say{align-items:center!important;gap:16px!important}
+.lp .fin-say .navi-ring{width:128px;height:128px}
+.lp .fin-say .say{margin-bottom:0!important}
+.lp .c6-phone .c6-b.s::before,.lp .c6-turn::before{border:2px solid var(--deep);box-sizing:border-box}
+@media (max-width:1100px){.lp .c7-navi{left:18%}}
+@media (max-width:640px){
+ .lp .c7-team{width:62%!important}
+ .lp .c7-navi{left:4px;top:auto;bottom:10%}
+ .lp .navi-ring{width:72px;height:72px;border-width:2px}
+ .lp .navi-tag{font-size:10px;padding:2px 8px;margin-top:-10px}.lp .navi-tag b{font-size:11px}
+ .lp .fin-say .navi-ring{width:88px;height:88px}
+}
+.lp .c7-navi{left:13%;top:60%}
+.lp .c7-cloud.l::after{right:46%}
+@media (max-width:1100px){.lp .c7-navi{left:9%}}
+@media (max-width:640px){
+ .lp .c7-team{width:50%!important}
+ .lp .c7-navi{left:2px;top:auto;bottom:4%}
+ .lp .c7-cloud.l::after{right:62%}
+}
+.lp .c7-navi{top:48%}
+@media (max-width:640px){
+ .lp .c7-team{width:56%!important;margin:84px auto 0!important;align-self:center}
+ .lp .c7-navi{bottom:2%;left:0}
+ .lp .c7-cloud.l::after{right:30%}
+}
+@media (min-width:641px){.lp .c7-navi{left:3%;top:52%}.lp .c7-cloud.l::after{right:auto;left:18%}}
+@media (min-width:641px){.lp .c7-navi{left:1%;top:60%}}
+
+/* 2026-12-29 採点（GPT 6/Gemini 3〜4）を受けて：しおりの吹き出しはしおりの丸枠から出る形に。値段は考え事の○をやめて札に */
+.lp .c7-say{position:absolute;left:0;top:2%;display:flex;flex-direction:column;align-items:flex-start;z-index:2}
+.lp .c7-say .c7-cloud.l{position:relative;top:auto;left:auto;border-radius:28px}
+.lp .c7-say .c7-cloud.l::after{content:"";left:52px!important;right:auto!important;bottom:-19px;width:22px;height:22px;border:3px solid var(--deep);border-top:0;border-left:0;border-radius:0;background:#fff;transform:rotate(45deg);box-shadow:none}
+.lp .c7-say .c7-navi{position:static;margin:4px 0 0 4px}
+.lp .navi-ring{width:96px;height:96px}
+.lp .c7-cloud.r{border-radius:24px;transform:rotate(3deg)}
+.lp .c7-cloud.r::after{display:none!important}
+.lp .c7-team{width:min(400px,36%)!important}
+.lp .navi.sm .navi-ring{width:72px;height:72px;border-width:2px}
+.lp .navi.sm .navi-tag{font-size:10px;padding:2px 8px;margin-top:-10px}.lp .navi.sm .navi-tag b{font-size:11px}
+@media (max-width:640px){
+ .lp .c7-stage{flex-direction:column;align-items:center}
+ .lp .c7-cloud.r{position:static;order:1;transform:rotate(-2deg);margin:0 auto 8px}
+ .lp .c7-team{order:2;width:62%!important;margin:0 auto!important}
+ .lp .c7-say{order:3;position:static;flex-direction:row;align-items:center;gap:10px;margin-top:4px;width:100%;justify-content:center}
+ .lp .c7-say .c7-navi{order:0;margin:0}
+ .lp .c7-say .c7-cloud.l{order:1;transform:none;padding:10px 16px;text-align:left}
+ .lp .c7-say .c7-cloud.l br{display:none}
+ .lp .c7-say .c7-cloud.l::after{left:-13px!important;top:50%;bottom:auto;width:16px;height:16px;margin-top:-8px;border:3px solid var(--deep);border-top:0;border-right:0;transform:rotate(45deg)}
+ .lp .navi-ring{width:72px;height:72px}
+}
+@media (max-width:640px){
+ .lp .c7-team{width:50%!important}
+ .lp .c7-cloud.r{padding:6px 14px!important;margin-bottom:2px}
+ .lp .c7-cloud.r small{display:inline;font-size:12px}
+ .lp .c7-cloud.r b{display:inline;font-size:24px!important;margin:0 4px}
+ .lp .c6-lead{margin-top:12px!important}
+}
+
+/* 2026-12-29 2回目：丸枠は黄色の地に頭と指が枠から出る形（参考 マルヨシ自動車）。吹き出しは水平・細いふちで値段札と見分ける */
+.lp .navi-ring{position:relative;width:120px;height:120px;border:0;border-radius:0;background:none;overflow:visible;box-shadow:none}
+.lp .navi-ring::before{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;border-radius:50%;background:#ffd34d;border:3px solid var(--deep);box-sizing:border-box}
+.lp .navi-ring img,.lp .fin-say .navi-ring img{position:absolute;left:0;bottom:0;width:100%!important;height:auto!important;aspect-ratio:209/262;object-fit:contain;clip-path:inset(0 0 0 0 round 0 0 999px 999px);transform:scale(.96);transform-origin:bottom center}
+.lp .navi-tag{margin-top:-14px;font-size:13px;padding:4px 14px;z-index:1}
+.lp .navi-tag b{font-size:16px}
+.lp .c7-say .c7-cloud.l{transform:none;border:2px solid var(--deep);box-shadow:4px 4px 0 rgba(20,50,79,.08);border-radius:20px;padding:20px 28px}
+.lp .c7-say .c7-cloud.l b{font-size:34px}
+.lp .c7-say .c7-cloud.l::after{border-width:2px}
+.lp .c7-say .c7-navi{margin:10px 0 0 16px}
+.lp .fin-say .navi-ring{width:140px;height:140px}.lp .fin-say .navi-ring::before{height:140px}
+.lp .navi.sm .navi-ring{width:80px;height:80px}.lp .navi.sm .navi-ring::before{height:80px;border-width:2px}
+.lp .navi.sm .navi-tag{font-size:11px;padding:2px 10px;margin-top:-10px}.lp .navi.sm .navi-tag b{font-size:13px}
+.lp .c6-phone .c6-b.s::before,.lp .c6-turn::before{background-color:#ffd34d!important}
+@media (max-width:640px){
+ .lp .navi-ring{width:80px;height:80px}.lp .navi-ring::before{height:80px;border-width:2px}
+ .lp .navi-tag{font-size:11px;padding:3px 10px;margin-top:-10px}.lp .navi-tag b{font-size:13px}
+ .lp .c7-say .c7-cloud.l{padding:10px 14px}
+ .lp .c7-say .c7-cloud.l b{font-size:20px}
+ .lp .c7-say .c7-navi{margin:0}
+ .lp .c7-team{order:1}
+ .lp .c7-say{order:2}
+ .lp .c7-cloud.r{order:3;transform:none!important;border-width:2px!important;box-shadow:none!important;margin:10px auto 0!important;border-radius:999px!important}
+ .lp .fin-say .navi-ring{width:96px;height:96px}.lp .fin-say .navi-ring::before{height:96px}
+}
+.lp .c7-say .c7-cloud.l{z-index:3}
+.lp .c7-say .c7-cloud.l::after{bottom:-12px!important;left:56px!important;width:20px!important;height:20px!important;margin:0!important;top:auto!important;border:0!important;border-right:2px solid var(--deep)!important;border-bottom:2px solid var(--deep)!important;background:#fff!important;transform:rotate(45deg)!important}
+@media (max-width:640px){
+ .lp .c7-team{width:44%!important}
+ .lp .c7-say .c7-cloud.l::after{left:-11px!important;top:50%!important;bottom:auto!important;margin-top:-10px!important;border:0!important;border-left:2px solid var(--deep)!important;border-bottom:2px solid var(--deep)!important;border-right:0!important}
+ .lp .c7-cloud.r{margin-top:6px!important}
+}
+/* 3回目：PCも丸枠の横から水平に話す形に。値段札は傾けない */
+@media (min-width:641px){
+ .lp .c7-say{flex-direction:row;align-items:center;gap:14px;top:20%;left:0}
+ .lp .c7-say .c7-navi{order:0;margin:0}
+ .lp .c7-say .c7-cloud.l{order:1;padding:16px 20px}
+ .lp .c7-say .c7-cloud.l b{font-size:26px}
+ .lp .c7-say .c7-cloud.l small{font-size:15px}
+ .lp .c7-say .c7-cloud.l::after{left:-11px!important;top:50%!important;bottom:auto!important;margin-top:-10px!important;border:0!important;border-left:2px solid var(--deep)!important;border-bottom:2px solid var(--deep)!important}
+ .lp .c7-cloud.r{transform:none!important;top:20%!important}
+}
+@media (max-width:640px){
+ .lp .navi-ring,.lp .c7-navi .navi-ring{width:64px;height:64px}.lp .c7-navi .navi-ring::before{height:64px}
+ .lp .c7-say{margin-top:14px}
+}
+/* 頭と肩が枠から大きく出る形に（参考 マルヨシ自動車） */
+.lp .navi-ring{height:auto;aspect-ratio:209/262}
+.lp .navi-ring::before{height:auto!important;aspect-ratio:1/1;top:auto;bottom:0}
+.lp .navi-ring img,.lp .fin-say .navi-ring img{transform:none}
+@media (max-width:640px){.lp .c7-say .c7-cloud.l br{display:none}}
+/* 2026-12-29 田村さん「元々いた左の女性（事務の人）を戻して良い」→ 挿絵は3人に。しおりは挿絵の外の左上から話す */
+.lp .c7-team{width:min(500px,46%)!important}
+@media (min-width:641px){
+ .lp .c7-say{top:0;left:0}
+ .lp .c7-cloud.r{top:0!important}
+}
+@media (max-width:640px){.lp .c7-team{width:64%!important}}
+@media (min-width:641px){
+ .lp .c7-team{width:min(480px,44%)!important}
+ .lp .c7-say{flex-direction:column;align-items:flex-start;gap:6px;top:0}
+ .lp .c7-say .c7-cloud.l{order:0;padding:14px 18px}
+ .lp .c7-say .c7-cloud.l b{font-size:24px}
+ .lp .c7-say .c7-cloud.l small{font-size:14px}
+ .lp .c7-say .c7-cloud.l::after{left:44px!important;top:auto!important;bottom:-11px!important;margin-top:0!important;border:0!important;border-right:2px solid var(--deep)!important;border-bottom:2px solid var(--deep)!important}
+ .lp .c7-say .c7-navi{order:1;margin:6px 0 0 6px}
+ .lp .c7-say .navi-ring{width:104px}
+}
+/* 2026-12-29 田村さん「大きさにメリハリを」→ 主役の挿絵を大きく、しおり（案内役）は小さく脇に、値段は数字だけ大きく */
+@media (min-width:641px){
+ .lp .c7-team{width:min(620px,56%)!important}
+ .lp .c7-say .navi-ring{width:84px}
+ .lp .navi-tag{font-size:11px;padding:3px 10px}.lp .navi-tag b{font-size:13px}
+ .lp .c7-say .c7-cloud.l{padding:10px 14px}
+ .lp .c7-say .c7-cloud.l small{font-size:12px}
+ .lp .c7-say .c7-cloud.l b{font-size:19px}
+ .lp .c7-say .c7-cloud.l::after{left:34px!important}
+ .lp .c7-cloud.r{padding:14px 22px!important}
+ .lp .c7-cloud.r small{font-size:13px}
+ .lp .c7-cloud.r b{font-size:56px!important;line-height:1}
+ .lp .c6-lead{font-size:18px!important}
+}
+@media (max-width:640px){
+ .lp .c7-team{width:80%!important}
+ .lp .c7-say .navi-ring,.lp .c7-navi .navi-ring{width:56px}
+ .lp .c7-say .c7-cloud.l b{font-size:16px}
+ .lp .c7-say .c7-cloud.l small{font-size:11px}
+ .lp .c7-cloud.r b{font-size:28px!important}
+}
