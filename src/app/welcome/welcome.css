@@ -2279,3 +2279,15 @@
  .lp .c7-say{margin-top:6px!important}
  .lp .c7-cloud.r{margin-top:6px!important}
 }
+
+/* 2026-12-31 下の段にも文字の抑揚：見出しの大事な1語を大きく、黄色の帯（最初の画面の「最高」と同じ形） */
+.lp .s h2 .hk,.lp .final h2 .hk{position:relative;display:inline-block;font-size:1.32em;line-height:1.1;font-weight:900;color:var(--deep);background:none!important;text-decoration:none!important;font-style:normal;z-index:0;padding:0 .04em}
+.lp .s h2 .hk::after,.lp .final h2 .hk::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.26em;background:#ffd34d;z-index:-1;border-radius:4px}
+.lp .dark h2 .hk{color:#fff}
+/* 02 の挿絵：平塗りの社長＋案内役しおり */
+.lp .sph.sph-ill{background:#eaf2fb;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.lp .sph-ill .sph-man{position:relative;width:auto;height:80%;max-height:470px;object-fit:contain;margin-left:22%}
+.lp .sph-say{position:absolute;left:6%;top:8%;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.lp .sph-bub{position:relative;margin:0;background:#fff;border:2px solid var(--deep);border-radius:16px;padding:10px 14px;font-weight:700;font-size:15px;line-height:1.5;color:var(--deep)}
+.lp .sph-bub::after{content:"";position:absolute;left:28px;bottom:-8px;width:12px;height:12px;background:#fff;border-right:2px solid var(--deep);border-bottom:2px solid var(--deep);transform:rotate(45deg)}
+@media(max-width:900px){.lp .sph.sph-ill{aspect-ratio:4/3}.lp .sph-ill .sph-man{height:92%;margin-left:30%}.lp .sph-bub{font-size:13px;padding:8px 10px}}

@@ -662,7 +662,7 @@ function Problem() {
           <span className="nw">腕はいいのに、</span>
           <span className="nw">ホームページは</span>
           <span className="nw">
-            <em className="mk">設備一覧だけ。</em>
+            <b className="hk">設備一覧だけ。</b>
           </span>
         </h2>
         <p className="lead">
@@ -754,22 +754,25 @@ function Problem() {
 function Affinity() {
   return (
     <section className="s split" id="affinity">
-      <figure className="sph">
+      {/* 2026-12-31 写真（AIの写真）をやめ、最初の画面と同じ平塗りの社長＋案内役のしおりに。しおりは丸枠と名札で、場面の人物とは別の絵柄だと分かるように */}
+      <figure className="sph sph-ill">
+        <div className="sph-say">
+          <p className="sph-bub">話すだけで、<br />記事のもとになります。</p>
+          <Navi className="sm" />
+        </div>
         <Image
-          src="/welcome/kv-office.webp"
-          alt="町工場の事務所の打ち合わせ机で、作業着の社長が削った部品を手に笑いながら話し、聞き手も笑っている。ガラスの向こうに工作機械（写真はイメージ）"
-          fill
-          sizes="(max-width: 900px) 100vw, 50vw"
+          src="/welcome/hero-shacho-3.webp"
+          alt="町工場の社長がスマホを手に、笑顔で仕事の工夫を話している挿絵"
+          width={457}
+          height={615}
+          className="sph-man"
         />
-        <figcaption className="sph-cap">
-          写真は利用場面のイメージです。実際の聞き手は、AIの案内役しおりです。
-        </figcaption>
       </figure>
       <Reveal className="stx">
         <Eyebrow n="02" text="忙しい社長へ" />
         <h2>
           <span className="nw">現場に出ながら、</span>
-          <span className="nw">記事は書けません。</span>
+          <span className="nw">記事は<b className="hk">書けません。</b></span>
         </h2>
         <p className="lead">だから、しおりが聞きます。書かなくて大丈夫です。</p>
         {/* 2026-12-28 田村さん「スクロールしてもまた文字。図解・挿絵が要る」→ 聞き方3つを絵と一言に */}
@@ -862,7 +865,7 @@ function Solution({
           <Eyebrow n="03" text="やることは、3つだけ" />
           <h2>
             <span className="nw">声で答えて、</span>
-            <span className="nw">技術記事の下書きに。</span>
+            <span className="nw"><b className="hk">技術記事の下書き</b>に。</span>
           </h2>
           <p className="lead">
             <span className="nw">確かめて載せるのは御社です。</span>
@@ -1023,7 +1026,7 @@ function Offer({
       <Reveal>
         <Eyebrow n="04" text="料金と、始め方" />
         <h2>
-          <span className="nw">料金と、</span>
+          <span className="nw"><b className="hk">料金</b>と、</span>
           <span className="nw">任せること、</span>
           <span className="nw">御社で行うこと</span>
         </h2>
@@ -1587,7 +1590,7 @@ function Narrow() {
       <Reveal>
         <Eyebrow n="05" text="向いている会社・よくある質問" />
         <h2>
-          <span className="nw">一人親方〜30人の</span>
+          <span className="nw">一人親方〜<b className="hk">30人</b>の</span>
           <span className="nw">製造業へ</span>
         </h2>
         <p className="lead">
@@ -1698,7 +1701,7 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
               </p>
             </div>
             <h2>
-              <span className="nw">まず1問、</span>
+              <span className="nw">まず<b className="hk">1問</b>、</span>
               <span className="nw">声で試してみませんか。</span>
             </h2>
             <div className="fin-cards">
