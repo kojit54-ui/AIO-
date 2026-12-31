@@ -49,17 +49,12 @@ export function SiteHeader({ shiryoFrom }: { shiryoFrom?: string } = {}) {
           ))}
         </nav>
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
-          {shiryoFrom && (
-            <Link href={`/shiryo?from=${shiryoFrom}`} className="inline-flex min-h-10 min-w-[6.5rem] items-center justify-center whitespace-nowrap rounded-full border-2 border-[#2f6fdb] bg-white px-1.5 text-[13px] font-bold text-[#2f6fdb] shadow-[0_3px_0_#c3d4f1] transition-colors hover:bg-[#eef3f9] sm:min-w-[8.5rem] sm:px-4 sm:text-sm">
-              資料をもらう
-              <span aria-hidden className="ml-1 inline-grid size-4 place-items-center rounded-full bg-[#2f6fdb] text-[10px] font-black text-white sm:ml-1.5 sm:size-[18px]">→</span>
-            </Link>
-          )}
+          {/* 2027-01-01 入口ページの作り直し：最初の画面のボタンは本文の1つだけ（田村さん「2つだと目移りする」）。
+              上の帯の「資料をもらう」は文字のリンクにし、「無料で試す」の塗りボタンは出さない。from は数えるため残す */}
           {shiryoFrom ? (
             <>
-              <Link href={TRY_HREF} className="inline-flex min-h-10 min-w-[6.5rem] items-center justify-center whitespace-nowrap rounded-full border-2 border-[#2f6fdb] bg-[#2f6fdb] px-1.5 text-[13px] font-bold text-white shadow-[0_3px_0_#1d4fae] transition-colors hover:bg-[#2258b8] sm:min-w-[8.5rem] sm:px-4 sm:text-sm">
-                無料で試す
-                <span aria-hidden className="ml-1 inline-grid size-4 place-items-center rounded-full bg-white text-[10px] font-black text-[#2f6fdb] sm:ml-1.5 sm:size-[18px]">→</span>
+              <Link href={`/shiryo?from=${shiryoFrom}`} className="whitespace-nowrap px-1 text-[13.5px] font-bold text-sumi/80 underline-offset-[6px] hover:underline">
+                資料をもらう
               </Link>
               <Link href={href} className="hidden whitespace-nowrap px-1 text-[13px] font-bold text-sumi/80 underline underline-offset-4 md:inline">
                 {signedIn ? "続きから" : "ログイン"}

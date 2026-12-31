@@ -2344,3 +2344,64 @@
 @media(min-width:641px){.lp .c6-lead{font-size:24px!important}}
 @media(max-width:640px){.lp .c6-lead{font-size:16px!important}.lp .c6-lead .l-key{font-size:1.2em}}
 @media(min-width:641px){.lp .c7-team{width:min(500px,46%)!important}.lp .c6-lead{margin-top:8px!important;line-height:1.5!important}.lp .c6-tag{margin-bottom:6px!important}}
+
+/* ---------------------------------------------------------------
+ * 2027-01-01 ファーストビューの作り直し（田村さん「この形につくりなおしてください」）
+ * トップページ対決で1位のB案を磨いた見本の形。白い地、左に大見出しとボタン1つ、右に3人の挿絵としおり。
+ * 色はブランドの決まりだけ：藍＝強調、真鍮＝帯と印、画面の青＝押す所。枠は1pxの線1種類、角は16px。
+ * --------------------------------------------------------------- */
+.lp .mh{background:#fff;border-bottom:1px solid #d8e0e8;padding:40px 0 48px}
+.lp .mh-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:end}
+.lp .mh-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#f3f6fa;font-size:13.5px;font-weight:700;color:var(--deep);line-height:1.5}
+.lp .mh-badge i{width:8px;height:8px;border-radius:50%;background:var(--brass);flex:none}
+.lp .mh-h1{margin:18px 0 0;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;color:var(--sumi);line-height:1.25;letter-spacing:.02em;font-feature-settings:"palt"}
+.lp .mh-h1 .l{display:block;font-size:clamp(28px,2.9vw,40px);white-space:nowrap}
+.lp .mh-h1 .big{font-size:1.55em;margin:0 .04em}
+.lp .mh-h1 .xl{display:inline-block;font-size:2.15em;line-height:1.02;color:var(--ai);margin:0 .06em;vertical-align:-.12em;background:linear-gradient(transparent 70%,#f3d27a 70% 94%,transparent 94%)}
+.lp .mh-sub{margin:18px 0 0;font-family:var(--font-maru),var(--font-kaku),sans-serif;font-weight:900;font-size:clamp(20px,1.9vw,26px);line-height:1.6;color:var(--sumi)}
+.lp .mh-sub b{color:var(--ai);font-size:1.3em}
+.lp .mh-cta{margin-top:22px;padding:18px 20px 16px;border:1px solid #d8e0e8;border-radius:16px;background:#f5f8fb;max-width:600px}
+.lp .mh-cta-label{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--deep)}
+.lp .mh-cta svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.lp .mh-btn{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;min-height:72px;padding:12px 24px;border-radius:12px;background:var(--push);color:#fff;font-size:21px;font-weight:700;letter-spacing:.03em;text-decoration:none;box-shadow:0 2px 0 #1f4f9e;transition:background .2s}
+.lp .mh-btn:hover{background:#255fc2}
+.lp .mh-btn svg{width:22px;height:22px;transition:transform .2s}
+.lp .mh-btn:hover svg{transform:translateX(3px)}
+.lp .mh-btn:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.lp .mh-free{display:flex;flex-wrap:wrap;gap:4px 16px;list-style:none;margin:12px 0 0;padding:0;font-size:14px;font-weight:700;color:var(--sumi);line-height:1.6}
+.lp .mh-free li{display:inline-flex;align-items:center;gap:4px}
+.lp .mh-free svg{width:16px;height:16px;color:#1f7a55;stroke-width:3}
+.lp .mh-price{margin-top:8px;font-size:13.5px;font-weight:700;color:var(--deep);line-height:1.6}
+.lp .mh-price b{font-family:var(--font-barlow),sans-serif;font-size:24px;margin:0 2px 0 6px;color:var(--ai)}
+.lp .mh-price b small{font-family:var(--font-kaku),sans-serif;font-size:14px}
+.lp .mh-price s{text-decoration:none;font-weight:400;color:var(--mute);margin-left:10px}
+.lp .mh-note{margin-top:6px;font-size:12.5px;color:var(--mute);line-height:1.6}
+.lp .mh-cont{margin-top:14px}
+.lp .mh-art{position:relative;padding-top:120px}
+.lp .mh-team{width:100%;height:auto}
+.lp .mh-navi{position:absolute;top:0;left:0;right:0;display:flex;align-items:flex-start;gap:12px}
+.lp .mh-navi .navi{flex:none}
+.lp .mh-say{flex:1;max-width:340px;margin-top:6px;padding:12px 16px;border-radius:16px;background:#fdf3d6;font-size:14px;line-height:1.6;color:var(--sumi)}
+.lp .mh-say b{display:block;font-size:16px}
+.lp .mh-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:32px auto 0;padding-top:0;padding-bottom:0}
+.lp .mh-points li{display:flex;align-items:center;gap:12px;padding:14px 16px;border-top:1px solid #d8e0e8;border-bottom:1px solid #d8e0e8;font-size:13.5px;color:var(--mute);line-height:1.55}
+.lp .mh-points li+li{border-left:1px solid #d8e0e8}
+.lp .mh-points svg{width:26px;height:26px;flex:none;fill:none;stroke:var(--ai);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lp .mh-points b{display:block;font-size:15px;color:var(--sumi)}
+.lp .mh .c6-talk{margin-top:40px}
+@media(max-width:960px){
+ .lp .mh{padding:24px 0 36px}
+ .lp .mh-in{grid-template-columns:1fr;gap:28px}
+ .lp .mh-h1 .l{font-size:clamp(23px,6vw,34px)}
+ .lp .mh-sub{font-size:19px}
+ .lp .mh-cta{padding:14px 14px 12px}
+ .lp .mh-btn{min-height:64px;font-size:17px;padding:10px 12px;gap:6px;white-space:nowrap}
+ .lp .mh-art{padding-top:96px;max-width:560px}
+ .lp .mh-say{font-size:13.5px}
+ .lp .mh-points{grid-template-columns:1fr;margin-top:24px}
+ .lp .mh-points li+li{border-left:0;border-top:0}
+}
+@media(max-width:380px){.lp .mh-btn{font-size:15.5px}.lp .mh-h1 .l{font-size:22px}}
+.lp .mh-navi .navi-ring{width:104px;height:104px}.lp .mh-navi .navi-ring::before{height:104px;background:var(--brass);border:0}
+@media(max-width:960px){.lp .mh-navi .navi-ring{width:84px;height:84px}.lp .mh-navi .navi-ring::before{height:84px}}
+@media(max-width:960px){.lp .mh-price s{display:block;margin-left:0;white-space:nowrap}}

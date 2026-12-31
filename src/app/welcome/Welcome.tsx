@@ -17,7 +17,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { serviceJsonLd } from "@/lib/about";
+import { COMPANY, serviceJsonLd } from "@/lib/about";
 import { SiteFooter, SiteHeader, useStartLink } from "@/components/site";
 import { useInView } from "@/components/landing";
 import { FAQ } from "@/lib/faq";
@@ -273,144 +273,163 @@ function Hero({
   signedIn: boolean;
   href: string;
 }) {
-  // 2026-12-27 田村さん「あまり変わっていない印象。サイトブラッシュアップのスキルでリデザインして」→ 3案から田村さんがC案「社長としおりの掛け合い」を選択（「さらにブラッシュアップしてほしい」）。
-  // 読む人（53歳・金属加工8人の社長）のいちばんの心配は「自分にできるか（文章もPCも苦手）」。
-  // 説明の代わりに、源さん（社長役）としおりの短い会話で「書かなくていい・いつもの言葉で答えるだけ」を見せ、
-  // 最後の吹き出しで「あなたの番です」と、その場で答えてもらう（参考：入力欄を最初の画面に置くサービスLP）。
-  // 大見出しは田村さんの言葉のまま。例は入口ページ全体で同じ「薄い板の溶接」。スマホは人物の絵を外し、吹き出しに小さな顔。
+  // 2027-01-01 田村さん「この形につくりなおしてください」（トップページ対決で1位のB案を磨いた見本）。
+  // - 大見出しは田村さんの言葉のまま、「最高」だけ極端に大きく。「喋るだけ」はその下の一文で見せる
+  // - 最初の画面のボタンは1つ（田村さん「2つだと目移りする。1個に絞って、大きさで」）。資料はヘッダーの文字のリンクだけ
+  // - 色はブランドの決まり（docs/BRAND.md）：見出しの強調は藍、下に真鍮の帯、押す所は画面の青。赤・橙は使わない
+  //   （田村さん「ボタンの赤はどぎつい。最高の赤は注意喚起の意味が強すぎる」）
+  // - 見出しが約束に読まれないよう、ボタンの下に「問い合わせの数をお約束するものではありません」（docs/DECISIONS.md 2026-12-19）
+  const early = isSignupOpen() && launchOfferShown();
   return (
-    <section className="c6" ref={heroRef}>
-      <div className="wrap c6-in">
-        <div className="c6-top">
-          <p className="c6-tag">
-            <b>製造業の社長へ</b>
+    <section className="mh" ref={heroRef} aria-labelledby="mh-title">
+      <div className="wrap mh-in">
+        <div className="mh-text">
+          <p className="mh-badge">
+            <i aria-hidden />
+            製造業の、一人親方から30人ほどの会社へ
           </p>
-          {/* 2026-12-28 田村さん「文字のポイントの抑揚。文字の魅せ方」→ 言葉は田村さんのまま、大事な言葉だけ大きく */}
-          <h1 className="c7-h1">
-            <span className="nw">
-              <span className="k-s">ホームページから、</span>
+          <h1 id="mh-title" className="mh-h1">
+            <span className="l">ホームページから、</span>
+            <span className="l">
+              しっかり<span className="big">問い合わせ</span>が
             </span>
-            <span className="nw">
-              <span className="k-s">しっかり</span>
-              <span className="k-l">問い合わせ</span>
-              <span className="k-s">が</span>
-            </span>
-            <br />
-            <span className="nw">
-              <span className="k-s">入ったら、</span>
-              <span className="k-xl">最高</span>
-              <span className="k-m">ですよね。</span>
+            <span className="l">
+              入ったら、<span className="xl">最高</span>ですよね。
             </span>
           </h1>
-          <p className="c6-lead">
-            {/* 2026-12-31 採点「何をするサービスかの一言をもう一段強く」→ 2段目の主役に。「技術記事の下書き」を大きく、紺の帯で */}
-            <span className="nw l-sm">書かなくていい。</span>
-            <span className="nw l-main">
-              答えるだけで、<b className="l-key">技術記事の下書き</b>に。
-            </span>
+          <p className="mh-sub">
+            そのために、社長は<b>喋るだけ</b>。
+            <span className="nw">技術記事の下書きができます。</span>
           </p>
-        </div>
-        {/* 2026-12-28 田村さん「このくらいのインパクトあってよい」（参考 clear.sankakusha.or.jp）→ 大きな絵と雲の吹き出しで、何が・いくらかを一目で */}
-        <div className="c7-stage">
-          <div className="c7-say">
-            <p className="c7-cloud l">
-              <small>聞き役は、わたしです。</small>
-              <b>
-                答えるだけで
-                <br />
-                大丈夫
-              </b>
+          <div className="mh-cta">
+            <p className="mh-cta-label">
+              <svg viewBox="0 0 24 24" aria-hidden>
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+              </svg>
+              まずは、売り込みなしで試せます
             </p>
-            <Navi className="c7-navi" />
+            <Link className="mh-btn" href={TRY_HREF}>
+              <span>1問答えて、記事の書き出しを見る</span>
+              <svg viewBox="0 0 24 24" aria-hidden>
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </Link>
+            <ul className="mh-free" aria-label="無料体験の条件">
+              {["登録なし", "無料", "カード不要", "メールアドレス不要"].map((t) => (
+                <li key={t}>
+                  <svg viewBox="0 0 24 24" aria-hidden>
+                    <path d="M20 6 9 17l-5-5" />
+                  </svg>
+                  {t}
+                </li>
+              ))}
+            </ul>
+            {early && (
+              <p className="mh-price">
+                先着{EARLY_SEATS_PER_TIER}社は
+                <b>
+                  月{EARLY_TIERS[0].priceIncl.toLocaleString("ja-JP")}
+                  <small>円</small>
+                </b>
+                <small>（税込）</small>
+                <s>通常は月55,000円（税込）</s>
+              </p>
+            )}
+            <p className="mh-note">問い合わせの数をお約束するものではありません。</p>
           </div>
+          {signedIn && (
+            <Link className="tlink mh-cont" href={href}>
+              ログイン中です。続きから
+            </Link>
+          )}
+        </div>
+        <div className="mh-art">
           <Image
-            className="c7-team"
+            className="mh-team"
             src="/welcome/hero-team-7.webp"
             alt="町工場の社長が笑顔でスマホに仕事の工夫を話し、事務の人と職人が見守っている挿絵"
             width={1224}
             height={626}
             priority
           />
-          <p className="c7-cloud r">
-            {isSignupOpen() && launchOfferShown() ? (
-              <>
-                <small>先着{EARLY_SEATS_PER_TIER}社は</small>
-                <b>
-                  月{EARLY_TIERS[0].priceIncl.toLocaleString("ja-JP")}
-                  <span>円</span>
-                </b>
-                <small>（税込）</small>
-                <small className="c7-usual">通常は月55,000円（税込）</small>
-              </>
-            ) : (
-              <>
-                <small>記事は</small>
-                <b>
-                  毎月1本
-                  <span>から</span>
-                </b>
-              </>
-            )}
-          </p>
-        </div>
-        <div className="c7-cta">
-          <CtaCap cap={CAP_TRY}>
-            <TryBtn />
-          </CtaCap>
-          <CtaCap cap={CAP_BOOK}>
-            <ShiryoBtn place="hero" />
-          </CtaCap>
-        </div>
-        <div className="c6-talk">
-          <Image
-            className="c6-gen"
-            src="/guide/gen-think.webp"
-            alt=""
-            width={265}
-            height={400}
-            priority
-          />
-          <div className="c6-phone">
-            <span className="c6-ph-bar" aria-hidden>
-              しおりと話す
-            </span>
-            <div className="c6-bubs">
-              <p className="c6-b s">
-                <small>しおり（AIの案内役）</small>
-                最近、いちばん工夫した仕事は何ですか？
-              </p>
-              <p className="c6-b g">
-                <small>社長</small>
-                特別なことはしてないよ。薄い板を治具で押さえて溶接するくらいかな
-              </p>
-              <p className="c6-b s">
-                <small>しおり</small>
-                それです。発注する人が知りたいのは、その段取りです
-              </p>
-              <p className="c6-cap">やりとりはイメージです。</p>
-            </div>
-            <div className="c6-ph-doc" aria-hidden>
-              <small>記事の下書き（見本）</small>
-              <b>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</b>
-            </div>
+          <div className="mh-navi">
+            <Navi />
+            <p className="mh-say maru">
+              <b>聞き役は、わたしです。</b>
+              1問ずつ聞くので、答えるだけで大丈夫です。
+            </p>
           </div>
-          <AskTurn />
-          <Image
-            className="c6-shi"
-            src="/guide/shiori-point.webp"
-            alt=""
-            width={230}
-            height={400}
-            priority
-          />
         </div>
-        <div className="c6-more">
-          {signedIn && (
-            <Link className="tlink" href={href}>
-              ログイン中です。続きから
-            </Link>
-          )}
+      </div>
+      <ul className="wrap mh-points" aria-label="安心してほしいこと">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden>
+            <rect x="4" y="5" width="16" height="15" rx="2" />
+            <path d="M4 10h16M9 3v4M15 3v4" />
+          </svg>
+          <span>
+            <b>{COMPANY.founded}設立</b>中小企業のホームページを支えてきた会社です
+          </span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden>
+            <path d="M9 11l3 3 8-8" />
+            <path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9" />
+          </svg>
+          <span>
+            <b>勝手に載せません</b>確かめて載せるのは御社です
+          </span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden>
+            <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z" />
+            <path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16h.01" />
+          </svg>
+          <span>
+            <b>あいまいなら聞き返し</b>しおりが1問ずつ聞きます
+          </span>
+        </li>
+      </ul>
+      <div className="wrap c6-talk">
+        <Image
+          className="c6-gen"
+          src="/guide/gen-think.webp"
+          alt=""
+          width={265}
+          height={400}
+        />
+        <div className="c6-phone">
+          <span className="c6-ph-bar" aria-hidden>
+            しおりと話す
+          </span>
+          <div className="c6-bubs">
+            <p className="c6-b s">
+              <small>しおり（AIの案内役）</small>
+              最近、いちばん工夫した仕事は何ですか？
+            </p>
+            <p className="c6-b g">
+              <small>社長</small>
+              特別なことはしてないよ。薄い板を治具で押さえて溶接するくらいかな
+            </p>
+            <p className="c6-b s">
+              <small>しおり</small>
+              それです。発注する人が知りたいのは、その段取りです
+            </p>
+            <p className="c6-cap">やりとりはイメージです。</p>
+          </div>
+          <div className="c6-ph-doc" aria-hidden>
+            <small>記事の下書き（見本）</small>
+            <b>厚さ1mmのステンレスで、溶接のゆがみを抑える工夫</b>
+          </div>
         </div>
+        <AskTurn />
+        <Image
+          className="c6-shi"
+          src="/guide/shiori-point.webp"
+          alt=""
+          width={230}
+          height={400}
+        />
       </div>
     </section>
   );
