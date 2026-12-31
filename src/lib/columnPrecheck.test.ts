@@ -10,7 +10,10 @@
 //      出典に無い事実・同じ問いの既存記事・unique が本当にほかに無い中身か
 // キー（OPENAI_API_KEY・GEMINI_API_KEY）の値は表に出さない。
 
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { COLUMNS, type Column } from "./column";
 import { claimNumbers, columnText, egovLawApiUrl, htmlToText, kanjiNumbersToDigits, linkState, numberHasBasis, similarColumns, tooSimilar, type LinkState } from "./columnQuality";
@@ -21,6 +24,21 @@ const fixMode = process.env.COLUMN_PRECHECK_MODE === "fix";
 const FACTS: string = JSON.parse(fs.readFileSync("scripts/column/facts.json", "utf8")).facts;
 const OUT_DIR = "/tmp/column-review";
 
+function pdfToText(buf: Buffer): string {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "precheck-pdf-"));
+  try {
+    const file = path.join(dir, "source.pdf");
+    fs.writeFileSync(file, buf);
+    const out = execFileSync("pdftotext", ["-enc", "UTF-8", file, "-"], { maxBuffer: 50_000_000, timeout: 30_000 }).toString("utf8");
+    // 本文の改行・空白をつめ、50万円・６０日のような全角数字も読めるようにする
+    return out.replace(/[０-９]/g, (d) => String.fromCharCode(d.charCodeAt(0) - 0xfee0)).replace(/[ \t\u3000]+/g, " ").replace(/ (?=[^\x00-\x7f])|(?<=[^\x00-\x7f]) /g, "").replace(/\s*\n\s*/g, "\n");
+  } catch {
+    return "";
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 async function fetchPage(url: string): Promise<{ status: number | null; text: string }> {
   try {
     const r = await fetch(url, {
@@ -29,7 +47,9 @@ async function fetchPage(url: string): Promise<{ status: number | null; text: st
       headers: { "user-agent": "Mozilla/5.0 (compatible; column-precheck)", "accept-language": "ja,en;q=0.8" },
     });
     const type = r.headers.get("content-type") ?? "";
-    const body = type.includes("pdf") ? "" : await r.text();
+    // 役所の公募要領などは PDF。pdftotext があれば本文にして突き合わせる（無ければ空のまま＝本文を読めなかった扱い）
+    if (type.includes("pdf") || /\.pdf(\?|#|$)/i.test(url)) return { status: r.status, text: r.ok ? pdfToText(Buffer.from(await r.arrayBuffer())) : "" };
+    const body = await r.text();
     // e-Gov の条文ページは本文が後から出るので、同じ法令を法令APIから読む（漢数字は算用数字に）
     const api = r.ok ? egovLawApiUrl(url) : null;
     if (api) {
@@ -49,12 +69,41 @@ interface AiVerdict {
   uniqueWhy: string;
 }
 
+// 長い出典（50ページの公募要領など）は先頭だけだと肝心の所が切れる。記事と同じ言葉（漢字・カタカナ3字以上）や数字を含む行の前後を、元の順のまま残す
+function focusText(text: string, article: string, limit: number): string {
+  if (text.length <= limit) return text;
+  const terms = new Set(article.match(/[\p{Script=Han}\p{Script=Katakana}ー]{3,}|\d[\d,.]*/gu) ?? []);
+  const lines = text.split("\n");
+  // どの行にも出る言葉（補助金・交付決定など）より、少ない行にしか出ない言葉（処分制限・50万円など）を重く見る
+  const hits = new Map([...terms].map((t) => [t, lines.filter((l) => l.includes(t)).length]));
+  const score = lines.map((l) => [...terms].reduce((n, t) => (l.includes(t) ? n + 1 / (hits.get(t) || 1) : n), 0));
+  const order = score.map((n, i) => [n, i] as const).filter(([n]) => n > 0).sort((a, b) => b[0] - a[0]);
+  const keep = new Set<number>();
+  let size = 0;
+  for (const [, i] of order) {
+    for (let j = Math.max(0, i - 2); j <= Math.min(lines.length - 1, i + 2); j++) {
+      if (keep.has(j)) continue;
+      keep.add(j);
+      size += lines[j].length + 1;
+    }
+    if (size >= limit) break;
+  }
+  const out: string[] = [];
+  let last = -2;
+  for (const i of [...keep].sort((a, b) => a - b)) {
+    if (i !== last + 1) out.push("…");
+    out.push(lines[i]);
+    last = i;
+  }
+  return out.join("\n").slice(0, limit);
+}
+
 function aiBrief(c: Column, sources: { label: string; url: string; text: string }[]): string {
   const others = COLUMNS.filter((o) => o.slug !== c.slug)
     .map((o) => `- ${o.slug}：${o.title}`)
     .join("\n");
   const src = sources
-    .map((s) => `### ${s.label}（${s.url}）\n${s.text ? s.text.slice(0, 24_000) : "（本文を読めなかった）"}`)
+    .map((s) => `### ${s.label}（${s.url}）\n${s.text ? focusText(s.text, columnText(c), 24_000) : "（本文を読めなかった）"}`)
     .join("\n\n")
     .slice(0, 90_000);
   return `あなたは、小さな製造業の社長に向けた読みもの（AIOえらばれ帳の /column）の事実確認係です。書いたのは別のAIです。甘くせず、根拠のある指摘だけをしてください。
