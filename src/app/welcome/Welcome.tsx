@@ -86,8 +86,9 @@ export function Welcome({
       <div className="lp">
         <main>
           <Hero heroRef={heroRef} signedIn={signedIn} href={href} />
-          <Peek />
           <Problem />
+          <TalkSec />
+          <Peek />
           <Affinity />
           <Solution
             total={makers.total}
@@ -358,6 +359,30 @@ function Hero({
             <ShiryoBtn place="hero" />
           </CtaCap>
         </div>
+        <div className="c6-more">
+          {signedIn && (
+            <Link className="tlink" href={href}>
+              ログイン中です。続きから
+            </Link>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/**
+ * 2026-12-31 並び替えの案：会話の見本と答える欄を、最初の画面から 01（悩み）のあとへ移す。
+ * 採点役（GPT）「会話・入力・成果イメージが 01 の前に続き、問題提起が遠い」への案。
+ */
+function TalkSec() {
+  return (
+    <section className="c6 c6-sub" aria-labelledby="c6-sub-h">
+      <div className="wrap c6-in">
+        <h2 id="c6-sub-h" className="c6-sub-h">
+          <span className="nw">たとえば、</span>
+          <span className="nw"><b className="hk">こんな会話</b>です。</span>
+        </h2>
         <div className="c6-talk">
           <Image
             className="c6-gen"
@@ -365,7 +390,6 @@ function Hero({
             alt=""
             width={265}
             height={400}
-            priority
           />
           <div className="c6-phone">
             <span className="c6-ph-bar" aria-hidden>
@@ -398,15 +422,7 @@ function Hero({
             alt=""
             width={230}
             height={400}
-            priority
           />
-        </div>
-        <div className="c6-more">
-          {signedIn && (
-            <Link className="tlink" href={href}>
-              ログイン中です。続きから
-            </Link>
-          )}
         </div>
       </div>
     </section>
@@ -758,11 +774,11 @@ function Affinity() {
       {/* 2026-12-31 写真（AIの写真）をやめ、最初の画面と同じ平塗りの社長＋案内役のしおりに。しおりは丸枠と名札で、場面の人物とは別の絵柄だと分かるように */}
       <figure className="sph sph-ill">
         <Image
-          src="/welcome/hero-shacho-3.webp"
-          alt="町工場の社長がスマホを手に、笑顔で仕事の工夫を話している挿絵"
-          width={457}
-          height={615}
-          className="sph-man"
+          src="/welcome/genba-shacho-1.webp"
+          alt="町工場の現場で、社長が部品を手にしたまま、スマホをちらっと見ている挿絵"
+          width={1200}
+          height={896}
+          className="sph-scene"
         />
       </figure>
       <Reveal className="stx">
