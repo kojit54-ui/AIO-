@@ -5,6 +5,7 @@ import sitemap from "@/app/sitemap";
 import { COLUMNS, findColumn, jpDate } from "./column";
 import { FAQ } from "./faq";
 import { isMarketingPath } from "./publicPages";
+import nextConfig from "../../next.config";
 
 // 不特定多数が読むページ。紹介や売上を約束しない（docs/AIO.md）。
 // 料金は 2026-11-07 から入口ページとよくある質問に出す（docs/DECISIONS.md）。読みものには出さず、出す所は利用規約と同じ金額にする
@@ -114,6 +115,17 @@ describe("読みものの写真", () => {
       const moods = [c.introMood, talks[0].talk?.mood, c.closingMood];
       expect(new Set(moods).size, `${c.slug} で同じ顔が続く`).toBe(3);
       for (const m of moods) expect(existsSync(join(process.cwd(), "public/guide", `shiori-${m}.webp`)), `${c.slug} の ${m} の絵がない`).toBe(true);
+    }
+  });
+  it("まとめてなくした読みものは、残した記事へ転送する（2026-12-31 田村さん「まとめる」。古いアドレスを404にしない）", async () => {
+    const slugs = new Set(COLUMNS.map((c) => c.slug));
+    const rules = (await nextConfig.redirects?.()) ?? [];
+    const columnRules = rules.filter((r) => r.source.startsWith("/column/"));
+    expect(columnRules.length).toBeGreaterThanOrEqual(2);
+    for (const r of columnRules) {
+      expect(slugs.has(r.source.replace("/column/", "")), `${r.source} がまだ読みものに残っている`).toBe(false);
+      expect(slugs.has(r.destination.replace("/column/", "")), `${r.destination} が読みものに無い`).toBe(true);
+      expect(r.permanent, `${r.source} の転送が恒久（301/308）でない`).toBe(true);
     }
   });
 });
