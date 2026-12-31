@@ -337,6 +337,7 @@ function Hero({
                   <span>円</span>
                 </b>
                 <small>（税込）</small>
+                <small className="c7-usual">通常は月55,000円（税込）</small>
               </>
             ) : (
               <>
@@ -756,10 +757,6 @@ function Affinity() {
     <section className="s split" id="affinity">
       {/* 2026-12-31 写真（AIの写真）をやめ、最初の画面と同じ平塗りの社長＋案内役のしおりに。しおりは丸枠と名札で、場面の人物とは別の絵柄だと分かるように */}
       <figure className="sph sph-ill">
-        <div className="sph-say">
-          <p className="sph-bub">話すだけで、<br />記事のもとになります。</p>
-          <Navi className="sm" />
-        </div>
         <Image
           src="/welcome/hero-shacho-3.webp"
           alt="町工場の社長がスマホを手に、笑顔で仕事の工夫を話している挿絵"
@@ -775,6 +772,10 @@ function Affinity() {
           <span className="nw">記事は<b className="hk">書けません。</b></span>
         </h2>
         <p className="lead">だから、しおりが聞きます。書かなくて大丈夫です。</p>
+        <div className="sph-say">
+          <Navi className="sm" />
+          <p className="sph-bub">話すだけで、<br />記事のもとになります。</p>
+        </div>
         {/* 2026-12-28 田村さん「スクロールしてもまた文字。図解・挿絵が要る」→ 聞き方3つを絵と一言に */}
         <ul className="fig3" aria-label="しおりの聞き方">
           <li>
@@ -1424,7 +1425,7 @@ function CheckTool() {
             type="url"
             inputMode="url"
             autoComplete="url"
-            placeholder="例）https://www.yamada-seisakusho.co.jp"
+            placeholder="例）https://example.co.jp"
             value={url}
             onChange={(e) => setUrl(e.target.value)}
           />
