@@ -303,8 +303,11 @@ function Hero({
             </span>
           </h1>
           <p className="c6-lead">
-            <span className="nw">書かなくていい。</span>
-            <span className="nw">答えるだけで、技術記事の下書きに。</span>
+            {/* 2026-12-31 採点「何をするサービスかの一言をもう一段強く」→ 2段目の主役に。「技術記事の下書き」を大きく、紺の帯で */}
+            <span className="nw l-sm">書かなくていい。</span>
+            <span className="nw l-main">
+              答えるだけで、<b className="l-key">技術記事の下書き</b>に。
+            </span>
           </p>
         </div>
         {/* 2026-12-28 田村さん「このくらいのインパクトあってよい」（参考 clear.sankakusha.or.jp）→ 大きな絵と雲の吹き出しで、何が・いくらかを一目で */}
