@@ -758,11 +758,11 @@ function Affinity() {
       {/* 2026-12-31 写真（AIの写真）をやめ、最初の画面と同じ平塗りの社長＋案内役のしおりに。しおりは丸枠と名札で、場面の人物とは別の絵柄だと分かるように */}
       <figure className="sph sph-ill">
         <Image
-          src="/welcome/hero-shacho-3.webp"
-          alt="町工場の社長がスマホを手に、笑顔で仕事の工夫を話している挿絵"
-          width={457}
-          height={615}
-          className="sph-man"
+          src="/welcome/genba-shacho-1.webp"
+          alt="町工場の現場で、社長が部品を手にしたまま、スマホをちらっと見ている挿絵"
+          width={1200}
+          height={896}
+          className="sph-scene"
         />
       </figure>
       <Reveal className="stx">

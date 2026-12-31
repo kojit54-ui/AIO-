@@ -2326,3 +2326,6 @@
 /* 2026-12-31 採点4回目：選んだタブは紺（押せる所の明るい青と分ける）／スマホのバナーの矢印を社長と重ねない */
 .lp .tab[aria-selected="true"]{background:var(--deep)!important;border-color:var(--deep)!important;color:#fff!important}
 @media(max-width:640px){.lp .bcta .bcta-go{display:none!important}.lp .bcta .bcta-who{right:6px!important}}
+/* 2026-12-31 02は「現場で手がふさがっている社長」の新しい挿絵（同じ社長の絵の使い回しを減らす） */
+.lp .sph.sph-ill:has(.sph-scene){background:#fff;align-items:center;border:1px solid #d8e0e8}
+.lp .sph-ill .sph-scene{width:100%;height:auto;object-fit:contain}
