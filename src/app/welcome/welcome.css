@@ -2337,3 +2337,10 @@
  .lp .c7-h1{margin-top:10px!important}
  .lp .c7-team{width:min(560px,50%)!important}
 }
+/* 2026-12-31 何をするサービスかの一言を、見出しに次ぐ2番目の主役に */
+.lp .c6-lead .l-sm{display:block;font-size:.8em;font-weight:700;color:var(--sumi);margin-bottom:2px}
+.lp .c6-lead .l-main{font-weight:900;color:var(--deep)}
+.lp .c6-lead .l-key{display:inline-block;font-size:1.3em;line-height:1.25;padding:0 .3em;margin:0 .1em;background:var(--deep);color:#fff;border-radius:8px}
+@media(min-width:641px){.lp .c6-lead{font-size:24px!important}}
+@media(max-width:640px){.lp .c6-lead{font-size:16px!important}.lp .c6-lead .l-key{font-size:1.2em}}
+@media(min-width:641px){.lp .c7-team{width:min(500px,46%)!important}.lp .c6-lead{margin-top:8px!important;line-height:1.5!important}.lp .c6-tag{margin-bottom:6px!important}}
