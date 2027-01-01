@@ -54,7 +54,8 @@ async function fetchPage(url: string): Promise<{ status: number | null; text: st
     const api = r.ok ? egovLawApiUrl(url) : null;
     if (api) {
       const law = await fetch(api, { signal: AbortSignal.timeout(25_000) });
-      if (law.ok) return { status: r.status, text: kanjiNumbersToDigits(htmlToText(await law.text())) };
+      // 条ごとに1行にする。民法のような長い法令でも、記事と同じ言葉のある条だけを残せるように（1行のままだと先頭しか読めない）
+      if (law.ok) return { status: r.status, text: kanjiNumbersToDigits((await law.text()).split(/<\/Article>/).map(htmlToText).filter(Boolean).join("\n")) };
     }
     return { status: r.status, text: htmlToText(body) };
   } catch {
