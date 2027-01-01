@@ -1086,3 +1086,6 @@
 ## 2026-12-30 運営会社の設立年を2011年11月にそろえる
 - 田村さん「2011/11です」（別プロジェクト「コタム自社」経由）。/about の本文・会社の表・foundingDate（/welcome・/about・/aio-taisaku など Organization を出す全ページ）を2010→2011年11月に。設立年は COMPANY.founded / foundingDate の1か所から読む形にし、about.test.ts で検査。
 - 読みもの・知識表・メール・AIへの指示文・資料PDFに、コタムの設立年の記載は無かった。登記との照合は田村さんに確認中（ちがえば COMPANY を直すだけ）。
+
+## 2027-01-01 製造業の知識表を集め直す（週2回）
+- 6班で414件を足し、国内16,739件・海外2,053件に。角度と分かったことは docs/MANUFACTURING.md の同じ日付の節。次の候補は docs/MANUFACTURING_RESEARCH.md に5つ足した。
