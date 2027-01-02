@@ -10,6 +10,7 @@ import { Confetti } from "@/components/fun";
 import { SIDE_STAMP_IDS, TOWN_LEVELS, type TownStep, publishedCount, skippedSteps, townLevel, townPosition, townSteps } from "@/lib/growth/town";
 import { badges, type Badge } from "@/lib/growth/badges";
 import type { MockDb } from "@/mock/store";
+import { articleHref } from "@/lib/selectors";
 import { GuideText } from "@/components/useGuide";
 
 const INQUIRY_KEY = (orgId: string) => `town:inquiry:${orgId}`;
@@ -42,6 +43,9 @@ const NEXT_LABEL: Record<string, string> = {
 export function TownBoard({ db, orgId, orgName, inquiryCount = 0 }: { db: MockDb; orgId: string; orgName: string; inquiryCount?: number }) {
   // マスごとの行き先。チェック・載せるは、いちばん新しい記事へ
   const latest = db.articles.filter((a) => a.organizationId === orgId).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
+  // 書きかけの記事があれば、すごろくの案内もホームの上の「前回の続きに答える」とそろえる（2027-01-01 お客様役「上と下で押す所が違って手が止まる」）
+  const draft = db.articles.find((a) => a.organizationId === orgId && a.status === "drafting");
+  const draftHref = draft ? articleHref(db, draft.id) : null;
   const nextHref = (id: string): string | null =>
     id === "hello" ? "/profile" : id === "first" || id === "five" ? "/articles/new" : id === "check" || id === "publish" ? (latest ? `/articles/${latest.id}` : "/articles/new") : null;
   const [inquiry, setInquiry] = useState(false);
@@ -58,7 +62,7 @@ export function TownBoard({ db, orgId, orgName, inquiryCount = 0 }: { db: MockDb
   const steps = townSteps(db, orgId, inquiry || inquiryCount > 0);
   const published = publishedCount(db, orgId);
   const side = badges(db, orgId).filter((b) => SIDE_STAMP_IDS.includes(b.id));
-  return <TownView steps={steps} published={published} orgId={orgId} orgName={orgName} loaded={loaded} side={side} nextHref={nextHref} onInquiry={(v) => {
+  return <TownView steps={steps} published={published} orgId={orgId} orgName={orgName} loaded={loaded} side={side} nextHref={nextHref} draftHref={draftHref} onInquiry={(v) => {
     write(INQUIRY_KEY(orgId), v ? "1" : null);
     setInquiry(v);
   }} />;
@@ -75,7 +79,10 @@ export function TownView({
   preview = false,
   side = [],
   nextHref = () => null,
+  draftHref = null,
 }: {
+  /** 書きかけの記事の行き先。あれば記事づくりのマスでは「前回の続きに答える」に替える */
+  draftHref?: string | null;
   /** 次のマスへ進む行き先（無ければボタンを出さない） */
   nextHref?: (id: string) => string | null;
   steps: TownStep[];
@@ -115,6 +122,7 @@ export function TownView({
   const mentioned = steps.find((s) => s.id === "mention")?.done ?? false;
   const inquired = steps.find((s) => s.id === "inquiry")?.done ?? false;
   const skipped = skippedSteps(steps);
+  const useDraft = !!draftHref && ["first", "check", "publish", "five"].includes(current.id);
 
   return (
     <section className="card animate-rise space-y-4" aria-labelledby="town-heading">
@@ -144,7 +152,7 @@ export function TownView({
         <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-canvas px-4 py-3">
           <p className="min-w-0 flex-1">
             <span className="block text-xs font-black text-brand-dark">次のマス：{current.label}</span>
-            <span className="font-bold"><GuideText text={current.how} /></span>
+            <span className="font-bold"><GuideText text={useDraft ? "まずは書きかけの記事を仕上げましょう（上の「前回の続きに答える」と同じ記事です）" : current.how} /></span>
           </p>
           {skipped.length > 0 && (
             <span className="block w-full text-xs text-muted">
@@ -152,7 +160,12 @@ export function TownView({
             </span>
           )}
           {/* 次のマスへ進む場所をはっきり見せる（2026-11-08 お客様役「押す場所が分からない」） */}
-          {!preview && nextHref(current.id) && (
+          {!preview && useDraft && (
+            <a href={draftHref!} className="btn-primary min-h-11 w-full px-4 text-sm sm:w-auto">
+              前回の続きに答える →
+            </a>
+          )}
+          {!preview && !useDraft && nextHref(current.id) && (
             <a href={nextHref(current.id)!} className="btn-primary min-h-11 w-full px-4 text-sm sm:w-auto">
               {NEXT_LABEL[current.id] ?? "進む"} →
             </a>
@@ -167,7 +180,7 @@ export function TownView({
       {side.length > 0 && (
         <div className="rounded-2xl border border-line px-3 py-2">
           <p className="mb-1 text-xs font-black text-muted">
-            寄り道スタンプ {side.filter((b) => b.got).length} / {side.length}
+            寄り道スタンプ（やらなくても進めます） {side.filter((b) => b.got).length} / {side.length}
           </p>
           <ul className="flex flex-wrap gap-2">
             {side.map((b) => (
