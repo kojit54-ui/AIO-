@@ -85,9 +85,17 @@ export function Welcome({
       <SiteHeader shiryoFrom="welcome-header" />
       <div className="lp">
         <main>
-          <Hero heroRef={heroRef} signedIn={signedIn} href={href} />
+          <Hero
+            heroRef={heroRef}
+            signedIn={signedIn}
+            href={href}
+            total={makers.total}
+            industries={makers.industries}
+            asOf={asOf}
+          />
           <Peek />
           <Problem />
+          <BkBand place="band1" title="設備一覧に、仕事の工夫を書き足しませんか。" />
           <Affinity />
           <Solution
             total={makers.total}
@@ -97,6 +105,7 @@ export function Welcome({
           />
           <Offer tool={tool} setTool={setTool} tryRef={tryRef} />
           <Narrow />
+          <BkBand place="band2" title="まずは1問。答えるだけで、記事の書き出しに。" />
         </main>
         <div ref={endRef}>
           <FinalCall onCheck={openCheck} />
@@ -268,10 +277,16 @@ function Hero({
   heroRef,
   signedIn,
   href,
+  total,
+  industries,
+  asOf,
 }: {
   heroRef: React.RefObject<HTMLElement | null>;
   signedIn: boolean;
   href: string;
+  total: number;
+  industries: number;
+  asOf: string;
 }) {
   // 2027-01-01 田村さん「この形につくりなおしてください」（トップページ対決で1位のB案を磨いた見本）。
   // - 大見出しは田村さんの言葉のまま、「最高」だけ極端に大きく。「喋るだけ」はその下の一文で見せる
@@ -282,6 +297,8 @@ function Hero({
   const early = isSignupOpen() && launchOfferShown();
   return (
     <section className="mh" ref={heroRef} aria-labelledby="mh-title">
+      {/* 2027-01-02 田村さん「Backlogに寄せた案」：最初の画面を色の帯にし、帯の下に時点の注記つきの数字を並べる（スキル saas-lp-kata） */}
+      <div className="bk-band">
       <div className="wrap mh-in">
         <div className="mh-text">
           <p className="mh-badge">
@@ -309,21 +326,14 @@ function Hero({
               まずは、売り込みなしで試せます
             </p>
             <Link className="mh-btn" href={TRY_HREF}>
-              <span>1問答えて、記事の書き出しを見る</span>
+              <span className="mh-btn-t">
+                <small>登録・カード・メールアドレス不要</small>
+                1問答えて、記事の書き出しを見る
+              </span>
               <svg viewBox="0 0 24 24" aria-hidden>
                 <path d="M5 12h14M13 6l6 6-6 6" />
               </svg>
             </Link>
-            <ul className="mh-free" aria-label="無料体験の条件">
-              {["登録なし", "無料", "カード不要", "メールアドレス不要"].map((t) => (
-                <li key={t}>
-                  <svg viewBox="0 0 24 24" aria-hidden>
-                    <path d="M20 6 9 17l-5-5" />
-                  </svg>
-                  {t}
-                </li>
-              ))}
-            </ul>
             {early && (
               <p className="mh-price">
                 先着{EARLY_SEATS_PER_TIER}社は
@@ -361,6 +371,30 @@ function Hero({
           </div>
         </div>
       </div>
+      <div className="wrap bk-nums">
+        <ul aria-label="数字で見るAIOえらばれ帳">
+          <li>
+            <span className="k">製造業の<br />データベース</span>
+            <b>{total.toLocaleString("ja-JP")}</b>
+            <span className="u">項目<sup>※1</sup></span>
+          </li>
+          <li>
+            <span className="k">業種に<br />合わせた質問</span>
+            <b>{industries}</b>
+            <span className="u">業種<sup>※1</sup></span>
+          </li>
+          <li>
+            <span className="k">運営会社の<br />聞き取り</span>
+            <b>2011</b>
+            <span className="u">年から<sup>※2</sup></span>
+          </li>
+        </ul>
+        <p>
+          ※1 {asOf}時点。悩み・発注する人の疑問・事例など、自社で集めて仕分けた項目の数。
+          ※2 運営会社の設立（{COMPANY.founded}）から。
+        </p>
+      </div>
+      </div>
       <ul className="wrap mh-points" aria-label="安心してほしいこと">
         <li>
           <svg viewBox="0 0 24 24" aria-hidden>
@@ -368,7 +402,7 @@ function Hero({
             <path d="M4 10h16M9 3v4M15 3v4" />
           </svg>
           <span>
-            <b>{COMPANY.founded}設立</b>中小企業のホームページを支えてきた会社です
+            <b>書かなくて大丈夫</b>声でも箇条書きでも答えられます
           </span>
         </li>
         <li>
@@ -1750,5 +1784,27 @@ function FinalCall({ onCheck }: { onCheck: () => void }) {
         </div>
       </section>
     </>
+  );
+}
+
+/**
+ * 2027-01-02 田村さん「Backlogに寄せた案」：途中と最後に、同じ形の「試す・資料」の帯をくり返す（スキル saas-lp-kata の3）。
+ * 色面は最初の画面の帯と同じ。見出し1行とボタン2つだけ。
+ */
+function BkBand({ place, title }: { place: string; title: string }) {
+  return (
+    <section className="bk-cta" aria-label="試す・資料をもらう">
+      <div className="wrap">
+        <p className="bk-cta-h maru">{title}</p>
+        <div className="bk-cta-pair">
+          <CtaCap cap={CAP_TRY}>
+            <TryBtn />
+          </CtaCap>
+          <CtaCap cap={CAP_BOOK}>
+            <ShiryoBtn place={place} />
+          </CtaCap>
+        </div>
+      </div>
+    </section>
   );
 }
