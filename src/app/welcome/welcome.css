@@ -2405,3 +2405,6 @@
 .lp .mh-navi .navi-ring{width:104px;height:104px}.lp .mh-navi .navi-ring::before{height:104px;background:var(--brass);border:0}
 @media(max-width:960px){.lp .mh-navi .navi-ring{width:84px;height:84px}.lp .mh-navi .navi-ring::before{height:84px}}
 @media(max-width:960px){.lp .mh-price s{display:block;margin-left:0;white-space:nowrap}}
+/* 2027-01-01 役割別テスト（GPT）「通常料金と注意書きが小さく細い」→ 読める大きさと濃さに */
+.lp .mh-price s{color:#3d4a56;font-size:14px}
+.lp .mh-note{font-size:14px;color:#3d4a56}
