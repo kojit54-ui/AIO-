@@ -2405,3 +2405,39 @@
 .lp .mh-navi .navi-ring{width:104px;height:104px}.lp .mh-navi .navi-ring::before{height:104px;background:var(--brass);border:0}
 @media(max-width:960px){.lp .mh-navi .navi-ring{width:84px;height:84px}.lp .mh-navi .navi-ring::before{height:84px}}
 @media(max-width:960px){.lp .mh-price s{display:block;margin-left:0;white-space:nowrap}}
+/* 2027-01-02 Backlogに寄せた案（スキル saas-lp-kata）：最初の画面は斜めに切った淡い藍の色面、下に時点の注記つきの数字。途中と最後は同じ色面の「試す・資料」の帯 */
+.lp .mh{padding:0 0 48px;background:#fff}
+.lp .bk-band{background:linear-gradient(112deg,#e6f0fa 0 57%,#d6e7f7 57% 100%);padding:40px 0 0;border-bottom:1px solid #d8e0e8}
+.lp .bk-band .mh-badge{background:#fff}
+.lp .bk-band .mh-cta{background:#fff;border-color:#c9d8e8;box-shadow:0 2px 0 #c9d8e8}
+.lp .mh-btn-t{display:flex;flex-direction:column;align-items:center;line-height:1.35}
+.lp .mh-btn-t small{font-size:13px;font-weight:700;opacity:.92;letter-spacing:.04em}
+.lp .bk-nums{padding:28px 0 22px}
+.lp .bk-nums ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:0;padding:0}
+.lp .bk-nums li{display:flex;align-items:center;justify-content:center;gap:10px;padding:6px 12px}
+.lp .bk-nums li+li{border-left:1px solid #b9cde2}
+.lp .bk-nums .k{font-size:13.5px;font-weight:700;color:var(--deep);line-height:1.4;text-align:right}
+.lp .bk-nums b{font-family:var(--font-barlow),sans-serif;font-size:46px;font-weight:700;color:var(--ai);line-height:1}
+.lp .bk-nums .u{font-size:15px;font-weight:700;color:var(--deep)}
+.lp .bk-nums sup{font-size:10px;margin-left:2px;color:var(--mute)}
+.lp .bk-nums p{margin-top:12px;font-size:12px;line-height:1.6;color:#4a5865;text-align:center}
+.lp .bk-cta{background:linear-gradient(112deg,#e6f0fa 0 57%,#d6e7f7 57% 100%);padding:48px 0;text-align:center}
+.lp .bk-cta-h{font-size:clamp(20px,2.2vw,28px);font-weight:900;color:var(--sumi);line-height:1.5}
+.lp .bk-cta-pair{display:grid;grid-template-columns:repeat(2,minmax(0,400px));justify-content:center;gap:16px;margin-top:22px;text-align:left}
+.lp .bk-cta-pair .pb{width:100%}
+@media(max-width:960px){
+ .lp .bk-band{padding-top:24px;background:linear-gradient(160deg,#e6f0fa 0 62%,#d6e7f7 62% 100%)}
+ .lp .bk-nums{padding:20px 0 16px}
+ .lp .bk-nums li{flex-direction:column;gap:2px;padding:4px 4px}
+ .lp .bk-nums .k{text-align:center;font-size:11.5px}
+ .lp .bk-nums .k br{display:none}
+ .lp .bk-nums b{font-size:30px}
+ .lp .bk-nums .u{font-size:12.5px}
+ .lp .bk-nums p{text-align:left;font-size:11.5px}
+ .lp .bk-cta{padding:36px 0;background:linear-gradient(160deg,#e6f0fa 0 62%,#d6e7f7 62% 100%)}
+ .lp .bk-cta-pair{grid-template-columns:1fr;max-width:420px;margin-left:auto;margin-right:auto}
+ .lp .mh-btn-t small{font-size:11.5px}
+}
+.lp .mh-btn-t small{display:inline-block;margin-bottom:4px;padding:1px 12px;border-radius:999px;background:#fff;color:var(--deep);opacity:1}
+.lp .bk-nums p{font-size:12.5px;color:#33404a}
+.lp .bk-cta .pb.main .pb-t{padding-right:28px}
