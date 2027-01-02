@@ -2441,3 +2441,6 @@
 .lp .mh-btn-t small{display:inline-block;margin-bottom:4px;padding:1px 12px;border-radius:999px;background:#fff;color:var(--deep);opacity:1}
 .lp .bk-nums p{font-size:12.5px;color:#33404a}
 .lp .bk-cta .pb.main .pb-t{padding-right:28px}
+/* 2027-01-01 役割別テスト（GPT）「通常料金と注意書きが小さく細い」→ 読める大きさと濃さに */
+.lp .mh-price s{color:#3d4a56;font-size:14px}
+.lp .mh-note{font-size:14px;color:#3d4a56}

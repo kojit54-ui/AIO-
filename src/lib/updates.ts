@@ -21,7 +21,7 @@ export const UPDATES: AppUpdate[] = [
     title: "お問い合わせが「どこで知って来たか」も残せるようになりました",
     body: "AI（ChatGPTなど）・検索・紹介・展示会などから選ぶだけです。AIで知ったというお問い合わせが何件来て、何件受注したかが、ひと目で分かります。",
     href: "/#inquiry-log",
-    linkLabel: "ホームで記録する",
+    linkLabel: "下の「お問い合わせの記録」へ",
   },
   {
     id: "2026-12-19-ai-readable",
@@ -45,7 +45,7 @@ export const UPDATES: AppUpdate[] = [
     title: "お問い合わせを、どの記事から来たか・受注したかまで残せるようになりました",
     body: "ホームの「お問い合わせの記録」で、どの記事を見て連絡が来たか、受注したか、金額を選ぶだけで残せます。今月の件数と受注金額がひと目で分かります。",
     href: "/#inquiry-log",
-    linkLabel: "ホームで記録する",
+    linkLabel: "下の「お問い合わせの記録」へ",
   },
   {
     id: "2026-12-14-wait-mail",

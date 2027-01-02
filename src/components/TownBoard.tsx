@@ -248,9 +248,9 @@ function Town({ level, name, mentioned, inquired }: { level: number; name: strin
 
       {level === 0 ? (
         <g>
-          <rect x={150} y={ground - 40} width={40} height={24} rx={4} fill="#fff" stroke="var(--color-sun-dark)" strokeWidth={2} />
+          <rect x={136} y={ground - 46} width={68} height={30} rx={4} fill="#fff" stroke="var(--color-sun-dark)" strokeWidth={2} />
           <rect x={168} y={ground - 16} width={4} height={16} fill="var(--color-sun-dark)" />
-          <text x={170} y={ground - 24} textAnchor="middle" fontSize={8} fontWeight={900} fill="var(--color-ink)">
+          <text x={170} y={ground - 26} textAnchor="middle" fontSize={13} fontWeight={900} fill="var(--color-ink)">
             ここに建つ
           </text>
         </g>
