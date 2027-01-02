@@ -74,7 +74,8 @@ interface AiVerdict {
 function focusText(text: string, article: string, limit: number): string {
   if (text.length <= limit) return text;
   const terms = new Set(article.match(/[\p{Script=Han}\p{Script=Katakana}ー]{3,}|\d[\d,.]*/gu) ?? []);
-  const lines = text.split("\n");
+  // 改行の無いページ（個人情報保護委員会のQ&Aなど）や長い条は1行が数万字になり、先頭しか残らない。長い行は文（。）ごとに分ける
+  const lines = text.split("\n").flatMap((l) => (l.length > 2000 ? l.split(/(?<=。)/) : [l]));
   // どの行にも出る言葉（補助金・交付決定など）より、少ない行にしか出ない言葉（処分制限・50万円など）を重く見る
   const hits = new Map([...terms].map((t) => [t, lines.filter((l) => l.includes(t)).length]));
   const score = lines.map((l) => [...terms].reduce((n, t) => (l.includes(t) ? n + 1 / (hits.get(t) || 1) : n), 0));
